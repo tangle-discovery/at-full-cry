@@ -1,0 +1,3 @@
+// How many turns until the K4s record run stops changing? node validation/outsider/turns.mjs
+import {Engine,rpmOf} from '../../physics/engine.mjs'; import {K4S,CAL} from '../../physics/params.mjs'; import * as S from '../../physics/steam.mjs';
+for(const [mph,cut] of [[47.3,60.3],[37.8,46.4],[60,25]]){ let s=`${mph} mph ${cut} %:`; for(const n of [3,6,20,300]){ const e=new Engine(K4S,CAL); e.setCutoff(cut); const p=(201.3+14.4)*S.psi, o=e.cycle(rpmOf(mph,80),{p,T:S.Tsat(p)+190/1.8,K:CAL.kPipe,open:1},S.ATM-3000,n,720); s+=`  ${n} turns ${o.ihp.toFixed(0)} ihp ${o.steamLbh.toFixed(0)} lb/h`; } console.log(s); }

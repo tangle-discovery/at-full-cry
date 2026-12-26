@@ -1,0 +1,479 @@
+{
+ "about": "Least running clearances, solids against solids. Made by dense/gearcheck.py. Not built in metal.",
+ "positions": 4,
+ "reverse": [
+  -0.317,
+  -0.15,
+  0.04,
+  0.22,
+  0.41
+ ],
+ "far": 3.0,
+ "rows": [
+  {
+   "what": "piston to the front cover",
+   "side": "right",
+   "least_in": 0.404,
+   "limit": 0.25,
+   "pushed": null,
+   "between": [
+    "cylinders/piston head#0",
+    "cylinders/front cylinder cover#0"
+   ],
+   "crank_deg": 0,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "piston to the front cover",
+   "side": "left",
+   "least_in": 0.404,
+   "limit": 0.25,
+   "pushed": null,
+   "between": [
+    "cylinders/piston head#1",
+    "cylinders/front cylinder cover#1"
+   ],
+   "crank_deg": 270,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "piston to the back cover",
+   "side": "right",
+   "least_in": 0.346,
+   "limit": 0.25,
+   "pushed": null,
+   "between": [
+    "cylinders/piston head#0",
+    "cylinders/back cylinder cover#0"
+   ],
+   "crank_deg": 180,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "piston to the back cover",
+   "side": "left",
+   "least_in": 0.346,
+   "limit": 0.25,
+   "pushed": null,
+   "between": [
+    "cylinders/piston head#1",
+    "cylinders/back cylinder cover#1"
+   ],
+   "crank_deg": 90,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "piston rod to its hole in the back cover",
+   "side": "right",
+   "least_in": 0.407,
+   "limit": 0.0625,
+   "pushed": null,
+   "between": [
+    "cylinders/piston rod#0",
+    "cylinders/piston rod gland#0"
+   ],
+   "crank_deg": 0,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "piston rod to its hole in the back cover",
+   "side": "left",
+   "least_in": 0.407,
+   "limit": 0.0625,
+   "pushed": null,
+   "between": [
+    "cylinders/piston rod#1",
+    "cylinders/piston rod gland#1"
+   ],
+   "crank_deg": 0,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "valve to the front chest cover",
+   "side": "right",
+   "least_in": null,
+   "limit": 0.25,
+   "pushed": null,
+   "between": [],
+   "crank_deg": null,
+   "reverse": null,
+   "ok": true
+  },
+  {
+   "what": "valve to the front chest cover",
+   "side": "left",
+   "least_in": null,
+   "limit": 0.25,
+   "pushed": null,
+   "between": [],
+   "crank_deg": null,
+   "reverse": null,
+   "ok": true
+  },
+  {
+   "what": "valve to the back chest cover",
+   "side": "right",
+   "least_in": 1.666,
+   "limit": 0.25,
+   "pushed": null,
+   "between": [
+    "cylinders/valve spindle lock nut#1",
+    "cylinders/back valve chest cover#0"
+   ],
+   "crank_deg": 266,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "valve to the back chest cover",
+   "side": "left",
+   "least_in": 1.666,
+   "limit": 0.25,
+   "pushed": null,
+   "between": [
+    "cylinders/valve spindle lock nut#3",
+    "cylinders/back valve chest cover#1"
+   ],
+   "crank_deg": 176,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "crosshead to the cylinder",
+   "side": "right",
+   "least_in": 0.604,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "rods/crosshead body#0",
+    "cylinders/back cylinder cover#0"
+   ],
+   "crank_deg": 0,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "crosshead to the cylinder",
+   "side": "left",
+   "least_in": 0.604,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "rods/crosshead body#1",
+    "cylinders/back cylinder cover#1"
+   ],
+   "crank_deg": 270,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "crosshead to the yoke and the guide blocks",
+   "side": "right",
+   "least_in": 0.176,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "rods/crosshead body#0",
+    "rods/back guide block#0"
+   ],
+   "crank_deg": 180,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "crosshead to the yoke and the guide blocks",
+   "side": "left",
+   "least_in": 0.176,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "rods/crosshead body#1",
+    "rods/back guide block#2"
+   ],
+   "crank_deg": 90,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "main rod to guides, yoke and bracket",
+   "side": "right",
+   "least_in": 0.705,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "rods/main rod#0",
+    "rods/main rod safety hanger#0"
+   ],
+   "crank_deg": 86,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "main rod to guides, yoke and bracket",
+   "side": "left",
+   "least_in": 0.705,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "rods/main rod#1",
+    "rods/main rod safety hanger#1"
+   ],
+   "crank_deg": 356,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "main rod to the side rods",
+   "side": "right",
+   "least_in": 2.0,
+   "limit": 0.0625,
+   "pushed": null,
+   "between": [
+    "rods/main rod#0",
+    "rods/front side rod#0"
+   ],
+   "crank_deg": 0,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "main rod to the side rods",
+   "side": "left",
+   "least_in": 2.0,
+   "limit": 0.0625,
+   "pushed": null,
+   "between": [
+    "rods/main rod#1",
+    "rods/front side rod#1"
+   ],
+   "crank_deg": 0,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "return crank to main rod",
+   "side": "right",
+   "least_in": 1.0,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "valvegear/return crank#0",
+    "rods/main rod#0"
+   ],
+   "crank_deg": 0,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "return crank to main rod",
+   "side": "left",
+   "least_in": 1.0,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "valvegear/return crank#1",
+    "rods/main rod#1"
+   ],
+   "crank_deg": 0,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "crank clamp bolt to the main rod brass",
+   "side": "right",
+   "least_in": 0.139,
+   "limit": 0.0625,
+   "pushed": null,
+   "between": [
+    "valvegear/return crank clamp bolt#0",
+    "rods/main rod front brass#0"
+   ],
+   "crank_deg": 0,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "crank clamp bolt to the main rod brass",
+   "side": "left",
+   "least_in": 0.139,
+   "limit": 0.0625,
+   "pushed": null,
+   "between": [
+    "valvegear/return crank clamp bolt#1",
+    "rods/main rod back brass#1"
+   ],
+   "crank_deg": 0,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "eccentric rod to main rod and brackets",
+   "side": "right",
+   "least_in": 2.715,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "valvegear/eccentric rod#0",
+    "rods/main rod#0"
+   ],
+   "crank_deg": 184,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "eccentric rod to main rod and brackets",
+   "side": "left",
+   "least_in": 2.715,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "valvegear/eccentric rod#1",
+    "rods/main rod#1"
+   ],
+   "crank_deg": 94,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "link to its bracket and the main rod",
+   "side": "right",
+   "least_in": 2.163,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "valvegear/link through bolt#1",
+    "rods/main rod#0"
+   ],
+   "crank_deg": 274,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "link to its bracket and the main rod",
+   "side": "left",
+   "least_in": 2.163,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "valvegear/link through bolt#4",
+    "rods/main rod#1"
+   ],
+   "crank_deg": 184,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "radius bar and lifting gear",
+   "side": "right",
+   "least_in": 1.414,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "valvegear/lifting arm#0",
+    "valvegear/link bearing arm, outer#0"
+   ],
+   "crank_deg": 0,
+   "reverse": 0.41,
+   "ok": true
+  },
+  {
+   "what": "radius bar and lifting gear",
+   "side": "left",
+   "least_in": 1.414,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "valvegear/lifting arm#1",
+    "valvegear/link bearing arm, outer#1"
+   ],
+   "crank_deg": 0,
+   "reverse": 0.41,
+   "ok": true
+  },
+  {
+   "what": "combination lever and union link",
+   "side": "right",
+   "least_in": 0.17,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "valvegear/combination lever#0",
+    "rods/upper guide bar, outer half#0"
+   ],
+   "crank_deg": 266,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "combination lever and union link",
+   "side": "left",
+   "least_in": 0.17,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "valvegear/combination lever#1",
+    "rods/upper guide bar, outer half#1"
+   ],
+   "crank_deg": 176,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "counterbalance spring to its arm and shaft",
+   "side": "right",
+   "least_in": null,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [],
+   "crank_deg": null,
+   "reverse": null,
+   "ok": true
+  },
+  {
+   "what": "counterbalance spring to its arm and shaft",
+   "side": "left",
+   "least_in": null,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [],
+   "crank_deg": null,
+   "reverse": null,
+   "ok": true
+  },
+  {
+   "what": "rods and cranks to all that stands beside the wheels",
+   "side": "right",
+   "least_in": 0.57,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "rods/front side rod#0",
+    "mountings/sand pipe to driver 2#1"
+   ],
+   "crank_deg": 0,
+   "reverse": -0.317,
+   "ok": true
+  },
+  {
+   "what": "rods and cranks to all that stands beside the wheels",
+   "side": "left",
+   "least_in": 0.57,
+   "limit": 0.125,
+   "pushed": null,
+   "between": [
+    "rods/front side rod#1",
+    "mountings/sand pipe to driver 2#0"
+   ],
+   "crank_deg": 90,
+   "reverse": -0.317,
+   "ok": true
+  }
+ ],
+ "ok": true
+}

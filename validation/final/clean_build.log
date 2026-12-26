@@ -1,0 +1,119 @@
+  first pass, each section by itself
+  mountings: waits for a section that is not built yet
+  cylinders: waits for a section that is not built yet
+  frontend: waits for a section that is not built yet
+  frame: 1122 pieces, 108 kinds, 126090 triangles stored, 331736 drawn  (8 s)
+  rods: 454 pieces, 107 kinds, 217794 triangles stored, 272560 drawn  (8 s)
+  valvegear: 924 pieces, 224 kinds, 174624 triangles stored, 292430 drawn  (11 s)
+  trucks: 814 pieces, 195 kinds, 153498 triangles stored, 410230 drawn  (11 s)
+  smokebox: 1839 pieces, 275 kinds, 267320 triangles stored, 539956 drawn  (15 s)
+  brakes: 2039 pieces, 529 kinds, 423774 triangles stored, 692736 drawn  (22 s)
+  backhead: 1396 pieces, 628 kinds, 442760 triangles stored, 538896 drawn  (24 s)
+  tendertrucks: 3255 pieces, 418 kinds, 430934 triangles stored, 1085460 drawn  (25 s)
+  cab: 3644 pieces, 323 kinds, 281336 triangles stored, 747936 drawn  (30 s)
+  drivers: 1189 pieces, 87 kinds, 413292 triangles stored, 1039088 drawn  (31 s)
+  tender: 5317 pieces, 344 kinds, 244620 triangles stored, 844670 drawn  (39 s)
+  firebox: 10031 pieces, 207 kinds, 617588 triangles stored, 2412078 drawn  (49 s)
+  boiler: 2864 pieces, 195 kinds, 574478 triangles stored, 853198 drawn  (16 s)
+  built in 65 s; failed: mountings, cylinders, frontend
+  pass 2, sections against their neighbours: boiler smokebox firebox cylinders valvegear rods drivers frame frontend trucks brakes cab backhead tender tendertrucks mountings
+  rods: 454 pieces, 107 kinds, 217794 triangles stored, 272560 drawn  (9 s)
+  trucks: 814 pieces, 195 kinds, 153498 triangles stored, 410230 drawn  (13 s)
+  valvegear: 924 pieces, 224 kinds, 174624 triangles stored, 292430 drawn  (13 s)
+  frame: 1122 pieces, 108 kinds, 121034 triangles stored, 326424 drawn  (14 s)
+  cylinders: 1330 pieces, 187 kinds, 293214 triangles stored, 595620 drawn  (15 s)
+  smokebox: 1839 pieces, 275 kinds, 267320 triangles stored, 539956 drawn  (20 s)
+  frontend: 1782 pieces, 186 kinds, 143192 triangles stored, 347910 drawn  (25 s)
+  drivers: 1189 pieces, 87 kinds, 413292 triangles stored, 1039088 drawn  (33 s)
+  brakes: 2039 pieces, 529 kinds, 423774 triangles stored, 692736 drawn  (33 s)
+  tendertrucks: 3255 pieces, 418 kinds, 431530 triangles stored, 1086056 drawn  (36 s)
+  mountings: 1307 pieces, 317 kinds, 317858 triangles stored, 384162 drawn  (43 s)
+  backhead: 1396 pieces, 628 kinds, 446616 triangles stored, 542752 drawn  (46 s)
+  cab: 3672 pieces, 323 kinds, 330896 triangles stored, 801816 drawn  (46 s)
+  tender: 5317 pieces, 344 kinds, 244620 triangles stored, 844670 drawn  (52 s)
+  firebox: 10031 pieces, 207 kinds, 617588 triangles stored, 2412078 drawn  (63 s)
+  boiler: 2864 pieces, 195 kinds, 580732 triangles stored, 859452 drawn  (18 s)
+  built in 81 s
+  changed: boiler cylinders frame frontend cab backhead tendertrucks mountings
+  pass 3, sections against their neighbours: boiler firebox frame frontend cab backhead mountings
+  frame: 1122 pieces, 108 kinds, 126090 triangles stored, 331736 drawn  (5 s)
+  frontend: 1782 pieces, 186 kinds, 143282 triangles stored, 348000 drawn  (9 s)
+  mountings: 1307 pieces, 317 kinds, 317886 triangles stored, 384190 drawn  (21 s)
+  backhead: 1396 pieces, 628 kinds, 446616 triangles stored, 542752 drawn  (23 s)
+  cab: 3672 pieces, 323 kinds, 330916 triangles stored, 801936 drawn  (25 s)
+  firebox: 10031 pieces, 207 kinds, 617588 triangles stored, 2412078 drawn  (41 s)
+  boiler: 2864 pieces, 195 kinds, 580732 triangles stored, 859452 drawn  (17 s)
+  built in 59 s
+    frame changed: main frame, rear deck casting, rear frame
+    frontend changed: running board bracket, barrel
+    cab changed: reverse gear opening rivet
+    mountings changed: sand trap
+  changed: frame frontend cab mountings
+  pass 4, sections against their neighbours: boiler frame frontend cab backhead mountings
+  frame: 1122 pieces, 108 kinds, 126090 triangles stored, 331736 drawn  (5 s)
+  frontend: 1782 pieces, 186 kinds, 143282 triangles stored, 348000 drawn  (9 s)
+  mountings: 1307 pieces, 317 kinds, 317886 triangles stored, 384190 drawn  (22 s)
+  backhead: 1396 pieces, 628 kinds, 446616 triangles stored, 542752 drawn  (23 s)
+  cab: 3672 pieces, 323 kinds, 330916 triangles stored, 801936 drawn  (24 s)
+  boiler: 2864 pieces, 195 kinds, 580732 triangles stored, 859452 drawn  (26 s)
+  built in 26 s
+  changed: nothing
+  fit-up
+  221058 pairs near, 214968 after the turned boxes, 194250 to measure
+  39335 pieces, 39389 pairs share space as drawn: 39300 are declared joints, 89 are not   (127 s)
+  5063 shapes to cut, 5063 of them new
+  fitted: 7013 pieces cut, 5039 cu in taken out, 2791 loose chips swept up; stored solids 9924 to 12627, triangles 5182776 to 8041278; drawn 11453490 to 14502868
+  joints: rivet 16174, thread 5685, stay 4390, bolt 3224, heap 2743, packed 2322, face 1065, mark 813, let in 698, cotter 567, dowel 378, bent to 361, countersunk 320, pipe joint 240, spot face 134, running 92, skin 52, key 26, pushed on 6, shrink 6, press 4
+  1 rules name pieces that do not exist (renamed? then mend joints.json): */drain cock of* | */*pipe of*
+  32 rules have nothing to do, their pieces share no space as drawn: */* | smokebox/steam pipe lagging; drivers/lead hole plug | drivers/wheel centre*; drivers/wedge bolt | drivers/wedge bolt * nut; firebox/fire tube | firebox/*tube sheet; firebox/tube ferrule | firebox/*tube sheet; */*cotter* | */*shaft; frame/hinge bushing | frame/trailing truck hinge casting; */*screw | */*nut; cylinders/valve spindle | cylinders/valve stem gland nut; valvegear/reach rod pipe* | valvegear/reach rod turnbuckle; drivers/side rod crank pin | rods/end bush of side rod; drivers/main crank pin | valvegear/return crank
+  not declared, over .001 cu in, as drawn: 6 pairs; firebox 5, valvegear 1
+  fit-up 249 s
+water: not measured yet; python cad/dense/water.py does it, best on the farm
+
+  subsystem        pieces  kinds     pounds   of it load
+  boiler            2,863    194     27,954         477
+  smokebox          1,834    271     11,251          28
+  firebox           6,992    198     64,670         786
+  cylinders         1,330    187     27,297
+  valvegear           920    222      3,346
+  rods                384     97      7,429           1
+  drivers           1,113     74     37,301          21
+  frame             1,122    108     40,840
+  frontend          1,782    186      9,891
+  trucks              780    186     25,425
+  brakes            2,039    529      9,906
+  cab               3,658    317      4,353
+  backhead          1,373    607      2,566           0
+  tender            4,616    327     41,036      14,833
+  tendertrucks      3,139    413     51,351
+  mountings         1,299    312      1,879          10
+  all              35,244  4,228    366,496      16,155
+  not counted: 548 drawn bits of finish of 80 kinds (paint, lettering, marks, bright faces, films) and 3,543 pieces of load of 23 kinds (coal, ash, clinker, water, sand, oil): dense/finish.json. The 641 lb of finish are the skin of real pieces and are in the weights below
+  sizes: assumed 27,162, printed 4,573, scaled 3,222, borrowed 287 pieces
+
+  engine, dry               274,714 lb.  Printed in working order 308,890. Water in the boiler: NO MEASUREMENT KEPT, or it leaks, so the engine is listed dry; python make.py --count --water measures it (cad/dense/water.py)
+  tender with its coal, dry                               92,422   coal 14,833: the load is as low as in the 1914 photograph; a full one is printed as 25,000
+  tender with that coal and 7,000 gallons                150,732   printed 158,000: -7,268, -4.6 %
+  tender with the printed coal and water                 160,899   printed 158,000: +2,899, +1.8 %
+  Probable reasons, none of them proved: the engine is light because crew, tools and stores are not in it, because most small sizes are assumed, and because castings scaled from small prints
+  may be thinner than the road made them. How the trucks share their load comes from our centre of gravity and the printed weight on drivers together; the road's table of 1914 prints no truck loads to test it by.
+
+  against the last list: 865 kinds new, 902 gone, 1744 changed
+  boiler: + waist tee (forged) x6; - waist pad (forged) x3; ~ dome course, upper sheet: 1 to 1 pieces, 2,795.2 to 3,071.1 lb; + waist tee liner inside the shell (forged) x6; - waist pad liner inside the shell (forged) x3; ~ inside feed pipe, front length: 1 to 2 pieces, 101.4 to 190.4 lb; and 92 more
+  firebox: - rocking grate bar with lever (cast) x36; - crown and side sheet (tube) x1; + rocking grate bar (cast) x22; - ash pan bottom plate (smokebox) x8; + crown sheet (tube) x1; ~ cross stay: 26 to 65 pieces, 487.3 to 1,451.5 lb; and 254 more
+  cylinders: ~ half-saddle cylinder casting: 2 to 2 pieces, 14,921.0 to 17,654.1 lb; + truck centre housing (cast) x1; - truck centre plate casting (cast) x1; ~ front cylinder cover: 2 to 2 pieces, 1,346.4 to 1,151.7 lb; ~ back valve chest cover: 2 to 2 pieces, 437.6 to 270.4 lb; + stuffing box head of the valve (cast) x2; and 99 more
+  valvegear: - reverse shaft bearing pedestal (paint_black) x2; + reverse shaft bearing, inner (paint_black) x2; + reverse shaft arm, lifting and reach arm in one (ground) x1; ~ lifting arm: 2 to 1 pieces, 136.3 to 50.6 lb; + reverse shaft bearing, outer (paint_black) x2; - rocking lever pedestal (cast) x1; and 230 more
+  rods: + upper guide bar (ground) x2; + guide yoke (cast) x2; + lower guide bar (ground) x4; - upper guide bar, inner half (turned) x2; - upper guide bar, outer half (turned) x2; - guide yoke plate (cast) x1; and 123 more
+  drivers: ~ tyre: 6 to 6 pieces, 9,259.3 to 9,846.0 lb; ~ lead in the counterbalance pocket: 22 to 28 pieces, 673.7 to 1,254.9 lb; ~ wheel centre, cast steel: 6 to 6 pieces, 14,287.0 to 13,708.4 lb; ~ wedge, cast iron: 6 to 6 pieces, 187.1 to 512.1 lb; ~ driving box, cast steel: 6 to 6 pieces, 2,743.9 to 3,026.1 lb; ~ counterbalance pocket cover plate: 6 to 6 pieces, 75.0 to 349.0 lb; and 37 more
+  frame: ~ main frame: 2 to 2 pieces, 10,692.0 to 19,245.9 lb; - front frame extension (cast) x2; + cross-tie between the drivers (cast) x2; ~ rear deck casting: 1 to 1 pieces, 2,233.4 to 3,458.2 lb; ~ pedestal binder: 6 to 6 pieces, 1,081.1 to 2,110.8 lb; + fulcrum casting of the long equaliser (cast) x1; and 178 more
+  frontend: ~ bumper beam: 1 to 1 pieces, 1,324.8 to 2,787.1 lb; ~ front frame casting: 1 to 1 pieces, 1,762.4 to 1,110.0 lb; - deck bearer on the frame (cast) x2; ~ front deck plate, side: 2 to 2 pieces, 479.2 to 320.9 lb; - running board bracket, firebox (forged) x6; - beam knee (cast) x2; and 178 more
+  trucks: - equaliser (forged) x4; - truck top frame bar (paint_black) x2; + truck centre with its swing bolster (cast) x1; - frame bracket over the rocker seat (cast) x2; + frame bracket over the trailer bearing (cast) x2; - swing bolster, truck centre casting (cast) x1; and 249 more
+  brakes: + reservoir hanger casting (paint_black) x5; ~ brake shaft bracket: 2 to 2 pieces, 298.5 to 74.7 lb; ~ centre piece: 1 to 1 pieces, 123.3 to 340.3 lb; ~ pump bracket: 1 to 1 pieces, 140.5 to 349.9 lb; ~ steam cylinder: 1 to 1 pieces, 154.9 to 359.2 lb; ~ air cylinder: 1 to 1 pieces, 186.7 to 389.9 lb; and 463 more
+  cab: + engine deck plate, steel (steel) x1; - back sill, bulb angle (paint_black) x1; - deck plank (wood) x6; + end plate under the side floor (paint_black) x2; - lower side sheet (paint_black) x2; - fire deck plate, steel (steel) x1; and 254 more
+  backhead: - reverse gear pedestal (cast) x1; - reverse gear bed (cast) x1; + reverse gear bracket (cast) x1; - double check valve case (cast) x1; + feed check valve case, right (cast) x1; + feed check valve case, left (cast) x1; and 512 more
+  tender: + upright brace plate (rail_dirty) x2; ~ cross tie: 10 to 10 pieces, 546.3 to 425.8 lb; ~ shovelling plate: 1 to 1 pieces, 832.8 to 733.6 lb; ~ platform cross sill: 2 to 2 pieces, 162.4 to 77.6 lb; + leg corner angle (rail_dirty) x4; + water bottom front angle (rail_dirty) x2; and 237 more
+  tendertrucks: ~ front step post: 2 to 2 pieces, 654.9 to 1,178.2 lb; ~ tender steam heat pipe: 1 to 1 pieces, 429.1 to 104.1 lb; + tender chafing block (cast) x1; ~ scoop air cylinder: 1 to 1 pieces, 314.4 to 61.1 lb; - radial buffer head (cast) x1; ~ drawbar pocket casting: 1 to 1 pieces, 1,108.6 to 894.9 lb; and 270 more
+  mountings: ~ bell: 1 to 1 pieces, 63.1 to 88.0 lb; + overflow pipe strap (forged) x2; ~ bell stand: 1 to 1 pieces, 58.7 to 80.2 lb; ~ hand rail: 2 to 6 pieces, 205.4 to 223.7 lb; ~ injector feed pipe: 2 to 2 pieces, 32.4 to 49.8 lb; ~ hand rail stanchion: 12 to 19 pieces, 13.2 to 29.5 lb; and 212 more
+  smokebox: ~ stack extension (petticoat): 1 to 1 pieces, 260.6 to 116.8 lb; ~ stack casting: 1 to 1 pieces, 623.0 to 608.6 lb; ~ smokebox front, pressed plate: 1 to 1 pieces, 826.7 to 813.8 lb; ~ steam pipe casing: 2 to 2 pieces, 179.8 to 187.2 lb; ~ damper cylinder bracket: 1 to 1 pieces, 19.0 to 13.7 lb; - petticoat lip bead (steel) x1; and 27 more
+
+  parts list: parts-dense.csv

@@ -1,0 +1,13 @@
+# at 25 % cutoff; change for plus one tolerance. cold = assembled to print and not set; set = lead divided in full gear afterwards
+part,tolerance,unit,cold_lead_front_in,cold_lead_back_in,cold_cutoff_front_pct,cold_cutoff_back_pct,set_lead_front_in,set_lead_back_in,set_cutoff_front_pct,set_cutoff_back_pct,what
+ecc_ang,0.5,deg,0.0044963,0.0046687,0.14573,0.092657,0.0051517,0.0040133,0.17303,0.06597,eccentric crank set round its pin; 1/16 in at 7 1/2 in radius
+ecc,0.03125,in,-0.00029965,0.00032648,0.094347,0.11082,0.0014836,-0.0014568,0.16863,0.038215,eccentric throw
+eccrod,0.03125,in,0.0021676,-0.0022529,0.11724,-0.11933,-0.01042,0.010335,-0.40831,0.39546,eccentric rod length
+trx,0.03125,in,0.025498,-0.025434,1.0405,-1.0254,0.010291,-0.010227,0.39992,-0.39813,link trunnion fore and aft
+trz,0.0625,in,0.0089739,-0.0077366,0.19947,-0.49324,-0.0034512,0.0046885,-0.31812,0.016663,link trunnion height; box wear and spring sag
+up,0.015625,in,0.0043961,0.0082987,0.073846,0.24753,0.0073025,0.0053923,0.19492,0.12919,combination lever short arm
+low,0.03125,in,-0.001187,-0.0021529,-0.035946,-0.026191,-0.0016052,-0.0017347,-0.053366,-0.0091635,combination lever long arm
+bar,0.03125,in,0.02796,-0.02798,1.158,-1.1701,-0.00041575,0.00039647,-0.032196,-0.0043645,radius bar length
+union,0.03125,in,0.0036396,-0.0036278,0.15252,-0.13885,2.0008e-05,-8.2134e-06,0.0017437,0.0085294,union link
+spindle,0.015625,in,0.015625,-0.015625,0.65592,-0.64294,0.015625,-0.015625,0.65592,-0.64294,valve on its spindle
+arm,0.1,deg,7.9244e-05,-0.00016612,-0.55253,-0.53748,7.9244e-05,-0.00016612,-0.55253,-0.53748,lift arm; one side against the other

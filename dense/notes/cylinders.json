@@ -1,0 +1,1397 @@
+[
+ {
+  "names": [
+   "half-saddle cylinder casting"
+  ],
+  "title": "Cylinder and half saddle",
+  "surprise": "The two cylinders are one half each of the seat the boiler stands on.",
+  "does": "Steam pushes the piston in this casting. At full pressure the push is 114,000 pounds. The same casting carries the front of the boiler.",
+  "why": "The road tried cast steel for cylinders, but it cost more, and cast iron gave little trouble.",
+  "made": "Cast iron. Recorded at Altoona: the cylinder was bored first, then the valve chest beside it. Last, the seat was chipped to fit its own boiler, because a smokebox may not be exactly round.",
+  "fails": "A cylinder loose on the frame jars the whole engine.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 119 to 130",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n19"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 244",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n5"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 346",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n7"
+   },
+   {
+    "t": "Engineering, London, 4 August 1916",
+    "p": "p. 99",
+    "u": "https://archive.org/details/sim_engineering_1916-08-04_102_2640/page/n6"
+   },
+   {
+    "t": "Engineering, London, 1 Sept. 1916",
+    "p": "plate XXII, fig. 97",
+    "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n18"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 113, figs. 8 and 9",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n8"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 81, p. 24",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n109"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 81, p. 37",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n122"
+   },
+   {
+    "t": "Sinclair, Locomotive Engine Running, 1908",
+    "p": "p. 155",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n205"
+   }
+  ],
+  "size_from": "Form printed for the sister class L1s, same bore: Engineering, 15 September 1916, plate XXIV, figs. 119 to 122, and Railway Age Gazette, Mech. Ed., July 1914, p. 346. The steam port round the valve reaches 12.8 inches inboard and 9.5 outboard, as section C-C shows. For the K4s are printed: bore 27, stroke 28, cylinders 7 ft 5 in apart, valve 6 outside and 26 above the cylinder (Engineering, 4 August 1916, pp. 98, 99), and the twelve frame bolts a side (1 September, plate XXII). Length shortened by us for the shorter stroke. The seat under the smokebox: 22 inches before and behind the middle, 29 1/2 out from the centre line, flange 3 thick, side wall 28 3/8 out, front and back walls 3 thick at 18, all printed for the L1s, whose boiler is \"identical in design and dimensions\" (18 August 1916). The K4s's own plan shows the same flange (29 September 1916, plate XXVI, fig. 169)."
+ },
+ {
+  "names": [
+   "smokebox bolt",
+   "smokebox bolt nut",
+   "smokebox bolt lock nut",
+   "smokebox ring bolt",
+   "smokebox ring bolt nut"
+  ],
+  "title": "Bolts between boiler and saddle",
+  "surprise": "As we drew it, the boiler is held fast here and nowhere else.",
+  "does": "Forty bolts tie the front of the boiler to the cylinders. In our model the firebox end only slides, because the boiler grows longer as it heats.",
+  "fails": "Our reasoning: a leak at this joint would let air into the smokebox and spoil the draught.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 81, p. 38",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n123"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 119 to 130",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n19"
+   }
+  ],
+  "made": "Assumed: forged from bar, turned on the shank, thread cut. Checked with a ring gauge.",
+  "size_from": "Printed for the L1s, taken for the K4s: 4 5/8 inches apart, the first of the side row 2 5/16 from the middle. Six a side in front, six behind, eight along the side. Rows scaled. Thickness 1 inch assumed.",
+  "why": "As we drew it, all nuts stand outside the walls, where a man reaches them."
+ },
+ {
+  "names": [
+   "saddle centre bolt",
+   "saddle centre bolt nut"
+  ],
+  "title": "Bolts down the centre line",
+  "does": "They make one saddle out of two castings.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 244",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n5"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 119 to 130",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n19"
+   }
+  ],
+  "fails": "Our reasoning: loose, they would let the halves rub and the cylinders drift out of line.",
+  "made": "Assumed: reamed and driven tight.",
+  "size_from": "The print of the L1s draws bolts along this joint. Number and size of ours are assumed.",
+  "why": "Our reasoning: the pistons push a quarter turn apart, so the two halves always try to rock against each other."
+ },
+ {
+  "names": [
+   "cylinder frame bolt",
+   "cylinder frame bolt nut"
+  ],
+  "title": "Bolts between cylinder and frame",
+  "does": "They pass each stroke of the piston to the frame: 114,000 pounds at full pressure, with twelve bolts on each side.",
+  "made": "Frame bolts at Altoona had a taper of 3/32 inch in the foot. Each was driven home into its own reamed hole with a sledge.",
+  "fails": "Our reasoning: rust at a bolt head would show that the bolt moves.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 1 Sept. 1916",
+    "p": "plate XXII, fig. 97",
+    "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n18"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 113, figs. 8 and 9",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n8"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 81, p. 21",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n106"
+   }
+  ],
+  "size_from": "Printed for the K4s: two rows of six, Engineering, 1 September 1916, plate XXII, fig. 97. Thickness 1 3/8 inches scaled. Heads and nuts assumed.",
+  "why": "Our reasoning: the nuts sit in an open pocket so that a spanner reaches them from below."
+ },
+ {
+  "names": [
+   "frame fitting key"
+  ],
+  "title": "Key between cylinder and frame",
+  "does": "The bolts have help: keys were used here as well. As we read it, the key keeps the cylinder from creeping along the frame.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 244",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n5"
+   }
+  ],
+  "fails": "Our reasoning: if it were loose, the bolts would take the shove alone.",
+  "made": "Assumed: planed to a slight taper and driven with a sledge.",
+  "size_from": "Assumed. No print we read gives its size."
+ },
+ {
+  "names": [
+   "core plug"
+  ],
+  "title": "Core plug",
+  "does": "Our reasoning: it closes a hole that the foundry needed to hold up the sand core of the steam passages.",
+  "basis": "assumed",
+  "src": [],
+  "fails": "How this failed in service is not known to us.",
+  "made": "Assumed: turned, threaded and screwed in with red lead.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "steam pipe stud",
+   "steam pipe nut"
+  ],
+  "title": "Steam pipe joint",
+  "does": "Steam from the superheater enters the cylinder casting here.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 119 to 130",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n19"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 116",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n125"
+   }
+  ],
+  "fails": "Our reasoning: a loose joint would blow steam and waste it.",
+  "made": "Assumed: forged from bar, turned on the shank, thread cut. Checked with a ring gauge.",
+  "size_from": "Assumed: bolt sizes that fit the parts they hold. No print gives them."
+ },
+ {
+  "names": [
+   "exhaust stand stud",
+   "exhaust stand nut",
+   "copper gasket"
+  ],
+  "title": "Seat of the exhaust stand",
+  "does": "As we drew it, used steam leaves the cylinders here and goes up the chimney, pulling the fire along behind it.",
+  "fails": "Our reasoning: a leak at this joint would blow sideways into the smokebox and weaken the draught.",
+  "basis": "assumed",
+  "src": [],
+  "made": "Assumed: gasket cut from soft copper sheet, studs turned from bar.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "cylinder bushing"
+  ],
+  "title": "Cylinder lining",
+  "surprise": "As the print shows, the piston does not touch the big casting. It runs in a sleeve.",
+  "does": "When it is worn, a new sleeve goes in and the casting stays.",
+  "made": "Assumed: turned to a tight fit, pressed in and bored again in its place. The bore is cut wider at each end, so that the rings wear no ridge.",
+  "learned": "An engineman once hunted for a long time after a pound. The piston was striking such a ridge, because the rod had been put back a hair different.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 244",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n5"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 346",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n7"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 81, p. 24",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n109"
+   },
+   {
+    "t": "Sinclair, Locomotive Engine Running, 1908",
+    "p": "p. 154",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n204"
+   },
+   {
+    "t": "Sinclair, Locomotive Engine Running, 1908",
+    "p": "p. 155",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n205"
+   }
+  ],
+  "fails": "Our reasoning: worn oval, it would let steam pass the rings.",
+  "size_from": "Printed for the sister class L1s, same bore: Railway Age Gazette, Mech. Ed., July 1914, p. 346. Wall 3/4 inch.",
+  "why": "It is of a harder iron than the casting. By 1916 the road lined all its new cylinders."
+ },
+ {
+  "names": [
+   "valve chest bushing",
+   "bushing dowel screw"
+  ],
+  "title": "Valve chest lining",
+  "does": "The steam ports are cut in this sleeve. The valve slides over them.",
+  "made": "At Altoona it was turned two to four thousandths of an inch too big and drawn in with a screw and an air motor. Then the distance between the ports was measured again.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 81, p. 24",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n109"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 81, p. 36",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n121"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 81, p. 37",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n122"
+   },
+   {
+    "t": "Engineering, London, 4 August 1916",
+    "p": "p. 99",
+    "u": "https://archive.org/details/sim_engineering_1916-08-04_102_2640/page/n6"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164, fig. 15",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   }
+  ],
+  "fails": "Our reasoning: worn edges would let steam in late and unevenly.",
+  "size_from": "Bore 12 printed. Ports 2 1/8 and 2 1/16 wide printed for the K4s: Engineering, 4 August 1916, p. 99. Which end has which is not printed: we assumed the wider one in front.",
+  "why": "It can be renewed when it is worn.",
+  "learned": "The road's table has rings for a sleeve that was bored out twice, 1/8 inch wider each time."
+ },
+ {
+  "names": [
+   "back cylinder cover"
+  ],
+  "title": "Back cylinder cover",
+  "does": "It closes the cylinder and lets the piston rod through. In ours the guide of the crosshead is bolted to it.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 119 to 130",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n19"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 244",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n5"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI, fig. 168",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 41",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n50"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 372",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n379"
+   }
+  ],
+  "fails": "Our reasoning: a cracked cover would let the steam out and the guide drop.",
+  "made": "Cast steel. Assumed: turned on the joint, drilled to a ring jig.",
+  "size_from": "The K4s cover is not printed by itself. Shape after the L1s one, Engineering, 15 September 1916, plate XXIV, fig. 126, and the K4s section of 29 September, fig. 168. Assumed: the bulge is 1/4 inch shorter than on the L1s, or our piston would come within .09 of it. Below, its rim stands further in than above, where the steam comes in, as on the L1s. Lugs for the guides assumed. Hole for the rod 5 5/16, printed for the L1s and inferred here: both classes have the same piston rod but for its length.",
+  "why": "As we drew it, it bulges into the cylinder to follow the hollow back of the piston."
+ },
+ {
+  "names": [
+   "front cylinder cover",
+   "cover rim"
+  ],
+  "title": "Front cylinder cover",
+  "surprise": "This cover is what broke when water got in, so the road changed it from cast iron to cast steel.",
+  "does": "It closes the front of the cylinder and holds the guide of the tail rod.",
+  "fails": "A boiler that foams sends water over with the steam. The piston strikes it at the end of the stroke, and the cover may break.",
+  "learned": "By March 1916, under new federal rules, failed cylinder heads had been reported to have killed one person and injured six.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 119 to 130",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n19"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 244",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n5"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 245",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n6"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 169",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n174"
+   },
+   {
+    "t": "Railway Mechanical Engineer, April 1916: the federal chief inspector on locomotive inspection",
+    "p": "p. 178",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1916-04_90_4/page/n15"
+   }
+  ],
+  "made": "Cast steel. Assumed: turned on the joint, drilled to a ring jig.",
+  "size_from": "Printed for the K4s and L1s alike: Engineering, 15 September 1916, plate XXIV, figs. 123 and 124. Nose 23 3/8 across, plug 27 1/2. Bosses and metal behind the wall partly scaled. Hole for the tail rod 4 9/32.",
+  "why": "Our reasoning: its nose stands inside the rim of the piston at the end of the stroke, so that little steam is wasted in filling empty room."
+ },
+ {
+  "names": [
+   "cylinder cover stud",
+   "cylinder cover nut"
+  ],
+  "title": "Studs round the cylinder covers",
+  "does": "They hold the cover on. By our sum each carries well over two tons at every full stroke.",
+  "fails": "Our reasoning: a stretched one would let steam blow through the joint.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 119 to 130",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n19"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 41",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n50"
+   }
+  ],
+  "made": "Assumed: forged from bar, turned on the shank, thread cut. Checked with a ring gauge.",
+  "size_from": "Number and circle printed: 24 on 30 1/4 inches. Thread assumed."
+ },
+ {
+  "names": [
+   "copper joint ring",
+   "chest copper joint"
+  ],
+  "title": "Copper joint",
+  "does": "Our reasoning: soft copper, crushed between cover and casting, fills what the tool left.",
+  "basis": "assumed",
+  "src": [],
+  "fails": "Our reasoning: a joint that blows would cut its own groove and grow.",
+  "made": "Assumed: bent from soft copper wire and brazed to a ring.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "cover starting screw",
+   "chest cover starting screw"
+  ],
+  "title": "Screws that start a cover",
+  "surprise": "As we drew them, these screws are for taking it off, not for holding it on.",
+  "does": "Our reasoning: after months of heat a cover would be stuck fast. Turned in, these push it off evenly.",
+  "basis": "assumed",
+  "src": [],
+  "fails": "Our reasoning: without them a man would have to drive wedges in.",
+  "made": "Assumed: turned from bar.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "relief valve body",
+   "relief valve seat piece",
+   "relief valve spud",
+   "relief valve disc",
+   "relief valve spring",
+   "relief valve cap",
+   "relief valve set screw",
+   "relief valve lock nut"
+  ],
+  "title": "Relief valve on the cylinder",
+  "does": "A spring holds it shut against steam. Water trapped by the piston forces it open.",
+  "why": "Our reasoning: a cylinder cover costs more than a spring.",
+  "fails": "In 1916 the road had tried several kinds and found none that satisfied it.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 101",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n110"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 246",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n7"
+   }
+  ],
+  "made": "Assumed: body cast, seat turned in bronze, spring wound and tried with a gauge.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "packing ring",
+   "packing spring follower",
+   "packing spring",
+   "vibrating cup",
+   "ball joint ring",
+   "piston rod gland",
+   "gland stud",
+   "gland nut"
+  ],
+  "title": "Piston rod packing",
+  "does": "Soft metal rings make a steam-tight fit on the rod. As we drew it, a spring keeps them closed when the steam is off.",
+  "why": "Our reasoning: a ball joint lets the whole set follow a rod that is not quite in line.",
+  "fails": "Our reasoning: worn, it would show as a plume of steam at the crosshead.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 92",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n101"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 428",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n435"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 119 to 130",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n19"
+   }
+  ],
+  "made": "Assumed: rings cast in soft metal, cut and scraped to the rod.",
+  "size_from": "Assumed. The L1s cover has a box 6 3/8 and then 7 inches wide for it, and a hole of 5 5/16 for the rod: Engineering, 15 September 1916, plate XXIV, fig. 126. Cup and ball ring first had too little room for the rod of a worn engine, which stands up to 1/4 inch out of line here. They were made narrower."
+ },
+ {
+  "names": [
+   "swab",
+   "swab oil cup",
+   "swab oil cup lid"
+  ],
+  "title": "Swab on the piston rod",
+  "does": "It oils the rod at every stroke and keeps it clean.",
+  "fails": "Our reasoning: without it the rod would run dry and heat.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 97",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n106"
+   }
+  ],
+  "made": "Assumed: a plait of cotton, soaked in oil and held in a ring.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "tail rod guide tube",
+   "tail rod tube flange",
+   "tail rod tube cap",
+   "tube cap screw",
+   "tail rod gland",
+   "tail rod gland stud",
+   "tail rod gland nut",
+   "tail rod gland lock nut"
+  ],
+  "title": "Tube over the tail rod",
+  "surprise": "The piston rod comes out of the front of the engine as well.",
+  "does": "This tube covers it and gives its shoe a track. Its cover keeps dirt off.",
+  "why": "Our reasoning: a bare rod darting 28 inches out by the bumper could strike a man.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 343, photograph",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 245",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n6"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 131 to 150",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n20"
+   }
+  ],
+  "fails": "Our reasoning: a dented tube would catch the shoe.",
+  "made": "Assumed: cut from steel tube, flange turned and riveted on.",
+  "size_from": "Tube scaled from the photograph of 1737, Railway Age Gazette, Mech. Ed., July 1914, p. 343. Its bore is assumed. The track the shoe slides on is printed: Engineering, 15 September 1916, plate XXIV, fig. 140."
+ },
+ {
+  "names": [
+   "tail rod shoe",
+   "tail rod nut",
+   "tail rod nut cotter",
+   "tail rod shoe washer",
+   "tail rod shoe pin"
+  ],
+  "title": "Shoe on the tail rod",
+  "surprise": "It has four lives.",
+  "does": "It carries the front of the piston rod, so the piston need not drag on the bottom of the cylinder.",
+  "why": "It is round. Turned on the rod and fixed again in one of four places, it offers a new face underneath.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 131 to 150",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n20"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 245",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n6"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 113, figs. 8 and 9",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n8"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., Feb. 1914 (sister class E6s)",
+    "p": "p. 69",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n12"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 51",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n60"
+   }
+  ],
+  "fails": "Our reasoning: a worn shoe would let the piston drag on the bore.",
+  "made": "Bronze. Assumed: cast, bored to the rod, turned outside.",
+  "size_from": "Printed: Engineering, 15 September 1916, plate XXIV, figs. 135 to 137. 4 1/4 inches outside and 6 long. Washer and pin scaled from the same figures."
+ },
+ {
+  "names": [
+   "tail tube oil plug"
+  ],
+  "title": "Tail tube oil plug",
+  "does": "As we drew it, oil for the shoe goes in here.",
+  "basis": "assumed",
+  "src": [],
+  "fails": "Our reasoning: lost, it would let grit in and oil out.",
+  "made": "Assumed: turned and threaded.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "front valve chest cover",
+   "valve chest cover stud",
+   "valve chest cover nut"
+  ],
+  "title": "Front valve chest cover",
+  "surprise": "As we read the section, it holds back spent steam, not live steam.",
+  "does": "As we read the section, fresh steam comes in at the middle of the valve, so the ends of the chest see only exhaust.",
+  "why": "Our reasoning: that keeps the high pressure away from the packing of the valve rod.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 346",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n7"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI, fig. 168",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   }
+  ],
+  "fails": "Our reasoning: a leak here would blow used steam over the valve gear.",
+  "made": "Assumed: cast, turned on the joint, drilled to a jig.",
+  "size_from": "Bore printed for the L1s, July 1914, p. 346. The long nose that carries the spindle is measured on the K4s's own section, Engineering, 29 September 1916, plate XXVI, fig. 168. Thickness and studs assumed."
+ },
+ {
+  "names": [
+   "stuffing box head of the valve"
+  ],
+  "title": "Back head of the valve chest",
+  "does": "It closes the back end of the chest and carries the packing of the valve rod in a long neck.",
+  "why": "As we read the section, fresh steam comes in at the middle of the valve, so this end sees only exhaust.",
+  "fails": "Our reasoning: if its joint blew, steam would show at the back of the chest at each beat.",
+  "made": "Assumed: cast, turned and bored at one setting, so that neck and chest have one centre line.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 131 to 150",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n20"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI, fig. 168",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 116",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n125"
+   }
+  ],
+  "size_from": "Printed for this road: Engineering, 15 September 1916, plate XXIV, figs. 147 to 150. Its inner end stands 7 5/8 inches in from the joint. The K4s's own section, 29 September, plate XXVI, fig. 168, agrees."
+ },
+ {
+  "names": [
+   "back valve chest cover",
+   "back valve chest cover bolt",
+   "liner of the valve crosshead guide",
+   "guide liner bolt",
+   "guide liner bolt nut",
+   "guide liner bolt split pin",
+   "valve guide oil plug"
+  ],
+  "title": "Guide of the valve crosshead",
+  "surprise": "Ring and guides are one casting.",
+  "does": "Two arms reach back from the ring, and the crosshead of the valve rod slides between them.",
+  "why": "Our reasoning: the swinging lever pushes the crosshead up and down as well as along. The arms take that, so the rod does not bend.",
+  "fails": "Our reasoning: a worn liner would let the valve rod whip.",
+  "made": "The liners are phosphor bronze. Assumed: guide cast in one piece, the ways planed.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 131 to 150",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n20"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 245",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n6"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., Feb. 1914 (sister class E6s)",
+    "p": "p. 67",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n10"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 256, fig. 166",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n17"
+   }
+  ],
+  "size_from": "Printed for this road: eight bolts on a circle of 17, middle of the guides 41 behind the middle of the cylinder. Liners and their bolts scaled. The oil plug is assumed. Inferred: the mouth of the guides is wider than the print, which names no class. The lever of this engine, printed 3 inches thick, would not pass there."
+ },
+ {
+  "names": [
+   "valve spindle bushing",
+   "valve stem gland",
+   "valve stem gland stud",
+   "valve stem gland nut",
+   "valve stem packing",
+   "valve stem packing collar",
+   "front valve stem gland",
+   "front valve stem gland stud",
+   "front valve stem gland nut",
+   "front valve stem packing",
+   "front valve stem packing collar"
+  ],
+  "title": "Bush and packing of the valve rod",
+  "does": "They guide the valve rod where it leaves the chest and keep the steam in. As we read the section, only exhaust steam is trying to get past.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 131 to 150",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n20"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI, fig. 168",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 92",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n101"
+   }
+  ],
+  "fails": "Our reasoning: a worn bush would let the rod sag and blow.",
+  "made": "Assumed: cast in bronze, bored and pressed in.",
+  "size_from": "Printed for this road: rod 2 inches, gland held by two studs. The one in front is scaled from the K4s's own section, Engineering, 29 September 1916, plate XXVI, fig. 168. Packing assumed."
+ },
+ {
+  "names": [
+   "vacuum relief valve body",
+   "vacuum relief valve guard",
+   "vacuum relief valve disc",
+   "vacuum relief valve spring",
+   "vacuum relief valve stem nut",
+   "vacuum relief valve bolt"
+  ],
+  "title": "Vacuum relief valve",
+  "surprise": "As we drew it, it opens when the steam is shut off.",
+  "does": "Our reasoning: drifting, the pistons turn into pumps. This lets air in so that they do not suck.",
+  "learned": "The master mechanics' advice in 1915 was to keep the throttle slightly open when drifting. A shut one could draw hot smokebox gas into the cylinders.",
+  "basis": "measured",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 343, photograph",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "American Railway Master Mechanics' Association, Proceedings, 1915",
+    "p": "p. 281",
+    "u": "https://archive.org/details/reportproceedin32unkngoog/page/n327"
+   }
+  ],
+  "fails": "Our reasoning: stuck open, it would blow live steam.",
+  "made": "Assumed: body cast, disc ground to its seat.",
+  "size_from": "Scaled from the photograph of 1737, Railway Age Gazette, Mech. Ed., July 1914, p. 343. Inside assumed."
+ },
+ {
+  "names": [
+   "indicator plug",
+   "indicator plug escutcheon"
+  ],
+  "title": "Indicator plugs",
+  "surprise": "Behind this plug the engine can be made to draw its own portrait.",
+  "does": "In its place goes an indicator, an instrument that draws the steam pressure at every point of the stroke.",
+  "why": "It was used chiefly for tests.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 383, fig. 664",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n390"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 62",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n71"
+   }
+  ],
+  "fails": "Our reasoning: a missing plug would blow steam at a man standing beside it.",
+  "made": "Assumed: turned from bar with a six-sided head.",
+  "size_from": "Place after the road's own drawing. Size assumed."
+ },
+ {
+  "names": [
+   "cylinder jacket",
+   "jacket end sheet",
+   "lagging block",
+   "jacket band",
+   "jacket screw",
+   "casing distance piece",
+   "cover casing",
+   "cover casing screw",
+   "chest end lagging",
+   "chest end casing",
+   "valve chest cover casing",
+   "chest casing screw",
+   "chest front casing ring",
+   "chest end casing screw",
+   "chest front ring screw"
+  ],
+  "title": "Jacket and lagging of the cylinder",
+  "does": "Our reasoning: it keeps the heat in. Steam that touches a cold wall turns to water and does no work.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 343, photograph",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ],
+  "fails": "Our reasoning: wet or missing lagging would cost steam at every stroke.",
+  "made": "Assumed: magnesia blocks first, thin sheet over them.",
+  "size_from": "Outline scaled from the 1914 photograph. Thickness assumed."
+ },
+ {
+  "names": [
+   "front cover cap",
+   "cap support ring",
+   "cap edge bead",
+   "cap screw",
+   "cap ring",
+   "cap ring screw"
+  ],
+  "title": "Polished cap on the front cover",
+  "does": "As we read the photograph, a thin cap over the cover. We take it that it holds the heat and looks clean.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 343, photograph",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ],
+  "fails": "Our reasoning: a loose cap would rattle.",
+  "made": "Assumed: spun or hammered from sheet, held by screws.",
+  "size_from": "Scaled from the photograph of 1737, Railway Age Gazette, Mech. Ed., July 1914, p. 343."
+ },
+ {
+  "names": [
+   "cylinder cock body",
+   "cylinder cock plug",
+   "cylinder cock plug nut",
+   "cylinder cock plug washer",
+   "cylinder cock nozzle",
+   "nozzle union nut"
+  ],
+  "title": "Cylinder cock",
+  "surprise": "Our reasoning: the clouds round the wheels of a starting engine come out of these.",
+  "does": "Water gathers in a cylinder. Opened from the cab, this small cock at the bottom lets it out.",
+  "fails": "Kept shut, it leaves the water in, and the piston must drive it out. A 1920 article wanted the cocks open even for a move round the engine house.",
+  "learned": "They tell tales too. Going ahead with the crank below the axle, the front cock should blow, and above it the back one. If not, that side is wrong.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 40",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n49"
+   },
+   {
+    "t": "Sinclair, Locomotive Engine Running, 1908",
+    "p": "p. 134",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n184"
+   },
+   {
+    "t": "Railway Mechanical Engineer, Feb. 1920",
+    "p": "p. 110",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1920-02_94_2/page/n51"
+   }
+  ],
+  "made": "Assumed: cast in brass, plug ground into its seat.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "cylinder cock lever",
+   "cock lever pin",
+   "cock lever cotter",
+   "cylinder cock flat rod",
+   "cock rigging lever",
+   "cock rigging lever pin",
+   "rigging lever key",
+   "cylinder cock shaft",
+   "cock shaft bearing",
+   "cock shaft bearing bolt",
+   "cock shaft bearing bolt nut",
+   "cock shaft collar",
+   "cock shaft collar screw",
+   "cock shaft arm"
+  ],
+  "title": "Rods that work the cylinder cocks",
+  "does": "As we drew it, one shaft across the engine opens all four cocks together.",
+  "fails": "The trade paper of 1920 laid most broken cylinders to bad rigging here. A rod buckled, the cocks stayed shut, and the water had no way out.",
+  "learned": "From 1916 the federal rule required them to be worked from the cab.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 379, figs. 639 and 640",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n386"
+   },
+   {
+    "t": "Railway Mechanical Engineer, June 1920",
+    "p": "p. 325",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1920-06_94_6/page/n6"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 71",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n80"
+   }
+  ],
+  "made": "Assumed: levers forged, rods from flat bar, shaft turned.",
+  "size_from": "Form from the road's print for its Atlantic type engine. Sizes scaled or assumed."
+ },
+ {
+  "names": [
+   "cock air cylinder",
+   "cock air cylinder cover",
+   "cock air cylinder rod",
+   "cock air cylinder bolt",
+   "cock air cylinder bolt nut",
+   "cock air cylinder tap bolt",
+   "cock piston",
+   "cock piston cup leather",
+   "cock rod jaw",
+   "cock rod jaw pin",
+   "cock air pipe",
+   "cock air pipe union"
+  ],
+  "title": "Air cylinder for the cocks",
+  "does": "As we drew it, air from the cab closes the cocks. The road's print for an older class shows a hand lever instead.",
+  "learned": "In 1920 the trade paper wished for air or steam to do this work wherever cylinders kept breaking.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 378, fig. 637",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n385"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 379, fig. 640",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n386"
+   },
+   {
+    "t": "Railway Mechanical Engineer, June 1920",
+    "p": "p. 325",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1920-06_94_6/page/n6"
+   }
+  ],
+  "fails": "Our reasoning: with a torn leather the cocks would stay open.",
+  "made": "Assumed: cylinder cast and bored, piston packed with a leather cup.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "cock return spring"
+  ],
+  "title": "Spring that opens the cocks",
+  "does": "As we drew it, when the air goes, the spring opens the cocks.",
+  "why": "Our reasoning: so a standing engine drains itself.",
+  "basis": "assumed",
+  "src": [],
+  "fails": "Our reasoning: if it broke, water would stay in the cylinders after the stop.",
+  "made": "Assumed: wound hot from steel bar, hardened, tempered, pressed solid once as a test.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "cylinder oil pipe",
+   "oil pipe elbow union",
+   "deck ferrule",
+   "valve chest oil pipe",
+   "chest oil plug",
+   "oil pipe union"
+  ],
+  "title": "Oil pipes to valve and cylinder",
+  "does": "Oil from the cab goes in with the steam and coats the valve and the bore.",
+  "fails": "Our reasoning: if the boiler is too full, water comes over with the steam and washes the oil away.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 119 to 130",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n19"
+   },
+   {
+    "t": "American Railway Master Mechanics' Association, Proceedings, 1915",
+    "p": "p. 280",
+    "u": "https://archive.org/details/reportproceedin32unkngoog/page/n326"
+   }
+  ],
+  "made": "Assumed: cut from drawn copper pipe, ends flared, bent in place.",
+  "size_from": "Assumed. The print of the L1s draws a small pipe into the top of the cylinder, without a name or size; we read it as the oil pipe. By our sum the steam strains the brass fitting on the chest by only about 140 pounds a square inch.",
+  "learned": "The oil had to be started fifteen minutes before the train left."
+ },
+ {
+  "names": [
+   "oil check valve"
+  ],
+  "title": "Check valve in the oil pipe",
+  "does": "As we drew it, it stops steam pushing back up the oil pipe.",
+  "basis": "assumed",
+  "src": [],
+  "fails": "Our reasoning: stuck open, it would let steam into the oil pipe.",
+  "made": "Assumed: turned from brass bar. The seat is ground.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "chest drain elbow",
+   "chest drain pipe",
+   "drain pipe tail nut",
+   "drain pipe clip block",
+   "drain pipe pipe strap",
+   "drain pipe strap bolts",
+   "saddle drain pipe",
+   "saddle drain flange nut"
+  ],
+  "title": "Drains of the chest and saddle",
+  "does": "They let water out of the lowest places of the steam passages.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV, figs. 119 to 130",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n19"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 98",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n107"
+   }
+  ],
+  "fails": "Our reasoning: stopped up, they would let water freeze and crack the casting.",
+  "made": "Assumed: cut from drawn copper pipe, ends flared, bent in place.",
+  "size_from": "Assumed. The print of the L1s draws drains of this kind. Ours stand at the lowest places of our casting."
+ },
+ {
+  "names": [
+   "truck centre housing",
+   "truck centre housing screw"
+  ],
+  "title": "Housing that guides the leading truck",
+  "surprise": "It carries no weight. The truck's round centre can move up and down inside it.",
+  "does": "It holds the truck in its place under the cylinders.",
+  "why": "The weight goes another way: a long lever from the first driving springs presses on the truck's centre.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 30 July 1915 (sister class E6s)",
+    "p": "p. 108",
+    "u": "https://archive.org/details/sim_engineering_july-december-1915_100/page/n125"
+   },
+   {
+    "t": "Engineering, London, 30 July 1915 (sister class E6s)",
+    "p": "plate VIII, figs. 29 to 31",
+    "u": "https://archive.org/details/sim_engineering_july-december-1915_100/page/n128"
+   }
+  ],
+  "fails": "Our reasoning: worn or loose, it would let the truck knock from side to side.",
+  "made": "Assumed: cast steel, bored, turned on the face of the flange.",
+  "size_from": "Printed for the E6s: bore 19, foot ring 28 across, flange 34 across, ten bolts, 17 5/8 high. Wall and ribs assumed. The screws are our own way out: nobody could hold a nut inside the closed floor of the saddle."
+ },
+ {
+  "names": [
+   "piston head"
+  ],
+  "title": "Piston",
+  "surprise": "It is 27 inches across, yet its rim is only 3 1/4 inches wide.",
+  "does": "Steam pushes it with up to 114,000 pounds, one way and then the other.",
+  "why": "The rod runs out through the front and carries the weight, so the rim can be this thin.",
+  "made": "Rolled steel, dished to be light and strong. Assumed: turned all over, grooved for the rings and bored for the rod.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 111",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n6"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 113, figs. 8 and 9",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n8"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 245",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n6"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 423",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n430"
+   }
+  ],
+  "fails": "Our reasoning: a crack at the hub would let pieces loose in the cylinder.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 113, figs. 8 and 9. 26 13/16 across. The curve of the dish is scaled from Engineering, 15 September 1916, plate XXIV, fig. 141."
+ },
+ {
+  "names": [
+   "piston packing ring",
+   "ring joint dowel"
+  ],
+  "title": "Piston rings",
+  "surprise": "They were turned 1/8 inch bigger than the bore and then cut, so they are always trying to open.",
+  "does": "They seal the piston against the cylinder wall.",
+  "fails": "Our reasoning: a broken one would let steam blow from one side to the other.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 113, figs. 8 and 9",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n8"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 97",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n106"
+   }
+  ],
+  "made": "Assumed: cast, turned oversize, cut, then sprung over the piston.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 113, figs. 8 and 9. 13/16 wide, two of them."
+ },
+ {
+  "names": [
+   "piston rod"
+  ],
+  "title": "Piston rod",
+  "surprise": "It is a tube.",
+  "does": "It takes the push out of the cylinder to the crosshead. At full steam that squeezes it with 10,400 pounds to the square inch.",
+  "why": "By our sum, everything that slides to and fro takes 52,000 pounds a side to stop and throw back at 70 miles an hour. So it was made light.",
+  "made": "Forged, bored from end to end, then squeezed smaller in a press where it holds the piston and the crosshead.",
+  "learned": "From 1916 each new one had its date, first diameter and kind of steel stamped on the end.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 112",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n7"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 113, figs. 8 and 9",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n8"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 245",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n6"
+   },
+   {
+    "t": "Sinclair, Locomotive Engine Running, 1908",
+    "p": "p. 146",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n196"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 72",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n81"
+   }
+  ],
+  "fails": "A broken rod commonly sends the piston through the front cover.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 113, figs. 8 and 9. 105 3/4 long, bored 2 1/2, collar 5 3/4 across and 3/8 wide."
+ },
+ {
+  "names": [
+   "piston nut",
+   "piston nut lock pin",
+   "piston nut lock pin cotter"
+  ],
+  "title": "Piston nut",
+  "does": "The nut was added for more security. In 1916 it had a lock washer; ours has a pin.",
+  "fails": "A piston loose on its rod gives what one old engineman called a very ominous pound.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 113, figs. 8 and 9",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n8"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 245",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n6"
+   },
+   {
+    "t": "Sinclair, Locomotive Engine Running, 1908",
+    "p": "p. 154",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n204"
+   }
+  ],
+  "made": "Assumed: forged, tapped, drilled through with the rod for its pin.",
+  "size_from": "Thread printed: Railway Age Gazette, Mech. Ed., March 1915, p. 113, fig. 9. The nut itself, its pin and cotter are assumed.",
+  "surprise": "It is only the second safeguard. The piston was shrunk on to its rod, and that alone holds it."
+ },
+ {
+  "names": [
+   "rod end plug"
+  ],
+  "title": "Plug in the rod end",
+  "does": "As we drew it, it shuts the bore of the hollow rod.",
+  "basis": "assumed",
+  "src": [],
+  "fails": "Our reasoning: without it the hollow rod could fill with water, which can freeze.",
+  "made": "Assumed: turned and driven in.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "valve body tube",
+   "valve body flange",
+   "valve weld bead"
+  ],
+  "title": "Piston valve",
+  "surprise": "The spool was welded by electricity, and that was in 1914.",
+  "does": "It lets steam in and out of both ends of the cylinder. It moves 7 inches at most.",
+  "why": "After exhaustive tests the railroad found 12 inches big enough for cylinders up to 27. One valve then fitted 14 classes of engine.",
+  "made": "A piece of seamless tube with boiler plate at each end. The railroad gives 118 pounds for the whole valve. Ours, summed from its solids, comes to 132, and we do not know why.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., Feb. 1914 (sister class E6s)",
+    "p": "p. 67",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n10"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164, fig. 15",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 348",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n9"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 244",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n5"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 97",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n106"
+   }
+  ],
+  "fails": "Our reasoning: a cracked weld would let live steam straight to the chimney.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 15."
+ },
+ {
+  "names": [
+   "valve packing ring",
+   "valve ring dowel"
+  ],
+  "title": "Valve rings",
+  "surprise": "Each ring is cut like a Z, with a lip inside.",
+  "does": "They seal the valve against its sleeve.",
+  "why": "The lip keeps the parts of a broken ring in their place.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., Feb. 1914 (sister class E6s)",
+    "p": "p. 67",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n10"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164, fig. 15",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 97",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n106"
+   }
+  ],
+  "fails": "Our reasoning: a stuck ring would leak.",
+  "made": "Assumed: cast, turned oversize, cut and sprung in.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 15."
+ },
+ {
+  "names": [
+   "valve bull ring",
+   "valve follower",
+   "valve follower key"
+  ],
+  "title": "Ends of the valve",
+  "does": "As we read the print, their edges open and close the steam. The edge overlaps the port by 1 5/16 inches when the valve stands in the middle.",
+  "made": "Drop forged, to be light.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., Feb. 1914 (sister class E6s)",
+    "p": "p. 67",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n10"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164, fig. 15",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 348",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n9"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 244",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n5"
+   }
+  ],
+  "fails": "Our reasoning: a worn edge would change when the steam is let in.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 15. The key is assumed."
+ },
+ {
+  "names": [
+   "valve through rod",
+   "valve through rod nut"
+  ],
+  "title": "Rods through the valve",
+  "does": "As we read the print, they clamp the ends of the valve to its tube.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164, fig. 15",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   }
+  ],
+  "fails": "Our reasoning: if one broke, the ends of the valve would come loose in the chest.",
+  "made": "Assumed: forged from bar, turned on the shank, thread cut. Checked with a ring gauge.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 15. The nuts are assumed."
+ },
+ {
+  "names": [
+   "valve spindle",
+   "valve spindle nut",
+   "valve spindle lock nut"
+  ],
+  "title": "Valve rod",
+  "does": "It pulls the valve to and fro. It must bottom in its crosshead, the print says.",
+  "fails": "Our reasoning: if it stood off, the valve would be out of the middle and one end would do more work than the other.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 163, fig. 14",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n8"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164, fig. 15",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   }
+  ],
+  "made": "Assumed: turned and ground.",
+  "size_from": "Printed: 2 inches through the valve, Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 15. Length worked out from the gear, nuts assumed."
+ },
+ {
+  "names": [
+   "valve stem guard tube",
+   "valve stem guard flange",
+   "valve stem guard cap"
+  ],
+  "title": "Guard over the valve rod end",
+  "does": "As we read the photograph, the valve rod comes out at the front too, under this tube. We take it that it keeps hands and dirt off.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 343, photograph",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ],
+  "fails": "Our reasoning: without it a moving rod end would stand where men walk.",
+  "made": "Assumed: steel tube with a turned flange.",
+  "size_from": "Scaled from the photograph of 1737, Railway Age Gazette, Mech. Ed., July 1914, p. 343."
+ }
+]

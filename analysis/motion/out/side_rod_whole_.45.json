@@ -1,0 +1,191 @@
+{
+ "body": "side_rod",
+ "points": 47353,
+ "tets": 198319,
+ "dof": 956952,
+ "volume": 1270.1,
+ "cases": {
+  "pull": {
+   "zones": {
+    "eye on the main pin": {
+     "pull": 69418,
+     "at": [
+      0.0,
+      -0.1,
+      5.6
+     ],
+     "pull_beyond": 26069,
+     "squeeze": -26601,
+     "squeeze_at": [
+      -7.3,
+      -1.0,
+      -0.5
+     ],
+     "mises": 63488
+    },
+    "shank": {
+     "pull": 15931,
+     "at": [
+      8.8,
+      1.6,
+      -3.8
+     ],
+     "pull_beyond": 14345,
+     "squeeze": -3435,
+     "squeeze_at": [
+      10.0,
+      -0.0,
+      3.6
+     ],
+     "mises": 15473
+    },
+    "eye on the front pin": {
+     "pull": 82759,
+     "at": [
+      83.0,
+      0.1,
+      4.1
+     ],
+     "pull_beyond": 32734,
+     "squeeze": -30954,
+     "squeeze_at": [
+      84.1,
+      -1.6,
+      5.4
+     ],
+     "mises": 74849
+    },
+    "tip of the front eye (31,700 printed)": {
+     "pull": 60503,
+     "at": [
+      88.3,
+      1.3,
+      -0.5
+     ],
+     "pull_beyond": 29172,
+     "squeeze": -10648,
+     "squeeze_at": [
+      88.2,
+      1.7,
+      0.2
+     ],
+     "mises": 51255
+    },
+    "tongue at the knuckle": {
+     "pull": 8647,
+     "at": [
+      -10.3,
+      -0.5,
+      -0.1
+     ],
+     "pull_beyond": 8294,
+     "squeeze": -2269,
+     "squeeze_at": [
+      -8.8,
+      1.0,
+      -2.0
+     ],
+     "mises": 8431
+    }
+   },
+   "moves_in": 1.2633,
+   "soft_spring_lb": [
+    0,
+    0,
+    -204
+   ],
+   "rests": {}
+  },
+  "push": {
+   "zones": {
+    "eye on the main pin": {
+     "pull": 9330,
+     "at": [
+      1.8,
+      0.7,
+      7.1
+     ],
+     "pull_beyond": 6367,
+     "squeeze": -11202,
+     "squeeze_at": [
+      8.8,
+      -1.6,
+      -3.8
+     ],
+     "mises": 10899
+    },
+    "shank": {
+     "pull": 3071,
+     "at": [
+      9.2,
+      -1.7,
+      2.7
+     ],
+     "pull_beyond": 1648,
+     "squeeze": -12234,
+     "squeeze_at": [
+      10.7,
+      1.6,
+      -3.5
+     ],
+     "mises": 12161
+    },
+    "eye on the front pin": {
+     "pull": 8155,
+     "at": [
+      83.0,
+      -0.1,
+      5.2
+     ],
+     "pull_beyond": 5862,
+     "squeeze": -14424,
+     "squeeze_at": [
+      75.5,
+      -1.8,
+      -2.8
+     ],
+     "mises": 16808
+    },
+    "tip of the front eye (31,700 printed)": {
+     "pull": 3818,
+     "at": [
+      87.0,
+      0.1,
+      0.0
+     ],
+     "pull_beyond": 3720,
+     "squeeze": -5685,
+     "squeeze_at": [
+      88.3,
+      1.3,
+      -0.5
+     ],
+     "mises": 4876
+    },
+    "tongue at the knuckle": {
+     "pull": 571,
+     "at": [
+      -14.5,
+      0.1,
+      4.2
+     ],
+     "pull_beyond": 463,
+     "squeeze": -1627,
+     "squeeze_at": [
+      -10.3,
+      0.0,
+      -0.2
+     ],
+     "mises": 1587
+    }
+   },
+   "moves_in": 0.5488,
+   "soft_spring_lb": [
+    0,
+    0,
+    -20
+   ],
+   "rests": {}
+  }
+ }
+}

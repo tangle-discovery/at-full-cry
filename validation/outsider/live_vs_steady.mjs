@@ -1,0 +1,5 @@
+// The page's opening scene (47.3 mph, 45 %, fireman on) in the live loop, against the steady solver at the same steam. node validation/outsider/live_vs_steady.mjs [minutes]
+import {plant} from './drive.mjs'; import {steady} from '../../physics/boiler.mjs'; import {K4S,CAL} from '../../physics/params.mjs'; import * as S from '../../physics/steam.mjs';
+const L=plant(), M=+process.argv[2]||6, a=S.psi, say=()=>`${((L.p-S.ATM)/a).toFixed(0)} psi, steam ${(L.steamOut/S.lb*3600).toFixed(0)}, coal ${L.g.toFixed(0)}, air/need ${L.r.lam.toFixed(2)}, draught ${L.draft.toFixed(1)} in, bed ${L.B.toFixed(0)} kg`;
+for(let m=1;m<=M;m++){ let q=0,st=0,j=0,n=0; for(let i=0;i<3600;i++){ L.advance(1/60); q+=L.Q; st+=L.msf; j+=L.Jf; n++; } console.log(`${m} min live: ${say()}; heat to water ${(q/n/1e6).toFixed(2)} MW`);
+  if(m==1){ const b=steady(K4S,CAL,{J:j/n,ms:st/n,Tex:390,pB:L.p}); console.log(`      steady solver, same steam and blast: ${b.ok?'holds':'SHORT '+(100*b.short).toFixed(0)+' %'}, coal ${b.g.toFixed(0)}, air/need ${b.lam.toFixed(2)}, draught ${b.draft.toFixed(1)} in, heat ${(b.r.Q/1e6).toFixed(2)} MW`); } }

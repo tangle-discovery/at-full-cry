@@ -1,0 +1,150 @@
+{
+ "right": {
+  "tight": true,
+  "leaks_found": true,
+  "least_wall": {
+   "live steam | open air": 0.295,
+   "live steam | hollow of the saddle": 0.295,
+   "exhaust | front end": 1.475,
+   "exhaust | back end": 1.475,
+   "exhaust | open air": 1.096,
+   "exhaust | hollow of the saddle": 1.096,
+   "front end | back end": 2.0,
+   "front end | open air": 0.774,
+   "front end | hollow of the saddle": 0.774,
+   "back end | open air": 0.82,
+   "back end | hollow of the saddle": 0.82
+  },
+  "ports": {
+   "front slots of the cylinder bushing": 38.3,
+   "front slots of the valve bushing": 63.8,
+   "front neck, level cut at z 57": 58.5,
+   "back slots of the cylinder bushing": 38.3,
+   "back slots of the valve bushing": 61.9,
+   "back neck, level cut at z 57": 58.5
+  },
+  "clearance": {
+   "front": {
+    "cu_in": 1258.9,
+    "percent": 7.85
+   },
+   "back": {
+    "cu_in": 1211.3,
+    "percent": 7.56
+   }
+  },
+  "chest_ends_tight": true,
+  "back_packing": {
+   "worn_out_of_line": 0.247,
+   "middle": {
+    "ring_on_gland": 0.361,
+    "cup_on_ring": 0.24,
+    "room_in_box": 0.02,
+    "rod_to_gland": 0.407,
+    "rod_to_cover": 0.406
+   },
+   "worn": {
+    "ring_on_gland": 0.313,
+    "cup_on_ring": 0.24,
+    "room_in_box": 0.02,
+    "rod_to_gland": 0.16,
+    "rod_to_cover": 0.159
+   },
+   "leaks_found": true,
+   "ok": true
+  },
+  "front_packing": {
+   "worn_out_of_line": 0.201,
+   "middle": {
+    "ring_on_gland": 0.321,
+    "cup_on_ring": 0.24,
+    "room_in_box": 0.095,
+    "rod_to_gland": 0.248,
+    "rod_to_cover": 0.39
+   },
+   "worn": {
+    "ring_on_gland": 0.268,
+    "cup_on_ring": 0.24,
+    "room_in_box": 0.02,
+    "rod_to_gland": 0.046,
+    "rod_to_cover": 0.189
+   },
+   "leaks_found": true,
+   "ok": true
+  }
+ },
+ "left": {
+  "tight": true,
+  "leaks_found": true,
+  "least_wall": {
+   "live steam | open air": 0.295,
+   "live steam | hollow of the saddle": 0.295,
+   "exhaust | front end": 1.475,
+   "exhaust | back end": 1.475,
+   "exhaust | open air": 1.096,
+   "exhaust | hollow of the saddle": 1.096,
+   "front end | back end": 2.0,
+   "front end | open air": 0.774,
+   "front end | hollow of the saddle": 0.774,
+   "back end | open air": 0.82,
+   "back end | hollow of the saddle": 0.82
+  },
+  "ports": {
+   "front slots of the cylinder bushing": 38.3,
+   "front slots of the valve bushing": 63.8,
+   "front neck, level cut at z 57": 58.5,
+   "back slots of the cylinder bushing": 38.3,
+   "back slots of the valve bushing": 61.9,
+   "back neck, level cut at z 57": 58.5
+  },
+  "clearance": {
+   "front": {
+    "cu_in": 1258.9,
+    "percent": 7.85
+   },
+   "back": {
+    "cu_in": 1211.3,
+    "percent": 7.56
+   }
+  },
+  "chest_ends_tight": true,
+  "back_packing": {
+   "worn_out_of_line": 0.247,
+   "middle": {
+    "ring_on_gland": 0.361,
+    "cup_on_ring": 0.24,
+    "room_in_box": 0.02,
+    "rod_to_gland": 0.407,
+    "rod_to_cover": 0.406
+   },
+   "worn": {
+    "ring_on_gland": 0.313,
+    "cup_on_ring": 0.24,
+    "room_in_box": 0.02,
+    "rod_to_gland": 0.16,
+    "rod_to_cover": 0.159
+   },
+   "leaks_found": true,
+   "ok": true
+  },
+  "front_packing": {
+   "worn_out_of_line": 0.201,
+   "middle": {
+    "ring_on_gland": 0.321,
+    "cup_on_ring": 0.24,
+    "room_in_box": 0.095,
+    "rod_to_gland": 0.248,
+    "rod_to_cover": 0.39
+   },
+   "worn": {
+    "ring_on_gland": 0.268,
+    "cup_on_ring": 0.24,
+    "room_in_box": 0.02,
+    "rod_to_gland": 0.046,
+    "rod_to_cover": 0.189
+   },
+   "leaks_found": true,
+   "ok": true
+  }
+ }
+}

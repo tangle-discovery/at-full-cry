@@ -1,0 +1,4047 @@
+[
+ {
+  "id": "cylinders.right_bush",
+  "shop": "cylinder shop",
+  "title": "Press the bushings into the cylinder, right side",
+  "do": "The casting lies on blocks. One long sleeve goes into the cylinder, two short ones into the valve chest.",
+  "after": [],
+  "bench": "cylinder, right",
+  "add": [
+   "cylinders/half-saddle cylinder casting y<0",
+   "cylinders/cylinder bushing y<0",
+   "cylinders/valve chest bushing y<0 x>184",
+   "cylinders/valve chest bushing y<0 x<184"
+  ],
+  "how": "press",
+  "is": "assumed",
+  "held": "blocks",
+  "src": "Machinery No. 81 p. 36, leaf n121, tells of the valve chest sleeves only: forced in tight from both ends. The long sleeve of the cylinder is ours",
+  "why": "Our reasoning, not tested: a worn sleeve can be changed, a worn casting cannot."
+ },
+ {
+  "id": "cylinders.right_plugs",
+  "shop": "cylinder shop",
+  "title": "Close the openings of the casting, right side",
+  "do": "Dowel screws hold the valve sleeves. Core plugs close the holes the sand came out of.",
+  "after": [
+   "cylinders.right_bush"
+  ],
+  "bench": "cylinder, right",
+  "add": [
+   "cylinders/bushing dowel screw y<0",
+   "cylinders/core plug y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "cylinders.left_bush",
+  "shop": "cylinder shop",
+  "title": "Press the bushings into the cylinder, left side",
+  "do": "The casting lies on blocks. One long sleeve goes into the cylinder, two short ones into the valve chest.",
+  "after": [],
+  "bench": "cylinder, left",
+  "add": [
+   "cylinders/half-saddle cylinder casting y>0",
+   "cylinders/cylinder bushing y>0",
+   "cylinders/valve chest bushing y>0 x>184",
+   "cylinders/valve chest bushing y>0 x<184"
+  ],
+  "how": "press",
+  "is": "assumed",
+  "held": "blocks",
+  "src": "Machinery No. 81 p. 36, leaf n121, tells of the valve chest sleeves only: forced in tight from both ends. The long sleeve of the cylinder is ours",
+  "why": "Our reasoning, not tested: a worn sleeve can be changed, a worn casting cannot."
+ },
+ {
+  "id": "cylinders.left_plugs",
+  "shop": "cylinder shop",
+  "title": "Close the openings of the casting, left side",
+  "do": "Dowel screws hold the valve sleeves. Core plugs close the holes the sand came out of.",
+  "after": [
+   "cylinders.left_bush"
+  ],
+  "bench": "cylinder, left",
+  "add": [
+   "cylinders/bushing dowel screw y>0",
+   "cylinders/core plug y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_cylinders.first",
+  "shop": "frame gang",
+  "title": "Lay down the right cylinder",
+  "do": "Its flat face on the centre line stands upright.",
+  "after": [
+   "cylinders.right_plugs"
+  ],
+  "bench": "cylinders",
+  "add": [
+   "bench:cylinder, right"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_cylinders.halves",
+  "shop": "frame gang",
+  "title": "Bring the left cylinder against it",
+  "do": "The two halves of the saddle meet on the centre line.",
+  "after": [
+   "fg_cylinders.first",
+   "cylinders.left_plugs"
+  ],
+  "bench": "cylinders",
+  "add": [
+   "bench:cylinder, left"
+  ],
+  "way": [
+   0,
+   -1,
+   0
+  ],
+  "how": "straight",
+  "is": "borrowed",
+  "held": "crane",
+  "src": "Machinery No. 81 p. 35, leaf n120"
+ },
+ {
+  "id": "fg_cylinders.centre_bolts_back",
+  "shop": "frame gang",
+  "title": "Bolt the two cylinders together, behind",
+  "do": "Reamed holes, tight bolts.",
+  "after": [
+   "fg_cylinders.halves"
+  ],
+  "bench": "cylinders",
+  "add": [
+   "cylinders/saddle centre bolt x<168 z>48.6"
+  ],
+  "way": [
+   [
+    1,
+    0,
+    0,
+    60
+   ],
+   [
+    0,
+    1,
+    0,
+    7.8
+   ]
+  ],
+  "how": "legs",
+  "is": "borrowed",
+  "src": "Machinery No. 81 p. 35, leaf n120: holes reamed, tight bolts. In what order they go in is ours"
+ },
+ {
+  "id": "fg_cylinders.centre_nuts_back",
+  "shop": "frame gang",
+  "title": "Nuts on the centre bolts, behind",
+  "do": "One nut on each of the bolts just driven.",
+  "after": [
+   "fg_cylinders.centre_bolts_back"
+  ],
+  "bench": "cylinders",
+  "add": [
+   "cylinders/saddle centre bolt nut x<168 z>48.6"
+  ],
+  "way": [
+   [
+    1,
+    0,
+    0,
+    60
+   ],
+   [
+    0,
+    -1,
+    0,
+    2
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 81 p. 35, leaf n120, tells of the bolts, not of the nuts"
+ },
+ {
+  "id": "fg_cylinders.centre_bolts_front",
+  "shop": "frame gang",
+  "title": "Bolt the two cylinders together, in front",
+  "do": "Reamed holes, tight bolts.",
+  "after": [
+   "fg_cylinders.centre_nuts_back"
+  ],
+  "bench": "cylinders",
+  "add": [
+   "cylinders/saddle centre bolt x>200 z>48.6"
+  ],
+  "way": [
+   [
+    -1,
+    0,
+    0,
+    60
+   ],
+   [
+    0,
+    1,
+    0,
+    7.8
+   ]
+  ],
+  "how": "legs",
+  "is": "borrowed",
+  "src": "Machinery No. 81 p. 35, leaf n120: holes reamed, tight bolts. In what order they go in is ours"
+ },
+ {
+  "id": "fg_cylinders.centre_nuts_front",
+  "shop": "frame gang",
+  "title": "Nuts on the centre bolts, in front",
+  "do": "One nut on each of the bolts just driven.",
+  "after": [
+   "fg_cylinders.centre_bolts_front"
+  ],
+  "bench": "cylinders",
+  "add": [
+   "cylinders/saddle centre bolt nut x>200 z>48.6"
+  ],
+  "way": [
+   [
+    -1,
+    0,
+    0,
+    60
+   ],
+   [
+    0,
+    -1,
+    0,
+    2
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 81 p. 35, leaf n120, tells of the bolts, not of the nuts"
+ },
+ {
+  "id": "fg_cylinders.centre_bolts_bottom",
+  "shop": "frame gang",
+  "title": "Bolt the two cylinders together, below",
+  "do": "Reamed holes, tight bolts.",
+  "after": [
+   "fg_cylinders.centre_nuts_front"
+  ],
+  "bench": "cylinders",
+  "add": [
+   "cylinders/saddle centre bolt z<48.6"
+  ],
+  "way": [
+   [
+    0,
+    0,
+    1,
+    60
+   ],
+   [
+    0,
+    1,
+    0,
+    7.8
+   ]
+  ],
+  "how": "legs",
+  "is": "borrowed",
+  "src": "Machinery No. 81 p. 35, leaf n120: holes reamed, tight bolts. In what order they go in is ours"
+ },
+ {
+  "id": "fg_cylinders.centre_nuts_bottom",
+  "shop": "frame gang",
+  "title": "Nuts on the centre bolts, below",
+  "do": "One nut on each of the bolts just driven.",
+  "after": [
+   "fg_cylinders.centre_bolts_bottom"
+  ],
+  "bench": "cylinders",
+  "add": [
+   "cylinders/saddle centre bolt nut z<48.6"
+  ],
+  "way": [
+   [
+    0,
+    0,
+    1,
+    60
+   ],
+   [
+    0,
+    -1,
+    0,
+    2
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 81 p. 35, leaf n120, tells of the bolts, not of the nuts"
+ },
+ {
+  "id": "fg_cylinders.cock_air_1",
+  "shop": "frame gang",
+  "title": "Bolt on the air cylinder for the cocks: cock air cylinder, cock air cylinder tap bolt",
+  "do": "While the back of the saddle is still free. Its rod hangs down with an open jaw.",
+  "after": [
+   "fg_cylinders.centre_nuts_bottom",
+   "cock_air.piston"
+  ],
+  "bench": "cylinders",
+  "add": [
+   "bench:cock air cylinder",
+   "cylinders/cock air cylinder tap bolt#2-3"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks",
+  "way": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "fg_cylinders.cock_air",
+  "shop": "frame gang",
+  "title": "Bolt on the air cylinder for the cocks: cock air cylinder tap bolt",
+  "do": "In from below, then forward.",
+  "after": [
+   "fg_cylinders.cock_air_1"
+  ],
+  "bench": "cylinders",
+  "add": [
+   "cylinders/cock air cylinder tap bolt#0-1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "cock_shaft.shaft",
+  "shop": "machine shop",
+  "title": "Dress the shaft of the cylinder cocks",
+  "do": "Arm, bearings, collars and levers go on from the ends.",
+  "after": [],
+  "bench": "cock shaft",
+  "add": [
+   "cylinders/cylinder cock shaft",
+   "cylinders/cock shaft arm",
+   "cylinders/cock shaft bearing",
+   "cylinders/cock shaft collar",
+   "cylinders/cock shaft collar screw",
+   "cylinders/rigging lever key",
+   "cylinders/cock rigging lever"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_cylinders.cock_shaft",
+  "shop": "frame gang",
+  "title": "Hang the shaft of the cylinder cocks",
+  "do": "It works all four cocks together. It goes under the frames while they are bare: later the cylinder hides the bolts of its bearings.",
+  "after": [
+   "fg_frames.front_bolts",
+   "cock_shaft.shaft"
+  ],
+  "bench": "",
+  "add": [
+   "bench:cock shaft"
+  ],
+  "way": [
+   0,
+   0,
+   1
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "fg_cylinders.cock_shaft_bolts_1",
+  "shop": "frame gang",
+  "title": "Bolt the bearings of the cock shaft to the frames: cock shaft bearing bolt",
+  "do": "The four bolts. Their nuts follow.",
+  "after": [
+   "fg_cylinders.cock_shaft"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cock shaft bearing bolt#0-3"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    1,
+    0,
+    0,
+    60
+   ],
+   [
+    0,
+    0,
+    0,
+    10
+   ]
+  ]
+ },
+ {
+  "id": "fg_cylinders.cock_shaft_bolts_2",
+  "shop": "frame gang",
+  "title": "Bolt the bearings of the cock shaft to the frames: cock shaft bearing bolt nut",
+  "do": "In from below, then sideways.",
+  "after": [
+   "fg_cylinders.cock_shaft_bolts_1"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cock shaft bearing bolt nut#0-1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_cylinders.cock_shaft_bolts",
+  "shop": "frame gang",
+  "title": "Bolt the bearings of the cock shaft to the frames: cock shaft bearing bolt nut",
+  "do": "In from below, then sideways.",
+  "after": [
+   "fg_cylinders.cock_shaft_bolts_2"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cock shaft bearing bolt nut#2-3"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_cylinders.on",
+  "shop": "frame gang",
+  "title": "Set the cylinders on the frames",
+  "do": "The crane brings both in one piece.",
+  "after": [
+   "fg_cylinders.centre_nuts_bottom",
+   "fg_cylinders.cock_air",
+   "fg_cylinders.cock_shaft_bolts",
+   "fg_frames.front_bolts"
+  ],
+  "bench": "",
+  "add": [
+   "bench:cylinders"
+  ],
+  "way": [
+   0,
+   0,
+   -1
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane",
+  "tool": "crane, jacks, line, level",
+  "src": "Machinery No. 84 p. 12, leaf n213, tells how frame and cylinders are lined up, not how they are brought together"
+ },
+ {
+  "id": "fg_cylinders.keys",
+  "shop": "frame gang",
+  "title": "Drive the keys between cylinder and frame",
+  "do": "They take the push of the steam. The bolts need not.",
+  "after": [
+   "fg_cylinders.on"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/frame fitting key"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_cylinders.right_nuts",
+  "shop": "frame gang",
+  "title": "Hold the nuts behind the pad, right side",
+  "do": "They lie in the pocket between pad and barrel.",
+  "after": [
+   "fg_cylinders.keys"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder frame bolt nut y<0 z>41",
+   "cylinders/cylinder frame bolt nut y<0 z<41"
+  ],
+  "way": [
+   0,
+   0,
+   1
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_cylinders.right_bolts",
+  "shop": "frame gang",
+  "title": "Ream and drive the cylinder bolts, right side",
+  "do": "Twelve through each frame, driven outward from between the frames into reamed holes, then pulled up.",
+  "after": [
+   "fg_cylinders.right_nuts"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder frame bolt y<0"
+  ],
+  "way": [
+   [
+    0,
+    0,
+    1,
+    60
+   ],
+   [
+    0,
+    -1,
+    0,
+    12
+   ]
+  ],
+  "how": "legs",
+  "is": "borrowed",
+  "src": "Machinery No. 81 p. 35, leaf n120: holes reamed, frames bolted on. The number and the direction are ours"
+ },
+ {
+  "id": "fg_cylinders.left_nuts",
+  "shop": "frame gang",
+  "title": "Hold the nuts behind the pad, left side",
+  "do": "They lie in the pocket between pad and barrel.",
+  "after": [
+   "fg_cylinders.right_bolts"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder frame bolt nut y>0 z>41",
+   "cylinders/cylinder frame bolt nut y>0 z<41"
+  ],
+  "way": [
+   0,
+   0,
+   1
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_cylinders.left_bolts",
+  "shop": "frame gang",
+  "title": "Ream and drive the cylinder bolts, left side",
+  "do": "Twelve through each frame, driven outward from between the frames into reamed holes, then pulled up.",
+  "after": [
+   "fg_cylinders.left_nuts"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder frame bolt y>0"
+  ],
+  "way": [
+   [
+    0,
+    0,
+    1,
+    60
+   ],
+   [
+    0,
+    1,
+    0,
+    12
+   ]
+  ],
+  "how": "legs",
+  "is": "borrowed",
+  "src": "Machinery No. 81 p. 35, leaf n120: holes reamed, frames bolted on. The number and the direction are ours"
+ },
+ {
+  "id": "fg_cylinders.cock_jaw",
+  "shop": "frame gang",
+  "title": "Pin the arm of the cock shaft in the jaw",
+  "do": "The air cylinder now moves the shaft.",
+  "after": [
+   "fg_cylinders.left_bolts"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cock rod jaw pin"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_cylinders.centre_plate",
+  "shop": "frame gang",
+  "title": "Bolt on the housing of the truck centre",
+  "do": "Under the saddle. It guides the engine truck and carries no weight. Its opening faces to the rear.",
+  "after": [
+   "fg_cylinders.left_bolts"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/truck centre housing",
+   "cylinders/truck centre housing screw"
+  ],
+  "way": [
+   0,
+   0,
+   1
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "saddle_drain.nut",
+  "shop": "pipe fitters",
+  "title": "Put the nut on the saddle drain",
+  "do": "Before the pipe is bent, or it will not go on.",
+  "after": [],
+  "bench": "saddle drain",
+  "add": [
+   "cylinders/saddle drain pipe",
+   "cylinders/saddle drain flange nut"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "the pipe is bent after the nut is on",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_cylinders.saddle_drain",
+  "shop": "frame gang",
+  "title": "Drain of the saddle",
+  "do": "Water in the hollow of the saddle runs out here.",
+  "after": [
+   "saddle_drain.nut",
+   "fg_cylinders.left_bolts"
+  ],
+  "bench": "",
+  "add": [
+   "bench:saddle drain"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_cylinders.right_studs_back",
+  "shop": "frame gang",
+  "title": "Studs and joint ring for the back cover, right side",
+  "do": "A soft copper ring makes the joint.",
+  "after": [
+   "fg_cylinders.left_bolts"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder cover stud y<0 x<184",
+   "cylinders/copper joint ring y<0 x<184"
+  ],
+  "way": [
+   [
+    0,
+    1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    12
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_cylinders.right_cover_back",
+  "shop": "frame gang",
+  "title": "Put on the back cylinder cover, right side",
+  "do": "It carries the front end of the guides.",
+  "after": [
+   "fg_cylinders.right_studs_back"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/back cylinder cover y<0 x<184",
+   "cylinders/cover rim y<0 x<184",
+   "cylinders/cylinder cover nut y<0 x<184",
+   "cylinders/cover starting screw y<0 x<184"
+  ],
+  "way": [
+   [
+    0,
+    1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    14
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "valve_back_head.right",
+  "shop": "machine shop",
+  "title": "Pack the back head of the valve chest, right side",
+  "do": "Bush from the inside. Collar, soft rings and gland from behind.",
+  "after": [],
+  "bench": "back head of the valve chest, right",
+  "add": [
+   "cylinders/stuffing box head of the valve y<0 x<184",
+   "cylinders/valve spindle bushing y<0 x<184",
+   "cylinders/valve stem packing collar y<0 x<184",
+   "cylinders/valve stem packing y<0 x<184",
+   "cylinders/valve stem gland stud y<0",
+   "cylinders/valve stem gland y<0",
+   "cylinders/valve stem gland nut y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_guide.right_1",
+  "shop": "machine shop",
+  "title": "Line the guides of the valve crosshead, right side: back valve chest cover",
+  "do": "The ring with the guides is laid down. The liners follow.",
+  "after": [],
+  "bench": "guide of the valve crosshead, right",
+  "add": [
+   "cylinders/back valve chest cover#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_guide.right_2",
+  "shop": "machine shop",
+  "title": "Line the guides of the valve crosshead, right side: liner of the valve crosshead guide",
+  "do": "In from behind, then sideways.",
+  "after": [
+   "valve_guide.right_1"
+  ],
+  "bench": "guide of the valve crosshead, right",
+  "add": [
+   "cylinders/liner of the valve crosshead guide#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks",
+  "way": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "valve_guide.right_3",
+  "shop": "machine shop",
+  "title": "Line the guides of the valve crosshead, right side: liner of the valve crosshead guide",
+  "do": "In from behind, then sideways.",
+  "after": [
+   "valve_guide.right_2"
+  ],
+  "bench": "guide of the valve crosshead, right",
+  "add": [
+   "cylinders/liner of the valve crosshead guide#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks",
+  "way": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "valve_guide.right_4",
+  "shop": "machine shop",
+  "title": "Line the guides of the valve crosshead, right side: guide liner bolt",
+  "do": "In from behind, then sideways.",
+  "after": [
+   "valve_guide.right_3"
+  ],
+  "bench": "guide of the valve crosshead, right",
+  "add": [
+   "cylinders/guide liner bolt#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks",
+  "way": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "valve_guide.right_5",
+  "shop": "machine shop",
+  "title": "Line the guides of the valve crosshead, right side: guide liner bolt",
+  "do": "In from behind, then sideways.",
+  "after": [
+   "valve_guide.right_4"
+  ],
+  "bench": "guide of the valve crosshead, right",
+  "add": [
+   "cylinders/guide liner bolt#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks",
+  "way": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "valve_guide.right",
+  "shop": "machine shop",
+  "title": "Line the guides of the valve crosshead, right side: guide liner bolt nut, guide liner bolt split pin, valve guide oil plug",
+  "do": "Nut, split pin and oil plug of each guide.",
+  "after": [
+   "valve_guide.right_5"
+  ],
+  "bench": "guide of the valve crosshead, right",
+  "add": [
+   "cylinders/guide liner bolt nut#0",
+   "cylinders/guide liner bolt nut#2",
+   "cylinders/guide liner bolt split pin#0",
+   "cylinders/guide liner bolt split pin#2",
+   "cylinders/valve guide oil plug#0",
+   "cylinders/valve guide oil plug#2"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_cylinders.right_chest_head",
+  "shop": "frame gang",
+  "title": "Put the back head on the valve chest, right side",
+  "do": "A soft copper ring makes the joint.",
+  "after": [
+   "fg_cylinders.right_cover_back",
+   "valve_back_head.right"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest copper joint y<0 x<184",
+   "bench:back head of the valve chest, right"
+  ],
+  "way": [
+   [
+    0,
+    1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    14
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "fg_cylinders.left_studs_back",
+  "shop": "frame gang",
+  "title": "Studs and joint ring for the back cover, left side",
+  "do": "A soft copper ring makes the joint.",
+  "after": [
+   "fg_cylinders.left_bolts"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder cover stud y>0 x<184",
+   "cylinders/copper joint ring y>0 x<184"
+  ],
+  "way": [
+   [
+    0,
+    -1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    12
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_cylinders.left_cover_back",
+  "shop": "frame gang",
+  "title": "Put on the back cylinder cover, left side",
+  "do": "It carries the front end of the guides.",
+  "after": [
+   "fg_cylinders.left_studs_back"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/back cylinder cover y>0 x<184",
+   "cylinders/cover rim y>0 x<184",
+   "cylinders/cylinder cover nut y>0 x<184",
+   "cylinders/cover starting screw y>0 x<184"
+  ],
+  "way": [
+   [
+    0,
+    -1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    14
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "valve_back_head.left",
+  "shop": "machine shop",
+  "title": "Pack the back head of the valve chest, left side",
+  "do": "Bush from the inside. Collar, soft rings and gland from behind.",
+  "after": [],
+  "bench": "back head of the valve chest, left",
+  "add": [
+   "cylinders/stuffing box head of the valve y>0 x<184",
+   "cylinders/valve spindle bushing y>0 x<184",
+   "cylinders/valve stem packing collar y>0 x<184",
+   "cylinders/valve stem packing y>0 x<184",
+   "cylinders/valve stem gland stud y>0",
+   "cylinders/valve stem gland y>0",
+   "cylinders/valve stem gland nut y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_guide.left_1",
+  "shop": "machine shop",
+  "title": "Line the guides of the valve crosshead, left side: back valve chest cover",
+  "do": "The ring with the guides is laid down. The liners follow.",
+  "after": [],
+  "bench": "guide of the valve crosshead, left",
+  "add": [
+   "cylinders/back valve chest cover#1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_guide.left_2",
+  "shop": "machine shop",
+  "title": "Line the guides of the valve crosshead, left side: liner of the valve crosshead guide",
+  "do": "In from behind, then sideways.",
+  "after": [
+   "valve_guide.left_1"
+  ],
+  "bench": "guide of the valve crosshead, left",
+  "add": [
+   "cylinders/liner of the valve crosshead guide#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks",
+  "way": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "valve_guide.left_3",
+  "shop": "machine shop",
+  "title": "Line the guides of the valve crosshead, left side: liner of the valve crosshead guide",
+  "do": "In from behind, then sideways.",
+  "after": [
+   "valve_guide.left_2"
+  ],
+  "bench": "guide of the valve crosshead, left",
+  "add": [
+   "cylinders/liner of the valve crosshead guide#3"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks",
+  "way": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "valve_guide.left_4",
+  "shop": "machine shop",
+  "title": "Line the guides of the valve crosshead, left side: guide liner bolt",
+  "do": "In from behind, then sideways.",
+  "after": [
+   "valve_guide.left_3"
+  ],
+  "bench": "guide of the valve crosshead, left",
+  "add": [
+   "cylinders/guide liner bolt#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks",
+  "way": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "valve_guide.left_5",
+  "shop": "machine shop",
+  "title": "Line the guides of the valve crosshead, left side: guide liner bolt",
+  "do": "In from behind, then sideways.",
+  "after": [
+   "valve_guide.left_4"
+  ],
+  "bench": "guide of the valve crosshead, left",
+  "add": [
+   "cylinders/guide liner bolt#3"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks",
+  "way": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "valve_guide.left",
+  "shop": "machine shop",
+  "title": "Line the guides of the valve crosshead, left side: guide liner bolt nut, guide liner bolt split pin, valve guide oil plug",
+  "do": "Nut, split pin and oil plug of each guide.",
+  "after": [
+   "valve_guide.left_5"
+  ],
+  "bench": "guide of the valve crosshead, left",
+  "add": [
+   "cylinders/guide liner bolt nut#1",
+   "cylinders/guide liner bolt nut#3",
+   "cylinders/guide liner bolt split pin#1",
+   "cylinders/guide liner bolt split pin#3",
+   "cylinders/valve guide oil plug#1",
+   "cylinders/valve guide oil plug#3"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_cylinders.left_chest_head",
+  "shop": "frame gang",
+  "title": "Put the back head on the valve chest, left side",
+  "do": "A soft copper ring makes the joint.",
+  "after": [
+   "fg_cylinders.left_cover_back",
+   "valve_back_head.left"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest copper joint y>0 x<184",
+   "bench:back head of the valve chest, left"
+  ],
+  "way": [
+   [
+    0,
+    -1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    14
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "fg_cylinders.right_packing",
+  "shop": "frame gang",
+  "title": "Hang the packing box of the back cover, right side",
+  "do": "Follower, spring, cup and gland. The thick end of the piston rod must pass through them all.",
+  "after": [
+   "fg_cylinders.right_chest_head"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/packing spring follower y<0 x<184",
+   "cylinders/packing spring y<0 x<184",
+   "cylinders/vibrating cup y<0 x<184",
+   "cylinders/ball joint ring y<0 x<184",
+   "cylinders/piston rod gland y<0"
+  ],
+  "way": [
+   [
+    0,
+    1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    14
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_cylinders.right_relief_back",
+  "shop": "frame gang",
+  "title": "Relief valve behind, right side",
+  "do": "If water is caught before the piston it lifts the valve.",
+  "after": [
+   "fg_cylinders.right_packing"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/relief valve spud y<0 x<184",
+   "cylinders/relief valve seat piece y<0 x<184",
+   "cylinders/relief valve disc y<0 x<184",
+   "cylinders/relief valve spring y<0 x<184",
+   "cylinders/relief valve body y<0 x<184",
+   "cylinders/relief valve cap y<0 x<184",
+   "cylinders/relief valve lock nut y<0 x<184",
+   "cylinders/relief valve set screw y<0 x<184"
+  ],
+  "way": [
+   [
+    0,
+    1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    7
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_cylinders.right_casing_back",
+  "shop": "jacket gang",
+  "title": "Casing of the back cover, right side",
+  "do": "A polished sheet over the lagged cover. Here it goes on before the crosshead.",
+  "after": [
+   "fg_cylinders.right_relief_back"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/casing distance piece y<0",
+   "cylinders/cover casing y<0",
+   "cylinders/cover casing screw y<0"
+  ],
+  "way": [
+   [
+    0,
+    1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    8
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_cylinders.right_swab_cup",
+  "shop": "frame gang",
+  "title": "Oil cup of the swab, right side",
+  "do": "It drips on the braid that wipes the rod.",
+  "after": [
+   "fg_cylinders.right_casing_back"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/swab oil cup y<0",
+   "cylinders/swab oil cup lid y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_cylinders.right_drains",
+  "shop": "pipe fitters",
+  "title": "Drains of the steam chest, right side",
+  "do": "Copper pipes lead the water down.",
+  "after": [
+   "fg_cylinders.right_swab_cup"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest drain elbow y<0",
+   "cylinders/chest drain pipe y<0 x<184",
+   "cylinders/drain pipe tail nut y<0 x<184",
+   "cylinders/drain pipe clip block y<0 x<184",
+   "cylinders/drain pipe pipe strap y<0 x<184",
+   "cylinders/drain pipe strap bolts y<0 x<184"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "bent or sprung to its place"
+ },
+ {
+  "id": "fg_cylinders.right_lagging",
+  "shop": "jacket gang",
+  "title": "Lag the cylinder, right side",
+  "do": "Blocks of magnesia.",
+  "after": [
+   "fg_cylinders.right_drains"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/lagging block y<0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "soft blocks, cut to fit",
+  "src": "Machinery No. 84 p. 13, leaf n214, tells of magnesia on the boiler, not on the cylinder"
+ },
+ {
+  "id": "fg_cylinders.right_jacket",
+  "shop": "jacket gang",
+  "title": "Put the jacket on the cylinder, right side",
+  "do": "Thin sheet, sprung round and held by screws and bands.",
+  "after": [
+   "fg_cylinders.right_lagging"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/jacket end sheet y<0",
+   "cylinders/cylinder jacket y<0",
+   "cylinders/jacket band y<0",
+   "cylinders/jacket screw y<0"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "bent or sprung to its place",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_cylinders.left_packing",
+  "shop": "frame gang",
+  "title": "Hang the packing box of the back cover, left side",
+  "do": "Follower, spring, cup and gland. The thick end of the piston rod must pass through them all.",
+  "after": [
+   "fg_cylinders.left_chest_head"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/packing spring follower y>0 x<184",
+   "cylinders/packing spring y>0 x<184",
+   "cylinders/vibrating cup y>0 x<184",
+   "cylinders/ball joint ring y>0 x<184",
+   "cylinders/piston rod gland y>0"
+  ],
+  "way": [
+   [
+    0,
+    -1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    14
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_cylinders.left_relief_back",
+  "shop": "frame gang",
+  "title": "Relief valve behind, left side",
+  "do": "If water is caught before the piston it lifts the valve.",
+  "after": [
+   "fg_cylinders.left_packing"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/relief valve spud y>0 x<184",
+   "cylinders/relief valve seat piece y>0 x<184",
+   "cylinders/relief valve disc y>0 x<184",
+   "cylinders/relief valve spring y>0 x<184",
+   "cylinders/relief valve body y>0 x<184",
+   "cylinders/relief valve cap y>0 x<184",
+   "cylinders/relief valve lock nut y>0 x<184",
+   "cylinders/relief valve set screw y>0 x<184"
+  ],
+  "way": [
+   [
+    0,
+    -1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    7
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_cylinders.left_casing_back",
+  "shop": "jacket gang",
+  "title": "Casing of the back cover, left side",
+  "do": "A polished sheet over the lagged cover. Here it goes on before the crosshead.",
+  "after": [
+   "fg_cylinders.left_relief_back"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/casing distance piece y>0",
+   "cylinders/cover casing y>0",
+   "cylinders/cover casing screw y>0"
+  ],
+  "way": [
+   [
+    0,
+    -1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    8
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_cylinders.left_swab_cup",
+  "shop": "frame gang",
+  "title": "Oil cup of the swab, left side",
+  "do": "It drips on the braid that wipes the rod.",
+  "after": [
+   "fg_cylinders.left_casing_back"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/swab oil cup y>0",
+   "cylinders/swab oil cup lid y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_cylinders.left_drains",
+  "shop": "pipe fitters",
+  "title": "Drains of the steam chest, left side",
+  "do": "Copper pipes lead the water down.",
+  "after": [
+   "fg_cylinders.left_swab_cup"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest drain elbow y>0",
+   "cylinders/chest drain pipe y>0 x<184",
+   "cylinders/drain pipe tail nut y>0 x<184",
+   "cylinders/drain pipe clip block y>0 x<184",
+   "cylinders/drain pipe pipe strap y>0 x<184",
+   "cylinders/drain pipe strap bolts y>0 x<184"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "bent or sprung to its place"
+ },
+ {
+  "id": "fg_cylinders.left_lagging",
+  "shop": "jacket gang",
+  "title": "Lag the cylinder, left side",
+  "do": "Blocks of magnesia.",
+  "after": [
+   "fg_cylinders.left_drains"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/lagging block y>0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "soft blocks, cut to fit",
+  "src": "Machinery No. 84 p. 13, leaf n214, tells of magnesia on the boiler, not on the cylinder"
+ },
+ {
+  "id": "fg_cylinders.left_jacket",
+  "shop": "jacket gang",
+  "title": "Put the jacket on the cylinder, left side",
+  "do": "Thin sheet, sprung round and held by screws and bands.",
+  "after": [
+   "fg_cylinders.left_lagging"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/jacket end sheet y>0",
+   "cylinders/cylinder jacket y>0",
+   "cylinders/jacket band y>0",
+   "cylinders/jacket screw y>0"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "bent or sprung to its place",
+  "held": "blocks"
+ },
+ {
+  "id": "pistons.right_head",
+  "shop": "machine shop",
+  "title": "Press the piston on its rod, right side",
+  "do": "A nut holds it and a pin holds the nut.",
+  "after": [],
+  "bench": "piston, right",
+  "add": [
+   "cylinders/piston rod y<0",
+   "cylinders/piston head y<0",
+   "cylinders/piston nut y<0",
+   "cylinders/piston nut lock pin y<0",
+   "cylinders/piston nut lock pin cotter y<0"
+  ],
+  "how": "press",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "pistons.right_rings",
+  "shop": "machine shop",
+  "title": "Spring in the packing rings, right side",
+  "do": "Each is cut once, opened over the piston and let go into its groove. A small peg keeps the cuts apart.",
+  "after": [
+   "pistons.right_head"
+  ],
+  "bench": "piston, right",
+  "add": [
+   "cylinders/ring joint dowel y<0",
+   "cylinders/piston packing ring y<0"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "the split ring is opened over the head"
+ },
+ {
+  "id": "er_rods.right_piston",
+  "shop": "erecting gang",
+  "title": "Push the piston in from the front, right side",
+  "do": "The rod goes through the back cover into the crosshead.",
+  "after": [
+   "pistons.right_rings",
+   "fg_cylinders.right_jacket",
+   "er_rods.right_hanger"
+  ],
+  "bench": "",
+  "add": [
+   "bench:piston, right"
+  ],
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "er_rods.right_piston_key",
+  "shop": "erecting gang",
+  "title": "Drive the key through crosshead and piston rod, right side",
+  "do": "It draws the cone of the rod home.",
+  "after": [
+   "er_rods.right_piston"
+  ],
+  "bench": "",
+  "add": [
+   "rods/piston rod key y<0"
+  ],
+  "way": [
+   0,
+   0.866,
+   0.5
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.right_piston_key_pin",
+  "shop": "erecting gang",
+  "title": "Pin the key, right side",
+  "do": "A small taper pin keeps it from working out.",
+  "after": [
+   "er_rods.right_piston_key"
+  ],
+  "bench": "",
+  "add": [
+   "rods/piston rod key safety pin y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.right_packing_rings",
+  "shop": "erecting gang",
+  "title": "Lay the packing rings round the rod, right side",
+  "do": "Soft metal rings, cut through. They go round the rod while the gland is slid back, then the gland is pulled up.",
+  "after": [
+   "er_rods.right_piston_key_pin"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/packing ring y<0 x<184",
+   "cylinders/swab y<0 x<184"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "the cut rings are opened round the rod, with the gland slid back"
+ },
+ {
+  "id": "er_rods.right_gland_nuts",
+  "shop": "erecting gang",
+  "title": "Pull up the gland, right side",
+  "do": "Nuts on the two studs press the packing together.",
+  "after": [
+   "er_rods.right_packing_rings"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/gland nut#0-3"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_front_studs",
+  "shop": "erecting gang",
+  "title": "Studs and joint ring in front, right side",
+  "do": "A soft copper ring makes the joint.",
+  "after": [
+   "er_rods.right_gland_nuts"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder cover stud y<0 x>184",
+   "cylinders/copper joint ring y<0 x>184"
+  ],
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.right_cover_front",
+  "shop": "erecting gang",
+  "title": "Close the cylinder in front, right side",
+  "do": "Cover, nuts, rim.",
+  "after": [
+   "er_rods.right_front_studs"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/front cylinder cover y<0 x>184",
+   "cylinders/cover rim y<0 x>184",
+   "cylinders/cylinder cover nut y<0 x>184",
+   "cylinders/cover starting screw y<0 x>184"
+  ],
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "er_rods.right_relief_front",
+  "shop": "erecting gang",
+  "title": "Relief valve in front, right side",
+  "do": "If water is caught before the piston it lifts the valve.",
+  "after": [
+   "er_rods.right_cover_front"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/relief valve spud y<0 x>184",
+   "cylinders/relief valve seat piece y<0 x>184",
+   "cylinders/relief valve disc y<0 x>184",
+   "cylinders/relief valve spring y<0 x>184",
+   "cylinders/relief valve body y<0 x>184",
+   "cylinders/relief valve cap y<0 x>184",
+   "cylinders/relief valve lock nut y<0 x>184",
+   "cylinders/relief valve set screw y<0 x>184"
+  ],
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.right_cap_front",
+  "shop": "erecting gang",
+  "title": "Cap of the front cover, right side",
+  "do": "Smooth sheet over the cover and its nuts.",
+  "after": [
+   "er_rods.right_relief_front"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cap support ring y<0",
+   "cylinders/front cover cap y<0",
+   "cylinders/cap edge bead y<0",
+   "cylinders/cap ring y<0",
+   "cylinders/cap ring screw y<0"
+  ],
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.right_cap_screws",
+  "shop": "erecting gang",
+  "title": "Screw the cap fast all round, right side",
+  "do": "Screw the cap fast all round, right side.",
+  "after": [
+   "er_rods.right_cap_front"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cap screw y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.right_drain_front",
+  "shop": "pipe fitters",
+  "title": "Front drain of the steam chest, right side",
+  "do": "Here it goes on after the cap.",
+  "after": [
+   "er_rods.right_cap_screws"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest drain pipe y<0 x>184",
+   "cylinders/drain pipe tail nut y<0 x>184",
+   "cylinders/drain pipe clip block y<0 x>184",
+   "cylinders/drain pipe pipe strap y<0 x>184",
+   "cylinders/drain pipe strap bolts y<0 x>184"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "bent or sprung to its place"
+ },
+ {
+  "id": "er_rods.right_packing_front",
+  "shop": "erecting gang",
+  "title": "Packing of the tail rod, right side",
+  "do": "As behind.",
+  "after": [
+   "er_rods.right_drain_front"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/packing spring follower y<0 x>184",
+   "cylinders/packing spring y<0 x>184",
+   "cylinders/vibrating cup y<0 x>184",
+   "cylinders/packing ring y<0 x>184",
+   "cylinders/ball joint ring y<0 x>184",
+   "cylinders/tail rod gland stud y<0",
+   "cylinders/tail rod gland y<0",
+   "cylinders/swab y<0 x>184"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.right_tail_1",
+  "shop": "erecting gang",
+  "title": "Shoe and guide tube of the tail rod, right side: rod end plug, tail rod shoe, tail rod shoe pin and more",
+  "do": "The shoe on the front end of the rod slides in the tube.",
+  "after": [
+   "er_rods.right_packing_front"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/rod end plug#0",
+   "cylinders/tail rod shoe#0",
+   "cylinders/tail rod shoe pin#0",
+   "cylinders/tail rod shoe washer#0",
+   "cylinders/tail rod nut#0",
+   "cylinders/tail rod nut cotter#0",
+   "cylinders/tail rod guide tube#0",
+   "cylinders/tail rod tube flange#0",
+   "cylinders/tail rod gland nut#0-3",
+   "cylinders/tail rod gland lock nut#0-3",
+   "cylinders/tail rod tube cap#0",
+   "cylinders/tube cap screw#0-5",
+   "cylinders/tail tube oil plug#1"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.right_tail",
+  "shop": "erecting gang",
+  "title": "Shoe and guide tube of the tail rod, right side: tail tube oil plug",
+  "do": "In from the side, then down.",
+  "after": [
+   "er_rods.right_tail_1"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/tail tube oil plug#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "fg_cylinders.right_chest_back_1",
+  "shop": "frame gang",
+  "title": "Bolt on the ring with the guides, right side: guide of the valve crosshead, back valve chest cover bolt",
+  "do": "The ring goes on with seven of its eight bolts.",
+  "after": [
+   "fg_cylinders.right_chest_head",
+   "valve_guide.right",
+   "er_rods.right_comb_lever"
+  ],
+  "bench": "",
+  "add": [
+   "bench:guide of the valve crosshead, right",
+   "cylinders/back valve chest cover bolt#0-2",
+   "cylinders/back valve chest cover bolt#4-7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane",
+  "why": "Our test moves things straight, so the ring comes after the crosshead that slides in it. A shop may have put the guides up first and swung the lever in.",
+  "way": [
+   [
+    0,
+    1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    18
+   ]
+  ]
+ },
+ {
+  "id": "fg_cylinders.right_chest_back_2",
+  "shop": "frame gang",
+  "title": "Bolt on the ring with the guides, right side: back valve chest cover bolt",
+  "do": "In from the side, then forward.",
+  "after": [
+   "fg_cylinders.right_chest_back_1"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/back valve chest cover bolt#3"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_cylinders.right_chest_back_3",
+  "shop": "frame gang",
+  "title": "Bolt on the ring with the guides, right side: chest cover starting screw",
+  "do": "In from the side, then forward.",
+  "after": [
+   "fg_cylinders.right_chest_back_2"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest cover starting screw#4"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane",
+  "way": [
+   [
+    0,
+    1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    18
+   ]
+  ]
+ },
+ {
+  "id": "fg_cylinders.right_chest_back",
+  "shop": "frame gang",
+  "title": "Bolt on the ring with the guides, right side: chest cover starting screw",
+  "do": "In from the side, then forward.",
+  "after": [
+   "fg_cylinders.right_chest_back_3"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest cover starting screw#5"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "valves.right_body",
+  "shop": "machine shop",
+  "title": "Weld the flanges to the valve body, right side",
+  "do": "A steel tube with a flange at each end.",
+  "after": [],
+  "bench": "valve, right",
+  "add": [
+   "cylinders/valve body tube y<0",
+   "cylinders/valve body flange y<0",
+   "cylinders/valve weld bead y<0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "welded",
+  "held": "blocks"
+ },
+ {
+  "id": "valves.right_spindle",
+  "shop": "machine shop",
+  "title": "Put the spindle through the valve body, right side",
+  "do": "Two keys lie in its slots.",
+  "after": [
+   "valves.right_body"
+  ],
+  "bench": "valve, right",
+  "add": [
+   "cylinders/valve spindle y<0",
+   "cylinders/valve follower key y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valves.right_rings",
+  "shop": "machine shop",
+  "title": "Rings of the valve, right side",
+  "do": "Two rings at each end do the sealing.",
+  "after": [
+   "valves.right_spindle"
+  ],
+  "bench": "valve, right",
+  "add": [
+   "cylinders/valve bull ring y<0",
+   "cylinders/valve ring dowel y<0",
+   "cylinders/valve packing ring y<0"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "the split rings are opened over the bull ring",
+  "held": "blocks"
+ },
+ {
+  "id": "valves.right_followers",
+  "shop": "machine shop",
+  "title": "Clamp the rings between the followers, right side",
+  "do": "Two long rods pull the followers together. Nuts on the spindle set the valve.",
+  "after": [
+   "valves.right_rings"
+  ],
+  "bench": "valve, right",
+  "add": [
+   "cylinders/valve follower y<0",
+   "cylinders/valve through rod y<0",
+   "cylinders/valve through rod nut y<0",
+   "cylinders/valve spindle nut y<0",
+   "cylinders/valve spindle lock nut y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.right_valve",
+  "shop": "erecting gang",
+  "title": "Push the valve in from the front, right side",
+  "do": "The spindle goes through the back cover to its crosshead.",
+  "after": [
+   "valves.right_followers",
+   "fg_cylinders.right_chest_back"
+  ],
+  "bench": "",
+  "add": [
+   "bench:valve, right"
+  ],
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "pistons.left_head",
+  "shop": "machine shop",
+  "title": "Press the piston on its rod, left side",
+  "do": "A nut holds it and a pin holds the nut.",
+  "after": [],
+  "bench": "piston, left",
+  "add": [
+   "cylinders/piston rod y>0",
+   "cylinders/piston head y>0",
+   "cylinders/piston nut y>0",
+   "cylinders/piston nut lock pin y>0",
+   "cylinders/piston nut lock pin cotter y>0"
+  ],
+  "how": "press",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "pistons.left_rings",
+  "shop": "machine shop",
+  "title": "Spring in the packing rings, left side",
+  "do": "Each is cut once, opened over the piston and let go into its groove. A small peg keeps the cuts apart.",
+  "after": [
+   "pistons.left_head"
+  ],
+  "bench": "piston, left",
+  "add": [
+   "cylinders/ring joint dowel y>0",
+   "cylinders/piston packing ring y>0"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "the split ring is opened over the head"
+ },
+ {
+  "id": "er_rods.left_piston",
+  "shop": "erecting gang",
+  "title": "Push the piston in from the front, left side",
+  "do": "The rod goes through the back cover into the crosshead.",
+  "after": [
+   "pistons.left_rings",
+   "fg_cylinders.left_jacket",
+   "er_rods.left_hanger"
+  ],
+  "bench": "",
+  "add": [
+   "bench:piston, left"
+  ],
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "er_rods.left_piston_key",
+  "shop": "erecting gang",
+  "title": "Drive the key through crosshead and piston rod, left side",
+  "do": "It draws the cone of the rod home.",
+  "after": [
+   "er_rods.left_piston"
+  ],
+  "bench": "",
+  "add": [
+   "rods/piston rod key y>0"
+  ],
+  "way": [
+   0,
+   -0.866,
+   0.5
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.left_piston_key_pin",
+  "shop": "erecting gang",
+  "title": "Pin the key, left side",
+  "do": "A small taper pin keeps it from working out.",
+  "after": [
+   "er_rods.left_piston_key"
+  ],
+  "bench": "",
+  "add": [
+   "rods/piston rod key safety pin y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.left_packing_rings",
+  "shop": "erecting gang",
+  "title": "Lay the packing rings round the rod, left side",
+  "do": "Soft metal rings, cut through. They go round the rod while the gland is slid back, then the gland is pulled up.",
+  "after": [
+   "er_rods.left_piston_key_pin"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/packing ring y>0 x<184",
+   "cylinders/swab y>0 x<184"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "the cut rings are opened round the rod, with the gland slid back"
+ },
+ {
+  "id": "er_rods.left_gland_nuts",
+  "shop": "erecting gang",
+  "title": "Pull up the gland, left side",
+  "do": "Nuts on the two studs press the packing together.",
+  "after": [
+   "er_rods.left_packing_rings"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/gland nut#4-7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_front_studs",
+  "shop": "erecting gang",
+  "title": "Studs and joint ring in front, left side",
+  "do": "A soft copper ring makes the joint.",
+  "after": [
+   "er_rods.left_gland_nuts"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder cover stud y>0 x>184",
+   "cylinders/copper joint ring y>0 x>184"
+  ],
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.left_cover_front",
+  "shop": "erecting gang",
+  "title": "Close the cylinder in front, left side",
+  "do": "Cover, nuts, rim.",
+  "after": [
+   "er_rods.left_front_studs"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/front cylinder cover y>0 x>184",
+   "cylinders/cover rim y>0 x>184",
+   "cylinders/cylinder cover nut y>0 x>184",
+   "cylinders/cover starting screw y>0 x>184"
+  ],
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "er_rods.left_relief_front",
+  "shop": "erecting gang",
+  "title": "Relief valve in front, left side",
+  "do": "If water is caught before the piston it lifts the valve.",
+  "after": [
+   "er_rods.left_cover_front"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/relief valve spud y>0 x>184",
+   "cylinders/relief valve seat piece y>0 x>184",
+   "cylinders/relief valve disc y>0 x>184",
+   "cylinders/relief valve spring y>0 x>184",
+   "cylinders/relief valve body y>0 x>184",
+   "cylinders/relief valve cap y>0 x>184",
+   "cylinders/relief valve lock nut y>0 x>184",
+   "cylinders/relief valve set screw y>0 x>184"
+  ],
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.left_cap_front",
+  "shop": "erecting gang",
+  "title": "Cap of the front cover, left side",
+  "do": "Smooth sheet over the cover and its nuts.",
+  "after": [
+   "er_rods.left_relief_front"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cap support ring y>0",
+   "cylinders/front cover cap y>0",
+   "cylinders/cap edge bead y>0",
+   "cylinders/cap ring y>0",
+   "cylinders/cap ring screw y>0"
+  ],
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.left_cap_screws",
+  "shop": "erecting gang",
+  "title": "Screw the cap fast all round, left side",
+  "do": "Screw the cap fast all round, left side.",
+  "after": [
+   "er_rods.left_cap_front"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cap screw y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.left_drain_front",
+  "shop": "pipe fitters",
+  "title": "Front drain of the steam chest, left side",
+  "do": "Here it goes on after the cap.",
+  "after": [
+   "er_rods.left_cap_screws"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest drain pipe y>0 x>184",
+   "cylinders/drain pipe tail nut y>0 x>184",
+   "cylinders/drain pipe clip block y>0 x>184",
+   "cylinders/drain pipe pipe strap y>0 x>184",
+   "cylinders/drain pipe strap bolts y>0 x>184"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "bent or sprung to its place"
+ },
+ {
+  "id": "er_rods.left_packing_front",
+  "shop": "erecting gang",
+  "title": "Packing of the tail rod, left side",
+  "do": "As behind.",
+  "after": [
+   "er_rods.left_drain_front"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/packing spring follower y>0 x>184",
+   "cylinders/packing spring y>0 x>184",
+   "cylinders/vibrating cup y>0 x>184",
+   "cylinders/packing ring y>0 x>184",
+   "cylinders/ball joint ring y>0 x>184",
+   "cylinders/tail rod gland stud y>0",
+   "cylinders/tail rod gland y>0",
+   "cylinders/swab y>0 x>184"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.left_tail_1",
+  "shop": "erecting gang",
+  "title": "Shoe and guide tube of the tail rod, left side: rod end plug, tail rod shoe, tail rod shoe pin and more",
+  "do": "The shoe on the front end of the rod slides in the tube.",
+  "after": [
+   "er_rods.left_packing_front"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/rod end plug#1",
+   "cylinders/tail rod shoe#1",
+   "cylinders/tail rod shoe pin#1",
+   "cylinders/tail rod shoe washer#1",
+   "cylinders/tail rod nut#1",
+   "cylinders/tail rod nut cotter#1",
+   "cylinders/tail rod guide tube#1",
+   "cylinders/tail rod tube flange#1",
+   "cylinders/tail rod gland nut#4-7",
+   "cylinders/tail rod gland lock nut#4-7",
+   "cylinders/tail rod tube cap#1",
+   "cylinders/tube cap screw#6-11",
+   "cylinders/tail tube oil plug#3"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.left_tail",
+  "shop": "erecting gang",
+  "title": "Shoe and guide tube of the tail rod, left side: tail tube oil plug",
+  "do": "In from the side, then down.",
+  "after": [
+   "er_rods.left_tail_1"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/tail tube oil plug#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "fg_cylinders.left_chest_back_1",
+  "shop": "frame gang",
+  "title": "Bolt on the ring with the guides, left side: guide of the valve crosshead, back valve chest cover bolt",
+  "do": "The ring goes on with five of its eight bolts.",
+  "after": [
+   "fg_cylinders.left_chest_head",
+   "valve_guide.left",
+   "er_rods.left_comb_lever"
+  ],
+  "bench": "",
+  "add": [
+   "bench:guide of the valve crosshead, left",
+   "cylinders/back valve chest cover bolt#8-10",
+   "cylinders/back valve chest cover bolt#14-15"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane",
+  "why": "Our test moves things straight, so the ring comes after the crosshead that slides in it. A shop may have put the guides up first and swung the lever in.",
+  "way": [
+   [
+    0,
+    -1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    18
+   ]
+  ]
+ },
+ {
+  "id": "fg_cylinders.left_chest_back_2",
+  "shop": "frame gang",
+  "title": "Bolt on the ring with the guides, left side: back valve chest cover bolt",
+  "do": "In from the side, then forward.",
+  "after": [
+   "fg_cylinders.left_chest_back_1"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/back valve chest cover bolt#11"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_cylinders.left_chest_back_3",
+  "shop": "frame gang",
+  "title": "Bolt on the ring with the guides, left side: back valve chest cover bolt",
+  "do": "In from the side, then forward.",
+  "after": [
+   "fg_cylinders.left_chest_back_2"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/back valve chest cover bolt#12-13"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_cylinders.left_chest_back_4",
+  "shop": "frame gang",
+  "title": "Bolt on the ring with the guides, left side: chest cover starting screw",
+  "do": "In from the side, then forward.",
+  "after": [
+   "fg_cylinders.left_chest_back_3"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest cover starting screw#6"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane",
+  "way": [
+   [
+    0,
+    -1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    18
+   ]
+  ]
+ },
+ {
+  "id": "fg_cylinders.left_chest_back",
+  "shop": "frame gang",
+  "title": "Bolt on the ring with the guides, left side: chest cover starting screw",
+  "do": "In from the side, then forward.",
+  "after": [
+   "fg_cylinders.left_chest_back_4"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest cover starting screw#7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "valves.left_body",
+  "shop": "machine shop",
+  "title": "Weld the flanges to the valve body, left side",
+  "do": "A steel tube with a flange at each end.",
+  "after": [],
+  "bench": "valve, left",
+  "add": [
+   "cylinders/valve body tube y>0",
+   "cylinders/valve body flange y>0",
+   "cylinders/valve weld bead y>0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "welded",
+  "held": "blocks"
+ },
+ {
+  "id": "valves.left_spindle",
+  "shop": "machine shop",
+  "title": "Put the spindle through the valve body, left side",
+  "do": "Two keys lie in its slots.",
+  "after": [
+   "valves.left_body"
+  ],
+  "bench": "valve, left",
+  "add": [
+   "cylinders/valve spindle y>0",
+   "cylinders/valve follower key y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valves.left_rings",
+  "shop": "machine shop",
+  "title": "Rings of the valve, left side",
+  "do": "Two rings at each end do the sealing.",
+  "after": [
+   "valves.left_spindle"
+  ],
+  "bench": "valve, left",
+  "add": [
+   "cylinders/valve bull ring y>0",
+   "cylinders/valve ring dowel y>0",
+   "cylinders/valve packing ring y>0"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "the split rings are opened over the bull ring",
+  "held": "blocks"
+ },
+ {
+  "id": "valves.left_followers",
+  "shop": "machine shop",
+  "title": "Clamp the rings between the followers, left side",
+  "do": "Two long rods pull the followers together. Nuts on the spindle set the valve.",
+  "after": [
+   "valves.left_rings"
+  ],
+  "bench": "valve, left",
+  "add": [
+   "cylinders/valve follower y>0",
+   "cylinders/valve through rod y>0",
+   "cylinders/valve through rod nut y>0",
+   "cylinders/valve spindle nut y>0",
+   "cylinders/valve spindle lock nut y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.left_valve",
+  "shop": "erecting gang",
+  "title": "Push the valve in from the front, left side",
+  "do": "The spindle goes through the back cover to its crosshead.",
+  "after": [
+   "valves.left_followers",
+   "fg_cylinders.left_chest_back"
+  ],
+  "bench": "",
+  "add": [
+   "bench:valve, left"
+  ],
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "valve_front_head.right",
+  "shop": "machine shop",
+  "title": "Pack the front head of the valve chest, right side",
+  "do": "Bush from the inside. Collar, soft rings and gland from in front, as on the back head.",
+  "after": [],
+  "bench": "front head of the valve chest, right",
+  "add": [
+   "cylinders/front valve chest cover y<0",
+   "cylinders/valve spindle bushing y<0 x>184",
+   "cylinders/front valve stem packing collar y<0",
+   "cylinders/front valve stem packing y<0",
+   "cylinders/front valve stem gland stud y<0",
+   "cylinders/front valve stem gland y<0",
+   "cylinders/front valve stem gland nut y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_valves.right_chest_front",
+  "shop": "erecting gang",
+  "title": "Close the valve chest in front, right side",
+  "do": "Here it goes on after the valves are set. The head slides over the valve rod.",
+  "after": [
+   "er_rods.right_bar_front",
+   "er_rods.right_valve",
+   "valve_front_head.right",
+   "er_valves.rod_and_crank"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest copper joint y<0 x>184",
+   "cylinders/valve chest cover stud y<0",
+   "bench:front head of the valve chest, right",
+   "cylinders/valve chest cover nut y<0 x>184",
+   "cylinders/chest cover starting screw y<0 x>184"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_valves.right_stem_guard",
+  "shop": "erecting gang",
+  "title": "Guard of the valve stem, right side",
+  "do": "A tube over the front end of the stem.",
+  "after": [
+   "er_valves.right_chest_front"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest front casing ring y<0",
+   "cylinders/chest front ring screw y<0",
+   "cylinders/valve chest cover casing y<0",
+   "cylinders/chest casing screw y<0",
+   "cylinders/valve stem guard flange y<0",
+   "cylinders/valve stem guard tube y<0",
+   "cylinders/valve stem guard cap y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_valves.right_chest_lagging",
+  "shop": "jacket gang",
+  "title": "Lag the ends of the steam chest, right side",
+  "do": "Soft blocks round the ends of the chest.",
+  "after": [
+   "er_valves.right_stem_guard"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest end lagging y<0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "soft blocks, cut to fit",
+  "held": "blocks"
+ },
+ {
+  "id": "er_valves.right_chest_casing",
+  "shop": "jacket gang",
+  "title": "Casing round the ends of the steam chest, right side",
+  "do": "A thin sheet, sprung round and held by screws.",
+  "after": [
+   "er_valves.right_chest_lagging"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest end casing y<0"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "bent or sprung to its place",
+  "held": "blocks"
+ },
+ {
+  "id": "er_valves.right_chest_casing_screws",
+  "shop": "jacket gang",
+  "title": "Screw the casing fast, right side",
+  "do": "Screw the casing fast, right side.",
+  "after": [
+   "er_valves.right_chest_casing"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest end casing screw y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "vacuum_valve.right",
+  "shop": "machine shop",
+  "title": "Put the vacuum relief valve together, right side",
+  "do": "Steam in the chest holds the disc shut. When she coasts, the spring and the air outside push it open.",
+  "after": [],
+  "bench": "vacuum relief valve, right",
+  "add": [
+   "cylinders/vacuum relief valve body y<0",
+   "cylinders/vacuum relief valve disc y<0",
+   "cylinders/vacuum relief valve spring y<0",
+   "cylinders/vacuum relief valve guard y<0",
+   "cylinders/vacuum relief valve stem nut y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_valves.right_vacuum",
+  "shop": "erecting gang",
+  "title": "Vacuum relief valve, right side",
+  "do": "When she coasts it lets air into the steam chest.",
+  "after": [
+   "er_valves.right_chest_casing_screws",
+   "vacuum_valve.right"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/indicator plug escutcheon y<0",
+   "cylinders/indicator plug y<0",
+   "bench:vacuum relief valve, right",
+   "cylinders/vacuum relief valve bolt y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_valves.right_cocks_1",
+  "shop": "pipe fitters",
+  "title": "Screw in the cylinder cocks, right side: cylinder cock body, cylinder cock plug, cylinder cock plug washer and more",
+  "do": "They let water out of the cylinder before a start.",
+  "after": [
+   "er_valves.right_vacuum"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder cock body#0",
+   "cylinders/cylinder cock body#2",
+   "cylinders/cylinder cock plug#0",
+   "cylinders/cylinder cock plug#2",
+   "cylinders/cylinder cock plug washer#0",
+   "cylinders/cylinder cock plug washer#2",
+   "cylinders/cylinder cock plug nut#0",
+   "cylinders/cylinder cock plug nut#2",
+   "cylinders/nozzle union nut#0",
+   "cylinders/nozzle union nut#2"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_valves.right_cocks_2",
+  "shop": "pipe fitters",
+  "title": "Screw in the cylinder cocks, right side: cylinder cock nozzle",
+  "do": "In from the side, then back.",
+  "after": [
+   "er_valves.right_cocks_1"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder cock nozzle#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "er_valves.right_cocks_3",
+  "shop": "pipe fitters",
+  "title": "Screw in the cylinder cocks, right side: cylinder cock nozzle",
+  "do": "In from the side, then forward.",
+  "after": [
+   "er_valves.right_cocks_2"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder cock nozzle#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "er_valves.right_cocks",
+  "shop": "pipe fitters",
+  "title": "Screw in the cylinder cocks, right side: cylinder cock lever",
+  "do": "Straight to its place.",
+  "after": [
+   "er_valves.right_cocks_3"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder cock lever#0",
+   "cylinders/cylinder cock lever#2"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "valve_front_head.left",
+  "shop": "machine shop",
+  "title": "Pack the front head of the valve chest, left side",
+  "do": "Bush from the inside. Collar, soft rings and gland from in front, as on the back head.",
+  "after": [],
+  "bench": "front head of the valve chest, left",
+  "add": [
+   "cylinders/front valve chest cover y>0",
+   "cylinders/valve spindle bushing y>0 x>184",
+   "cylinders/front valve stem packing collar y>0",
+   "cylinders/front valve stem packing y>0",
+   "cylinders/front valve stem gland stud y>0",
+   "cylinders/front valve stem gland y>0",
+   "cylinders/front valve stem gland nut y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_valves.left_chest_front",
+  "shop": "erecting gang",
+  "title": "Close the valve chest in front, left side",
+  "do": "Here it goes on after the valves are set. The head slides over the valve rod.",
+  "after": [
+   "er_rods.left_bar_front",
+   "er_rods.left_valve",
+   "valve_front_head.left",
+   "er_valves.rod_and_crank"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest copper joint y>0 x>184",
+   "cylinders/valve chest cover stud y>0",
+   "bench:front head of the valve chest, left",
+   "cylinders/valve chest cover nut y>0 x>184",
+   "cylinders/chest cover starting screw y>0 x>184"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_valves.left_stem_guard",
+  "shop": "erecting gang",
+  "title": "Guard of the valve stem, left side",
+  "do": "A tube over the front end of the stem.",
+  "after": [
+   "er_valves.left_chest_front"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest front casing ring y>0",
+   "cylinders/chest front ring screw y>0",
+   "cylinders/valve chest cover casing y>0",
+   "cylinders/chest casing screw y>0",
+   "cylinders/valve stem guard flange y>0",
+   "cylinders/valve stem guard tube y>0",
+   "cylinders/valve stem guard cap y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_valves.left_chest_lagging",
+  "shop": "jacket gang",
+  "title": "Lag the ends of the steam chest, left side",
+  "do": "Soft blocks round the ends of the chest.",
+  "after": [
+   "er_valves.left_stem_guard"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest end lagging y>0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "soft blocks, cut to fit",
+  "held": "blocks"
+ },
+ {
+  "id": "er_valves.left_chest_casing",
+  "shop": "jacket gang",
+  "title": "Casing round the ends of the steam chest, left side",
+  "do": "A thin sheet, sprung round and held by screws.",
+  "after": [
+   "er_valves.left_chest_lagging"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest end casing y>0"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "bent or sprung to its place",
+  "held": "blocks"
+ },
+ {
+  "id": "er_valves.left_chest_casing_screws",
+  "shop": "jacket gang",
+  "title": "Screw the casing fast, left side",
+  "do": "Screw the casing fast, left side.",
+  "after": [
+   "er_valves.left_chest_casing"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest end casing screw y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "vacuum_valve.left",
+  "shop": "machine shop",
+  "title": "Put the vacuum relief valve together, left side",
+  "do": "Steam in the chest holds the disc shut. When she coasts, the spring and the air outside push it open.",
+  "after": [],
+  "bench": "vacuum relief valve, left",
+  "add": [
+   "cylinders/vacuum relief valve body y>0",
+   "cylinders/vacuum relief valve disc y>0",
+   "cylinders/vacuum relief valve spring y>0",
+   "cylinders/vacuum relief valve guard y>0",
+   "cylinders/vacuum relief valve stem nut y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_valves.left_vacuum",
+  "shop": "erecting gang",
+  "title": "Vacuum relief valve, left side",
+  "do": "When she coasts it lets air into the steam chest.",
+  "after": [
+   "er_valves.left_chest_casing_screws",
+   "vacuum_valve.left"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/indicator plug escutcheon y>0",
+   "cylinders/indicator plug y>0",
+   "bench:vacuum relief valve, left",
+   "cylinders/vacuum relief valve bolt y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_valves.left_cocks_1",
+  "shop": "pipe fitters",
+  "title": "Screw in the cylinder cocks, left side: cylinder cock body, cylinder cock plug, cylinder cock plug washer and more",
+  "do": "They let water out of the cylinder before a start.",
+  "after": [
+   "er_valves.left_vacuum"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder cock body#1",
+   "cylinders/cylinder cock body#3",
+   "cylinders/cylinder cock plug#1",
+   "cylinders/cylinder cock plug#3",
+   "cylinders/cylinder cock plug washer#1",
+   "cylinders/cylinder cock plug washer#3",
+   "cylinders/cylinder cock plug nut#1",
+   "cylinders/cylinder cock plug nut#3",
+   "cylinders/nozzle union nut#1",
+   "cylinders/nozzle union nut#3"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_valves.left_cocks_2",
+  "shop": "pipe fitters",
+  "title": "Screw in the cylinder cocks, left side: cylinder cock nozzle",
+  "do": "In from the side, then back.",
+  "after": [
+   "er_valves.left_cocks_1"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder cock nozzle#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "er_valves.left_cocks_3",
+  "shop": "pipe fitters",
+  "title": "Screw in the cylinder cocks, left side: cylinder cock nozzle",
+  "do": "In from the side, then forward.",
+  "after": [
+   "er_valves.left_cocks_2"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder cock nozzle#3"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "er_valves.left_cocks",
+  "shop": "pipe fitters",
+  "title": "Screw in the cylinder cocks, left side: cylinder cock lever",
+  "do": "Straight to its place.",
+  "after": [
+   "er_valves.left_cocks_3"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder cock lever#1",
+   "cylinders/cylinder cock lever#3"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "cock_air.piston",
+  "shop": "machine shop",
+  "title": "Put the air cylinder for the cocks together",
+  "do": "Air pushes the piston, a spring brings it back.",
+  "after": [],
+  "bench": "cock air cylinder",
+  "add": [
+   "cylinders/cock air cylinder",
+   "cylinders/cock return spring",
+   "cylinders/cock air cylinder rod",
+   "cylinders/cock rod jaw",
+   "cylinders/cock piston cup leather",
+   "cylinders/cock piston",
+   "cylinders/cock air cylinder cover",
+   "cylinders/cock air cylinder bolt",
+   "cylinders/cock air cylinder bolt nut"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_valves.cock_rods_1",
+  "shop": "erecting gang",
+  "title": "Join the cocks with their flat rods: cylinder cock flat rod, cock rigging lever pin",
+  "do": "The two flat rods, with the pins at the rigging levers. The pins at the cocks follow.",
+  "after": [
+   "er_valves.right_cocks",
+   "er_valves.left_cocks"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cylinder cock flat rod#0-1",
+   "cylinders/cock rigging lever pin#0-1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_valves.cock_rods_2",
+  "shop": "erecting gang",
+  "title": "Join the cocks with their flat rods: cock lever pin",
+  "do": "In from below, then sideways.",
+  "after": [
+   "er_valves.cock_rods_1"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cock lever pin#0",
+   "cylinders/cock lever pin#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "er_valves.cock_rods_3",
+  "shop": "erecting gang",
+  "title": "Join the cocks with their flat rods: cock lever pin",
+  "do": "In from below, then sideways.",
+  "after": [
+   "er_valves.cock_rods_2"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cock lever pin#1",
+   "cylinders/cock lever pin#3"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "er_valves.cock_rods",
+  "shop": "erecting gang",
+  "title": "Join the cocks with their flat rods: cock lever cotter",
+  "do": "Straight to its place.",
+  "after": [
+   "er_valves.cock_rods_3"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/cock lever cotter#0-5"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_valves.oil_pipes",
+  "shop": "pipe fitters",
+  "title": "Oil and air pipes at the cylinders",
+  "do": "Oil from the cab for valve and cylinder.",
+  "after": [
+   "er_valves.cock_rods"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/chest oil plug",
+   "cylinders/oil pipe elbow union",
+   "cylinders/deck ferrule",
+   "cylinders/cylinder oil pipe",
+   "cylinders/valve chest oil pipe",
+   "cylinders/oil pipe union",
+   "cylinders/oil check valve",
+   "cylinders/cock air pipe",
+   "cylinders/cock air pipe union"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "bent or sprung to its place"
+ },
+ {
+  "id": "er_boiler.saddle_bolts_in",
+  "shop": "boiler mounting gang",
+  "title": "Drop the bolts through smokebox and saddle",
+  "do": "The bolts go in from inside the smokebox, through its open front.",
+  "after": [
+   "er_boiler.down",
+   "fg_cylinders.left_bolts"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox bolt",
+   "cylinders/smokebox ring bolt"
+  ],
+  "way": [
+   [
+    -1,
+    0,
+    0,
+    60
+   ],
+   [
+    0,
+    0,
+    0,
+    8
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good"
+ },
+ {
+  "id": "er_boiler.saddle_bolts_1",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox ring bolt nut",
+  "do": "The first nuts of the saddle flange. The bolts stand outside its walls.",
+  "after": [
+   "er_boiler.saddle_bolts_in"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox ring bolt nut#0-2",
+   "cylinders/smokebox ring bolt nut#4",
+   "cylinders/smokebox ring bolt nut#6",
+   "cylinders/smokebox ring bolt nut#8-10"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good"
+ },
+ {
+  "id": "er_boiler.saddle_bolts_2",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox ring bolt nut",
+  "do": "In from ahead, then each into its own hole.",
+  "after": [
+   "er_boiler.saddle_bolts_1"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox ring bolt nut#3",
+   "cylinders/smokebox ring bolt nut#5"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good",
+  "way": [
+   [
+    -1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0,
+    0,
+    0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.saddle_bolts_3",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox ring bolt nut",
+  "do": "In from the side, then each into its own hole.",
+  "after": [
+   "er_boiler.saddle_bolts_2"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox ring bolt nut#7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0,
+    0,
+    0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.saddle_bolts_4",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox ring bolt nut",
+  "do": "In from below, then each into its own hole.",
+  "after": [
+   "er_boiler.saddle_bolts_3"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox ring bolt nut#11"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0,
+    0,
+    0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.saddle_bolts_5",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox bolt nut",
+  "do": "Straight to its place.",
+  "after": [
+   "er_boiler.saddle_bolts_4"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox bolt nut#0",
+   "cylinders/smokebox bolt nut#2",
+   "cylinders/smokebox bolt nut#4",
+   "cylinders/smokebox bolt nut#6",
+   "cylinders/smokebox bolt nut#8-22",
+   "cylinders/smokebox bolt nut#24",
+   "cylinders/smokebox bolt nut#26"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good"
+ },
+ {
+  "id": "er_boiler.saddle_bolts_6",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox bolt nut",
+  "do": "In from the side, then forward, then each into its own hole.",
+  "after": [
+   "er_boiler.saddle_bolts_5"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox bolt nut#1",
+   "cylinders/smokebox bolt nut#3",
+   "cylinders/smokebox bolt nut#5"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    36.0
+   ],
+   [
+    0,
+    0,
+    0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.saddle_bolts_7",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox bolt nut",
+  "do": "In from the side, then each into its own hole.",
+  "after": [
+   "er_boiler.saddle_bolts_6"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox bolt nut#7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0,
+    0,
+    0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.saddle_bolts_8",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox bolt nut, smokebox bolt lock nut",
+  "do": "In from the side, then forward, then each into its own hole.",
+  "after": [
+   "er_boiler.saddle_bolts_7"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox bolt nut#23",
+   "cylinders/smokebox bolt nut#25",
+   "cylinders/smokebox bolt nut#27",
+   "cylinders/smokebox bolt lock nut#21"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    36.0
+   ],
+   [
+    0,
+    0,
+    0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.saddle_bolts_9",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox bolt lock nut",
+  "do": "Straight to its place.",
+  "after": [
+   "er_boiler.saddle_bolts_8"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox bolt lock nut#0",
+   "cylinders/smokebox bolt lock nut#8-10",
+   "cylinders/smokebox bolt lock nut#12",
+   "cylinders/smokebox bolt lock nut#14",
+   "cylinders/smokebox bolt lock nut#16"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good"
+ },
+ {
+  "id": "er_boiler.saddle_bolts_10",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox bolt lock nut",
+  "do": "In from the side, then forward, then each into its own hole.",
+  "after": [
+   "er_boiler.saddle_bolts_9"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox bolt lock nut#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    36.0
+   ],
+   [
+    0,
+    0,
+    0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.saddle_bolts_11",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox bolt lock nut",
+  "do": "In from the side, then forward, then each into its own hole.",
+  "after": [
+   "er_boiler.saddle_bolts_10"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox bolt lock nut#2-6"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    36.0
+   ],
+   [
+    0,
+    0,
+    0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.saddle_bolts_12",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox bolt lock nut",
+  "do": "In from the side, then each into its own hole.",
+  "after": [
+   "er_boiler.saddle_bolts_11"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox bolt lock nut#7",
+   "cylinders/smokebox bolt lock nut#15"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0,
+    0,
+    0,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.saddle_bolts_13",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox bolt lock nut",
+  "do": "In from below, then each into its own hole.",
+  "after": [
+   "er_boiler.saddle_bolts_12"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox bolt lock nut#11"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0,
+    0,
+    0,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.saddle_bolts_14",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox bolt lock nut",
+  "do": "In from ahead, then each into its own hole.",
+  "after": [
+   "er_boiler.saddle_bolts_13"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox bolt lock nut#13"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good",
+  "way": [
+   [
+    -1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0,
+    0,
+    0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.saddle_bolts_15",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox bolt lock nut",
+  "do": "In from the side, then forward, then each into its own hole.",
+  "after": [
+   "er_boiler.saddle_bolts_14"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox bolt lock nut#17"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    36.0
+   ],
+   [
+    0,
+    0,
+    0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.saddle_bolts_16",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox bolt lock nut",
+  "do": "In from the side, then forward, then each into its own hole.",
+  "after": [
+   "er_boiler.saddle_bolts_15"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox bolt lock nut#18-20",
+   "cylinders/smokebox bolt lock nut#22"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    36.0
+   ],
+   [
+    0,
+    0,
+    0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.saddle_bolts",
+  "shop": "boiler mounting gang",
+  "title": "Nuts under the saddle: smokebox bolt lock nut",
+  "do": "In from the side, then each into its own hole.",
+  "after": [
+   "er_boiler.saddle_bolts_16"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/smokebox bolt lock nut#23"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 84 p. 20, leaf n221, says only that the boiler is bolted to the saddle for good",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0,
+    0,
+    0,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.stand_studs",
+  "shop": "erecting gang",
+  "title": "Studs and rings for steam pipes and exhaust stand",
+  "do": "Soft copper makes the joint of the steam pipe.",
+  "after": [
+   "er_boiler.saddle_bolts"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/steam pipe stud",
+   "cylinders/copper gasket",
+   "cylinders/exhaust stand stud"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_boiler.stand_nuts_1",
+  "shop": "erecting gang",
+  "title": "Nuts of steam pipes and exhaust stand: steam pipe nut",
+  "do": "Most nuts of the steam pipe joints.",
+  "after": [
+   "er_pipe.steam_pipes",
+   "er_mount.exhaust",
+   "er_boiler.stand_studs"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/steam pipe nut#0-2",
+   "cylinders/steam pipe nut#5-10",
+   "cylinders/steam pipe nut#13-15"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_boiler.stand_nuts_2",
+  "shop": "erecting gang",
+  "title": "Nuts of steam pipes and exhaust stand: steam pipe nut",
+  "do": "In from ahead, then down.",
+  "after": [
+   "er_boiler.stand_nuts_1"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/steam pipe nut#3-4",
+   "cylinders/steam pipe nut#11-12"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    -1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_boiler.stand_nuts",
+  "shop": "erecting gang",
+  "title": "Nuts of steam pipes and exhaust stand: exhaust stand nut",
+  "do": "Straight to its place.",
+  "after": [
+   "er_boiler.stand_nuts_2"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/exhaust stand nut#0-7"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ }
+]

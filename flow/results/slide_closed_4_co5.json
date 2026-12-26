@@ -1,0 +1,1 @@
+{"kind": "closed", "cells_across_port": 4, "outer": 2, "pressure_loops": 2, "Courant": 0.5, "mass_drift": 0.00028265679932559795, "p_end": 705231.1463255488, "p_exact": 705202.9295175805, "p_worst_miss": 0.0004070907266994217, "compression": 2.636256747277907}

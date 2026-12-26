@@ -1,0 +1,3 @@
+# how far the sleeve cases are: results written, last iteration of each, saved states
+date +%H:%M; ls -la --time-style=+%H:%M flow/results/sleeve_*.json 2>/dev/null | awk '{print $6,$7}'
+for c in $(ls -d flowrun/sl_* 2>/dev/null); do echo "$c end $(grep -m1 '^endTime' $c/system/controlDict) write $(grep -m1 '^writeInterval' $c/system/controlDict) last $(grep '^Time = ' $c/log.rhoSimpleFoam 2>/dev/null | tail -1) $(grep 'ClockTime' $c/log.rhoSimpleFoam 2>/dev/null | tail -1 | sed 's/.*ClockTime/clock/') cells $(grep -m1 'cells:' $c/log.checkMesh | tr -s ' ') saved $(ls $c/processor0 2>/dev/null | grep '^[0-9]' | tr '\n' ' ')"; done

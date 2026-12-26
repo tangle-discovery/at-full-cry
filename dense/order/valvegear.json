@@ -1,0 +1,4945 @@
+[
+ {
+  "id": "fg_motion.right_link_bracket_1",
+  "shop": "frame gang",
+  "title": "Bolt the link bracket on the frame, right side: link bracket casting",
+  "do": "A hollow casting that reaches out over frame and rods.",
+  "after": [
+   "fg_frames.cab_brackets"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bracket casting#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane",
+  "why": "Our order: the frame is still bare here. We found no description of it."
+ },
+ {
+  "id": "fg_motion.right_link_bracket_2",
+  "shop": "frame gang",
+  "title": "Bolt the link bracket on the frame, right side: bracket foot cap screw",
+  "do": "In from the side, then down.",
+  "after": [
+   "fg_motion.right_link_bracket_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/bracket foot cap screw#0-1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.right_link_bracket_3",
+  "shop": "frame gang",
+  "title": "Bolt the link bracket on the frame, right side: bracket foot cap screw",
+  "do": "In from the side, then down.",
+  "after": [
+   "fg_motion.right_link_bracket_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/bracket foot cap screw#2-3"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.right_link_bracket",
+  "shop": "frame gang",
+  "title": "Bolt the link bracket on the frame, right side: bracket machined boss ring",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.right_link_bracket_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/bracket machined boss ring#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "fg_motion.right_shaft_bearings_1",
+  "shop": "frame gang",
+  "title": "Stand the bearings of the reverse shaft on the bracket, right side: reverse shaft bearing, inner, reverse shaft bearing, outer, shaft bearing cap screw",
+  "do": "Two of one form. Their caps look forward.",
+  "after": [
+   "fg_motion.right_link_bracket"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing, inner#0",
+   "valvegear/reverse shaft bearing, outer#0",
+   "valvegear/shaft bearing cap screw#9",
+   "valvegear/shaft bearing cap screw#11"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.right_shaft_bearings_2",
+  "shop": "frame gang",
+  "title": "Stand the bearings of the reverse shaft on the bracket, right side: shaft bearing cap screw",
+  "do": "In from the side, then down.",
+  "after": [
+   "fg_motion.right_shaft_bearings_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/shaft bearing cap screw#0-3",
+   "valvegear/shaft bearing cap screw#8",
+   "valvegear/shaft bearing cap screw#10"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.right_shaft_bearings",
+  "shop": "frame gang",
+  "title": "Stand the bearings of the reverse shaft on the bracket, right side: reverse shaft bearing liner",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.right_shaft_bearings_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing liner#0",
+   "valvegear/reverse shaft bearing liner#4"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.left_link_bracket_1",
+  "shop": "frame gang",
+  "title": "Bolt the link bracket on the frame, left side: link bracket casting",
+  "do": "A hollow casting that reaches out over frame and rods.",
+  "after": [
+   "fg_frames.cab_brackets"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bracket casting#1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane",
+  "why": "Our order: the frame is still bare here. We found no description of it."
+ },
+ {
+  "id": "fg_motion.left_link_bracket_2",
+  "shop": "frame gang",
+  "title": "Bolt the link bracket on the frame, left side: bracket foot cap screw",
+  "do": "In from the side, then down.",
+  "after": [
+   "fg_motion.left_link_bracket_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/bracket foot cap screw#4-5"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    12.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.left_link_bracket_3",
+  "shop": "frame gang",
+  "title": "Bolt the link bracket on the frame, left side: bracket foot cap screw",
+  "do": "In from the side, then down.",
+  "after": [
+   "fg_motion.left_link_bracket_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/bracket foot cap screw#6-7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.left_link_bracket",
+  "shop": "frame gang",
+  "title": "Bolt the link bracket on the frame, left side: bracket machined boss ring",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.left_link_bracket_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/bracket machined boss ring#1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "fg_motion.left_shaft_bearings_1",
+  "shop": "frame gang",
+  "title": "Stand the bearings of the reverse shaft on the bracket, left side: reverse shaft bearing, inner, reverse shaft bearing, outer, shaft bearing cap screw",
+  "do": "Two of one form. Their caps look forward.",
+  "after": [
+   "fg_motion.left_link_bracket"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing, inner#1",
+   "valvegear/reverse shaft bearing, outer#1",
+   "valvegear/shaft bearing cap screw#13",
+   "valvegear/shaft bearing cap screw#15"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.left_shaft_bearings_2",
+  "shop": "frame gang",
+  "title": "Stand the bearings of the reverse shaft on the bracket, left side: shaft bearing cap screw",
+  "do": "In from the side, then down.",
+  "after": [
+   "fg_motion.left_shaft_bearings_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/shaft bearing cap screw#4-7",
+   "valvegear/shaft bearing cap screw#12",
+   "valvegear/shaft bearing cap screw#14"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.left_shaft_bearings",
+  "shop": "frame gang",
+  "title": "Stand the bearings of the reverse shaft on the bracket, left side: reverse shaft bearing liner",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.left_shaft_bearings_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing liner#1",
+   "valvegear/reverse shaft bearing liner#5"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "reverse_shaft.journals",
+  "shop": "machine shop",
+  "title": "Turn the journals of the reverse shaft",
+  "do": "The arm for the balance spring is forged on it.",
+  "after": [],
+  "bench": "reverse shaft",
+  "add": [
+   "valvegear/reverse shaft",
+   "valvegear/shaft journal"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "the journals are the shaft itself, turned bright",
+  "held": "blocks"
+ },
+ {
+  "id": "reverse_shaft.collars",
+  "shop": "machine shop",
+  "title": "Put the collars on the reverse shaft",
+  "do": "They keep it from moving sideways.",
+  "after": [
+   "reverse_shaft.journals"
+  ],
+  "bench": "reverse shaft",
+  "add": [
+   "valvegear/shaft collar",
+   "valvegear/shaft collar set screw"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "reverse_shaft.right_hub",
+  "shop": "machine shop",
+  "title": "Push the hub of the lifting arm on the reverse shaft, right side",
+  "do": "It goes on from the end.",
+  "after": [
+   "reverse_shaft.collars"
+  ],
+  "bench": "reverse shaft",
+  "add": [
+   "valvegear/hub of the lifting arm y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "reverse_shaft.right_arm",
+  "shop": "machine shop",
+  "title": "Bolt the lifting arm to its hub, right side",
+  "do": "The same forging carries the reach arm, which will stand up beside the boiler.",
+  "after": [
+   "reverse_shaft.right_hub"
+  ],
+  "bench": "reverse shaft",
+  "add": [
+   "valvegear/reverse shaft arm, lifting and reach arm in one",
+   "valvegear/reach arm bushing",
+   "valvegear/lifting arm bolt y<0",
+   "valvegear/lifting arm bolt nut y<0",
+   "valvegear/lifting arm key y<0",
+   "valvegear/lifting arm end bushing y<0",
+   "valvegear/lifting arm oil plug y<0",
+   "valvegear/reverse shaft end washer y<0",
+   "valvegear/reverse shaft end nut y<0",
+   "valvegear/reverse shaft end cotter y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "reverse_shaft.left_hub",
+  "shop": "machine shop",
+  "title": "Push the hub of the lifting arm on the reverse shaft, left side",
+  "do": "It goes on from the end.",
+  "after": [
+   "reverse_shaft.right_arm"
+  ],
+  "bench": "reverse shaft",
+  "add": [
+   "valvegear/hub of the lifting arm y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "reverse_shaft.left_arm_1",
+  "shop": "machine shop",
+  "title": "Bolt the lifting arm to its hub, left side: lifting arm, lifting arm bolt",
+  "do": "The arm and its three bolts. Nuts and key follow.",
+  "after": [
+   "reverse_shaft.left_hub"
+  ],
+  "bench": "reverse shaft",
+  "add": [
+   "valvegear/lifting arm#0",
+   "valvegear/lifting arm bolt#3-5"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "reverse_shaft.left_arm_2",
+  "shop": "machine shop",
+  "title": "Bolt the lifting arm to its hub, left side: lifting arm bolt nut",
+  "do": "In from below, then sideways.",
+  "after": [
+   "reverse_shaft.left_arm_1"
+  ],
+  "bench": "reverse shaft",
+  "add": [
+   "valvegear/lifting arm bolt nut#3-5"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "reverse_shaft.left_arm",
+  "shop": "machine shop",
+  "title": "Bolt the lifting arm to its hub, left side: lifting arm key, lifting arm end bushing, lifting arm oil plug and more",
+  "do": "Straight to its place.",
+  "after": [
+   "reverse_shaft.left_arm_2"
+  ],
+  "bench": "reverse shaft",
+  "add": [
+   "valvegear/lifting arm key#1",
+   "valvegear/lifting arm end bushing#1",
+   "valvegear/lifting arm oil plug#1",
+   "valvegear/reverse shaft end washer#1",
+   "valvegear/reverse shaft end nut#1",
+   "valvegear/reverse shaft end cotter#1"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.reverse_shaft",
+  "shop": "frame gang",
+  "title": "Lay the reverse shaft in its bearings",
+  "do": "One shaft works both sides, so both valves are set alike.",
+  "after": [
+   "reverse_shaft.left_arm",
+   "fg_motion.right_shaft_bearings",
+   "fg_motion.left_shaft_bearings"
+  ],
+  "bench": "",
+  "add": [
+   "bench:reverse shaft"
+  ],
+  "way": [
+   [
+    0,
+    0,
+    -1,
+    60
+   ],
+   [
+    -1,
+    0,
+    0,
+    8
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "fg_motion.right_shaft_caps_1",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, right side: reverse shaft bearing liner",
+  "do": "The first of the two bronze half shells of the caps.",
+  "after": [
+   "fg_motion.reverse_shaft"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing liner#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    18.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.right_shaft_caps_2",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, right side: reverse shaft bearing liner",
+  "do": "In from below, then back.",
+  "after": [
+   "fg_motion.right_shaft_caps_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing liner#6"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.right_shaft_caps_3",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, right side: reverse shaft bearing cap, inner",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.right_shaft_caps_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing cap, inner#0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.right_shaft_caps_4",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, right side: reverse shaft bearing cap, outer",
+  "do": "In from the side, then back, then sideways.",
+  "after": [
+   "fg_motion.right_shaft_caps_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing cap, outer#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    36.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    18.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.right_shaft_caps_5",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, right side: reverse shaft bearing bolt",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.right_shaft_caps_4"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing bolt#0-1"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.right_shaft_caps_6",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, right side: reverse shaft bearing bolt",
+  "do": "In from below, then back.",
+  "after": [
+   "fg_motion.right_shaft_caps_5"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing bolt#4"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.right_shaft_caps_7",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, right side: reverse shaft bearing bolt",
+  "do": "In from the side, then back.",
+  "after": [
+   "fg_motion.right_shaft_caps_6"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing bolt#5"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.right_shaft_caps_8",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, right side: reverse shaft bearing bolt washer",
+  "do": "In from the side, then forward.",
+  "after": [
+   "fg_motion.right_shaft_caps_7"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing bolt washer#0",
+   "valvegear/reverse shaft bearing bolt washer#4"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.right_shaft_caps_9",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, right side: reverse shaft bearing bolt washer, reverse shaft bearing bolt nut",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.right_shaft_caps_8"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing bolt washer#1",
+   "valvegear/reverse shaft bearing bolt washer#5",
+   "valvegear/reverse shaft bearing bolt nut#1",
+   "valvegear/reverse shaft bearing bolt nut#5"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.right_shaft_caps_10",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, right side: reverse shaft bearing bolt nut",
+  "do": "In from the side, then forward.",
+  "after": [
+   "fg_motion.right_shaft_caps_9"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing bolt nut#0",
+   "valvegear/reverse shaft bearing bolt nut#4"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.right_shaft_caps_11",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, right side: reverse shaft bearing bolt cotter, shaft bearing oil cup",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.right_shaft_caps_10"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing bolt cotter#0-1",
+   "valvegear/reverse shaft bearing bolt cotter#4-5",
+   "valvegear/shaft bearing oil cup#2"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.right_shaft_caps_12",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, right side: shaft bearing oil cup",
+  "do": "In from the side, then down.",
+  "after": [
+   "fg_motion.right_shaft_caps_11"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/shaft bearing oil cup#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.right_shaft_caps",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, right side: shaft bearing oil cup lid",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.right_shaft_caps_12"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/shaft bearing oil cup lid#0",
+   "valvegear/shaft bearing oil cup lid#2"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.left_shaft_caps_1",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, left side: reverse shaft bearing liner",
+  "do": "The first of the two bronze half shells of the caps.",
+  "after": [
+   "fg_motion.reverse_shaft"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing liner#3"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    18.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.left_shaft_caps_2",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, left side: reverse shaft bearing liner",
+  "do": "In from below, then back.",
+  "after": [
+   "fg_motion.left_shaft_caps_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing liner#7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.left_shaft_caps_3",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, left side: reverse shaft bearing cap, inner",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.left_shaft_caps_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing cap, inner#1"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.left_shaft_caps_4",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, left side: reverse shaft bearing cap, outer",
+  "do": "In from the side, then back, then sideways.",
+  "after": [
+   "fg_motion.left_shaft_caps_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing cap, outer#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    36.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    18.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.left_shaft_caps_5",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, left side: reverse shaft bearing bolt",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.left_shaft_caps_4"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing bolt#2-3"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.left_shaft_caps_6",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, left side: reverse shaft bearing bolt",
+  "do": "In from below, then back.",
+  "after": [
+   "fg_motion.left_shaft_caps_5"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing bolt#6"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.left_shaft_caps_7",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, left side: reverse shaft bearing bolt",
+  "do": "In from the side, then back.",
+  "after": [
+   "fg_motion.left_shaft_caps_6"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing bolt#7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.left_shaft_caps_8",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, left side: reverse shaft bearing bolt washer",
+  "do": "In from the side, then forward.",
+  "after": [
+   "fg_motion.left_shaft_caps_7"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing bolt washer#2",
+   "valvegear/reverse shaft bearing bolt washer#6"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.left_shaft_caps_9",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, left side: reverse shaft bearing bolt washer, reverse shaft bearing bolt nut",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.left_shaft_caps_8"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing bolt washer#3",
+   "valvegear/reverse shaft bearing bolt washer#7",
+   "valvegear/reverse shaft bearing bolt nut#3",
+   "valvegear/reverse shaft bearing bolt nut#7"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.left_shaft_caps_10",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, left side: reverse shaft bearing bolt nut",
+  "do": "In from the side, then forward.",
+  "after": [
+   "fg_motion.left_shaft_caps_9"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing bolt nut#2",
+   "valvegear/reverse shaft bearing bolt nut#6"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.left_shaft_caps_11",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, left side: reverse shaft bearing bolt cotter, shaft bearing oil cup",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.left_shaft_caps_10"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reverse shaft bearing bolt cotter#2-3",
+   "valvegear/reverse shaft bearing bolt cotter#6-7",
+   "valvegear/shaft bearing oil cup#3"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.left_shaft_caps_12",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, left side: shaft bearing oil cup",
+  "do": "In from the side, then down.",
+  "after": [
+   "fg_motion.left_shaft_caps_11"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/shaft bearing oil cup#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.left_shaft_caps",
+  "shop": "frame gang",
+  "title": "Put on the bearing caps, left side: shaft bearing oil cup lid",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.left_shaft_caps_12"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/shaft bearing oil cup lid#1",
+   "valvegear/shaft bearing oil cup lid#3"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.spring_jaw_1",
+  "shop": "frame gang",
+  "title": "Pin the jaw of the balance spring to its arm: spring rod jaw",
+  "do": "The jaw goes over the arm on the middle of the shaft. Its pin follows.",
+  "after": [
+   "fg_motion.right_shaft_caps",
+   "fg_motion.left_shaft_caps"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/spring rod jaw#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    -0.0076,
+    0.0,
+    1.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.spring_jaw_2",
+  "shop": "frame gang",
+  "title": "Pin the jaw of the balance spring to its arm: spring arm pin",
+  "do": "In from the side, then up, then sideways.",
+  "after": [
+   "fg_motion.spring_jaw_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/spring arm pin#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    8.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    12.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.spring_jaw_3",
+  "shop": "frame gang",
+  "title": "Pin the jaw of the balance spring to its arm: spring arm pin washer",
+  "do": "In from the side, then up, then sideways.",
+  "after": [
+   "fg_motion.spring_jaw_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/spring arm pin washer#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    8.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    12.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.spring_jaw",
+  "shop": "frame gang",
+  "title": "Pin the jaw of the balance spring to its arm: spring arm pin cotter",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.spring_jaw_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/spring arm pin cotter#0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.spring_1",
+  "shop": "frame gang",
+  "title": "Hang the balance spring under the deck: spring seat under the deck",
+  "do": "The seat alone, up from below. Spring, follower and rod follow.",
+  "after": [
+   "fg_motion.spring_jaw",
+   "fg_frames.tie_bolts"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/spring seat under the deck#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    36.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.spring_2",
+  "shop": "frame gang",
+  "title": "Hang the balance spring under the deck: counterbalance spring",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.spring_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/counterbalance spring#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "fg_motion.spring_3",
+  "shop": "frame gang",
+  "title": "Hang the balance spring under the deck: spring follower, spring rod jaw jam nut, spring rod",
+  "do": "Straight to its place.",
+  "after": [
+   "fg_motion.spring_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/spring follower#0",
+   "valvegear/spring rod jaw jam nut#0",
+   "valvegear/spring rod#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "fg_motion.spring",
+  "shop": "frame gang",
+  "title": "Hang the balance spring under the deck: spring rod adjusting nut, spring rod adjusting jam nut",
+  "do": "They set how far the spring is pressed together.",
+  "after": [
+   "fg_motion.spring_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/spring rod adjusting nut#0",
+   "valvegear/spring rod adjusting jam nut#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "valve_gear.right_block",
+  "shop": "machine shop",
+  "title": "Put the link block together, right side",
+  "do": "Hard plates on a steel body.",
+  "after": [],
+  "bench": "link block, right",
+  "add": [
+   "valvegear/link block y<0",
+   "valvegear/link block bushing y<0",
+   "valvegear/link block oil way wick y<0",
+   "valvegear/link block front wear plate y<0",
+   "valvegear/front wear plate countersunk screw y<0",
+   "valvegear/link block back wear plate y<0",
+   "valvegear/back wear plate countersunk screw y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_gear.right_link",
+  "shop": "machine shop",
+  "title": "Slide the block into the link, right side",
+  "do": "Where the block stands in the slot decides how far the valve moves, and which way.",
+  "after": [
+   "valve_gear.right_block"
+  ],
+  "bench": "link, right",
+  "add": [
+   "valvegear/link body y<0",
+   "valvegear/link foot bushing y<0",
+   "valvegear/link foot oil plug y<0",
+   "bench:link block, right"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_gear.right_bar",
+  "shop": "machine shop",
+  "title": "Pin the radius bar to the block, right side",
+  "do": "The fork of the bar straddles the link.",
+  "after": [
+   "valve_gear.right_link"
+  ],
+  "bench": "link, right",
+  "add": [
+   "valvegear/radius bar y<0",
+   "valvegear/radius bar front bushing y<0",
+   "valvegear/die pin y<0",
+   "valvegear/die pin keeper taper pin y<0",
+   "valvegear/die pin oil plug y<0",
+   "valvegear/front eye oil cup y<0",
+   "valvegear/front eye oil cup lid y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "valve_gear.right_plates",
+  "shop": "machine shop",
+  "title": "Bolt the side plates to the link, right side",
+  "do": "Each carries a round trunnion. On these two the link rocks.",
+  "after": [
+   "valve_gear.right_bar"
+  ],
+  "bench": "link, right",
+  "add": [
+   "valvegear/link inner spacer block y<0",
+   "valvegear/link inner spacer ferrule y<0",
+   "valvegear/link inner side plate with trunnion y<0",
+   "valvegear/inner trunnion oil plug y<0",
+   "valvegear/link outer spacer block y<0",
+   "valvegear/link outer spacer ferrule y<0",
+   "valvegear/link outer side plate with trunnion y<0",
+   "valvegear/link through bolt y<0",
+   "valvegear/link through bolt castle nut y<0",
+   "valvegear/link through bolt cotter y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "valve_gear.right_valve_xh",
+  "shop": "machine shop",
+  "title": "Hang the lever in the valve crosshead, right side",
+  "do": "The pin goes through both and is held by a taper pin.",
+  "after": [],
+  "bench": "valve crosshead, right",
+  "add": [
+   "valvegear/valve crosshead y<0",
+   "valvegear/valve crosshead bushing y<0",
+   "valvegear/combination lever y<0",
+   "valvegear/combination lever foot bushing y<0",
+   "valvegear/lever foot oil plug y<0",
+   "valvegear/valve crosshead pin y<0",
+   "valvegear/valve crosshead pin set taper pin y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "gear_pins.right_union_link_pin",
+  "shop": "machine shop",
+  "title": "Lay the key in the union link pin, right side",
+  "do": "It goes in with the pin.",
+  "after": [],
+  "bench": "union link pin, right",
+  "add": [
+   "valvegear/union link pin y<0",
+   "valvegear/union link pin key y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_gear.right_union",
+  "shop": "machine shop",
+  "title": "Bush the union link, right side",
+  "do": "A bronze bush and an oil plug.",
+  "after": [],
+  "bench": "union link, right",
+  "add": [
+   "valvegear/union link y<0",
+   "valvegear/union link eye bushing y<0",
+   "valvegear/union link oil plug y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_gear.right_union_pin",
+  "shop": "machine shop",
+  "title": "Pin the union link to the lever, right side",
+  "do": "It will bring in the motion of the piston.",
+  "after": [
+   "valve_gear.right_valve_xh",
+   "gear_pins.right_union_link_pin",
+   "valve_gear.right_union"
+  ],
+  "bench": "valve crosshead, right",
+  "add": [
+   "bench:union link, right",
+   "bench:union link pin, right",
+   "valvegear/union link pin washer y<0",
+   "valvegear/union link pin castle nut y<0",
+   "valvegear/union link pin cotter y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.right_comb_lever",
+  "shop": "erecting gang",
+  "title": "Hang up lever, valve crosshead and union link, right side",
+  "do": "The eye of the link goes on the sleeve of the wrist pin, a nut keeps it there. The valve crosshead waits for its guides, held up by hand.",
+  "after": [
+   "valve_gear.right_union_pin",
+   "fg_motion.right_link_bracket",
+   "er_rods.right_hanger",
+   "fg_motion.right_shaft_caps"
+  ],
+  "bench": "",
+  "add": [
+   "bench:valve crosshead, right",
+   "rods/wrist pin washer y<0",
+   "rods/wrist pin castle nut y<0",
+   "rods/wrist pin split pin y<0"
+  ],
+  "way": [
+   0,
+   1,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks",
+  "src": "Machinery No. 84 p. 21, leaf n222, says only that the parts of the gear are put in place and bolted"
+ },
+ {
+  "id": "er_rods.right_valve_xh",
+  "shop": "erecting gang",
+  "title": "Key the valve crosshead to the valve rod, right side",
+  "do": "The end of the rod stands in the crosshead, a flat key holds them. The length of the rod is set here.",
+  "after": [
+   "er_rods.right_comb_lever",
+   "er_rods.right_valve"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/valve spindle cotter key#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "valve_gear.right_crank_web",
+  "shop": "machine shop",
+  "title": "Mill the flute of the return crank, right side",
+  "do": "It makes the arm light.",
+  "after": [],
+  "bench": "return crank, right",
+  "add": [
+   "valvegear/return crank y<0",
+   "valvegear/return crank milled flute y<0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "the web is the crank itself, milled",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_gear.right_crank",
+  "shop": "machine shop",
+  "title": "Put the pin in the return crank, right side",
+  "do": "Pressed in and held by a dowel.",
+  "after": [
+   "valve_gear.right_crank_web"
+  ],
+  "bench": "return crank, right",
+  "add": [
+   "valvegear/eccentric pin y<0",
+   "valvegear/eccentric pin dowel y<0"
+  ],
+  "how": "press",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.right_return_crank_1",
+  "shop": "erecting gang",
+  "title": "Clamp the return crank on the main pin, right side: return crank key, return crank",
+  "do": "The crank goes on with its key, the cross bolt follows. How it stands on the pin changes the lead in both gears.",
+  "after": [
+   "er_rods.right_valve_xh",
+   "valve_gear.right_crank"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/return crank key#0",
+   "bench:return crank, right"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks",
+  "src": "Machinery No. 84 p. 21, leaf n222, says only that the parts of the gear are put in place and bolted"
+ },
+ {
+  "id": "er_rods.right_return_crank_2",
+  "shop": "erecting gang",
+  "title": "Clamp the return crank on the main pin, right side: return crank clamp bolt",
+  "do": "In from the side, then each into its own hole.",
+  "after": [
+   "er_rods.right_return_crank_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/return crank clamp bolt#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "src": "Machinery No. 84 p. 21, leaf n222, says only that the parts of the gear are put in place and bolted",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0,
+    0,
+    0,
+    12.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_return_crank",
+  "shop": "erecting gang",
+  "title": "Clamp the return crank on the main pin, right side: return crank clamp bolt washer, return crank clamp bolt nut",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.right_return_crank_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/return crank clamp bolt washer#0",
+   "valvegear/return crank clamp bolt nut#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks",
+  "src": "Machinery No. 84 p. 21, leaf n222, says only that the parts of the gear are put in place and bolted"
+ },
+ {
+  "id": "valve_gear.right_rod_web",
+  "shop": "machine shop",
+  "title": "Mill the flutes of the eccentric rod, right side",
+  "do": "It leaves an I section, light and stiff.",
+  "after": [],
+  "bench": "eccentric rod, right",
+  "add": [
+   "valvegear/eccentric rod y<0",
+   "valvegear/eccentric rod fluted web y<0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "the web is the rod itself, milled",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_gear.right_ecc_rod",
+  "shop": "machine shop",
+  "title": "Bush the eccentric rod, right side",
+  "do": "The oil cup is let into the big end, a wick leads down to the pin.",
+  "after": [
+   "valve_gear.right_rod_web"
+  ],
+  "bench": "eccentric rod, right",
+  "add": [
+   "valvegear/eccentric rod big end bushing y<0",
+   "valvegear/big end bushing set screw y<0",
+   "valvegear/oil cup wick tube y<0",
+   "valvegear/big end oil cup y<0",
+   "valvegear/big end oil cup lid y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "gear_pins.right_link_foot_pin",
+  "shop": "machine shop",
+  "title": "Lay the key in the link foot pin, right side",
+  "do": "It goes in with the pin.",
+  "after": [],
+  "bench": "link foot pin, right",
+  "add": [
+   "valvegear/link foot pin y<0",
+   "valvegear/link foot pin key y<0",
+   "valvegear/link foot pin oil plug y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.right_link_foot",
+  "shop": "machine shop",
+  "title": "Pin the eccentric rod to the link, right side",
+  "do": "The link rocks when the crank turns.",
+  "after": [
+   "valve_gear.right_plates",
+   "valve_gear.right_ecc_rod",
+   "gear_pins.right_link_foot_pin"
+  ],
+  "bench": "link, right",
+  "add": [
+   "bench:eccentric rod, right",
+   "bench:link foot pin, right",
+   "valvegear/link foot pin washer y<0",
+   "valvegear/link foot pin castle nut y<0",
+   "valvegear/link foot pin cotter y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "valve_gear.right_link_bush",
+  "shop": "machine shop",
+  "title": "Press the bush in the lifting link, right side",
+  "do": "Press the bush in the lifting link, right side.",
+  "after": [],
+  "bench": "lifting link, right",
+  "add": [
+   "valvegear/lifting link y<0",
+   "valvegear/lifting link lower bushing y<0"
+  ],
+  "how": "press",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "gear_pins.right_lifting_pin",
+  "shop": "machine shop",
+  "title": "Lay the key in the lifting pin, right side",
+  "do": "It goes in with the pin.",
+  "after": [],
+  "bench": "lifting pin, right",
+  "add": [
+   "valvegear/lifting pin y<0",
+   "valvegear/lifting pin key y<0",
+   "valvegear/lifting pin oil plug y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_gear.right_lift_link",
+  "shop": "machine shop",
+  "title": "Pin the lifting link to the radius bar, right side",
+  "do": "A bolt and a tube keep the fork of the bar from closing on it.",
+  "after": [
+   "er_rods.right_link_foot",
+   "gear_pins.right_lifting_pin",
+   "valve_gear.right_link_bush"
+  ],
+  "bench": "link, right",
+  "add": [
+   "bench:lifting link, right",
+   "bench:lifting pin, right",
+   "valvegear/lifting pin washer y<0",
+   "valvegear/lifting pin castle nut y<0",
+   "valvegear/lifting pin cotter y<0",
+   "valvegear/radius bar fork distance tube y<0",
+   "valvegear/radius bar fork distance bolt y<0",
+   "valvegear/radius bar fork distance bolt washer y<0",
+   "valvegear/radius bar fork distance bolt nut y<0",
+   "valvegear/radius bar fork distance bolt cotter y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.right_link_arm_inner_1",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, right side: link bearing arm, inner, link bearing top brass, inner",
+  "do": "With its brass. The cap waits for the link.",
+  "after": [
+   "er_rods.right_return_crank"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing arm, inner#0",
+   "valvegear/link bearing top brass, inner#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.right_link_arm_inner_2",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, right side: link bearing foot bolt",
+  "do": "In from the side, then back.",
+  "after": [
+   "er_rods.right_link_arm_inner_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt#4-5"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_link_arm_inner_3",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, right side: link bearing foot bolt washer",
+  "do": "In from the side, then forward.",
+  "after": [
+   "er_rods.right_link_arm_inner_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt washer#4"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_link_arm_inner_4",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, right side: link bearing foot bolt washer",
+  "do": "In from below, then forward.",
+  "after": [
+   "er_rods.right_link_arm_inner_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt washer#5"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_link_arm_inner_5",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, right side: link bearing foot bolt nut",
+  "do": "In from the side, then forward.",
+  "after": [
+   "er_rods.right_link_arm_inner_4"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt nut#4"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_link_arm_inner_6",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, right side: link bearing foot bolt nut",
+  "do": "In from below, then forward.",
+  "after": [
+   "er_rods.right_link_arm_inner_5"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt nut#5"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_link_arm_inner_7",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, right side: link bearing foot bolt cotter",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.right_link_arm_inner_6"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt cotter#4-5"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.right_link_arm_inner",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, right side: link bearing cap stud",
+  "do": "In from the side, then up.",
+  "after": [
+   "er_rods.right_link_arm_inner_7"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing cap stud#4-5"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_link",
+  "shop": "erecting gang",
+  "title": "Bring the link on with its rod and bar, right side",
+  "do": "The big end goes on the return crank, the inner trunnion into its brass, the bar between crosshead and lifting arm. The shops may have hung them one by one.",
+  "after": [
+   "er_rods.right_link_arm_inner",
+   "valve_gear.right_lift_link"
+  ],
+  "bench": "",
+  "add": [
+   "bench:link, right",
+   "valvegear/eccentric pin collar y<0",
+   "valvegear/eccentric pin castle nut y<0",
+   "valvegear/eccentric pin oil plug y<0"
+  ],
+  "way": [
+   0,
+   1,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.right_link_arms_1",
+  "shop": "erecting gang",
+  "title": "Bolt on the outer bearing arm, right side: link bearing top brass, outer, link bearing arm, outer",
+  "do": "Now the link stands between its two bearings.",
+  "after": [
+   "er_rods.right_link"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing top brass, outer#0",
+   "valvegear/link bearing arm, outer#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.right_link_arms_2",
+  "shop": "erecting gang",
+  "title": "Bolt on the outer bearing arm, right side: link bearing foot bolt",
+  "do": "In from the side, then back.",
+  "after": [
+   "er_rods.right_link_arms_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    18.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_link_arms_3",
+  "shop": "erecting gang",
+  "title": "Bolt on the outer bearing arm, right side: link bearing foot bolt",
+  "do": "In from the side, then back.",
+  "after": [
+   "er_rods.right_link_arms_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    12.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_link_arms_4",
+  "shop": "erecting gang",
+  "title": "Bolt on the outer bearing arm, right side: link bearing foot bolt washer",
+  "do": "In from the side, then forward.",
+  "after": [
+   "er_rods.right_link_arms_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt washer#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_link_arms_5",
+  "shop": "erecting gang",
+  "title": "Bolt on the outer bearing arm, right side: link bearing foot bolt washer, link bearing foot bolt nut",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.right_link_arms_4"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt washer#1",
+   "valvegear/link bearing foot bolt nut#1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.right_link_arms_6",
+  "shop": "erecting gang",
+  "title": "Bolt on the outer bearing arm, right side: link bearing foot bolt nut",
+  "do": "In from the side, then forward.",
+  "after": [
+   "er_rods.right_link_arms_5"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt nut#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_link_arms",
+  "shop": "erecting gang",
+  "title": "Bolt on the outer bearing arm, right side: link bearing foot bolt cotter, link bearing cap stud",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.right_link_arms_6"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt cotter#0-1",
+   "valvegear/link bearing cap stud#0-1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.right_link_caps_1",
+  "shop": "erecting gang",
+  "title": "Put on the lower brasses and caps, right side: link bearing bottom brass, outer, link bearing cap, outer",
+  "do": "Brass and cap of the outer bearing. The inner ones and the nuts follow.",
+  "after": [
+   "er_rods.right_link_arms"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing bottom brass, outer#0",
+   "valvegear/link bearing cap, outer#0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.right_link_caps_2",
+  "shop": "erecting gang",
+  "title": "Put on the lower brasses and caps, right side: link bearing bottom brass, inner, link bearing cap, inner, link bearing cap nut",
+  "do": "In from the side, then up.",
+  "after": [
+   "er_rods.right_link_caps_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing bottom brass, inner#0",
+   "valvegear/link bearing cap, inner#0",
+   "valvegear/link bearing cap nut#4"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    12.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_link_caps_3",
+  "shop": "erecting gang",
+  "title": "Put on the lower brasses and caps, right side: link bearing cap nut",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.right_link_caps_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing cap nut#0-1"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.right_link_caps_4",
+  "shop": "erecting gang",
+  "title": "Put on the lower brasses and caps, right side: link bearing cap nut",
+  "do": "In from the side, then up.",
+  "after": [
+   "er_rods.right_link_caps_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing cap nut#5"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_link_caps",
+  "shop": "erecting gang",
+  "title": "Put on the lower brasses and caps, right side: link bearing cap nut cotter, trunnion end washer, trunnion end washer cap screw",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.right_link_caps_4"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing cap nut cotter#0-1",
+   "valvegear/link bearing cap nut cotter#4-5",
+   "valvegear/trunnion end washer#0",
+   "valvegear/trunnion end washer cap screw#0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "gear_pins.right_lifting_arm_pin",
+  "shop": "machine shop",
+  "title": "Lay the key in the lifting arm pin, right side",
+  "do": "It goes in with the pin.",
+  "after": [],
+  "bench": "lifting arm pin, right",
+  "add": [
+   "valvegear/lifting arm pin y<0",
+   "valvegear/lifting arm pin key y<0",
+   "valvegear/lifting arm pin oil plug y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.right_lift_link_1",
+  "shop": "erecting gang",
+  "title": "Hang the radius bar on the lifting arm, right side: lifting arm pin",
+  "do": "Only the pin. Washer, nut and cotter follow.",
+  "after": [
+   "er_rods.right_link_caps",
+   "gear_pins.right_lifting_arm_pin"
+  ],
+  "bench": "",
+  "add": [
+   "bench:lifting arm pin, right"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    26.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    12.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_lift_link",
+  "shop": "erecting gang",
+  "title": "Hang the radius bar on the lifting arm, right side: lifting arm pin washer, lifting arm pin castle nut, lifting arm pin cotter",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.right_lift_link_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/lifting arm pin washer#0",
+   "valvegear/lifting arm pin castle nut#0",
+   "valvegear/lifting arm pin cotter#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "gear_pins.right_radius_bar_front_pin",
+  "shop": "machine shop",
+  "title": "Lay the key in the radius bar front pin, right side",
+  "do": "It goes in with the pin.",
+  "after": [],
+  "bench": "radius bar front pin, right",
+  "add": [
+   "valvegear/radius bar front pin y<0",
+   "valvegear/radius bar front pin key y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.right_bar_front",
+  "shop": "erecting gang",
+  "title": "Pin the radius bar to the lever, right side",
+  "do": "Above the pin of the valve crosshead.",
+  "after": [
+   "er_rods.right_lift_link",
+   "gear_pins.right_radius_bar_front_pin"
+  ],
+  "bench": "",
+  "add": [
+   "bench:radius bar front pin, right",
+   "valvegear/radius bar front pin washer y<0",
+   "valvegear/radius bar front pin castle nut y<0",
+   "valvegear/radius bar front pin cotter y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.right_guard_1",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, right side: rod guard strap, guard strap bolt, guard strap bolt nut",
+  "do": "The strap with its three bolts and the first nut. We take it for a guard, should a rod break.",
+  "after": [
+   "er_rods.right_bar_front"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/rod guard strap#0",
+   "valvegear/guard strap bolt#0-2",
+   "valvegear/guard strap bolt nut#1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.right_guard_2",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, right side: guard strap bolt nut",
+  "do": "In from the side, then forward, then sideways.",
+  "after": [
+   "er_rods.right_guard_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/guard strap bolt nut#0",
+   "valvegear/guard strap bolt nut#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    36.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_guard_3",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, right side: guard strap arm bolt",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.right_guard_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/guard strap arm bolt#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.right_guard_4",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, right side: guard strap arm bolt washer",
+  "do": "In from below, then sideways.",
+  "after": [
+   "er_rods.right_guard_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/guard strap arm bolt washer#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_guard_5",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, right side: guard strap arm bolt nut",
+  "do": "In from below, then sideways.",
+  "after": [
+   "er_rods.right_guard_4"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/guard strap arm bolt nut#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_guard_6",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, right side: guard strap arm bolt cotter, rod guard foot, guard foot bolt",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.right_guard_5"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/guard strap arm bolt cotter#0",
+   "valvegear/rod guard foot#0",
+   "valvegear/guard foot bolt#0-2"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.right_guard_7",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, right side: guard foot bolt nut",
+  "do": "In from ahead, then sideways.",
+  "after": [
+   "er_rods.right_guard_6"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/guard foot bolt nut#0-1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    -1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_guard",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, right side: guard foot bolt nut",
+  "do": "In from ahead, then sideways.",
+  "after": [
+   "er_rods.right_guard_7"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/guard foot bolt nut#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    -1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_oil_box_on",
+  "shop": "pipe fitters",
+  "title": "Screw on the oil box of the link bearings, right side",
+  "do": "Screw on the oil box of the link bearings, right side.",
+  "after": [
+   "er_rods.right_guard"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/oil box y<0",
+   "valvegear/oil box screw y<0",
+   "valvegear/oil box partition y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.right_oil_box",
+  "shop": "pipe fitters",
+  "title": "Pipes of the link bearings, right side",
+  "do": "Wicks feed the two trunnions.",
+  "after": [
+   "er_rods.right_oil_box_on"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/oil feed union spud y<0",
+   "valvegear/oil feed union tail y<0",
+   "valvegear/oil feed union ring y<0",
+   "valvegear/outer link bearing oil feed pipe y<0",
+   "valvegear/inner link bearing oil feed pipe y<0",
+   "valvegear/oil box lid y<0",
+   "valvegear/oil box hinge pin y<0"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "bent or sprung to its place"
+ },
+ {
+  "id": "valve_gear.left_block",
+  "shop": "machine shop",
+  "title": "Put the link block together, left side",
+  "do": "Hard plates on a steel body.",
+  "after": [],
+  "bench": "link block, left",
+  "add": [
+   "valvegear/link block y>0",
+   "valvegear/link block bushing y>0",
+   "valvegear/link block oil way wick y>0",
+   "valvegear/link block front wear plate y>0",
+   "valvegear/front wear plate countersunk screw y>0",
+   "valvegear/link block back wear plate y>0",
+   "valvegear/back wear plate countersunk screw y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_gear.left_link",
+  "shop": "machine shop",
+  "title": "Slide the block into the link, left side",
+  "do": "Where the block stands in the slot decides how far the valve moves, and which way.",
+  "after": [
+   "valve_gear.left_block"
+  ],
+  "bench": "link, left",
+  "add": [
+   "valvegear/link body y>0",
+   "valvegear/link foot bushing y>0",
+   "valvegear/link foot oil plug y>0",
+   "bench:link block, left"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_gear.left_bar",
+  "shop": "machine shop",
+  "title": "Pin the radius bar to the block, left side",
+  "do": "The fork of the bar straddles the link.",
+  "after": [
+   "valve_gear.left_link"
+  ],
+  "bench": "link, left",
+  "add": [
+   "valvegear/radius bar y>0",
+   "valvegear/radius bar front bushing y>0",
+   "valvegear/die pin y>0",
+   "valvegear/die pin keeper taper pin y>0",
+   "valvegear/die pin oil plug y>0",
+   "valvegear/front eye oil cup y>0",
+   "valvegear/front eye oil cup lid y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "valve_gear.left_plates",
+  "shop": "machine shop",
+  "title": "Bolt the side plates to the link, left side",
+  "do": "Each carries a round trunnion. On these two the link rocks.",
+  "after": [
+   "valve_gear.left_bar"
+  ],
+  "bench": "link, left",
+  "add": [
+   "valvegear/link inner spacer block y>0",
+   "valvegear/link inner spacer ferrule y>0",
+   "valvegear/link inner side plate with trunnion y>0",
+   "valvegear/inner trunnion oil plug y>0",
+   "valvegear/link outer spacer block y>0",
+   "valvegear/link outer spacer ferrule y>0",
+   "valvegear/link outer side plate with trunnion y>0",
+   "valvegear/link through bolt y>0",
+   "valvegear/link through bolt castle nut y>0",
+   "valvegear/link through bolt cotter y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "valve_gear.left_valve_xh",
+  "shop": "machine shop",
+  "title": "Hang the lever in the valve crosshead, left side",
+  "do": "The pin goes through both and is held by a taper pin.",
+  "after": [],
+  "bench": "valve crosshead, left",
+  "add": [
+   "valvegear/valve crosshead y>0",
+   "valvegear/valve crosshead bushing y>0",
+   "valvegear/combination lever y>0",
+   "valvegear/combination lever foot bushing y>0",
+   "valvegear/lever foot oil plug y>0",
+   "valvegear/valve crosshead pin y>0",
+   "valvegear/valve crosshead pin set taper pin y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "gear_pins.left_union_link_pin",
+  "shop": "machine shop",
+  "title": "Lay the key in the union link pin, left side",
+  "do": "It goes in with the pin.",
+  "after": [],
+  "bench": "union link pin, left",
+  "add": [
+   "valvegear/union link pin y>0",
+   "valvegear/union link pin key y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_gear.left_union",
+  "shop": "machine shop",
+  "title": "Bush the union link, left side",
+  "do": "A bronze bush and an oil plug.",
+  "after": [],
+  "bench": "union link, left",
+  "add": [
+   "valvegear/union link y>0",
+   "valvegear/union link eye bushing y>0",
+   "valvegear/union link oil plug y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_gear.left_union_pin",
+  "shop": "machine shop",
+  "title": "Pin the union link to the lever, left side",
+  "do": "It will bring in the motion of the piston.",
+  "after": [
+   "valve_gear.left_valve_xh",
+   "gear_pins.left_union_link_pin",
+   "valve_gear.left_union"
+  ],
+  "bench": "valve crosshead, left",
+  "add": [
+   "bench:union link, left",
+   "bench:union link pin, left",
+   "valvegear/union link pin washer y>0",
+   "valvegear/union link pin castle nut y>0",
+   "valvegear/union link pin cotter y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.left_comb_lever",
+  "shop": "erecting gang",
+  "title": "Hang up lever, valve crosshead and union link, left side",
+  "do": "The eye of the link goes on the sleeve of the wrist pin, a nut keeps it there. The valve crosshead waits for its guides, held up by hand.",
+  "after": [
+   "valve_gear.left_union_pin",
+   "fg_motion.left_link_bracket",
+   "er_rods.left_hanger",
+   "fg_motion.left_shaft_caps"
+  ],
+  "bench": "",
+  "add": [
+   "bench:valve crosshead, left",
+   "rods/wrist pin washer y>0",
+   "rods/wrist pin castle nut y>0",
+   "rods/wrist pin split pin y>0"
+  ],
+  "way": [
+   0,
+   -1,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks",
+  "src": "Machinery No. 84 p. 21, leaf n222, says only that the parts of the gear are put in place and bolted"
+ },
+ {
+  "id": "er_rods.left_valve_xh",
+  "shop": "erecting gang",
+  "title": "Key the valve crosshead to the valve rod, left side",
+  "do": "The end of the rod stands in the crosshead, a flat key holds them. The length of the rod is set here.",
+  "after": [
+   "er_rods.left_comb_lever",
+   "er_rods.left_valve"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/valve spindle cotter key#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "valve_gear.left_crank_web",
+  "shop": "machine shop",
+  "title": "Mill the flute of the return crank, left side",
+  "do": "It makes the arm light.",
+  "after": [],
+  "bench": "return crank, left",
+  "add": [
+   "valvegear/return crank y>0",
+   "valvegear/return crank milled flute y>0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "the web is the crank itself, milled",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_gear.left_crank",
+  "shop": "machine shop",
+  "title": "Put the pin in the return crank, left side",
+  "do": "Pressed in and held by a dowel.",
+  "after": [
+   "valve_gear.left_crank_web"
+  ],
+  "bench": "return crank, left",
+  "add": [
+   "valvegear/eccentric pin y>0",
+   "valvegear/eccentric pin dowel y>0"
+  ],
+  "how": "press",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.left_return_crank_1",
+  "shop": "erecting gang",
+  "title": "Clamp the return crank on the main pin, left side: return crank key, return crank",
+  "do": "The crank goes on with its key, the cross bolt follows. How it stands on the pin changes the lead in both gears.",
+  "after": [
+   "er_rods.left_valve_xh",
+   "valve_gear.left_crank"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/return crank key#1",
+   "bench:return crank, left"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks",
+  "src": "Machinery No. 84 p. 21, leaf n222, says only that the parts of the gear are put in place and bolted"
+ },
+ {
+  "id": "er_rods.left_return_crank_2",
+  "shop": "erecting gang",
+  "title": "Clamp the return crank on the main pin, left side: return crank clamp bolt",
+  "do": "In from the side, then each into its own hole.",
+  "after": [
+   "er_rods.left_return_crank_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/return crank clamp bolt#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "src": "Machinery No. 84 p. 21, leaf n222, says only that the parts of the gear are put in place and bolted",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0,
+    0,
+    0,
+    12.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_return_crank",
+  "shop": "erecting gang",
+  "title": "Clamp the return crank on the main pin, left side: return crank clamp bolt washer, return crank clamp bolt nut",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.left_return_crank_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/return crank clamp bolt washer#1",
+   "valvegear/return crank clamp bolt nut#1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks",
+  "src": "Machinery No. 84 p. 21, leaf n222, says only that the parts of the gear are put in place and bolted"
+ },
+ {
+  "id": "valve_gear.left_rod_web",
+  "shop": "machine shop",
+  "title": "Mill the flutes of the eccentric rod, left side",
+  "do": "It leaves an I section, light and stiff.",
+  "after": [],
+  "bench": "eccentric rod, left",
+  "add": [
+   "valvegear/eccentric rod y>0",
+   "valvegear/eccentric rod fluted web y>0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "the web is the rod itself, milled",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_gear.left_ecc_rod",
+  "shop": "machine shop",
+  "title": "Bush the eccentric rod, left side",
+  "do": "The oil cup is let into the big end, a wick leads down to the pin.",
+  "after": [
+   "valve_gear.left_rod_web"
+  ],
+  "bench": "eccentric rod, left",
+  "add": [
+   "valvegear/eccentric rod big end bushing y>0",
+   "valvegear/big end bushing set screw y>0",
+   "valvegear/oil cup wick tube y>0",
+   "valvegear/big end oil cup y>0",
+   "valvegear/big end oil cup lid y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "gear_pins.left_link_foot_pin",
+  "shop": "machine shop",
+  "title": "Lay the key in the link foot pin, left side",
+  "do": "It goes in with the pin.",
+  "after": [],
+  "bench": "link foot pin, left",
+  "add": [
+   "valvegear/link foot pin y>0",
+   "valvegear/link foot pin key y>0",
+   "valvegear/link foot pin oil plug y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.left_link_foot",
+  "shop": "machine shop",
+  "title": "Pin the eccentric rod to the link, left side",
+  "do": "The link rocks when the crank turns.",
+  "after": [
+   "valve_gear.left_plates",
+   "valve_gear.left_ecc_rod",
+   "gear_pins.left_link_foot_pin"
+  ],
+  "bench": "link, left",
+  "add": [
+   "bench:eccentric rod, left",
+   "bench:link foot pin, left",
+   "valvegear/link foot pin washer y>0",
+   "valvegear/link foot pin castle nut y>0",
+   "valvegear/link foot pin cotter y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "valve_gear.left_link_bush",
+  "shop": "machine shop",
+  "title": "Press the bush in the lifting link, left side",
+  "do": "Press the bush in the lifting link, left side.",
+  "after": [],
+  "bench": "lifting link, left",
+  "add": [
+   "valvegear/lifting link y>0",
+   "valvegear/lifting link lower bushing y>0"
+  ],
+  "how": "press",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "gear_pins.left_lifting_pin",
+  "shop": "machine shop",
+  "title": "Lay the key in the lifting pin, left side",
+  "do": "It goes in with the pin.",
+  "after": [],
+  "bench": "lifting pin, left",
+  "add": [
+   "valvegear/lifting pin y>0",
+   "valvegear/lifting pin key y>0",
+   "valvegear/lifting pin oil plug y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "valve_gear.left_lift_link",
+  "shop": "machine shop",
+  "title": "Pin the lifting link to the radius bar, left side",
+  "do": "A bolt and a tube keep the fork of the bar from closing on it.",
+  "after": [
+   "er_rods.left_link_foot",
+   "gear_pins.left_lifting_pin",
+   "valve_gear.left_link_bush"
+  ],
+  "bench": "link, left",
+  "add": [
+   "bench:lifting link, left",
+   "bench:lifting pin, left",
+   "valvegear/lifting pin washer y>0",
+   "valvegear/lifting pin castle nut y>0",
+   "valvegear/lifting pin cotter y>0",
+   "valvegear/radius bar fork distance tube y>0",
+   "valvegear/radius bar fork distance bolt y>0",
+   "valvegear/radius bar fork distance bolt washer y>0",
+   "valvegear/radius bar fork distance bolt nut y>0",
+   "valvegear/radius bar fork distance bolt cotter y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.left_link_arm_inner_1",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, left side: link bearing arm, inner, link bearing top brass, inner",
+  "do": "With its brass. The cap waits for the link.",
+  "after": [
+   "er_rods.left_return_crank"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing arm, inner#1",
+   "valvegear/link bearing top brass, inner#1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.left_link_arm_inner_2",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, left side: link bearing foot bolt",
+  "do": "In from the side, then back.",
+  "after": [
+   "er_rods.left_link_arm_inner_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt#6-7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_link_arm_inner_3",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, left side: link bearing foot bolt washer",
+  "do": "In from the side, then forward.",
+  "after": [
+   "er_rods.left_link_arm_inner_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt washer#6"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_link_arm_inner_4",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, left side: link bearing foot bolt washer",
+  "do": "In from below, then forward.",
+  "after": [
+   "er_rods.left_link_arm_inner_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt washer#7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_link_arm_inner_5",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, left side: link bearing foot bolt nut",
+  "do": "In from the side, then forward.",
+  "after": [
+   "er_rods.left_link_arm_inner_4"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt nut#6"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_link_arm_inner_6",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, left side: link bearing foot bolt nut",
+  "do": "In from below, then forward.",
+  "after": [
+   "er_rods.left_link_arm_inner_5"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt nut#7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_link_arm_inner_7",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, left side: link bearing foot bolt cotter",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.left_link_arm_inner_6"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt cotter#6-7"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.left_link_arm_inner",
+  "shop": "erecting gang",
+  "title": "Bolt the inner bearing arm to the bracket, left side: link bearing cap stud",
+  "do": "In from the side, then up.",
+  "after": [
+   "er_rods.left_link_arm_inner_7"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing cap stud#6-7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_link",
+  "shop": "erecting gang",
+  "title": "Bring the link on with its rod and bar, left side",
+  "do": "The big end goes on the return crank, the inner trunnion into its brass, the bar between crosshead and lifting arm. The shops may have hung them one by one.",
+  "after": [
+   "er_rods.left_link_arm_inner",
+   "valve_gear.left_lift_link"
+  ],
+  "bench": "",
+  "add": [
+   "bench:link, left",
+   "valvegear/eccentric pin collar y>0",
+   "valvegear/eccentric pin castle nut y>0",
+   "valvegear/eccentric pin oil plug y>0"
+  ],
+  "way": [
+   0,
+   -1,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.left_link_arms_1",
+  "shop": "erecting gang",
+  "title": "Bolt on the outer bearing arm, left side: link bearing top brass, outer, link bearing arm, outer, link bearing foot bolt",
+  "do": "Now the link stands between its two bearings.",
+  "after": [
+   "er_rods.left_link"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing top brass, outer#1",
+   "valvegear/link bearing arm, outer#1",
+   "valvegear/link bearing foot bolt#2"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.left_link_arms_2",
+  "shop": "erecting gang",
+  "title": "Bolt on the outer bearing arm, left side: link bearing foot bolt",
+  "do": "In from the side, then back.",
+  "after": [
+   "er_rods.left_link_arms_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt#3"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    12.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_link_arms_3",
+  "shop": "erecting gang",
+  "title": "Bolt on the outer bearing arm, left side: link bearing foot bolt washer",
+  "do": "In from the side, then forward.",
+  "after": [
+   "er_rods.left_link_arms_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt washer#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_link_arms_4",
+  "shop": "erecting gang",
+  "title": "Bolt on the outer bearing arm, left side: link bearing foot bolt washer, link bearing foot bolt nut",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.left_link_arms_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt washer#3",
+   "valvegear/link bearing foot bolt nut#3"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.left_link_arms_5",
+  "shop": "erecting gang",
+  "title": "Bolt on the outer bearing arm, left side: link bearing foot bolt nut",
+  "do": "In from the side, then forward.",
+  "after": [
+   "er_rods.left_link_arms_4"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt nut#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_link_arms",
+  "shop": "erecting gang",
+  "title": "Bolt on the outer bearing arm, left side: link bearing foot bolt cotter, link bearing cap stud",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.left_link_arms_5"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing foot bolt cotter#2-3",
+   "valvegear/link bearing cap stud#2-3"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.left_link_caps_1",
+  "shop": "erecting gang",
+  "title": "Put on the lower brasses and caps, left side: link bearing bottom brass, outer, link bearing cap, outer",
+  "do": "Brass and cap of the outer bearing. The inner ones and the nuts follow.",
+  "after": [
+   "er_rods.left_link_arms"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing bottom brass, outer#1",
+   "valvegear/link bearing cap, outer#1"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.left_link_caps_2",
+  "shop": "erecting gang",
+  "title": "Put on the lower brasses and caps, left side: link bearing bottom brass, inner",
+  "do": "In from below, then sideways.",
+  "after": [
+   "er_rods.left_link_caps_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing bottom brass, inner#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_link_caps_3",
+  "shop": "erecting gang",
+  "title": "Put on the lower brasses and caps, left side: link bearing cap, inner",
+  "do": "In from below, then sideways, then up.",
+  "after": [
+   "er_rods.left_link_caps_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing cap, inner#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    12.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    12.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_link_caps_4",
+  "shop": "erecting gang",
+  "title": "Put on the lower brasses and caps, left side: link bearing cap nut",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.left_link_caps_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing cap nut#2-3"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.left_link_caps_5",
+  "shop": "erecting gang",
+  "title": "Put on the lower brasses and caps, left side: link bearing cap nut",
+  "do": "In from below, then sideways, then up.",
+  "after": [
+   "er_rods.left_link_caps_4"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing cap nut#6"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    3.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    12.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_link_caps_6",
+  "shop": "erecting gang",
+  "title": "Put on the lower brasses and caps, left side: link bearing cap nut",
+  "do": "In from the side, then up.",
+  "after": [
+   "er_rods.left_link_caps_5"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing cap nut#7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_link_caps",
+  "shop": "erecting gang",
+  "title": "Put on the lower brasses and caps, left side: link bearing cap nut cotter, trunnion end washer, trunnion end washer cap screw",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.left_link_caps_6"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/link bearing cap nut cotter#2-3",
+   "valvegear/link bearing cap nut cotter#6-7",
+   "valvegear/trunnion end washer#1",
+   "valvegear/trunnion end washer cap screw#1"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "gear_pins.left_lifting_arm_pin",
+  "shop": "machine shop",
+  "title": "Lay the key in the lifting arm pin, left side",
+  "do": "It goes in with the pin.",
+  "after": [],
+  "bench": "lifting arm pin, left",
+  "add": [
+   "valvegear/lifting arm pin y>0",
+   "valvegear/lifting arm pin key y>0",
+   "valvegear/lifting arm pin oil plug y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.left_lift_link",
+  "shop": "erecting gang",
+  "title": "Hang the radius bar on the lifting arm, left side",
+  "do": "Now the reverse shaft carries it.",
+  "after": [
+   "er_rods.left_link_caps",
+   "gear_pins.left_lifting_arm_pin"
+  ],
+  "bench": "",
+  "add": [
+   "bench:lifting arm pin, left",
+   "valvegear/lifting arm pin washer y>0",
+   "valvegear/lifting arm pin castle nut y>0",
+   "valvegear/lifting arm pin cotter y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "gear_pins.left_radius_bar_front_pin",
+  "shop": "machine shop",
+  "title": "Lay the key in the radius bar front pin, left side",
+  "do": "It goes in with the pin.",
+  "after": [],
+  "bench": "radius bar front pin, left",
+  "add": [
+   "valvegear/radius bar front pin y>0",
+   "valvegear/radius bar front pin key y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.left_bar_front_1",
+  "shop": "erecting gang",
+  "title": "Pin the radius bar to the lever, left side: radius bar front pin",
+  "do": "Above the pin of the valve crosshead.",
+  "after": [
+   "er_rods.left_lift_link",
+   "gear_pins.left_radius_bar_front_pin"
+  ],
+  "bench": "",
+  "add": [
+   "bench:radius bar front pin, left"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    12.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    36.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_bar_front",
+  "shop": "erecting gang",
+  "title": "Pin the radius bar to the lever, left side: radius bar front pin washer, radius bar front pin castle nut, radius bar front pin cotter",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.left_bar_front_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/radius bar front pin washer#1",
+   "valvegear/radius bar front pin castle nut#1",
+   "valvegear/radius bar front pin cotter#1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.left_guard_1",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, left side: rod guard strap, guard strap bolt, guard strap bolt nut",
+  "do": "The strap with its three bolts and the first nut. We take it for a guard, should a rod break.",
+  "after": [
+   "er_rods.left_bar_front"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/rod guard strap#1",
+   "valvegear/guard strap bolt#3-5",
+   "valvegear/guard strap bolt nut#4"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.left_guard_2",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, left side: guard strap bolt nut",
+  "do": "In from the side, then forward, then sideways.",
+  "after": [
+   "er_rods.left_guard_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/guard strap bolt nut#3",
+   "valvegear/guard strap bolt nut#5"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    36.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_guard_3",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, left side: guard strap arm bolt",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.left_guard_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/guard strap arm bolt#1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.left_guard_4",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, left side: guard strap arm bolt washer",
+  "do": "In from below, then sideways.",
+  "after": [
+   "er_rods.left_guard_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/guard strap arm bolt washer#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_guard_5",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, left side: guard strap arm bolt nut",
+  "do": "In from below, then sideways.",
+  "after": [
+   "er_rods.left_guard_4"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/guard strap arm bolt nut#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_guard_6",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, left side: guard strap arm bolt cotter, rod guard foot, guard foot bolt",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.left_guard_5"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/guard strap arm bolt cotter#1",
+   "valvegear/rod guard foot#1",
+   "valvegear/guard foot bolt#3-5"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.left_guard_7",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, left side: guard foot bolt nut",
+  "do": "In from ahead, then sideways.",
+  "after": [
+   "er_rods.left_guard_6"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/guard foot bolt nut#3-4"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    -1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_guard",
+  "shop": "erecting gang",
+  "title": "Bolt the guard strap outside the rods, left side: guard foot bolt nut",
+  "do": "In from ahead, then sideways.",
+  "after": [
+   "er_rods.left_guard_7"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/guard foot bolt nut#5"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    -1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_oil_box_on",
+  "shop": "pipe fitters",
+  "title": "Screw on the oil box of the link bearings, left side",
+  "do": "Screw on the oil box of the link bearings, left side.",
+  "after": [
+   "er_rods.left_guard"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/oil box y>0",
+   "valvegear/oil box screw y>0",
+   "valvegear/oil box partition y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.left_oil_box",
+  "shop": "pipe fitters",
+  "title": "Pipes of the link bearings, left side",
+  "do": "Wicks feed the two trunnions.",
+  "after": [
+   "er_rods.left_oil_box_on"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/oil feed union spud y>0",
+   "valvegear/oil feed union tail y>0",
+   "valvegear/oil feed union ring y>0",
+   "valvegear/outer link bearing oil feed pipe y>0",
+   "valvegear/inner link bearing oil feed pipe y>0",
+   "valvegear/oil box lid y>0",
+   "valvegear/oil box hinge pin y>0"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "bent or sprung to its place"
+ },
+ {
+  "id": "er_rigging.stands_1",
+  "shop": "cab gang",
+  "title": "Screw the rests of the reach rod to the running board: reach rod rest, reach rod rest screw, reach rod rest screw nut",
+  "do": "They carry the long rod.",
+  "after": [
+   "er_boiler.down"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reach rod rest#0-2",
+   "valvegear/reach rod rest screw#0-11",
+   "valvegear/reach rod rest screw nut#11"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rigging.stands_2",
+  "shop": "cab gang",
+  "title": "Screw the rests of the reach rod to the running board: reach rod rest screw nut",
+  "do": "In from the side, then up.",
+  "after": [
+   "er_rigging.stands_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reach rod rest screw nut#0-10"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.stands",
+  "shop": "cab gang",
+  "title": "Screw the rests of the reach rod to the running board: reach rod rest pad",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rigging.stands_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reach rod rest pad#0-2"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "reach_rod.front_1",
+  "shop": "machine shop",
+  "title": "Put the reach rod together: reach rod front jaw, forged with its offset, reach rod pipe socket",
+  "do": "The front jaw and the first pipe socket. Pipes and turnbuckle follow.",
+  "after": [],
+  "bench": "reach rod",
+  "add": [
+   "valvegear/reach rod front jaw, forged with its offset#0",
+   "valvegear/reach rod pipe socket#0"
+  ],
+  "how": "screw",
+  "is": "assumed",
+  "held": "trestles"
+ },
+ {
+  "id": "reach_rod.front_2",
+  "shop": "machine shop",
+  "title": "Put the reach rod together: reach rod pipe, front length",
+  "do": "In from the side, then forward.",
+  "after": [
+   "reach_rod.front_1"
+  ],
+  "bench": "reach rod",
+  "add": [
+   "valvegear/reach rod pipe, front length#0"
+  ],
+  "how": "screw",
+  "is": "assumed",
+  "held": "trestles",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "reach_rod.front_3",
+  "shop": "machine shop",
+  "title": "Put the reach rod together: turnbuckle jam nut",
+  "do": "In from the side, then forward.",
+  "after": [
+   "reach_rod.front_2"
+  ],
+  "bench": "reach rod",
+  "add": [
+   "valvegear/turnbuckle jam nut#0"
+  ],
+  "how": "screw",
+  "is": "assumed",
+  "held": "trestles",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "reach_rod.front_4",
+  "shop": "machine shop",
+  "title": "Put the reach rod together: reach rod turnbuckle, turnbuckle jam nut",
+  "do": "The turnbuckle sets the length of the rod.",
+  "after": [
+   "reach_rod.front_3"
+  ],
+  "bench": "reach rod",
+  "add": [
+   "valvegear/reach rod turnbuckle#0",
+   "valvegear/turnbuckle jam nut#1"
+  ],
+  "how": "screw",
+  "is": "assumed",
+  "held": "trestles"
+ },
+ {
+  "id": "reach_rod.front_5",
+  "shop": "machine shop",
+  "title": "Put the reach rod together: reach rod pipe, middle length",
+  "do": "In from the side, then forward.",
+  "after": [
+   "reach_rod.front_4"
+  ],
+  "bench": "reach rod",
+  "add": [
+   "valvegear/reach rod pipe, middle length#0"
+  ],
+  "how": "screw",
+  "is": "assumed",
+  "held": "trestles",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "reach_rod.front_6",
+  "shop": "machine shop",
+  "title": "Put the reach rod together: reach rod pipe coupling",
+  "do": "In from the side, then forward.",
+  "after": [
+   "reach_rod.front_5"
+  ],
+  "bench": "reach rod",
+  "add": [
+   "valvegear/reach rod pipe coupling#0"
+  ],
+  "how": "screw",
+  "is": "assumed",
+  "held": "trestles",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "reach_rod.front_7",
+  "shop": "machine shop",
+  "title": "Put the reach rod together: reach rod pipe, cab length",
+  "do": "Straight to its place.",
+  "after": [
+   "reach_rod.front_6"
+  ],
+  "bench": "reach rod",
+  "add": [
+   "valvegear/reach rod pipe, cab length#0"
+  ],
+  "how": "screw",
+  "is": "assumed",
+  "held": "trestles"
+ },
+ {
+  "id": "reach_rod.front_8",
+  "shop": "machine shop",
+  "title": "Put the reach rod together: reach rod pipe socket",
+  "do": "In from the side, then forward.",
+  "after": [
+   "reach_rod.front_7"
+  ],
+  "bench": "reach rod",
+  "add": [
+   "valvegear/reach rod pipe socket#1"
+  ],
+  "how": "screw",
+  "is": "assumed",
+  "held": "trestles",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "reach_rod.front",
+  "shop": "machine shop",
+  "title": "Put the reach rod together: reach rod rear end, bent up to the screw, reach rod rear bushing, reach rod rear oil plug",
+  "do": "Straight to its place.",
+  "after": [
+   "reach_rod.front_8"
+  ],
+  "bench": "reach rod",
+  "add": [
+   "valvegear/reach rod rear end, bent up to the screw#0",
+   "valvegear/reach rod rear bushing#0",
+   "valvegear/reach rod rear oil plug#0"
+  ],
+  "how": "screw",
+  "is": "assumed",
+  "held": "trestles"
+ },
+ {
+  "id": "er_rigging.reach_front_1",
+  "shop": "erecting gang",
+  "title": "Lay in the reach rod: reach rod, reach arm pin sleeve",
+  "do": "Its jaw takes the reach arm in front, the pin follows. Its bent end reaches to the nut of the reversing screw.",
+  "after": [
+   "er_rigging.stands",
+   "reach_rod.front",
+   "fg_motion.reverse_shaft"
+  ],
+  "bench": "",
+  "add": [
+   "bench:reach rod",
+   "valvegear/reach arm pin sleeve#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "er_rigging.reach_front_2",
+  "shop": "erecting gang",
+  "title": "Lay in the reach rod: reach arm pin",
+  "do": "In from the side, then up, then sideways.",
+  "after": [
+   "er_rigging.reach_front_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reach arm pin#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "crane",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    26.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.reach_front",
+  "shop": "erecting gang",
+  "title": "Lay in the reach rod: reach arm pin washer, reach arm pin castle nut, reach arm pin cotter",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rigging.reach_front_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reach arm pin washer#0",
+   "valvegear/reach arm pin castle nut#0",
+   "valvegear/reach arm pin cotter#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane"
+ },
+ {
+  "id": "er_rigging.casing_1",
+  "shop": "jacket gang",
+  "title": "Stand the casing of the reach rod on the board: casing foot angle, casing foot angle, inner",
+  "do": "The foot angles are laid on the board. Their screws and the sheets follow.",
+  "after": [
+   "er_rigging.reach_front"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/casing foot angle#0-3",
+   "valvegear/casing foot angle, inner#3"
+  ],
+  "how": "hot rivet",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rigging.casing_2",
+  "shop": "jacket gang",
+  "title": "Stand the casing of the reach rod on the board: casing foot angle, inner",
+  "do": "In from the side, then down.",
+  "after": [
+   "er_rigging.casing_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/casing foot angle, inner#0"
+  ],
+  "how": "hot rivet",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.casing_3",
+  "shop": "jacket gang",
+  "title": "Stand the casing of the reach rod on the board: casing foot angle, inner",
+  "do": "In from the side, then down.",
+  "after": [
+   "er_rigging.casing_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/casing foot angle, inner#1-2"
+  ],
+  "how": "hot rivet",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.casing_4",
+  "shop": "jacket gang",
+  "title": "Stand the casing of the reach rod on the board: casing foot screw, casing foot screw nut",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rigging.casing_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/casing foot screw#0-18",
+   "valvegear/casing foot screw nut#6",
+   "valvegear/casing foot screw nut#18"
+  ],
+  "how": "hot rivet",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rigging.casing_5",
+  "shop": "jacket gang",
+  "title": "Stand the casing of the reach rod on the board: casing foot screw nut",
+  "do": "In from the side, then up.",
+  "after": [
+   "er_rigging.casing_4"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/casing foot screw nut#0-5",
+   "valvegear/casing foot screw nut#7-10",
+   "valvegear/casing foot screw nut#12-17"
+  ],
+  "how": "hot rivet",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.casing_6",
+  "shop": "jacket gang",
+  "title": "Stand the casing of the reach rod on the board: casing foot screw nut",
+  "do": "In from the side, then back, then up.",
+  "after": [
+   "er_rigging.casing_5"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/casing foot screw nut#11"
+  ],
+  "how": "hot rivet",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    26.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.casing_7",
+  "shop": "jacket gang",
+  "title": "Stand the casing of the reach rod on the board: reach rod casing side sheet, outer",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rigging.casing_6"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reach rod casing side sheet, outer#0-2"
+  ],
+  "how": "hot rivet",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rigging.casing_8",
+  "shop": "jacket gang",
+  "title": "Stand the casing of the reach rod on the board: reach rod casing side sheet, inner",
+  "do": "In from the side, then down.",
+  "after": [
+   "er_rigging.casing_7"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reach rod casing side sheet, inner#0-2"
+  ],
+  "how": "hot rivet",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.casing",
+  "shop": "jacket gang",
+  "title": "Stand the casing of the reach rod on the board: low casing side sheet, casing foot rivet, casing end plate and more",
+  "do": "The low sides, the two ends and the step, and the rivets that hold the sheets to their foot angles.",
+  "after": [
+   "er_rigging.casing_8"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/low casing side sheet#0-1",
+   "valvegear/casing foot rivet#0-67",
+   "valvegear/casing end plate#0-1",
+   "valvegear/casing end frame#0",
+   "valvegear/casing end frame rivet#0-7",
+   "valvegear/casing step plate#0"
+  ],
+  "how": "hot rivet",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rigging.casing_lids_1",
+  "shop": "jacket gang",
+  "title": "Close the casing: reach rod casing lid",
+  "do": "The three lids are laid on. Rivets and bands follow.",
+  "after": [
+   "er_rigging.casing"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/reach rod casing lid#0-2"
+  ],
+  "how": "hot rivet",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.casing_lids_2",
+  "shop": "jacket gang",
+  "title": "Close the casing: low casing lid",
+  "do": "In from above, then back.",
+  "after": [
+   "er_rigging.casing_lids_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/low casing lid#0"
+  ],
+  "how": "hot rivet",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    -1.0,
+    60.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.casing_lids_3",
+  "shop": "jacket gang",
+  "title": "Close the casing: casing lid rivet",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rigging.casing_lids_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/casing lid rivet#0-84"
+  ],
+  "how": "hot rivet",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rigging.casing_lids_4",
+  "shop": "jacket gang",
+  "title": "Close the casing: casing band",
+  "do": "In from the side, then down.",
+  "after": [
+   "er_rigging.casing_lids_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/casing band#0-4"
+  ],
+  "how": "hot rivet",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.casing_lids_5",
+  "shop": "jacket gang",
+  "title": "Close the casing: casing band bolt",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rigging.casing_lids_4"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/casing band bolt#0",
+   "valvegear/casing band bolt#2",
+   "valvegear/casing band bolt#4",
+   "valvegear/casing band bolt#6",
+   "valvegear/casing band bolt#8"
+  ],
+  "how": "hot rivet",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rigging.casing_lids_6",
+  "shop": "jacket gang",
+  "title": "Close the casing: casing band bolt",
+  "do": "In from ahead, then sideways.",
+  "after": [
+   "er_rigging.casing_lids_5"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/casing band bolt#1",
+   "valvegear/casing band bolt#3",
+   "valvegear/casing band bolt#5",
+   "valvegear/casing band bolt#7"
+  ],
+  "how": "hot rivet",
+  "is": "assumed",
+  "way": [
+   [
+    -1.0,
+    0.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.casing_lids",
+  "shop": "jacket gang",
+  "title": "Close the casing: casing band bolt",
+  "do": "In from below, then sideways.",
+  "after": [
+   "er_rigging.casing_lids_6"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/casing band bolt#9"
+  ],
+  "how": "hot rivet",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.cover_1",
+  "shop": "jacket gang",
+  "title": "Cover the rear reach rod: rear cover foot angle, rear cover foot screw, rear cover foot screw nut",
+  "do": "The foot angles along the board to the cab, with their screws. The sheets follow.",
+  "after": [
+   "er_rigging.casing_lids"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/rear cover foot angle#0-2",
+   "valvegear/rear cover foot screw#0-17",
+   "valvegear/rear cover foot screw nut#0-1",
+   "valvegear/rear cover foot screw nut#4-6",
+   "valvegear/rear cover foot screw nut#10-17"
+  ],
+  "how": "hot rivet",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rigging.cover_2",
+  "shop": "jacket gang",
+  "title": "Cover the rear reach rod: rear cover foot screw nut",
+  "do": "In from the side, then up.",
+  "after": [
+   "er_rigging.cover_1"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/rear cover foot screw nut#2-3",
+   "valvegear/rear cover foot screw nut#7-9"
+  ],
+  "how": "hot rivet",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.cover_3",
+  "shop": "jacket gang",
+  "title": "Cover the rear reach rod: rear cover side sheet, rear cover foot rivet, rear cover brace",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rigging.cover_2"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/rear cover side sheet#0-2",
+   "valvegear/rear cover foot rivet#0-22",
+   "valvegear/rear cover brace#0-3"
+  ],
+  "how": "hot rivet",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rigging.cover_4",
+  "shop": "jacket gang",
+  "title": "Cover the rear reach rod: rear cover stay screw",
+  "do": "In from above, then forward, then down.",
+  "after": [
+   "er_rigging.cover_3"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/rear cover stay screw#0-3"
+  ],
+  "how": "hot rivet",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    -1.0,
+    60.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    36.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.cover",
+  "shop": "jacket gang",
+  "title": "Cover the rear reach rod: rear cover stay screw nut",
+  "do": "In from the side, then up.",
+  "after": [
+   "er_rigging.cover_4"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/rear cover stay screw nut#0-3"
+  ],
+  "how": "hot rivet",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rigging.cover_lids",
+  "shop": "jacket gang",
+  "title": "Close the cover",
+  "do": "Lids on the stays, bands over the joints.",
+  "after": [
+   "er_rigging.cover"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/rear cover lid",
+   "valvegear/rear cover hood plate",
+   "valvegear/rear cover stay rivet",
+   "valvegear/rear cover lid screw",
+   "valvegear/rear cover joint band",
+   "valvegear/rear cover band bolt"
+  ],
+  "how": "hot rivet",
+  "is": "assumed"
+ }
+]

@@ -1,0 +1,9 @@
+// Processor seconds (not clock seconds) this computer needs to unpack the machine, in one thread:   node page/tests/unpack_time.mjs [PACK_FOLDER]
+// The page unpacks in slices between two pictures; their lengths are told too.
+// It says nothing about a phone; it is for comparing one pack with another.
+import {readFileSync} from 'fs'; import {inflateRawSync} from 'zlib'; import {build} from 'esbuild';
+const D=new URL('../',import.meta.url).pathname, P=process.argv[2]||D+'assets', o=await build({stdin:{contents:"export {unpackG} from './src/decode.js'; export {clock} from './src/slice.js';",resolveDir:D},bundle:true,write:false,format:'esm'}), {unpackG,clock}=await import('data:text/javascript;base64,'+Buffer.from(o.outputFiles[0].text).toString('base64'));
+const split=b=>{ const o=[]; for(let p=0;p+4<b.length;){ const n=b.readUInt32LE(p); o.push(new Uint8Array(b.subarray(p+4,p+4+n))); p+=4+n; } return o; }, [hz,,,inst,sa]=split(readFileSync(P+'/k4s.a')), [nz,sb]=split(readFileSync(P+'/k4s.b')), H=JSON.parse(inflateRawSync(hz)), N=JSON.parse(inflateRawSync(nz));
+const next=H.step.map(()=>null); H.m.L.forEach((L,g)=>{ let b=-1; L.forEach((id,l)=>{ if(id<0) return; if(b>=0&&H.made[id]) next[b]=[id,H.m.size[g].reduce((a,x)=>Math.max(a,x),.1),l,H.m.wide[g]]; b=id; }); });
+const go=async(n,job)=>{ let k=0, sum=0, worst=0, over=0, m=0; const g=unpackG({step:H.step,next,...job},q=>{ if(q.ix) k+=q.ix.length/3; }); for(let q={};!q.done;){ const t=performance.now(); clock.end=t+4; clock.n=60; do q=g.next(); while(!q.done&&performance.now()<clock.end); const d=performance.now()-t; sum+=d; m++; worst=Math.max(worst,d); if(d>8) over++; } console.log(`${n}: ${(sum/1e3).toFixed(2)} s in ${m} slices, the longest ${worst.toFixed(1)} ms, ${over} over 8 ms; ${k} triangles`); };
+await go('first level',{inst,n:H.k.n,node:H.k.node,bytes:sa,ids:H.first,batch:40000}); await go('the rest',{bytes:sb,ids:N.rest,batch:40000});

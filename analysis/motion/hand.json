@@ -1,0 +1,138 @@
+{
+ "load": {
+  "front": 115401.49739109981,
+  "back": 114113.444403128,
+  "guide": 13510.425636473246,
+  "yoke": 12467.365533852517
+ },
+ "hand": [
+  {
+   "part": "main rod, thinnest section, pull",
+   "stress": 10520,
+   "limit": 50000.0,
+   "margin": 4.75,
+   "printed": 10500,
+   "note": "10.84 sq in at 16 in behind the wrist pin"
+  },
+  {
+   "part": "main rod, bowing sideways, ends free to turn (load that bows it)",
+   "stress": 14766,
+   "limit": 50000.0,
+   "margin": 3.39,
+   "printed": "",
+   "note": "bows at 172,112 lb, 1.51 times the piston; the column \"margin\" does not apply"
+  },
+  {
+   "part": "front side rod, thinnest section, 70 per cent of the piston",
+   "stress": 10679,
+   "limit": 50000.0,
+   "margin": 4.68,
+   "printed": "",
+   "note": "7.49 sq in"
+  },
+  {
+   "part": "stub bolt 2 in, two shears, if it holds the filler block alone",
+   "stress": 18144,
+   "limit": 28999.999999999996,
+   "margin": 1.6,
+   "printed": "",
+   "note": "the wedge in its two slots carries part of it; not counted"
+  },
+  {
+   "part": "jaws of the main rod at bolt and wedge, plain pull",
+   "stress": 5898,
+   "limit": 50000.0,
+   "margin": 8.48,
+   "printed": "",
+   "note": "19.3 sq in; the bending of the jaws is in fe.py"
+  },
+  {
+   "part": "piston rod, bored 2 1/2",
+   "stress": 10368,
+   "limit": 50000.0,
+   "margin": 4.82,
+   "printed": 10400,
+   "note": ""
+  },
+  {
+   "part": "piston rod through its keyway",
+   "stress": 10095,
+   "limit": 50000.0,
+   "margin": 4.95,
+   "printed": 10500,
+   "note": "11.29 sq in; the drawing of the rod writes 10,100 there"
+  },
+  {
+   "part": "piston rod, thinnest section between key and piston",
+   "stress": 10381,
+   "limit": 50000.0,
+   "margin": 4.82,
+   "printed": 10400,
+   "note": "10.98 sq in"
+  },
+  {
+   "part": "key of the piston rod, two shears",
+   "stress": 11189,
+   "limit": 28999.999999999996,
+   "margin": 2.59,
+   "printed": 10900,
+   "note": "4 by 1 3/8 with round edges"
+  },
+  {
+   "part": "wrist pin, bending",
+   "stress": 5572,
+   "limit": 50000.0,
+   "margin": 8.97,
+   "printed": "",
+   "note": "load even over the 5.45 in of brass, held at the middles of the cheeks"
+  },
+  {
+   "part": "wrist pin on its brass, pressure",
+   "stress": 3769,
+   "limit": 50000.0,
+   "margin": 13.27,
+   "printed": 3700,
+   "note": ""
+  },
+  {
+   "part": "guide bolts, two of 1 3/4, running backward",
+   "stress": 3482,
+   "limit": 35000.0,
+   "margin": 10.05,
+   "printed": "",
+   "note": "the guide hangs on them then; root of the thread 1.746 sq in; tightening not counted"
+  },
+  {
+   "part": "front guide bolts, two of 1 1/2",
+   "stress": 403,
+   "limit": 35000.0,
+   "margin": 86.84,
+   "printed": "",
+   "note": "root of the thread 1.294 sq in"
+  },
+  {
+   "part": "yoke foot bolts, six of 1 1/4 in one shear",
+   "stress": 1693,
+   "limit": 20300.0,
+   "margin": 11.99,
+   "printed": "",
+   "note": "even share; the turning is in fe.py"
+  },
+  {
+   "part": "upper guide bar, bending as a beam",
+   "stress": 1174,
+   "limit": 35000.0,
+   "margin": 29.82,
+   "printed": "",
+   "note": "at x 125.5; shoe pressing evenly over 25 in"
+  },
+  {
+   "part": "shoe of the crosshead on the guide, pressure",
+   "stress": 46,
+   "limit": 50000.0,
+   "margin": 1078.17,
+   "printed": "",
+   "note": "grooves and holes not taken off"
+  }
+ ]
+}

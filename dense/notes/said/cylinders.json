@@ -1,0 +1,1308 @@
+{
+ "Air cylinder for the cocks": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "3a77a7e229ab"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "e339da79d2df"
+  },
+  "learned": {
+   "at": "June 1920 p. 325, leaf n6",
+   "is": "yes",
+   "of": "978a5b5209e1"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "f9a6ff9fae87"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "c30aad1ef798"
+  }
+ },
+ "Back cylinder cover": {
+  "does": {
+   "at": "Dictionary p. 41, leaf n50, Cylinder Head; plate XXII, leaf n17, fig. 108",
+   "is": "yes",
+   "of": "cd6c39874c70"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "e51f8aa278f7"
+  },
+  "made": {
+   "at": "p. 244, leaf n5: the cylinder heads are made of cast steel; the rest is said to be assumed",
+   "is": "yes",
+   "of": "2e9d90981327"
+  },
+  "size_from": {
+   "at": "not printed for this class; what it is taken from is said: plate XXIV, leaf n19, seen as a picture, figs. 125 and 126; plate XXVI, leaf n16",
+   "is": "ours",
+   "of": "47df6525b773"
+  },
+  "why": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "a3a0aec8a6e0"
+  }
+ },
+ "Back head of the valve chest": {
+  "does": {
+   "at": "plate XXIV, leaf n20, seen as a picture, fig. 150; Dictionary p. 116, leaf n125, Steam Chest Head",
+   "is": "yes",
+   "of": "8e5b685f08a0"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "d1aac24f2dfb"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "0fcbc809e6df"
+  },
+  "size_from": {
+   "at": "plate XXIV, leaf n20, seen as a picture, figs. 147 to 150; plate XXVI, leaf n16, fig. 168",
+   "is": "yes",
+   "of": "ac9430db2fe0"
+  },
+  "why": {
+   "at": "the sentence itself says: As we read",
+   "is": "ours",
+   "of": "9c7ed4a8e13c"
+  }
+ },
+ "Bolts between boiler and saddle": {
+  "does": {
+   "at": "our count on two halves; the sliding is as we drew it",
+   "is": "ours",
+   "of": "f06bf8dd318e"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "f11eb8d53ac9"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "89f5b756dfc0"
+  },
+  "size_from": {
+   "at": "plate XXIV, leaf n19, seen as a picture, figs. 119 and 122; scaled and assumed parts are said",
+   "is": "yes",
+   "of": "0af74f3d6a87"
+  },
+  "surprise": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "3a66b57de8b4"
+  },
+  "why": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "a03f9e952f7f"
+  }
+ },
+ "Bolts between cylinder and frame": {
+  "does": {
+   "at": "plate XXII, leaf n18; March 1915 p. 113, leaf n8: 114,000 lb",
+   "is": "yes",
+   "of": "c67063afd02a"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "50c9a6338e84"
+  },
+  "made": {
+   "at": "Machinery No. 81 p. 21, leaf n106",
+   "is": "yes",
+   "of": "cb904c3bef79"
+  },
+  "size_from": {
+   "at": "plate XXII, leaf n18, fig. 97 seen as a picture; the rest is said",
+   "is": "yes",
+   "of": "7f0e33990ed2"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "82f1dc48fe73"
+  }
+ },
+ "Bolts down the centre line": {
+  "does": {
+   "at": "p. 244, leaf n5: united by a strong bolted joint",
+   "is": "yes",
+   "of": "a5449ab35951"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "a9c2c7a25934"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "fc7ab8a9eff3"
+  },
+  "size_from": {
+   "at": "drawn on plate XXIV, leaf n19, fig. 122; ours assumed",
+   "is": "ours",
+   "of": "19b2c8e17808"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "9145a26f22e4"
+  }
+ },
+ "Bush and packing of the valve rod": {
+  "does": {
+   "at": "Dictionary p. 92, leaf n101, Packing; plate XXIV, leaf n20, seen as a picture",
+   "is": "yes",
+   "of": "aaad939564c7"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "22c2758e1a6e"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "5c8273254534"
+  },
+  "size_from": {
+   "at": "plate XXIV, leaf n20, seen as a picture, figs. 148 and 150; what is scaled and assumed is said",
+   "is": "yes",
+   "of": "a0f76cec975f"
+  }
+ },
+ "Check valve in the oil pipe": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "0072562d954e"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "4a5e5f4272fc"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "57c63a56df51"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "c30aad1ef798"
+  }
+ },
+ "Copper joint": {
+  "does": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "8c1dbab78a63"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "8ffcb24a6a38"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "4fc907864996"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "c30aad1ef798"
+  }
+ },
+ "Core plug": {
+  "does": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "c4dd9bde23da"
+  },
+  "fails": {
+   "at": "the sentence itself says: How this failed in service is not known to us",
+   "is": "ours",
+   "of": "d63179172747"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "9a01d7c7ed31"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "c30aad1ef798"
+  }
+ },
+ "Cylinder and half saddle": {
+  "does": {
+   "at": "March 1915 p. 113, leaf n8: Load 114,000 lb; p. 244, leaf n5: attachments to smoke-box and frames",
+   "is": "yes",
+   "of": "50e3e8ad4c37"
+  },
+  "fails": {
+   "at": "Sinclair p. 155, leaf n205",
+   "is": "yes",
+   "of": "6512db160319"
+  },
+  "made": {
+   "at": "p. 244, leaf n5: cast iron; Machinery No. 81 p. 24, leaf n109; pp. 37 and 38, leaves n122 and n123",
+   "is": "yes",
+   "of": "ab8099e94b6e"
+  },
+  "size_from": {
+   "at": "plate XXIV, leaf n19, seen as a picture; p. 346, leaf n7; 4 August p. 99, leaf n6; plate XXII, leaf n18; plate XXVI, leaf n16; what is ours is said",
+   "is": "yes",
+   "of": "ba0b85dba8e4"
+  },
+  "surprise": {
+   "at": "p. 244, leaf n5: the two cylinders are parted on the centre line",
+   "is": "yes",
+   "of": "d6638cbe7996"
+  },
+  "why": {
+   "at": "p. 244, leaf n5",
+   "is": "yes",
+   "of": "687355a7d6cf"
+  }
+ },
+ "Cylinder cock": {
+  "does": {
+   "at": "Dictionary p. 40, leaf n49, Cylinder Cock",
+   "is": "yes",
+   "of": "c389eb66c8b7"
+  },
+  "fails": {
+   "at": "Feb. 1920 p. 110, leaf n51",
+   "is": "yes",
+   "of": "0841efe47966"
+  },
+  "learned": {
+   "at": "Sinclair p. 134, leaf n184",
+   "is": "yes",
+   "of": "212064dc7631"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "c2e59287f143"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "c30aad1ef798"
+  },
+  "surprise": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "86e3c2451168"
+  }
+ },
+ "Cylinder lining": {
+  "does": {
+   "at": "p. 244, leaf n5: a comparatively easy matter to renew such bushings",
+   "is": "yes",
+   "of": "1c2bc077ee1d"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "f7834e7e739c"
+  },
+  "learned": {
+   "at": "Sinclair pp. 154 and 155, leaves n204 and n205",
+   "is": "yes",
+   "of": "928337eea9e8"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "2050fa1b030f"
+  },
+  "size_from": {
+   "at": "p. 346, leaf n7, and p. 244, leaf n5: liners 3/4 in. thick",
+   "is": "yes",
+   "of": "ee0bf1732498"
+  },
+  "surprise": {
+   "at": "p. 244, leaf n5: fitted with liners; plate XXIV, leaf n19, figs. 120 and 122",
+   "is": "yes",
+   "of": "1f84023271cc"
+  },
+  "why": {
+   "at": "p. 244, leaf n5",
+   "is": "yes",
+   "of": "df836d37f45a"
+  }
+ },
+ "Drains of the chest and saddle": {
+  "does": {
+   "at": "Dictionary p. 98, leaf n107, Port Cock",
+   "is": "yes",
+   "of": "2c4872e58ac0"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "47916a78d2ff"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "8dfe74a49214"
+  },
+  "size_from": {
+   "at": "it says assumed; the drains: plate XXIV, leaf n19, seen as a picture, fig. 120",
+   "is": "ours",
+   "of": "caff7fd4cf4e"
+  }
+ },
+ "Ends of the valve": {
+  "does": {
+   "at": "July 1914 p. 348, leaf n9: outside lap 1 5/16 in.",
+   "is": "yes",
+   "of": "4fc6a3ca9747"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "f8297beb0402"
+  },
+  "made": {
+   "at": "15 Sept. 1916 p. 244, leaf n5: drop forgings, purposely made as light as possible",
+   "is": "yes",
+   "of": "32a120c2968a"
+  },
+  "size_from": {
+   "at": "April 1915 p. 164, leaf n9, fig. 15 seen as a picture; the key is said to be assumed",
+   "is": "yes",
+   "of": "a174d306518b"
+  }
+ },
+ "Front cylinder cover": {
+  "does": {
+   "at": "p. 244, leaf n5, and p. 245, leaf n6: the guide is bolted to the front cylinder head",
+   "is": "yes",
+   "of": "1ab74fe44e64"
+  },
+  "fails": {
+   "at": "Fowler p. 169, leaf n174; p. 244, leaf n5",
+   "is": "yes",
+   "of": "4618f7f94a79"
+  },
+  "learned": {
+   "at": "April 1916 p. 178, leaf n15",
+   "is": "yes",
+   "of": "f07fbebc84f2"
+  },
+  "made": {
+   "at": "p. 244, leaf n5: cast steel; the rest is said to be assumed",
+   "is": "yes",
+   "of": "2e9d90981327"
+  },
+  "size_from": {
+   "at": "plate XXIV, leaf n19, seen as a picture, figs. 123 and 124; scaled parts are said",
+   "is": "yes",
+   "of": "63e94f2df09f"
+  },
+  "surprise": {
+   "at": "p. 244, leaf n5",
+   "is": "yes",
+   "of": "f180667bce38"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "e914dc35b20a"
+  }
+ },
+ "Front valve chest cover": {
+  "does": {
+   "at": "the sentence itself says: As we read",
+   "is": "ours",
+   "of": "621fd15b6bec"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "fee7ea46aedf"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "340c51173ce2"
+  },
+  "size_from": {
+   "at": "bore: p. 346, leaf n7; nose measured by us on plate XXVI, leaf n16; the rest assumed",
+   "is": "ours",
+   "of": "d93de8c1b67a"
+  },
+  "surprise": {
+   "at": "the sentence itself says: As we read",
+   "is": "ours",
+   "of": "c83faa6f9170"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "4e10137c8cdc"
+  }
+ },
+ "Guard over the valve rod end": {
+  "does": {
+   "at": "the sentence itself says: As we read",
+   "is": "ours",
+   "of": "b49c60decd69"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "22d015701032"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "091aad1bccdb"
+  },
+  "size_from": {
+   "at": "scaled by us on the photograph",
+   "is": "ours",
+   "of": "e8e5cddc5d3c"
+  }
+ },
+ "Guide of the valve crosshead": {
+  "does": {
+   "at": "p. 245, leaf n6: self-supporting, forming part of the steam chest head",
+   "is": "yes",
+   "of": "cfcfefad0665"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "bfaef1cc8928"
+  },
+  "made": {
+   "at": "p. 245, leaf n6: phosphor-bronze liners; the rest is said to be assumed",
+   "is": "yes",
+   "of": "b895de815aea"
+  },
+  "size_from": {
+   "at": "plate XXIV, leaf n20, seen as a picture, figs. 147 to 150; what is scaled, assumed and inferred is said",
+   "is": "yes",
+   "of": "31ab80b70d71"
+  },
+  "surprise": {
+   "at": "Feb. 1914 p. 67, leaf n10: a guide that forms part of the back steam chest head; plate XXIV, leaf n20, seen as a picture",
+   "is": "yes",
+   "of": "854cfa4b524a"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "5b8590d20a0c"
+  }
+ },
+ "Housing that guides the leading truck": {
+  "does": {
+   "at": "p. 108, leaf n125: this portion fits inside a casting attached to the underneath of the cylinder saddle",
+   "is": "yes",
+   "of": "faf7ce9d6c68"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "0cca505ed11a"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "78b093961431"
+  },
+  "size_from": {
+   "at": "plate VIII, leaf n128, figs. 29 to 31; assumed parts are said",
+   "is": "yes",
+   "of": "e35b1527c9dd"
+  },
+  "surprise": {
+   "at": "30 July 1915 p. 108, leaf n125: does not support a centre casting; vertical movement in this housing",
+   "is": "yes",
+   "of": "aad2077385bc"
+  },
+  "why": {
+   "at": "p. 108, leaf n125",
+   "is": "yes",
+   "of": "87b801b13301"
+  }
+ },
+ "Indicator plugs": {
+  "does": {
+   "at": "Dictionary p. 62, leaf n71, Indicator",
+   "is": "yes",
+   "of": "41f7f396e01a"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "d0b768eb2204"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "f23e4257c27f"
+  },
+  "size_from": {
+   "at": "fig. 664, leaf n390; size assumed",
+   "is": "ours",
+   "of": "34697c3a41b1"
+  },
+  "surprise": {
+   "at": "our words for the indicator",
+   "is": "ours",
+   "of": "a0df5c27a73e"
+  },
+  "why": {
+   "at": "Dictionary p. 62, leaf n71: used chiefly for testing purposes",
+   "is": "yes",
+   "of": "a10b92b106fc"
+  }
+ },
+ "Jacket and lagging of the cylinder": {
+  "does": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "28b614e2b63f"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "0dd188673a37"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "c07bb01bc144"
+  },
+  "size_from": {
+   "at": "scaled by us on the photograph; thickness assumed",
+   "is": "ours",
+   "of": "1d24731e15a3"
+  }
+ },
+ "Key between cylinder and frame": {
+  "does": {
+   "at": "p. 244, leaf n5: in addition to the bolted connections to the frames, keys are used",
+   "is": "yes",
+   "of": "ca0537cb1702"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "c2e75ff0f1f4"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "d1a82608349c"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "a44a75c7b13c"
+  }
+ },
+ "Oil pipes to valve and cylinder": {
+  "does": {
+   "at": "Proceedings 1915 p. 280, leaf n326, points 50 and 51",
+   "is": "yes",
+   "of": "439380414f57"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "f587fca4615f"
+  },
+  "learned": {
+   "at": "Proceedings 1915 p. 280, leaf n326, point 50: at least fifteen minutes before leaving time",
+   "is": "yes",
+   "of": "01c40a7c9e72"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "8dfe74a49214"
+  },
+  "size_from": {
+   "at": "it says assumed; the pipe: plate XXIV, leaf n19, figs. 119 and 120",
+   "is": "ours",
+   "of": "09c8e86602c1"
+  }
+ },
+ "Piston": {
+  "does": {
+   "at": "p. 113, leaf n8, fig. 9: Load 114,000 lb",
+   "is": "yes",
+   "of": "5327af8b2160"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "a860cbcf1854"
+  },
+  "made": {
+   "at": "p. 111, leaf n6: rolled steel of umbrella shape, extremely light section, known to be stronger; the rest is said to be assumed",
+   "is": "yes",
+   "of": "3ab413471fc2"
+  },
+  "size_from": {
+   "at": "p. 113, leaf n8, fig. 8 seen as a picture; the curve is said to be scaled",
+   "is": "yes",
+   "of": "aecda4183dd1"
+  },
+  "surprise": {
+   "at": "p. 113, leaf n8, fig. 8: 3 1/4",
+   "is": "yes",
+   "of": "8cd4ce4422ee"
+  },
+  "why": {
+   "at": "p. 111, leaf n6; 15 Sept. 1916 p. 245, leaf n6: its weight being supported by the rod",
+   "is": "yes",
+   "of": "ba9fc356a335"
+  }
+ },
+ "Piston nut": {
+  "does": {
+   "at": "15 Sept. 1916 p. 245, leaf n6: a nut, with lock washer, added merely to give additional security; ours is said",
+   "is": "yes",
+   "of": "2d5b6dd0cd7f"
+  },
+  "fails": {
+   "at": "Sinclair p. 154, leaf n204",
+   "is": "yes",
+   "of": "e50e51097b3e"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "f81a57ae00e4"
+  },
+  "size_from": {
+   "at": "p. 113, leaf n8, fig. 9: 4 in., 6 threads; the nut is assumed",
+   "is": "ours",
+   "of": "e9627b0f06b2"
+  },
+  "surprise": {
+   "at": "15 Sept. 1916 p. 245, leaf n6: made solely by shrinking the former on the latter",
+   "is": "yes",
+   "of": "61500a363595"
+  }
+ },
+ "Piston rings": {
+  "does": {
+   "at": "Dictionary p. 97, leaf n106, Piston Ring",
+   "is": "yes",
+   "of": "4b0bed678282"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "dc9517f82034"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "85194dfa090d"
+  },
+  "size_from": {
+   "at": "p. 113, leaf n8, fig. 8 seen as a picture",
+   "is": "yes",
+   "of": "60bc17378915"
+  },
+  "surprise": {
+   "at": "p. 113, leaf n8, fig. 8: turned 1/8 in. larger in diameter than bore and then cut to fit",
+   "is": "yes",
+   "of": "bc5e8f8ef2a9"
+  }
+ },
+ "Piston rod": {
+  "does": {
+   "at": "p. 113, leaf n8, Table VII: compression in main shank 10,400",
+   "is": "yes",
+   "of": "ce680d6e7e97"
+  },
+  "fails": {
+   "at": "Sinclair p. 146, leaf n196",
+   "is": "yes",
+   "of": "55868f1446c1"
+  },
+  "learned": {
+   "at": "Dictionary p. 72, leaf n81, rule 27: after January 1, 1916",
+   "is": "yes",
+   "of": "e1d7e7dddc26"
+  },
+  "made": {
+   "at": "p. 112, leaf n7; 15 Sept. 1916 pp. 244 and 245, leaf n6",
+   "is": "yes",
+   "of": "892088e4124c"
+  },
+  "size_from": {
+   "at": "p. 113, leaf n8, fig. 9 seen as a picture: 8 ft 9 3/4, 2 1/2, 5 3/4",
+   "is": "yes",
+   "of": "586363aad245"
+  },
+  "surprise": {
+   "at": "p. 112, leaf n7: hollow bored throughout its length",
+   "is": "yes",
+   "of": "12a6f018b247"
+  },
+  "why": {
+   "at": "the sentence itself says: By our sum",
+   "is": "ours",
+   "of": "365cd1ede38e"
+  }
+ },
+ "Piston rod packing": {
+  "does": {
+   "at": "Dictionary p. 92, leaf n101, Packing: a set of soft metal rings; the spring is as we drew it",
+   "is": "yes",
+   "of": "010c9ae0e3cf"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "25805f6228ba"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "4bcc4d3973fb"
+  },
+  "size_from": {
+   "at": "it says assumed; the box: plate XXIV, leaf n19, seen as a picture, fig. 126",
+   "is": "ours",
+   "of": "64fe6fcf78a7"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "0577a5ca4448"
+  }
+ },
+ "Piston valve": {
+  "does": {
+   "at": "July 1914 p. 348, leaf n9: greatest travel 7 in.; Dictionary p. 97, leaf n106",
+   "is": "yes",
+   "of": "489fc41350d5"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "a5a2e8225034"
+  },
+  "made": {
+   "at": "Feb. 1914 p. 67, leaf n10; 15 Sept. 1916 p. 244, leaf n5, says 119; ours is said",
+   "is": "yes",
+   "of": "293beb070ad3"
+  },
+  "size_from": {
+   "at": "April 1915 p. 164, leaf n9, fig. 15 seen as a picture",
+   "is": "yes",
+   "of": "880a7176e09a"
+  },
+  "surprise": {
+   "at": "Feb. 1914 p. 67, leaf n10",
+   "is": "yes",
+   "of": "2b411a4e4279"
+  },
+  "why": {
+   "at": "Feb. 1914 p. 67, leaf n10",
+   "is": "yes",
+   "of": "210052203661"
+  }
+ },
+ "Plug in the rod end": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "d38d42ebd1e4"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "0ef49c0eb9db"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "b1ff1bcf08b7"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "c30aad1ef798"
+  }
+ },
+ "Polished cap on the front cover": {
+  "does": {
+   "at": "the sentence itself says: As we read",
+   "is": "ours",
+   "of": "3918bd1b5ce8"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "e2895d0e24ee"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "417d27178d08"
+  },
+  "size_from": {
+   "at": "scaled by us on the photograph",
+   "is": "ours",
+   "of": "e8e5cddc5d3c"
+  }
+ },
+ "Relief valve on the cylinder": {
+  "does": {
+   "at": "Dictionary p. 101, leaf n110, Relief Valve",
+   "is": "yes",
+   "of": "186f4d6e03d2"
+  },
+  "fails": {
+   "at": "pp. 245 and 246, leaves n6 and n7: up to the present no really satisfactory valve has been evolved",
+   "is": "yes",
+   "of": "aa36c6f5030e"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "bc05b49e021f"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "c30aad1ef798"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "9101aa9228a3"
+  }
+ },
+ "Rods that work the cylinder cocks": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "1a7225557c26"
+  },
+  "fails": {
+   "at": "June 1920 p. 325, leaf n6",
+   "is": "yes",
+   "of": "13fab93879a6"
+  },
+  "learned": {
+   "at": "Dictionary p. 71, leaf n80, rule 19",
+   "is": "yes",
+   "of": "3ebb4cf0d29e"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "b16d52666b06"
+  },
+  "size_from": {
+   "at": "figs. 639 and 640, leaf n386, seen as a picture; sizes scaled or assumed",
+   "is": "ours",
+   "of": "8dfbfcd01a65"
+  }
+ },
+ "Rods through the valve": {
+  "does": {
+   "at": "the sentence itself says: As we read",
+   "is": "ours",
+   "of": "d9832462c377"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "02c6c973ba1c"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "89f5b756dfc0"
+  },
+  "size_from": {
+   "at": "April 1915 p. 164, leaf n9, fig. 15 seen as a picture; the nuts are said to be assumed",
+   "is": "yes",
+   "of": "fb340e4f9617"
+  }
+ },
+ "Screws that start a cover": {
+  "does": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "81f51706a273"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "8d8ec472ec2d"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "ea384baf9061"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "c30aad1ef798"
+  },
+  "surprise": {
+   "at": "the sentence itself says: As we drew them",
+   "is": "ours",
+   "of": "09fed458d0be"
+  }
+ },
+ "Seat of the exhaust stand": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "facb3887bf7e"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "52ed779f83c2"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "fef6cf9b3051"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "c30aad1ef798"
+  }
+ },
+ "Shoe on the tail rod": {
+  "does": {
+   "at": "Dictionary p. 51, leaf n60, Extended Piston Rod",
+   "is": "yes",
+   "of": "4f5aa9847bd0"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "f73f3d97374d"
+  },
+  "made": {
+   "at": "p. 245, leaf n6: a cylindrical bronze bearing; the rest is said to be assumed",
+   "is": "yes",
+   "of": "da22f65ef7e8"
+  },
+  "size_from": {
+   "at": "plate XXIV, leaf n20, seen as a picture, figs. 135 to 137; March 1915 p. 113, leaf n8, fig. 9A: 4 1/4",
+   "is": "yes",
+   "of": "35878f7251c7"
+  },
+  "surprise": {
+   "at": "p. 245, leaf n6: four different wearing surfaces",
+   "is": "yes",
+   "of": "bfc14c7746df"
+  },
+  "why": {
+   "at": "p. 245, leaf n6; Feb. 1914 p. 69, leaf n12",
+   "is": "yes",
+   "of": "c3afe9740e2a"
+  }
+ },
+ "Spring that opens the cocks": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "cc92c00a201f"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "8067c5cde597"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "556806d2df10"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "c30aad1ef798"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "aa233574a44d"
+  }
+ },
+ "Steam pipe joint": {
+  "does": {
+   "at": "plate XXIV, leaf n19, seen as a picture, fig. 120, and Dictionary p. 116, leaf n125, Steam Pipe",
+   "is": "yes",
+   "of": "5eef71f7c10a"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "08c49e2bba67"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "89f5b756dfc0"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "477027b6ef74"
+  }
+ },
+ "Studs round the cylinder covers": {
+  "does": {
+   "at": "Dictionary p. 41, leaf n50: cover held on by cylinder studs; the load is our sum",
+   "is": "yes",
+   "of": "8de3821243ef"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "a0344a00caa3"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "89f5b756dfc0"
+  },
+  "size_from": {
+   "at": "plate XXIV, leaf n19, seen as a picture, figs. 124 and 125: the holes",
+   "is": "yes",
+   "of": "069393f2bb2e"
+  }
+ },
+ "Swab on the piston rod": {
+  "does": {
+   "at": "Dictionary p. 97, leaf n106, Piston Rod Swab",
+   "is": "yes",
+   "of": "82f25174b10c"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "3524bea96ad6"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "c153c03c3635"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "c30aad1ef798"
+  }
+ },
+ "Tail tube oil plug": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "972f103dac67"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "ee418e760749"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "a7e729e6031b"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "c30aad1ef798"
+  }
+ },
+ "Tube over the tail rod": {
+  "does": {
+   "at": "p. 245, leaf n6: bolted to the front cylinder head, with a suitable cover to keep dirt from the bearing surfaces",
+   "is": "yes",
+   "of": "0e6c6a116dde"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "837280fbfffe"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "97d89f7ab7c8"
+  },
+  "size_from": {
+   "at": "scaled by us on the photograph, leaf n4; the track: plate XXIV, leaf n20, seen as a picture, fig. 140",
+   "is": "ours",
+   "of": "56391f2478f7"
+  },
+  "surprise": {
+   "at": "p. 245, leaf n6: extended through the front cylinder heads",
+   "is": "yes",
+   "of": "63bda9a14d3b"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "f0221f81c46f"
+  }
+ },
+ "Vacuum relief valve": {
+  "does": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "f55e03c5e341"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "d7ea0b75b510"
+  },
+  "learned": {
+   "at": "Proceedings 1915 p. 281, leaf n327, point 55",
+   "is": "yes",
+   "of": "f69e95911dee"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "b10ee17fe4ac"
+  },
+  "size_from": {
+   "at": "scaled by us on the photograph, leaf n4",
+   "is": "ours",
+   "of": "8ebaec3fffab"
+  },
+  "surprise": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "a67bc0208e9b"
+  }
+ },
+ "Valve chest lining": {
+  "does": {
+   "at": "Machinery No. 81 pp. 24 and 36, leaves n109 and n121",
+   "is": "yes",
+   "of": "a579c7e6cf26"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "5a93a22c8cc7"
+  },
+  "learned": {
+   "at": "April 1915 p. 164, leaf n9, fig. 15: New 12, 1st boring 12 1/8, 2nd boring 12 1/4",
+   "is": "yes",
+   "of": "ed1431278189"
+  },
+  "made": {
+   "at": "Machinery No. 81 pp. 36 and 37, leaves n121 and n122",
+   "is": "yes",
+   "of": "9e766a019c54"
+  },
+  "size_from": {
+   "at": "4 August p. 99, leaf n6: 12 in. valve, 2 1/8 and 2 1/16 in.; the ends are said to be assumed",
+   "is": "yes",
+   "of": "20f850ef3b4f"
+  },
+  "why": {
+   "at": "Machinery No. 81 p. 24, leaf n109",
+   "is": "yes",
+   "of": "db0b7b3e6677"
+  }
+ },
+ "Valve rings": {
+  "does": {
+   "at": "Dictionary p. 97, leaf n106, Piston Ring; fig. 15",
+   "is": "yes",
+   "of": "e294d8b59bf7"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "8e8db1d3b7be"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "6efe127a71ff"
+  },
+  "size_from": {
+   "at": "April 1915 p. 164, leaf n9, fig. 15 seen as a picture",
+   "is": "yes",
+   "of": "880a7176e09a"
+  },
+  "surprise": {
+   "at": "Feb. 1914 p. 67, leaf n10: snap rings of Z section and an inside lip",
+   "is": "yes",
+   "of": "1b671286a50b"
+  },
+  "why": {
+   "at": "Feb. 1914 p. 67, leaf n10",
+   "is": "yes",
+   "of": "de16096986a1"
+  }
+ },
+ "Valve rod": {
+  "does": {
+   "at": "April 1915 p. 163, leaf n8, fig. 14: Valve Stem must bottom in pocket as shown",
+   "is": "yes",
+   "of": "4ae11f25e15c"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "033bb31871bd"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "53ead023b42f"
+  },
+  "size_from": {
+   "at": "April 1915 p. 163, leaf n8, fig. 14: 2 in.; the rest is said",
+   "is": "yes",
+   "of": "f1d307923b70"
+  }
+ }
+}

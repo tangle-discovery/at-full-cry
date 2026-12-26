@@ -1,0 +1,2249 @@
+{
+ "Air gauge": {
+  "does": {
+   "at": "p. 29, n32",
+   "is": "yes",
+   "of": "c65eb9ee4b24"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "f398677500f0"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "56c4fa5667ac"
+  },
+  "size_from": {
+   "at": "fig. 74, n7: one large and two small dials in one plate; which is which is our reading",
+   "is": "yes",
+   "of": "d2a9fe8cf854"
+  },
+  "surprise": {
+   "at": "p. 29, n32: duplex gauge",
+   "is": "yes",
+   "of": "f833af8bbfbb"
+  },
+  "why": {
+   "at": "p. 30, n33: the amount of reduction is indicated by the black hand of gauge No. 1",
+   "is": "yes",
+   "of": "e85cd8701598"
+  }
+ },
+ "Air manifold": {
+  "does": {
+   "at": "the sentence says so itself: \"Our guess\"",
+   "is": "ours",
+   "of": "63b82ae1904f"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "b39e729e7474"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b2c3578841fd"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Air register": {
+  "does": {
+   "at": "fig. 74, n7: round plate with holes in the door; rule 21, p. 273: admission of air through the door",
+   "is": "yes",
+   "of": "97390fb62d09"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d40e6712054c"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "245f4f688e57"
+  },
+  "size_from": {
+   "at": "fig. 74, n7",
+   "is": "yes",
+   "of": "8f6d9e8db2bb"
+  },
+  "why": {
+   "at": "p. 273, n319, rules 21 and 23",
+   "is": "yes",
+   "of": "c5067bedde93"
+  }
+ },
+ "Arch tube plugs": {
+  "does": {
+   "at": "Engineering 18 August 1916 p. 147, n6, read for the firebox: four water tubes; rule 46, p. 15, n19: arch plugs",
+   "is": "yes",
+   "of": "dcd09a2d216e"
+  },
+  "fails": {
+   "at": "January 1914 p. 13, n12: 20 failures, 3 killed, 27 injured, 15 by improper application or neglect",
+   "is": "yes",
+   "of": "c7134cfcea81"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "f5172070bf27"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "42d11cd5b457"
+  },
+  "why": {
+   "at": "rules 46 and 47, p. 15, n19",
+   "is": "yes",
+   "of": "cd00a53d970b"
+  }
+ },
+ "Badge plate": {
+  "does": {
+   "at": "rule 32, p. 13, n17; July 1914 p. 347, n8: 205",
+   "is": "yes",
+   "of": "d4a49e858619"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "60384fdbabdb"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0aa2dbab64de"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "5b1176f6d3b3"
+  },
+  "why": {
+   "at": "rule 32, p. 13, n17",
+   "is": "yes",
+   "of": "ea4115acc564"
+  }
+ },
+ "Ball thrust bearings of the reverse screw": {
+  "does": {
+   "at": "February 1914 p. 67, n10: two Hess-Bright thrust bearings; Engineering 29 September 1916 p. 295, n4: the end thrust is taken by a roller bearing",
+   "is": "yes",
+   "of": "24c6f732658d"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "a607bf380cc1"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "26cc81723344"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Scaled\"",
+   "is": "ours",
+   "of": "11392ef55ce5"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "9182aae00089"
+  }
+ },
+ "Bed of the reverse gear": {
+  "does": {
+   "at": "plate XXVI figs. 172 and 174, n16; fig. 74, n7",
+   "is": "yes",
+   "of": "19f3086c18c8"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "fb6b7c8357da"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a5d8a0543f5b"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "b9d0ded989a1"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"We assume\"",
+   "is": "ours",
+   "of": "a76bb5531bd6"
+  }
+ },
+ "Blower valve": {
+  "does": {
+   "at": "p. 14, n23",
+   "is": "yes",
+   "of": "3ddb25d45f7e"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ec4e652dd69a"
+  },
+  "learned": {
+   "at": "p. 15, n14: as soon as the throttle is closed ... put on the blower lightly",
+   "is": "yes",
+   "of": "bbec10432a37"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "3180d732cd70"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "c0935e300a36"
+  }
+ },
+ "Boiler connection of the steam gauge": {
+  "does": {
+   "at": "rule 29, p. 12, n16",
+   "is": "yes",
+   "of": "a1be39c6c3bc"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ad93ed3ccfdc"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "691bcdd4fd5d"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1db0e5664de4"
+  },
+  "why": {
+   "at": "rule 29, p. 12, n16",
+   "is": "yes",
+   "of": "38cc4be84daf"
+  }
+ },
+ "Brake cylinder gauge": {
+  "does": {
+   "at": "p. 30, n33: red to the brake-cylinder pipe, black to the brake pipe; ours is said to be wrong",
+   "is": "yes",
+   "of": "6d36eafd98ad"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "aa19466ad069"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "56c4fa5667ac"
+  },
+  "size_from": {
+   "at": "fig. 74, n7",
+   "is": "yes",
+   "of": "d2a9fe8cf854"
+  },
+  "why": {
+   "at": "p. 30, n33 and p. 182, n237",
+   "is": "yes",
+   "of": "483f63b83e52"
+  }
+ },
+ "Brake pipes": {
+  "does": {
+   "at": "p. 50, n59; fig. 1410, n580",
+   "is": "yes",
+   "of": "d9485e2c1a9a"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "8ed3650f8158"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d641bb04a0a5"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "c5df00f2ebad"
+  }
+ },
+ "Cab turret": {
+  "does": {
+   "at": "p. 29, n38: one main valve",
+   "is": "yes",
+   "of": "e874934aad0f"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "9945eb896861"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b2c3578841fd"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "why": {
+   "at": "p. 29, n38: when closed, shuts off all steam supply from the auxiliary devices",
+   "is": "yes",
+   "of": "16f88b4796c6"
+  }
+ },
+ "Cylinder cock lever": {
+  "does": {
+   "at": "the sentence says so itself: \"We assume\"",
+   "is": "ours",
+   "of": "ae7ebc822c33"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "0f2baec8dbbf"
+  },
+  "learned": {
+   "at": "rule 49, p. 280, n326",
+   "is": "yes",
+   "of": "0403b518c292"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b78f246d1990"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "e802e140ee22"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ffbc75cd0916"
+  }
+ },
+ "Delivery pipes": {
+  "does": {
+   "at": "fig. 74, n7",
+   "is": "yes",
+   "of": "96260f331366"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e2f5502ce5c7"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "763330600a44"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "e9018844f653"
+  }
+ },
+ "Door latch": {
+  "does": {
+   "at": "fig. 74, n7: bar across the door, handle, keeper",
+   "is": "yes",
+   "of": "c88e59d419d5"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "449eaaf3655b"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b78f246d1990"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "6ae1e786bf81"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "a8916428701e"
+  }
+ },
+ "Double-heading cock": {
+  "does": {
+   "at": "p. 182, n237; p. 21, n24",
+   "is": "yes",
+   "of": "565bf09c8abe"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "295b760e3748"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a17dc9c6ab09"
+  },
+  "size_from": {
+   "at": "leaf n280: a common 1-inch cut-out cock; the rest says assumed",
+   "is": "yes",
+   "of": "524d57b1265f"
+  },
+  "why": {
+   "at": "p. 178, n233 and leaf n281: closed, handle in running position",
+   "is": "yes",
+   "of": "8f33806d9ab3"
+  }
+ },
+ "Drip funnel": {
+  "does": {
+   "at": "April 1915 p. 190, n35; fig. 74, n7",
+   "is": "yes",
+   "of": "3960746ca4b0"
+  },
+  "fails": {
+   "at": "p. 190, n35: dripper pipes become obstructed and fill, in which event the sound of water and steam are identical",
+   "is": "yes",
+   "of": "93573b42925f"
+  },
+  "learned": {
+   "at": "p. 190, n35",
+   "is": "yes",
+   "of": "5571490d4133"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "267dac1865d6"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "8544f306d607"
+  },
+  "why": {
+   "at": "p. 190, n35: should not be located so close",
+   "is": "yes",
+   "of": "6304d4438e38"
+  }
+ },
+ "Engineer's brake valve": {
+  "does": {
+   "at": "p. 50, n59: connections to main reservoir and brake pipe; pocket book leaf n271: reduced to cause the brakes of the train to apply",
+   "is": "yes",
+   "of": "0605c11cd0f2"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e3afa0297439"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "9060e142de93"
+  },
+  "size_from": {
+   "at": "figs. 74 and 75, n7",
+   "is": "yes",
+   "of": "538c50f11fd1"
+  },
+  "surprise": {
+   "at": "E-T pocket book p. 271 leaf: brake-pipe pressure is reduced to apply",
+   "is": "yes",
+   "of": "1fd426c52a46"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "376ee6d4ac80"
+  }
+ },
+ "Equalizing reservoir": {
+  "does": {
+   "at": "p. 50, n59: Equalizing Reservoir",
+   "is": "yes",
+   "of": "7e5cd26f2766"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "79f66ac515c2"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "cf1b41e941e7"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "2f422ace80cf"
+  },
+  "surprise": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "3b8707e9bf00"
+  },
+  "why": {
+   "at": "p. 50, n59: an emergency application would be liable to occur even with a light reduction",
+   "is": "yes",
+   "of": "274b2b9111dd"
+  }
+ },
+ "Feed check valves": {
+  "does": {
+   "at": "p. 15, n24: opening against boiler pressure to admit water; p. 31, n40: self-closing; fig. 74, n7: one on each side",
+   "is": "yes",
+   "of": "adbb05fa28db"
+  },
+  "fails": {
+   "at": "Sinclair p. 34, n84",
+   "is": "yes",
+   "of": "145cf3a66cac"
+  },
+  "learned": {
+   "at": "Fowler p. 139, n144",
+   "is": "yes",
+   "of": "e36c2f4dfa7b"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d69f2eee841d"
+  },
+  "size_from": {
+   "at": "fig. 74, n7: 1 ft 10 3/4 in twice, 1 ft 9 in",
+   "is": "yes",
+   "of": "b17e3644e316"
+  },
+  "surprise": {
+   "at": "p. 15, n24: Boiler Check Valve; p. 31, n40",
+   "is": "yes",
+   "of": "fcc93195dcd3"
+  }
+ },
+ "Feed regulator": {
+  "does": {
+   "at": "Sinclair p. 324, n376: regulating-valves",
+   "is": "yes",
+   "of": "5d921102d2e4"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e089ea64befa"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d47806ae6c68"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Feed valve": {
+  "does": {
+   "at": "p. 52, n61: automatically maintains the pressure",
+   "is": "yes",
+   "of": "3721c0fa7177"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "3bd1f7757875"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "33ebc81358d3"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "6d2c5e351884"
+  }
+ },
+ "Fire door": {
+  "does": {
+   "at": "p. 194, fig. 74, n7: one leaf, hinge on the right; rules 21 and 28, p. 273: air through the door",
+   "is": "yes",
+   "of": "00d1833ad894"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "385f0d6e1729"
+  },
+  "learned": {
+   "at": "p. 15, n14: put on the blower lightly and open the fire door one-half inch; prevents dense black smoke",
+   "is": "yes",
+   "of": "72169e7bd364"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "8db0ff43d312"
+  },
+  "size_from": {
+   "at": "Engineering 4 August 1916 p. 98, n5, read for the firebox; leaf says assumed",
+   "is": "yes",
+   "of": "bf2d48722e19"
+  },
+  "surprise": {
+   "at": "p. 273, n319, rules 21 and 22: on the latch between each shovelful",
+   "is": "yes",
+   "of": "d89ed8d343db"
+  },
+  "why": {
+   "at": "p. 273, n319, rules 21 and 22",
+   "is": "yes",
+   "of": "1899f5bbddea"
+  }
+ },
+ "Fire door frame": {
+  "does": {
+   "at": "fig. 74, n7: ring round the hole, hinge and keeper on it",
+   "is": "yes",
+   "of": "f5d6473377e2"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "4a0ba1fcf29a"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b2c3578841fd"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "e81016c46cbe"
+  }
+ },
+ "Fire door liner": {
+  "does": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "e8e1ee80049d"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "4816287b4a0d"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "4f87f3f747ec"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Gauge board": {
+  "does": {
+   "at": "the sentence says so itself: \"Our guess\"",
+   "is": "ours",
+   "of": "e452b08c93b7"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "b1d94201092c"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "fe4ec0abd457"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Gauge cocks": {
+  "does": {
+   "at": "p. 195, n8: three gauge cocks; Fowler p. 109, n114",
+   "is": "yes",
+   "of": "0ae0d4767e39"
+  },
+  "fails": {
+   "at": "October 1920 p. 632, n15: 4 in.",
+   "is": "yes",
+   "of": "c76c42671ff3"
+  },
+  "learned": {
+   "at": "rule 40, p. 14, n18",
+   "is": "yes",
+   "of": "04f34c5ddec1"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "3180d732cd70"
+  },
+  "size_from": {
+   "at": "fig. 78, n7; p. 195, n8: three, right-hand side",
+   "is": "yes",
+   "of": "f5e32d4ca601"
+  },
+  "surprise": {
+   "at": "Fowler p. 109, n114: by the sound",
+   "is": "yes",
+   "of": "53165d5cc85a"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "f985745b24d5"
+  }
+ },
+ "Gauge lamp": {
+  "does": {
+   "at": "rule 42, p. 14, n18; p. 72, n81: Cab Lights; the oil flame: assumed in made",
+   "is": "yes",
+   "of": "20f0467f184e"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d53343fdfb89"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b436fe7d2ae4"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "why": {
+   "at": "rule 42, p. 14, n18",
+   "is": "yes",
+   "of": "0ac167ff90b1"
+  }
+ },
+ "Gauge pipes": {
+  "does": {
+   "at": "p. 30, n33: red hand to the brake-cylinder pipe",
+   "is": "yes",
+   "of": "95843e9cdd89"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "c068fe71cc3b"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d641bb04a0a5"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "cd2dd25b98a1"
+  }
+ },
+ "Gauge siphon": {
+  "does": {
+   "at": "p. 112, n121",
+   "is": "yes",
+   "of": "528214630454"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "3b69cc00e926"
+  },
+  "learned": {
+   "at": "rule 29, p. 12, n16",
+   "is": "yes",
+   "of": "defe1f36db1b"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "fd43f443931f"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "surprise": {
+   "at": "p. 112, n121: only water can actually enter the bent tube",
+   "is": "yes",
+   "of": "dff24aeac2a6"
+  },
+  "why": {
+   "at": "rule 29, p. 12, n16: to prevent steam entering the gauge",
+   "is": "yes",
+   "of": "fc00ec899449"
+  }
+ },
+ "Gauge test valve": {
+  "does": {
+   "at": "the sentence says so itself: \"We assume\"",
+   "is": "ours",
+   "of": "c9dd67add477"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "b2211faace90"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "837608874e54"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Grate shakers": {
+  "does": {
+   "at": "Engineering p. 149, n8: arranged to be shaken in four sections",
+   "is": "yes",
+   "of": "6461e4db21d4"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "bc8bdf0649f9"
+  },
+  "learned": {
+   "at": "rule 33, pp. 277-278, n323 and n324",
+   "is": "yes",
+   "of": "ba8834a143ff"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b78f246d1990"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "e73ad1efa97b"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "b86d39caa70b"
+  }
+ },
+ "Hand lantern": {
+  "does": {
+   "at": "the sentence says so itself: \"We assume\"",
+   "is": "ours",
+   "of": "c2b82c24a573"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e5080165f423"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d416a1c3a85b"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Hood over the fire door": {
+  "does": {
+   "at": "the sentence says so itself: \"We guess\"",
+   "is": "ours",
+   "of": "482b8847c9c0"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "113a36850ae7"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "97aedb3e9671"
+  },
+  "size_from": {
+   "at": "fig. 74, n7: curved plate with two screws over the door",
+   "is": "yes",
+   "of": "afa16ffe51f5"
+  }
+ },
+ "Independent brake valve": {
+  "does": {
+   "at": "p. 62, n71",
+   "is": "yes",
+   "of": "f579b81c2ff6"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "b023cfe8e5b4"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "fda4e4614a8b"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "053e7a46c619"
+  }
+ },
+ "Injector": {
+  "does": {
+   "at": "p. 62, n71",
+   "is": "yes",
+   "of": "aebc4677b1f4"
+  },
+  "fails": {
+   "at": "Fowler p. 139, n144",
+   "is": "yes",
+   "of": "7f5ccf00de00"
+  },
+  "learned": {
+   "at": "Kneass pp. 4-5, n15 and n16",
+   "is": "yes",
+   "of": "ae631adfad1b"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "31b135117b28"
+  },
+  "size_from": {
+   "at": "fig. 1353, n563; figs. 74 and 75, n7",
+   "is": "yes",
+   "of": "4d2008d80e8c"
+  },
+  "surprise": {
+   "at": "p. 62, n71; fig. 1353, n563",
+   "is": "yes",
+   "of": "624e08487bd8"
+  }
+ },
+ "Injector starting lever": {
+  "does": {
+   "at": "p. 144, n155: To start: pull out the lever; in lifting hot water it is best to pull slowly",
+   "is": "yes",
+   "of": "84220447c0a1"
+  },
+  "fails": {
+   "at": "Fowler p. 137, n142",
+   "is": "yes",
+   "of": "c03a8b334ad8"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "cc6cabcc2ca2"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "234b1a2222fc"
+  },
+  "why": {
+   "at": "fig. 74, n7: one on each side",
+   "is": "yes",
+   "of": "1edeec94b833"
+  }
+ },
+ "Injector steam pipe": {
+  "does": {
+   "at": "fig. 74, n7; Dictionary p. 29, n38",
+   "is": "yes",
+   "of": "35fbcb3459e2"
+  },
+  "fails": {
+   "at": "January 1914 p. 13, n12: 36, 47, 24 at the brazed collar; April 1915 p. 191, n36, case 6, between July 1914 and March 1915",
+   "is": "yes",
+   "of": "d4e9d0a62efb"
+  },
+  "learned": {
+   "at": "April 1915 p. 191, n36; January 1916 p. 41, n42",
+   "is": "yes",
+   "of": "78b0b5e77f8a"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d641bb04a0a5"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "430bf6790a3e"
+  },
+  "surprise": {
+   "at": "April 1915 p. 191, n36, case 6",
+   "is": "yes",
+   "of": "7baee7b230e9"
+  }
+ },
+ "Injector steam valve": {
+  "does": {
+   "at": "p. 62, n71: a jet of steam",
+   "is": "yes",
+   "of": "34021232efea"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "661671c51497"
+  },
+  "learned": {
+   "at": "questions 184 and 185, p. 58, n61; the second sentence says ours",
+   "is": "yes",
+   "of": "685584d1cb87"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "3180d732cd70"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "why": {
+   "at": "question 185, p. 58, n61: a third less heat is required",
+   "is": "yes",
+   "of": "c89b7ff24932"
+  }
+ },
+ "Inspection form": {
+  "does": {
+   "at": "rule 52, p. 16, n20: under glass in a conspicuous place in the cab",
+   "is": "yes",
+   "of": "d8356d042f65"
+  },
+  "fails": {
+   "at": "rule 52, p. 16, n20",
+   "is": "yes",
+   "of": "585f903fa6a5"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "bd8cf1b0852f"
+  },
+  "size_from": {
+   "at": "rules 51 and 52, p. 16, n20",
+   "is": "yes",
+   "of": "ecd32317d186"
+  }
+ },
+ "Long oil can": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "3b1961db127c"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "bce08a8ae718"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "df3f7e57b3de"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Lubricator": {
+  "does": {
+   "at": "Sinclair p. 320, n372",
+   "is": "yes",
+   "of": "576025f61685"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e964293bf1a9"
+  },
+  "learned": {
+   "at": "rule 50, p. 280, n326",
+   "is": "yes",
+   "of": "56cf3a885d73"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ccb205f35b56"
+  },
+  "size_from": {
+   "at": "fig. 75, n7: five outlets",
+   "is": "yes",
+   "of": "f61960ffcd20"
+  },
+  "surprise": {
+   "at": "Sinclair p. 320, n372: a drop of oil for every drop of water",
+   "is": "yes",
+   "of": "de991e462388"
+  },
+  "why": {
+   "at": "rule 50, p. 280, n326",
+   "is": "yes",
+   "of": "ec98cb1eb642"
+  }
+ },
+ "Lubricator steam valve": {
+  "does": {
+   "at": "Sinclair p. 320, n372",
+   "is": "yes",
+   "of": "1a3b0551c35d"
+  },
+  "fails": {
+   "at": "Fowler pp. 147-148, n152 and n153",
+   "is": "yes",
+   "of": "423a66c64e8c"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "3180d732cd70"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "why": {
+   "at": "Sinclair p. 325, n377: restriction of the live-steam supply may cause irregular feeding; have the steam-valve wide open",
+   "is": "yes",
+   "of": "2cc803bd330f"
+  }
+ },
+ "Oil level glass": {
+  "does": {
+   "at": "the sentence says so itself: \"We take\"",
+   "is": "ours",
+   "of": "e5801221ecd9"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "6f1aebd086a7"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a9156cdf9901"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Oil pipes from the lubricator": {
+  "does": {
+   "at": "the sentence says so itself: \"We assume\"",
+   "is": "ours",
+   "of": "5690208be821"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "904b06f8aa54"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d641bb04a0a5"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "cd2dd25b98a1"
+  },
+  "why": {
+   "at": "Sinclair p. 325, n377",
+   "is": "yes",
+   "of": "e09c39a2428c"
+  }
+ },
+ "Overflow pipe": {
+  "does": {
+   "at": "Kneass pp. 4-5, n15 and n16",
+   "is": "yes",
+   "of": "f8de79d5332c"
+  },
+  "fails": {
+   "at": "Fowler pp. 138-139, n143 and n144",
+   "is": "yes",
+   "of": "4dc1722eccd2"
+  },
+  "learned": {
+   "at": "Kneass pp. 4-5, n15 and n16: overflow dry",
+   "is": "yes",
+   "of": "e63532bc60d1"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d641bb04a0a5"
+  },
+  "size_from": {
+   "at": "fig. 74, n7: 3 in W.I. overflow pipe",
+   "is": "yes",
+   "of": "a3b043cc67b4"
+  }
+ },
+ "Overflow valve": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "43ed83d1c738"
+  },
+  "fails": {
+   "at": "Fowler p. 139, n144",
+   "is": "yes",
+   "of": "5493fe157b5c"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "21da12cc3d21"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "234b1a2222fc"
+  }
+ },
+ "Pipe clamps": {
+  "does": {
+   "at": "fig. 1410, p. 573, n580, note 3: clamp all pipes so they cannot vibrate",
+   "is": "yes",
+   "of": "8a0daae856cd"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "8d400929a712"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1eb17c2fe6f0"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "why": {
+   "at": "fig. 1410, n580, note 3: clamp all pipes so they cannot vibrate",
+   "is": "yes",
+   "of": "06e48ae6749b"
+  }
+ },
+ "Pipes of the engine brake": {
+  "does": {
+   "at": "fig. 1410, p. 573, n580: pipes from the independent brake valve to the distributing valve",
+   "is": "yes",
+   "of": "173fbc4f4c18"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "99475edf3b51"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d641bb04a0a5"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "c5df00f2ebad"
+  }
+ },
+ "Pipes to the pump governor": {
+  "does": {
+   "at": "fig. 45, n213 and n214: feed valve pipe and pipe to the automatic brake valve at the excess-pressure top",
+   "is": "yes",
+   "of": "c82dfeffe5af"
+  },
+  "fails": {
+   "at": "p. 188, n243",
+   "is": "yes",
+   "of": "d95ee5ea7eb7"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "35396f62fe5d"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "926fc6281634"
+  },
+  "why": {
+   "at": "n214: only 20 pounds or so in excess; released in application",
+   "is": "yes",
+   "of": "d4dabcca5293"
+  }
+ },
+ "Reach rod pin": {
+  "does": {
+   "at": "the sentence says so itself: \"our guess\"",
+   "is": "ours",
+   "of": "3101bf382a99"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "72a5319bd29e"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a700707ca5d7"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "5807998f64e1"
+  }
+ },
+ "Reducing valve": {
+  "does": {
+   "at": "E-T pocket book leaf n28; Dictionary p. 128, n137",
+   "is": "yes",
+   "of": "caad06cc950d"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ebabf7439c74"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "35b4420d351a"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "f6430ae34553"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "baea4ad08b3b"
+  }
+ },
+ "Reverse indicator": {
+  "does": {
+   "at": "plate XXVI fig. 173, n16: marks 60 to 20, 0, 20 to 60 on the upper bar",
+   "is": "yes",
+   "of": "4629e5e48b19"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "aa0a4da73bd6"
+  },
+  "learned": {
+   "at": "p. 267, n313",
+   "is": "yes",
+   "of": "a2b206c1aa3a"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "86fb8e4050d5"
+  },
+  "size_from": {
+   "at": "plate XXVI fig. 173, n16; the rest says our",
+   "is": "yes",
+   "of": "e3320cb009db"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ad3d18f3c74e"
+  }
+ },
+ "Reverse latch": {
+  "does": {
+   "at": "plate XXVI figs. 172 and 174, n16: toothed wheel, plunger and spring",
+   "is": "yes",
+   "of": "02b849cbaf0b"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "4f663e1026e7"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "e006a7980bbf"
+  },
+  "size_from": {
+   "at": "plate XXVI, n16; size says assumed",
+   "is": "yes",
+   "of": "70518b83ec3b"
+  }
+ },
+ "Reverse screw": {
+  "does": {
+   "at": "plate XXVI figs. 172 to 174, n16",
+   "is": "yes",
+   "of": "5e8937760759"
+  },
+  "fails": {
+   "at": "p. 295, n4: the only trouble experienced being due to the wear of the nut",
+   "is": "yes",
+   "of": "be9fa1b7d8af"
+  },
+  "learned": {
+   "at": "p. 295, n4: now standard for modern locomotives in road service",
+   "is": "yes",
+   "of": "46489c42e484"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "e094d9a19355"
+  },
+  "size_from": {
+   "at": "plate XXVI fig. 173, n16: 3 1/2",
+   "is": "yes",
+   "of": "9654a28369ee"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "1c47d6a6c30f"
+  }
+ },
+ "Reversing wheel": {
+  "does": {
+   "at": "plate XXVI fig. 173, n16: scale 60 to 0 to 60",
+   "is": "yes",
+   "of": "40b1c4ca33ea"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "360b7b10b946"
+  },
+  "learned": {
+   "at": "July 1914 p. 345, n6: better opportunity to observe signals",
+   "is": "yes",
+   "of": "a2d8e9db6cdc"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0b6624825c04"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Scaled\"",
+   "is": "ours",
+   "of": "f2f4c5a2230e"
+  },
+  "surprise": {
+   "at": "July 1914 p. 345, n6: not necessary to provide space to move the reverse lever; plate XXVI, n16",
+   "is": "yes",
+   "of": "da45356249e6"
+  },
+  "why": {
+   "at": "July 1914 p. 345, n6",
+   "is": "yes",
+   "of": "53594cb8992c"
+  }
+ },
+ "Sander valve": {
+  "does": {
+   "at": "p. 98, n107 and p. 109, n118",
+   "is": "yes",
+   "of": "d6498a2e909f"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "29c8029e1f10"
+  },
+  "learned": {
+   "at": "Fowler pp. 168-169, n173 and n174",
+   "is": "yes",
+   "of": "20a606c5083c"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "837608874e54"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a059c5a7c341"
+  }
+ },
+ "Shovel plate": {
+  "does": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "95ad84ce7669"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "813065330ae0"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0a9ccbb9b7f0"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "2e07cd9eb345"
+  }
+ },
+ "Sight feed": {
+  "does": {
+   "at": "Sinclair p. 321, n373: a drop of oil rising through a glass tube of water",
+   "is": "yes",
+   "of": "dd355853ac3c"
+  },
+  "fails": {
+   "at": "Sinclair p. 325, n377; Fowler p. 147, n152",
+   "is": "yes",
+   "of": "6f3d4a77ebbe"
+  },
+  "learned": {
+   "at": "Sinclair p. 319, n371",
+   "is": "yes",
+   "of": "df95c6791f03"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ac00a7089a3e"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a4894cf2ecd3"
+  },
+  "surprise": {
+   "at": "Sinclair p. 320, n372",
+   "is": "yes",
+   "of": "b9dd8fbb5ed1"
+  }
+ },
+ "Squirt hose": {
+  "does": {
+   "at": "p. 115, n124: Squirt Hose",
+   "is": "yes",
+   "of": "952dc0d5606f"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "f3d3b27490d1"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "30e30ef83941"
+  },
+  "size_from": {
+   "at": "fig. 76, n7",
+   "is": "yes",
+   "of": "cac80eb3ddea"
+  },
+  "surprise": {
+   "at": "p. 115, n124: sprinkling coal in the tender",
+   "is": "yes",
+   "of": "a25ffa511a42"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "917b077522d9"
+  }
+ },
+ "Steam gauge": {
+  "does": {
+   "at": "p. 116, n125: Steam Gage",
+   "is": "yes",
+   "of": "6da3d4d3d5cb"
+  },
+  "fails": {
+   "at": "Sinclair p. 66, n116",
+   "is": "yes",
+   "of": "8b01b5baf228"
+  },
+  "learned": {
+   "at": "Fowler p. 152, n157: run completed by the indications of the safety valve",
+   "is": "yes",
+   "of": "6187856108b2"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "56c4fa5667ac"
+  },
+  "size_from": {
+   "at": "fig. 74, n7: 2 ft 6 1/4 in up; place read there",
+   "is": "yes",
+   "of": "10fc93273076"
+  },
+  "surprise": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "a76063d17c06"
+  },
+  "why": {
+   "at": "rules 28 and 30, p. 12, n16",
+   "is": "yes",
+   "of": "675658b4fd88"
+  }
+ },
+ "Steam heat gauge": {
+  "does": {
+   "at": "p. 116, n125: Steam Heat Gage",
+   "is": "yes",
+   "of": "b493617f8c36"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "54ab3a7165a7"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "56c4fa5667ac"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "53baca648ce4"
+  },
+  "why": {
+   "at": "p. 116, n125: through a reducing valve; to ascertain the pressure of steam used",
+   "is": "yes",
+   "of": "5f514b7f8973"
+  }
+ },
+ "Steam heat valve": {
+  "does": {
+   "at": "p. 116, n125",
+   "is": "yes",
+   "of": "b0c4dc08d5c2"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "6dede8c98a22"
+  },
+  "learned": {
+   "at": "p. 116, n125: according to the requirements of weather and length of train",
+   "is": "yes",
+   "of": "3681e932e1a4"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "3180d732cd70"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "surprise": {
+   "at": "p. 116, n125: Steam Heat Apparatus",
+   "is": "yes",
+   "of": "ccc84ed22fe7"
+  },
+  "why": {
+   "at": "Sinclair question 108, leaf n445",
+   "is": "yes",
+   "of": "25d23a869eed"
+  }
+ },
+ "Steam to the air pump": {
+  "does": {
+   "at": "p. 29, n38: steam to the air compressor; rule 53, p. 280 of the fuel report, n326: should not be moved without the required air pressure",
+   "is": "yes",
+   "of": "e0a23556ea28"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "2e4892b28703"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "3180d732cd70"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Steam turret": {
+  "does": {
+   "at": "p. 29, n38: injectors, air compressor, blower, steam heat",
+   "is": "yes",
+   "of": "389f42ffcc96"
+  },
+  "fails": {
+   "at": "Sinclair p. 325, n377: often not large enough; restricted supply may cause irregular feeding",
+   "is": "yes",
+   "of": "179ff6ccecc3"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b2c3578841fd"
+  },
+  "size_from": {
+   "at": "figs. 74 and 75, n7",
+   "is": "yes",
+   "of": "58fdc37b4b2a"
+  },
+  "surprise": {
+   "at": "p. 29, n38: distributing chamber on top of the boiler; fig. 75, n7",
+   "is": "yes",
+   "of": "ffcf99d22c92"
+  },
+  "why": {
+   "at": "Sinclair p. 325, n377: steam should be taken from highest part of boiler, where dry steam may be obtained",
+   "is": "yes",
+   "of": "a503b528beb3"
+  }
+ },
+ "Tallow pot and valve oil can": {
+  "does": {
+   "at": "the sentence says so itself: \"We assume\"",
+   "is": "ours",
+   "of": "abbf333bfaea"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "b28937a2ca31"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "196638347638"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "The red mark at 205": {
+  "does": {
+   "at": "July 1914 p. 347, n8: 205; rule 35, p. 13, n17: not exceeding 6 pounds above",
+   "is": "yes",
+   "of": "df71f37543dd"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "fc15fe032578"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "251d2552be83"
+  },
+  "size_from": {
+   "at": "July 1914 p. 347, n8: 205 lb",
+   "is": "yes",
+   "of": "d6c1b7b5a494"
+  }
+ },
+ "Throttle fulcrum": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ba800c6de674"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "3e93b1571803"
+  },
+  "learned": {
+   "at": "the sentence says so itself: \"our guess\"",
+   "is": "ours",
+   "of": "d228e78b0b77"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b78f246d1990"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "b2575ffe55e0"
+  }
+ },
+ "Throttle latch": {
+  "does": {
+   "at": "fig. 1156, p. 509, n516: handle, rod, spring and toothed quadrant",
+   "is": "yes",
+   "of": "4d6118e57467"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "a8efeb962423"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "82f149411f47"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "9e8a5c77fde7"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "6f08e7c50daf"
+  }
+ },
+ "Throttle lever": {
+  "does": {
+   "at": "p. 126, n135: throttle rod joins the lever to the crank that lifts the valve in the dome; pulled back: fig. 1156 and our own rod",
+   "is": "yes",
+   "of": "5c42997ad09f"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "f165208b5c03"
+  },
+  "learned": {
+   "at": "Sinclair p. 40, n90: Never force an engine; p. 281, n327, rule 55",
+   "is": "yes",
+   "of": "2809f244afaa"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b78f246d1990"
+  },
+  "size_from": {
+   "at": "p. 509, n516, fig. 1156: 45 9/16",
+   "is": "yes",
+   "of": "97e478076fcc"
+  },
+  "surprise": {
+   "at": "p. 267, n313: full throttle opening and reverse lever control",
+   "is": "yes",
+   "of": "c6f0631ce69b"
+  },
+  "why": {
+   "at": "p. 267, n313, table: 2.52 lb of coal at 40 per cent and partial throttle, 2.02 at 20 per cent and full throttle",
+   "is": "yes",
+   "of": "13c758d84454"
+  }
+ },
+ "Throttle stem": {
+  "does": {
+   "at": "p. 126, n135: Throttle Rod",
+   "is": "yes",
+   "of": "9835f61c48f2"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "2131f73ceb87"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "8a33bff8873b"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "8d43e46f9b3c"
+  }
+ },
+ "Throttle stuffing box": {
+  "does": {
+   "at": "p. 126, n135",
+   "is": "yes",
+   "of": "223e169c5977"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "bae6bfc4688b"
+  },
+  "learned": {
+   "at": "rule 50, p. 16, n20",
+   "is": "yes",
+   "of": "316da654d340"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b2c3578841fd"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "3d901ee19b1c"
+  }
+ },
+ "Train signal whistle": {
+  "does": {
+   "at": "p. 128, n137",
+   "is": "yes",
+   "of": "ea9e6baafb31"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "b1b5a9e7bfe7"
+  },
+  "learned": {
+   "at": "p. 128, n137: if the train breaks in two",
+   "is": "yes",
+   "of": "c8652d4c9649"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b2c3578841fd"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b3ba0d7494d3"
+  },
+  "surprise": {
+   "at": "p. 128, n137",
+   "is": "yes",
+   "of": "f8d67743798b"
+  }
+ },
+ "Warning plate": {
+  "does": {
+   "at": "the sentence says so itself: \"our guess\"",
+   "is": "ours",
+   "of": "18f4c07a6b63"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "c18e32d8ce25"
+  },
+  "learned": {
+   "at": "Sinclair p. 37, n87: Try the water",
+   "is": "yes",
+   "of": "9a0107d931dd"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0aa2dbab64de"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Washout plugs in the back head": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "a1c917b776bc"
+  },
+  "fails": {
+   "at": "January 1914 p. 13, n12",
+   "is": "yes",
+   "of": "38db0a17ded5"
+  },
+  "learned": {
+   "at": "rule 46, p. 15, n19",
+   "is": "yes",
+   "of": "b0b02dceea90"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ab58d0ac9f98"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "170024a2683e"
+  }
+ },
+ "Water gauge": {
+  "does": {
+   "at": "figs. 79 and 80, n7",
+   "is": "yes",
+   "of": "03c6a88aabc0"
+  },
+  "fails": {
+   "at": "Sinclair p. 37, n87: the boiler went up; Fowler p. 148, n153",
+   "is": "yes",
+   "of": "26da57f1b055"
+  },
+  "learned": {
+   "at": "Sinclair pp. 34 and 37, n84 and n87",
+   "is": "yes",
+   "of": "4460c7ce0d55"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "6a4ffa78ca3e"
+  },
+  "size_from": {
+   "at": "figs. 79 to 82, n7: 8 1/4, 12 bolts, 1 ft 4 3/4 in, window 5/8",
+   "is": "yes",
+   "of": "d4bae99c906a"
+  },
+  "surprise": {
+   "at": "rule 37, p. 14, n18: not less than 3 inches above the highest part of the crown sheet",
+   "is": "yes",
+   "of": "f4245648bce1"
+  },
+  "why": {
+   "at": "rule 37, p. 14, n18; fig. 80, n7: flat glass, Klinger type, p. 195, n8",
+   "is": "yes",
+   "of": "570065346d06"
+  }
+ },
+ "Water gauge valves": {
+  "does": {
+   "at": "Fowler p. 148, n153: close the cocks at the top and bottom",
+   "is": "yes",
+   "of": "41de5dcdef14"
+  },
+  "fails": {
+   "at": "Fowler p. 148, n153: if it becomes stationary the bottom opening is clogged",
+   "is": "yes",
+   "of": "75634a59e851"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "3180d732cd70"
+  },
+  "size_from": {
+   "at": "p. 195, n8 and fig. 79, n7",
+   "is": "yes",
+   "of": "c2214fef755f"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "428e3fa55c66"
+  }
+ },
+ "Water glass drain": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "42584d762a32"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "a7de1dece582"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "837608874e54"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "575ccccb824e"
+  },
+  "why": {
+   "at": "rule 40, p. 14, n18: blown out before each trip",
+   "is": "yes",
+   "of": "f4b89e4ffb45"
+  }
+ },
+ "Water regulating handle": {
+  "does": {
+   "at": "fig. 1353, n563: regulating handle and plug water valve",
+   "is": "yes",
+   "of": "e24940115dba"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "11b467a6b520"
+  },
+  "learned": {
+   "at": "Fowler p. 139, n144: partially closing the water supply",
+   "is": "yes",
+   "of": "a1e21032165f"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ad81286e26e2"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "234b1a2222fc"
+  }
+ },
+ "Water to the injector": {
+  "does": {
+   "at": "fig. 74, n7: water supply pipe",
+   "is": "yes",
+   "of": "d9fcd54d44dc"
+  },
+  "fails": {
+   "at": "Fowler p. 138, n143: air leakages",
+   "is": "yes",
+   "of": "e6d6b000ba35"
+  },
+  "learned": {
+   "at": "Fowler p. 137, n142",
+   "is": "yes",
+   "of": "1c3890667ebc"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d641bb04a0a5"
+  },
+  "size_from": {
+   "at": "fig. 74, n7: 2 3/4 copper water supply pipe",
+   "is": "yes",
+   "of": "3ae7ba208192"
+  }
+ },
+ "Whistle cord": {
+  "does": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "c6d2e4177345"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "bf4e6afca0cf"
+  },
+  "learned": {
+   "at": "Sinclair p. 123, n173",
+   "is": "yes",
+   "of": "6f9312c2300e"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "c5a4c7eeb22d"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "6543cdda3176"
+  },
+  "why": {
+   "at": "rule 21, p. 71, n80",
+   "is": "yes",
+   "of": "54b21009cf83"
+  }
+ }
+}

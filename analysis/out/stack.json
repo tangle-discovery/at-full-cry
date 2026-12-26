@@ -1,0 +1,356 @@
+{
+ "results": [
+  {
+   "id": "tol.nominal_cutoff_split_25",
+   "value": 0.6829395571344321,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "front less back with every part to print: the rods' own angularity",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.nominal_beat_uneven_25",
+   "value": 1.848678587298913,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "loudest beat over softest, every part to print",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.nominal_beat_gap_error_25",
+   "value": 5.837082839265918,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.worst_case_lead_error",
+   "value": 0.057299539381418185,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "every tolerance at its limit the wrong way, valves set, 25 % cutoff",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.worst_case_cutoff_split_added",
+   "value": 3.632538950061919,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "front to back, over the nominal split",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.largest_single_cutoff_split_cold",
+   "value": 2.3280863274209462,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "bar: radius bar length",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_lead_spread_cold_25",
+   "value": 0.12091110652409505,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "95 of 100 engines have less difference among their four leads",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_cutoff_spread_cold_25",
+   "value": 3.9145599198200958,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "same, among the four cutoffs",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_uneven_cold_25",
+   "value": 13.195598878453408,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "loudest beat over softest",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_gap_cold_25",
+   "value": 7.746247383118436,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "worst error in spacing from an even 90 deg",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_power_lost_cold_25",
+   "value": 9.893007362900962,
+   "unit": "hp",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the same steam, of 2131 ihp; ideal card, so differences only",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_lead_spread_cold_50",
+   "value": 0.10487263905779978,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "95 of 100 engines have less difference among their four leads",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_cutoff_spread_cold_50",
+   "value": 5.9003076222932975,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "same, among the four cutoffs",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_uneven_cold_50",
+   "value": 10.39377512983121,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "loudest beat over softest",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_gap_cold_50",
+   "value": 3.369923164155636,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "worst error in spacing from an even 90 deg",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_power_lost_cold_50",
+   "value": 5.235060083031268,
+   "unit": "hp",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the same steam, of 2131 ihp; ideal card, so differences only",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_lead_spread_set_25",
+   "value": 0.08830257449763988,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "95 of 100 engines have less difference among their four leads",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_cutoff_spread_set_25",
+   "value": 2.6302657941313856,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "same, among the four cutoffs",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_uneven_set_25",
+   "value": 8.663041243559496,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "loudest beat over softest",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_gap_set_25",
+   "value": 6.964720340071034,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "worst error in spacing from an even 90 deg",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_power_lost_set_25",
+   "value": 10.201130944301516,
+   "unit": "hp",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the same steam, of 2131 ihp; ideal card, so differences only",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_lead_spread_set_50",
+   "value": 0.065509649803557,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "95 of 100 engines have less difference among their four leads",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_cutoff_spread_set_50",
+   "value": 4.876298378333499,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "same, among the four cutoffs",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_uneven_set_50",
+   "value": 8.631808225017082,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "loudest beat over softest",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_gap_set_50",
+   "value": 2.6907578053906307,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "worst error in spacing from an even 90 deg",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_power_lost_set_50",
+   "value": 5.691089959948368,
+   "unit": "hp",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the same steam, of 2131 ihp; ideal card, so differences only",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_half_sample_check",
+   "value": 7.983176743993531,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "beat figure from half the samples",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_crank_slipped_3deg_beat",
+   "value": 4.488923000692457,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "one side only, 25 % cutoff",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_crank_slipped_3deg_power",
+   "value": 8.738667526269621,
+   "unit": "hp",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the same steam",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_crank_slipped_3deg_cutoffs",
+   "value": 0.9969805430932723,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "front less back on the bad side; good side is 0.7",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_crank_slipped_3deg_gap",
+   "value": 5.9812351724267785,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_rod_eighth_long_beat",
+   "value": 4.959303609208221,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "one side only, 25 % cutoff",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_rod_eighth_long_power",
+   "value": 0.12584280978668055,
+   "unit": "hp",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the same steam",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_rod_eighth_long_cutoffs",
+   "value": 1.636073608634245,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "front less back on the bad side; good side is 0.7",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_rod_eighth_long_gap",
+   "value": 5.467064076071097,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_valve_eighth_off_spindle_beat",
+   "value": 42.31438675728227,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "one side only, 25 % cutoff",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_valve_eighth_off_spindle_power",
+   "value": 6.739778776709773,
+   "unit": "hp",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the same steam",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_valve_eighth_off_spindle_cutoffs",
+   "value": 11.16197690741144,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "front less back on the bad side; good side is 0.7",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_valve_eighth_off_spindle_gap",
+   "value": 4.331340012871934,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "tolerances/stack.py"
+  }
+ ],
+ "data": null
+}

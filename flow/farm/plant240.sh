@@ -1,0 +1,2 @@
+# the engine as the Altoona plant ran a K4s in test 4059 (240 rpm, 38 %, full throttle), then at 120 rpm for the E6s card of test 3847; .4 in, valves right; until a turn repeats the turn one second before it (turns.py second), 6 seconds of running at most
+. ./eng.sh; for r in 240 120; do H=.4 S=r RPM=$r TURNS="$(seq -s ' ' 1 $((r / 10)))" RULE=second O=t7_40_r$r FROM=; run_engine || bad=1; python plant.py $r results/t7_40_r$r.npz $([ $r = 240 ] && echo $BIG/$O) 2>&1 | grep -v Warp; done; [ -z "$bad" ]

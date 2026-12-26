@@ -1,0 +1,12 @@
+cab: 3,658 pieces, 317 kinds. 0 kinds of pass-through, 6 pieces floating in 1 groups.
+Judged 01:41:10 UTC; cab.npz was saved at 01:39:29. Other files: backhead 01:39:29, boiler 01:39:29, brakes 01:39:29, cylinders 01:39:29, drivers 01:39:30, firebox 01:39:30, frame 01:39:30, frontend 01:39:30, mountings 01:39:30, rods 01:39:30, smokebox 01:39:30, tender 01:39:30, tendertrucks 01:39:31, trucks 01:39:31, valvegear 01:39:31.
+Places in inches, engine frame. Fastenings in their holes, threads, tight fits under 1/4 in and loose coal are left out. Moving parts are judged in the pose of the photograph only; MOVES marks two pieces that move against each other.
+
+Nothing runs through anything else.
+
+HELD BY NOTHING (no contact with any neighbour, not even through a bolt; the nearest thing is more than .1 in off)
+ 1. flag tube, size [3.2, 3.1, 22.0], with 5 pieces fixed to it
+    0.18 in from cab/red flag, rolled, at [-227.2, -55.2, 101.4]
+    ./view.sh ~/render/fit/cab_f1.png cab -60 15 900 -241:-69:87 -213:-41:115 cut=y:-55.2
+
+Every pipe ends in something.

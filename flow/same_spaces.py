@@ -1,0 +1,17 @@
+"""Are the steam and gas spaces of a run still those of the present solids?  Cuts them again out of another folder of raw solids and compares space by space.
+  python flow/same_spaces.py RUN_GEOM RAW_FOLDER OUT      e.g. flow/geom/t7 dense/raw ~/scratch/spaces; ends with 1 if a space differs by more than a thousandth of its volume, or a valve moves otherwise
+  KIND=raw|fitted (which solids RAW_FOLDER holds; the runs were cut from raw ones) and PACK=the dense folder whose out is packed: written with the result into OUT/spaces.json, for flow/page"""
+import sys, os, json, hashlib, subprocess, numpy as np
+D = os.path.dirname(os.path.abspath(__file__)); run, raw, out = (os.path.abspath(os.path.expanduser(q)) for q in sys.argv[1:4])
+subprocess.run([sys.executable, D + '/engine_geom.py', out], env=dict(os.environ, FLOW_SOLIDS=raw, FLOW_GEOM=out + '/cache'), check=True, stdout=subprocess.DEVNULL)
+import manifold3d as m3
+def load(p): z = np.load(p); return m3.Manifold(m3.Mesh(vert_properties=z['v'], tri_verts=z['t']))
+a, b = (json.load(open(q + '/engine.json')) for q in (run, out)); print('run cut from', a['source']['solids'], '\nnow          ', b['source']['solids']); bad = 0; J = dict(spaces={})
+for k in ('steam_R', 'steam_L', 'front_R', 'front_L', 'back_R', 'back_L', 'exhaust'):
+    p, q = load(f'{run}/{k}.npz'), load(f'{out}/{k}.npz'); u, v = p - q, q - p; s = (u.volume() + v.volume()) / p.volume(); bad += s > 1e-3; w = max((u + v).decompose(), key=lambda r: r.volume(), default=None)
+    J['spaces'][k] = dict(cu_in=round(p.volume(), 2), gone=round(u.volume(), 3), new=round(v.volume(), 3), share=float(s), same=bool(s <= 1e-3), largest_place=None if w is None or w.volume() < 1e-6 else dict(cu_in=round(w.volume(), 3), box=np.round(w.bounding_box(), 1).tolist()))
+    print(f'{k}: {p.volume():.1f} cu in, was and is not {u.volume():.2f}, is and was not {v.volume():.2f}, {100 * s:.3f} %', 'DIFFERS' if s > 1e-3 else 'same', '' if w is None or w.volume() < .1 else f'largest place {w.volume():.2f} cu in at {np.round(w.bounding_box(), 1).tolist()}')
+m = hashlib.sha256(open(D + '/../dense/valve_motion.json', 'rb').read()).hexdigest()[:16]; same = m == a['source']['valve_motion']; bad += not same; print('valve motion', a['source']['valve_motion'], 'now', m, 'same' if same else 'DIFFERS'); 
+kind = os.environ.get('KIND', 'raw'); pack = os.environ.get('PACK'); sha = json.loads(subprocess.run([sys.executable, D + '/../page/tests/fingerprint.py', os.path.abspath(pack)], capture_output=True, text=True, check=True).stdout) if pack else {}
+K = dict(what='the steam and gas spaces of the solved run against those cut again from the solids of the build that is packed', cut_from='drilled and fitted solids (out)' if kind == 'fitted' else 'raw solids of the same build, before drilling', limit_pct=.1, run_solids=a['source']['cylinders_npz'], pack_solids=sha.get('solids'), run_files=a['source']['solids'], present_files=b['source']['solids'], spaces={k: dict(differ_pct=round(100 * q['share'], 5), verdict='same' if q['same'] else 'differs', **{z: q[z] for z in ('cu_in', 'gone', 'new', 'largest_place')}) for k, q in J['spaces'].items()}, valve_motion=dict(run=a['source']['valve_motion'], pack=m, verdict='same' if same else 'differs'), verdict='same' if not bad else 'differs')
+json.dump(K, open(out + '/spaces.json', 'w'), indent=1); print('verdict:', K['verdict'], '; cut from', K['cut_from'], '; pack', K['pack_solids'], ';', out + '/spaces.json'); sys.exit(bad > 0)

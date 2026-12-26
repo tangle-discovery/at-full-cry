@@ -1,0 +1,176 @@
+{
+ "n": 50,
+ "jetLug": [
+  0.827,
+  0.858,
+  0.879
+ ],
+ "jetPlain": [
+  0.704,
+  0.728,
+  0.746
+ ],
+ "jetPlainFromK4s": [
+  0.644,
+  0.669,
+  0.683
+ ],
+ "steam top lug": [
+  69639,
+  72305,
+  79668
+ ],
+ "steam top plain": [
+  45518,
+  49580,
+  60371
+ ],
+ "steam top plainK": [
+  24951,
+  29775,
+  44629
+ ],
+ "steam 170 lb lug": [
+  61006,
+  65830,
+  70400
+ ],
+ "steam 170 lb plain": [
+  45518,
+  49580,
+  60371
+ ],
+ "steam 170 lb plainK": [
+  24951,
+  29775,
+  44629
+ ],
+ "47.3 top lug": [
+  2975,
+  3094,
+  3108
+ ],
+ "47.3 top plain": [
+  2649,
+  2790,
+  3036
+ ],
+ "47.3 top plainK": [
+  1592,
+  1888,
+  2614
+ ],
+ "47.3 top nozzle worth": [
+  -61,
+  305,
+  456
+ ],
+ "47.3 top nozzle worth, plain jet from the K4s run": [
+  361,
+  1223,
+  1507
+ ],
+ "47.3 170 lb lug": [
+  3047,
+  3097,
+  3107
+ ],
+ "47.3 170 lb plain": [
+  2649,
+  2790,
+  3036
+ ],
+ "47.3 170 lb plainK": [
+  1592,
+  1888,
+  2614
+ ],
+ "47.3 170 lb nozzle worth": [
+  61,
+  301,
+  437
+ ],
+ "47.3 170 lb nozzle worth, plain jet from the K4s run": [
+  483,
+  1215,
+  1484
+ ],
+ "37.8 top lug": [
+  2829,
+  2874,
+  2888
+ ],
+ "37.8 top plain": [
+  2567,
+  2685,
+  2880
+ ],
+ "37.8 top plainK": [
+  1607,
+  1883,
+  2538
+ ],
+ "37.8 top nozzle worth": [
+  -51,
+  189,
+  318
+ ],
+ "37.8 top nozzle worth, plain jet from the K4s run": [
+  291,
+  1007,
+  1272
+ ],
+ "37.8 170 lb lug": [
+  2879,
+  2902,
+  2908
+ ],
+ "37.8 170 lb plain": [
+  2567,
+  2685,
+  2880
+ ],
+ "37.8 170 lb plainK": [
+  1607,
+  1883,
+  2538
+ ],
+ "37.8 170 lb nozzle worth": [
+  28,
+  214,
+  337
+ ],
+ "37.8 170 lb nozzle worth, plain jet from the K4s run": [
+  370,
+  1022,
+  1296
+ ],
+ "sister lug": [
+  3438,
+  3506,
+  3694
+ ],
+ "sister plain": [
+  2736,
+  2883,
+  3202
+ ],
+ "sister nozzle worth": [
+  502,
+  627,
+  715
+ ],
+ "sister check: K4s record run, 65,400 lb": 3330,
+ "measured": {
+  "K4s": {
+   "steam": 39977,
+   "plain": 5.7,
+   "lug": 7.9
+  },
+  "L1s": {
+   "steam": 46170,
+   "plain": 8.6,
+   "lug": 10.5
+  }
+ }
+}

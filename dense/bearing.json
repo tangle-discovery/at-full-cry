@@ -1,0 +1,1184 @@
+{
+"rules": [
+{
+"a": "backhead/bottom slide screw",
+"b": "backhead/reverse gear crosshead",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.024,
+"confirmed": "joints, 24 December"
+},
+{
+"a": "backhead/indicator pointer",
+"b": "backhead/reverse gear top slide",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.027,
+"confirmed": "joints, 24 December"
+},
+{
+"a": "backhead/reach rod pin washer",
+"b": "valvegear/reach rod rear bushing",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.03,
+"confirmed": "joints, 24 December"
+},
+{
+"a": "backhead/reach rod pin washer",
+"b": "valvegear/reach rod rear end, bent up to the screw",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.03,
+"confirmed": "joints, 24 December"
+},
+{
+"a": "backhead/reverse gear bottom slide",
+"b": "backhead/reverse gear crosshead",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.012,
+"confirmed": "joints, 24 December"
+},
+{
+"a": "backhead/reverse gear bracket bolt",
+"b": "valvegear/reach rod rear end, bent up to the screw",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.06,
+"confirmed": "joints, 24 December"
+},
+{
+"a": "backhead/reverse gear crosshead",
+"b": "backhead/reverse gear top slide",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.012,
+"confirmed": "joints, 24 December"
+},
+{
+"a": "backhead/reverse gear crosshead",
+"b": "valvegear/reach rod rear bushing",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.018,
+"confirmed": "joints, 24 December"
+},
+{
+"a": "backhead/reverse screw",
+"b": "backhead/reverse screw nut",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.018,
+"confirmed": "joints, 24 December"
+},
+{
+"a": "backhead/reverse screw",
+"b": "backhead/screw nut key",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.03,
+"confirmed": "joints, 24 December"
+},
+{
+"a": "cylinders/cylinder bushing",
+"b": "cylinders/piston head",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.054
+},
+{
+"a": "cylinders/cylinder bushing",
+"b": "cylinders/piston packing ring",
+"why": "packing ring sprung out against its bore",
+"from": "joint: drawn just short of the wall",
+"room": 0.004
+},
+{
+"a": "cylinders/front valve stem gland",
+"b": "cylinders/valve spindle",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.015
+},
+{
+"a": "cylinders/front valve stem packing",
+"b": "cylinders/valve spindle",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.006
+},
+{
+"a": "cylinders/front valve stem packing collar",
+"b": "cylinders/valve spindle",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.012
+},
+{
+"a": "cylinders/liner of the valve crosshead guide",
+"b": "valvegear/valve crosshead",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.009
+},
+{
+"a": "cylinders/liner of the valve crosshead guide",
+"b": "valvegear/valve crosshead bushing",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.021
+},
+{
+"a": "cylinders/liner of the valve crosshead guide",
+"b": "valvegear/valve crosshead pin",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.06
+},
+{
+"a": "cylinders/packing ring",
+"b": "cylinders/piston rod",
+"why": "packing ring sprung out against its bore",
+"from": "joint: drawn just short of the wall",
+"room": 0.006
+},
+{
+"a": "cylinders/piston rod",
+"b": "cylinders/swab",
+"why": "a round part bears in its seat",
+"from": "joint: the two are drawn to touch; the depth is that of two many-sided rounds",
+"deep": 0.01
+},
+{
+"a": "cylinders/tail rod guide tube",
+"b": "cylinders/tail rod shoe",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.005
+},
+{
+"a": "cylinders/valve bull ring",
+"b": "cylinders/valve chest bushing",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.03
+},
+{
+"a": "cylinders/valve chest bushing",
+"b": "cylinders/valve packing ring",
+"why": "packing ring sprung out against its bore",
+"from": "joint: drawn just short of the wall",
+"room": 0.003
+},
+{
+"a": "cylinders/valve spindle",
+"b": "cylinders/valve spindle bushing",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.01
+},
+{
+"a": "cylinders/valve spindle",
+"b": "cylinders/valve stem gland",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.015
+},
+{
+"a": "cylinders/valve spindle",
+"b": "cylinders/valve stem packing",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.006
+},
+{
+"a": "cylinders/valve spindle",
+"b": "cylinders/valve stem packing collar",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.012
+},
+{
+"a": "drivers/babbitt strip of the crown brass",
+"b": "drivers/driving axle",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.008,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/cellar hand-hole lid",
+"b": "drivers/driving axle",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.03,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/crank boss face, machined",
+"b": "rods/end bush of side rod",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.051,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/crank boss face, machined",
+"b": "rods/main bush of side rod",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.051,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/crank pin collar",
+"b": "rods/end bush of side rod",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.009,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/crown brass",
+"b": "drivers/driving axle",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.014,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/driving axle",
+"b": "drivers/driving box, cast steel",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.066,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/driving axle",
+"b": "drivers/dust guard felt ring",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.003,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/driving axle",
+"b": "drivers/dust guard, lower half",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.035,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/driving axle",
+"b": "drivers/dust guard, upper half",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.035,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/driving axle",
+"b": "drivers/hand-hole gasket",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.06,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/driving axle",
+"b": "drivers/hub liner, bronze",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.071,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/driving axle",
+"b": "drivers/perforated plate under the journal",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.009,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/main crank pin",
+"b": "rods/grease stick in main brass",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.012,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/main crank pin",
+"b": "rods/grease stick in side rod bush",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.034,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/main crank pin",
+"b": "rods/main brass liner",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.037,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/main crank pin",
+"b": "rods/main bush of side rod",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.03,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/main crank pin",
+"b": "rods/main rod back brass",
+"why": "a round part bears in its seat",
+"from": "joint: the two are drawn to touch; the depth is that of two many-sided rounds",
+"deep": 0.006,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/main crank pin",
+"b": "rods/main rod front brass",
+"why": "a round part bears in its seat",
+"from": "joint: the two are drawn to touch; the depth is that of two many-sided rounds",
+"deep": 0.006,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/main crank pin",
+"b": "valvegear/return crank",
+"why": "a round part bears in its seat",
+"from": "joint: the two are drawn to touch; the depth is that of two many-sided rounds",
+"deep": 0.006,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/main crank pin",
+"b": "valvegear/return crank clamp bolt",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.018,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/main crank pin",
+"b": "valvegear/return crank key",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.008,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/side rod crank pin",
+"b": "rods/end bush of side rod",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.01,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/side rod crank pin",
+"b": "rods/grease stick in side rod bush",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.012,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "drivers/wheel centre, cast steel",
+"b": "rods/main bush of side rod",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.072,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "rods/crosshead body",
+"b": "rods/lower guide bar",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.051
+},
+{
+"a": "rods/crosshead body",
+"b": "rods/main rod",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.009
+},
+{
+"a": "rods/crosshead body",
+"b": "rods/wrist brass liner",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.062
+},
+{
+"a": "rods/crosshead body",
+"b": "rods/wrist pin back brass",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.01
+},
+{
+"a": "rods/crosshead body",
+"b": "rods/wrist pin front brass",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.01
+},
+{
+"a": "rods/crosshead body",
+"b": "rods/wrist pin wedge block",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.024
+},
+{
+"a": "rods/crosshead shoe tin, lower face",
+"b": "rods/lower guide bar",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.009
+},
+{
+"a": "rods/crosshead shoe tin, top face",
+"b": "rods/guide bolt",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.069
+},
+{
+"a": "rods/crosshead shoe tin, top face",
+"b": "rods/stirrup bolt",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.039
+},
+{
+"a": "rods/crosshead shoe tin, top face",
+"b": "rods/upper guide bar",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.009
+},
+{
+"a": "rods/crosshead web tin",
+"b": "rods/lower guide bar",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.035
+},
+{
+"a": "rods/front side rod",
+"b": "rods/rear side rod",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.006
+},
+{
+"a": "rods/knuckle bush",
+"b": "rods/knuckle pin",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.005
+},
+{
+"a": "rods/knuckle bush",
+"b": "rods/rear side rod",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.022
+},
+{
+"a": "rods/knuckle oil cup",
+"b": "rods/rear side rod",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.061
+},
+{
+"a": "rods/lower guide bar",
+"b": "rods/oil hole plug in crosshead neck",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.054
+},
+{
+"a": "rods/main brass liner",
+"b": "rods/main bush of side rod",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.019
+},
+{
+"a": "rods/main brass liner",
+"b": "valvegear/return crank",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.009
+},
+{
+"a": "rods/main bush of side rod",
+"b": "rods/main rod back brass",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.019
+},
+{
+"a": "rods/main bush of side rod",
+"b": "rods/main rod front brass",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.019
+},
+{
+"a": "rods/main rod",
+"b": "rods/wrist pin",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.032
+},
+{
+"a": "rods/main rod",
+"b": "rods/wrist pin key fast in crosshead",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.072
+},
+{
+"a": "rods/main rod back brass",
+"b": "valvegear/return crank",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.009
+},
+{
+"a": "rods/main rod front brass",
+"b": "valvegear/return crank",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.009
+},
+{
+"a": "rods/oil film on main brass",
+"b": "valvegear/return crank",
+"why": "drawn in contact, end faces of one joint",
+"from": "joint: the two faces meet",
+"deep": 0.006
+},
+{
+"a": "rods/union link sleeve on wrist pin",
+"b": "valvegear/union link",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.072
+},
+{
+"a": "rods/union link sleeve on wrist pin",
+"b": "valvegear/union link eye bushing",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.008
+},
+{
+"a": "rods/wrist brass liner",
+"b": "rods/wrist pin",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.018
+},
+{
+"a": "rods/wrist pin",
+"b": "rods/wrist pin back brass",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.004
+},
+{
+"a": "rods/wrist pin",
+"b": "rods/wrist pin front brass",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.004
+},
+{
+"a": "rods/wrist pin back brass",
+"b": "rods/wrist pin key fast in crosshead",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.064
+},
+{
+"a": "rods/wrist pin front brass",
+"b": "rods/wrist pin key fast in crosshead",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.064
+},
+{
+"a": "rods/wrist pin washer",
+"b": "valvegear/union link",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.027
+},
+{
+"a": "rods/wrist pin washer",
+"b": "valvegear/union link eye bushing",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.027
+},
+{
+"a": "tendertrucks/brake shoe",
+"b": "tendertrucks/rolled steel tender wheel",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.03,
+"confirmed": "airman, 24 December"
+},
+{
+"a": "tendertrucks/journal brass",
+"b": "tendertrucks/tender axle",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.043,
+"confirmed": "airman, 24 December"
+},
+{
+"a": "tendertrucks/journal brass lining",
+"b": "tendertrucks/tender axle",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"deep": 0.006,
+"confirmed": "airman, 24 December"
+},
+{
+"a": "trucks/brake shoe, trailing wheel",
+"b": "trucks/trailing wheel tyre, 50 in",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.043,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "trucks/brake shoe, trailing wheel",
+"b": "trucks/tread of the trailing tyre, run bright",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.043,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "trucks/cellar of the trailing box",
+"b": "trucks/trailing truck axle",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.004,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "trucks/dust guard, lower part",
+"b": "trucks/trailing truck axle",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.038,
+"confirmed": "chassis, 24 December, for the guard in one piece; its owner has since parted it in two (486788d), the hole is the same"
+},
+{
+"a": "trucks/dust guard, upper part",
+"b": "trucks/trailing truck axle",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.038,
+"confirmed": "chassis, 24 December, for the guard in one piece; its owner has since parted it in two (486788d), the hole is the same"
+},
+{
+"a": "trucks/engine truck axle",
+"b": "trucks/engine truck brass",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.025,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "trucks/engine truck axle",
+"b": "trucks/oil cellar",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.038,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "trucks/engine truck axle",
+"b": "trucks/oily waste in the cellar",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.037,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "trucks/engine truck axle",
+"b": "trucks/white metal strip in the brass",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.013,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "trucks/engine truck box",
+"b": "trucks/hub liner, engine truck wheel",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.056,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "trucks/engine truck brass",
+"b": "trucks/hub liner, engine truck wheel",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.026,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "trucks/oily waste packing",
+"b": "trucks/trailing truck axle",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.007,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "trucks/scraper bolt",
+"b": "trucks/tread and flange of the rolled wheel",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.037,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "trucks/trailing truck axle",
+"b": "trucks/white metal lining of the brass",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.006,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "trucks/tread and flange of the rolled wheel",
+"b": "trucks/wheel cleaner scraper",
+"why": "wheel, axle or shoe of another owner",
+"from": "drawing of its owner",
+"room": 0.05,
+"confirmed": "chassis, 24 December"
+},
+{
+"a": "valvegear/back wear plate countersunk screw",
+"b": "valvegear/link body",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.027
+},
+{
+"a": "valvegear/combination lever",
+"b": "valvegear/radius bar",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.01
+},
+{
+"a": "valvegear/combination lever",
+"b": "valvegear/radius bar front bushing",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.016
+},
+{
+"a": "valvegear/combination lever",
+"b": "valvegear/union link",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.009
+},
+{
+"a": "valvegear/combination lever",
+"b": "valvegear/valve crosshead",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.018
+},
+{
+"a": "valvegear/combination lever",
+"b": "valvegear/valve crosshead bushing",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.021
+},
+{
+"a": "valvegear/combination lever foot bushing",
+"b": "valvegear/union link",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.015
+},
+{
+"a": "valvegear/combination lever foot bushing",
+"b": "valvegear/union link pin",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.003
+},
+{
+"a": "valvegear/counterbalance spring",
+"b": "valvegear/spring seat under the deck",
+"why": "drawn in contact, end faces of one joint",
+"from": "joint: the two faces meet",
+"deep": 0.006
+},
+{
+"a": "valvegear/die pin",
+"b": "valvegear/link block",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.073
+},
+{
+"a": "valvegear/die pin",
+"b": "valvegear/link block bushing",
+"why": "a round part bears in its seat",
+"from": "joint: the two are drawn to touch; the depth is that of two many-sided rounds",
+"deep": 0.006
+},
+{
+"a": "valvegear/die pin oil plug",
+"b": "valvegear/link outer side plate with trunnion",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.048
+},
+{
+"a": "valvegear/eccentric pin",
+"b": "valvegear/eccentric rod big end bushing",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.01
+},
+{
+"a": "valvegear/eccentric rod",
+"b": "valvegear/link body",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.009
+},
+{
+"a": "valvegear/eccentric rod",
+"b": "valvegear/link foot bushing",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.015
+},
+{
+"a": "valvegear/eccentric rod",
+"b": "valvegear/return crank",
+"why": "drawn in contact, end faces of one joint",
+"from": "joint: the two faces meet",
+"deep": 0.006
+},
+{
+"a": "valvegear/eccentric rod big end bushing",
+"b": "valvegear/return crank",
+"why": "drawn in contact, end faces of one joint",
+"from": "joint: the two faces meet",
+"deep": 0.006
+},
+{
+"a": "valvegear/front wear plate countersunk screw",
+"b": "valvegear/link body",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.03
+},
+{
+"a": "valvegear/lifting arm",
+"b": "valvegear/lifting arm pin",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.069
+},
+{
+"a": "valvegear/lifting arm",
+"b": "valvegear/lifting link",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.015
+},
+{
+"a": "valvegear/lifting arm end bushing",
+"b": "valvegear/lifting arm pin",
+"why": "a round part bears in its seat",
+"from": "joint: the two are drawn to touch; the depth is that of two many-sided rounds",
+"deep": 0.006
+},
+{
+"a": "valvegear/lifting arm end bushing",
+"b": "valvegear/lifting link",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.027
+},
+{
+"a": "valvegear/lifting arm pin",
+"b": "valvegear/reverse shaft arm, lifting and reach arm in one",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.069
+},
+{
+"a": "valvegear/lifting link",
+"b": "valvegear/radius bar",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.009
+},
+{
+"a": "valvegear/lifting link",
+"b": "valvegear/reverse shaft arm, lifting and reach arm in one",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.015
+},
+{
+"a": "valvegear/lifting link lower bushing",
+"b": "valvegear/lifting pin",
+"why": "a round part bears in its seat",
+"from": "joint: the two are drawn to touch; the depth is that of two many-sided rounds",
+"deep": 0.006
+},
+{
+"a": "valvegear/lifting link lower bushing",
+"b": "valvegear/radius bar",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.015
+},
+{
+"a": "valvegear/link bearing arm, outer",
+"b": "valvegear/trunnion end washer",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.045
+},
+{
+"a": "valvegear/link bearing bottom brass, inner",
+"b": "valvegear/link inner side plate with trunnion",
+"why": "a round part bears in its seat",
+"from": "joint: the two are drawn to touch; the depth is that of two many-sided rounds",
+"deep": 0.006
+},
+{
+"a": "valvegear/link bearing bottom brass, outer",
+"b": "valvegear/link outer side plate with trunnion",
+"why": "a round part bears in its seat",
+"from": "joint: the two are drawn to touch; the depth is that of two many-sided rounds",
+"deep": 0.006
+},
+{
+"a": "valvegear/link bearing bottom brass, outer",
+"b": "valvegear/trunnion end washer",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.051
+},
+{
+"a": "valvegear/link bearing cap, outer",
+"b": "valvegear/trunnion end washer",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.045
+},
+{
+"a": "valvegear/link bearing top brass, inner",
+"b": "valvegear/link inner side plate with trunnion",
+"why": "a round part bears in its seat",
+"from": "joint: the two are drawn to touch; the depth is that of two many-sided rounds",
+"deep": 0.006
+},
+{
+"a": "valvegear/link bearing top brass, outer",
+"b": "valvegear/link outer side plate with trunnion",
+"why": "a round part bears in its seat",
+"from": "joint: the two are drawn to touch; the depth is that of two many-sided rounds",
+"deep": 0.006
+},
+{
+"a": "valvegear/link bearing top brass, outer",
+"b": "valvegear/trunnion end washer",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.051
+},
+{
+"a": "valvegear/link block",
+"b": "valvegear/link body",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.022
+},
+{
+"a": "valvegear/link block",
+"b": "valvegear/radius bar",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.015
+},
+{
+"a": "valvegear/link block back wear plate",
+"b": "valvegear/link body",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.009
+},
+{
+"a": "valvegear/link block back wear plate",
+"b": "valvegear/radius bar",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.015
+},
+{
+"a": "valvegear/link block bushing",
+"b": "valvegear/radius bar",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.015
+},
+{
+"a": "valvegear/link block front wear plate",
+"b": "valvegear/link body",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.014
+},
+{
+"a": "valvegear/link block front wear plate",
+"b": "valvegear/radius bar",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.015
+},
+{
+"a": "valvegear/link body",
+"b": "valvegear/radius bar",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.009
+},
+{
+"a": "valvegear/link foot bushing",
+"b": "valvegear/link foot pin",
+"why": "a round part bears in its seat",
+"from": "joint: the two are drawn to touch; the depth is that of two many-sided rounds",
+"deep": 0.006
+},
+{
+"a": "valvegear/radius bar front bushing",
+"b": "valvegear/radius bar front pin",
+"why": "a round part bears in its seat",
+"from": "joint: the two are drawn to touch; the depth is that of two many-sided rounds",
+"deep": 0.006
+},
+{
+"a": "valvegear/reach arm bushing",
+"b": "valvegear/reach arm pin sleeve",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.003
+},
+{
+"a": "valvegear/reach arm bushing",
+"b": "valvegear/reach rod front jaw, forged with its offset",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.036
+},
+{
+"a": "valvegear/reach rod front jaw, forged with its offset",
+"b": "valvegear/reverse shaft arm, lifting and reach arm in one",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.036
+},
+{
+"a": "valvegear/reach rod pipe, cab length",
+"b": "valvegear/reach rod rest pad",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.06
+},
+{
+"a": "valvegear/reach rod pipe, middle length",
+"b": "valvegear/reach rod rest pad",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.061
+},
+{
+"a": "valvegear/reverse shaft",
+"b": "valvegear/reverse shaft bearing liner",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.012
+},
+{
+"a": "valvegear/reverse shaft",
+"b": "valvegear/spring arm pin",
+"why": "a key, plug or bolt head stands beside what moves, inside the same joint",
+"from": "joint: place given by the part it sits in",
+"room": 0.07
+},
+{
+"a": "valvegear/reverse shaft",
+"b": "valvegear/spring rod jaw",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.024
+},
+{
+"a": "valvegear/reverse shaft bearing liner",
+"b": "valvegear/shaft journal",
+"why": "a round part bears in its seat",
+"from": "joint: the two are drawn to touch; the depth is that of two many-sided rounds",
+"deep": 0.006
+},
+{
+"a": "valvegear/spring rod",
+"b": "valvegear/spring seat under the deck",
+"why": "a ring, packing or guide closes round what slides through it",
+"from": "joint: sliding fit as drawn",
+"room": 0.073
+},
+{
+"a": "valvegear/valve crosshead",
+"b": "valvegear/valve crosshead pin",
+"why": "two flat faces pass each other with side play",
+"from": "joint: side play as drawn",
+"room": 0.062
+},
+{
+"a": "valvegear/valve crosshead bushing",
+"b": "valvegear/valve crosshead pin",
+"why": "a round part turns in its bearing with running room",
+"from": "joint: running fit, room assumed after the limits of 1916 in MOTION.md; two many-sided bodies take a little of it",
+"room": 0.008
+}
+]
+}

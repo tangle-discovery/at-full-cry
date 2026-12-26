@@ -1,0 +1,10 @@
+// Exhaust makes draft, draft burns coal, coal makes the steam that is the exhaust. How far does a small gain in the jet move the most steam a boiler can make?   node analysis/edge/loop.mjs
+import {steady} from '../../physics/boiler.mjs'; import {K4S,CAL} from '../../physics/params.mjs'; import {jet} from '../../validation/vincent.mjs'; import * as S from '../../physics/steam.mjs'; import {writeFileSync} from 'fs';
+const Tx=w=>215+.0032*Math.max(0,w-22000); // exhaust temperature, F, from the K4s runs of 1938's table (outsider's fit)
+const at=(w,je,k={},A=38.4)=>{ const ms=w*S.lb/3600,q=jet(ms,Tx(w),A/144,CAL.cdNoz); return steady(K4S,{...CAL,jetEff:je,...k},{J:q.J,ms,Tex:(Tx(w)-32)/1.8+273.15,pB:219*S.psi}); };
+export const most=(je,k)=>{ let lo=12000,hi=100000; if(!at(lo,je,k).ok) return lo; for(let i=0;i<11;i++){ const m=(lo+hi)/2, b=at(m,je,k); if(b.ok&&b.g<250) lo=m; else hi=m; } return lo; };
+if(process.argv[1]?.endsWith('loop.mjs')){ const f=(v,d=0)=>v.toFixed(d), rows=[]; for(let j=.66;j<=.925;j+=.02){ const w=most(j), up=most(j*1.02), dn=most(j*.98); rows.push({jet:+j.toFixed(3),most:w,gain:100*Math.log(up/dn)/4}); console.log(`jet ${f(j,2)}: most steam ${f(w)} lb/h; one per cent more jet, ${f(rows.at(-1).gain,1)} per cent more steam`); }
+  // the same for a boiler that loses 5 per cent less or more along the gas path: the loop, not the constant, does it
+  for(const s of [.95,1.05]) console.log(`gas path loss x${s}: most steam at .709 ${f(most(CAL.jetPlain,{kLoss:CAL.kLoss*s}))}, at .86 ${f(most(CAL.jetEff,{kLoss:CAL.kLoss*s}))}`);
+  const find=w=>{ let lo=.6,hi=1; for(let i=0;i<11;i++){ const m=(lo+hi)/2; most(m)<w?lo=m:hi=m; } return (lo+hi)/2; }; const a=find(39977), c=find(46170), b=find(65400); console.log(`jet that stops at 39,977 lb: ${f(a,3)}; at 46,170: ${f(c,3)}; at 65,400: ${f(b,3)}. From the first to the last ${f(100*(b/a-1),1)} per cent more jet, 64 per cent more steam`);
+  writeFileSync(new URL('loop.json',import.meta.url).pathname,JSON.stringify({rows,a,b,c},null,1)); }

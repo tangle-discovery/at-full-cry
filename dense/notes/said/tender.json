@@ -1,0 +1,1233 @@
+{
+ "Back rail": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "f4542b39f7e1"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "7969db279644"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "7601d0459682"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "f7d5faf85ee4"
+  }
+ },
+ "Broom": {
+  "does": {
+   "at": "p. 10, n11: keep your decks clean, coal falls through to the ground and is lost; June 1917 p. 303, n22, item 2",
+   "is": "yes",
+   "of": "daa1862eb77f"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "11cf70d8b3db"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "e865a7cb5750"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Capacity plate": {
+  "does": {
+   "at": "p. 669, n676, fig. 1813: 7000 GALS, 27000 LBS; July 1914 p. 345, n6: 12 1/2 tons",
+   "is": "yes",
+   "of": "26b07268938d"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "2e7dd73ba006"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "009ab38ab91e"
+  },
+  "size_from": {
+   "at": "p. 669, n676, fig. 1813: 7, 4 in, No. 0512",
+   "is": "yes",
+   "of": "a4c0ddb2e537"
+  }
+ },
+ "Closet": {
+  "does": {
+   "at": "p. 667, n674, fig. 1794: Latch for Curved Tank Closet Doors, Pennsylvania Railroad",
+   "is": "yes",
+   "of": "118673dc75b0"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e55ad673dae7"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "f2be173a0d2e"
+  },
+  "size_from": {
+   "at": "p. 667, n674, fig. 1794",
+   "is": "yes",
+   "of": "ac42ff20780a"
+  }
+ },
+ "Coal": {
+  "does": {
+   "at": "p. 345, n6: 12 1/2 tons; p. 199, n44: 11,813 lb. an hour; 25,000 / 11,813 = 2.1 h",
+   "is": "yes",
+   "of": "2922f2706392"
+  },
+  "fails": {
+   "at": "p. 210, n256: at the high rates of firing the heat lost by the presence of CO increased to 10.4 per cent",
+   "is": "yes",
+   "of": "383638d69fb1"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"We take\"",
+   "is": "ours",
+   "of": "64afcfe5f31c"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Our sum\"",
+   "is": "ours",
+   "of": "64a4116d7ba8"
+  },
+  "surprise": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "8c51367524e5"
+  },
+  "why": {
+   "at": "June 1917 p. 303, n22, item 1: break all large lumps, so that no coal will be wasted",
+   "is": "yes",
+   "of": "c38d1ad6c4fc"
+  }
+ },
+ "Coal back": {
+  "does": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "88ac81847a48"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "08259cc00f58"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "e3622b238304"
+  },
+  "size_from": {
+   "at": "p. 653, n660, fig. 1753, section A-B: 2 ft 2",
+   "is": "yes",
+   "of": "8439cc0fc874"
+  }
+ },
+ "Coal boards": {
+  "does": {
+   "at": "p. 122, n131, Tank Coal Board: boards sliding in vertical ways on the legs, holding back the coal",
+   "is": "yes",
+   "of": "8928dab20cce"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "0425e09d5095"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "5255fb63e848"
+  },
+  "size_from": {
+   "at": "p. 669, n676, fig. 1812 Coal Board Slides",
+   "is": "yes",
+   "of": "7ae0a853e837"
+  },
+  "why": {
+   "at": "p. 122, n131: or allowing only a little at a time to slide",
+   "is": "yes",
+   "of": "322e923b959a"
+  }
+ },
+ "Coal pick": {
+  "does": {
+   "at": "July 1914 p. 352, n13: Coal pick on the list; June 1917 p. 303, n22, item 1: break all large lumps",
+   "is": "yes",
+   "of": "6a5ef8e8738f"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "6c38abebc240"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "efdb2f937a38"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Filling hole": {
+  "does": {
+   "at": "p. 122, n131, Tank Filling Hole: water poured from a water crane alongside the track",
+   "is": "yes",
+   "of": "7857e048bd4a"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d40adb9f336f"
+  },
+  "learned": {
+   "at": "p. 10, n11: do not let the tank run over",
+   "is": "yes",
+   "of": "7923cfad6263"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "5b728078165e"
+  },
+  "size_from": {
+   "at": "p. 670, n677, fig. 1817: 9 + 9 + 1/4 + 1/4, and 6 ft 4 in",
+   "is": "yes",
+   "of": "ba150988840d"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "f9280b7ecb66"
+  }
+ },
+ "Filling strainer": {
+  "does": {
+   "at": "the sentence says so itself: \"We assume\"",
+   "is": "ours",
+   "of": "6047d23b4166"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e6fb21cb855e"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "4ae3e0898b85"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "51622c1af836"
+  }
+ },
+ "Fireman's scoop": {
+  "does": {
+   "at": "p. 199, n44: 11,813 lb.; p. 278, n324, rule 33: about 15 lb.",
+   "is": "yes",
+   "of": "72bc75879749"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "b80f5eadf5f8"
+  },
+  "learned": {
+   "at": "June 1917 p. 303, n22, item 6: three or four scoops to a fire, even with the largest engines, most economical",
+   "is": "yes",
+   "of": "f956475a2a04"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "bbe594417790"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Our sum\"",
+   "is": "ours",
+   "of": "74cb32ec27df"
+  },
+  "surprise": {
+   "at": "p. 199, n44: 11,813 lb. an hour; 15 lb. a shovelful: one in 4.6 s",
+   "is": "yes",
+   "of": "09fc93071048"
+  },
+  "why": {
+   "at": "p. 199, n44: tests in the locomotive testing plant at Altoona, maximum results; the second sentence is ours",
+   "is": "yes",
+   "of": "60fa7bbf98b7"
+  }
+ },
+ "Flat rivets under the lettering": {
+  "does": {
+   "at": "the sentence says so itself: \"We take\"",
+   "is": "ours",
+   "of": "4bdd3afcee41"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "41c0f9e0f210"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "7a2962a2b4d2"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "12ae826c11ca"
+  },
+  "surprise": {
+   "at": "the sentence says so itself: \"our reading\"",
+   "is": "ours",
+   "of": "015664727e1f"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"our guess\"",
+   "is": "ours",
+   "of": "d0904130b4ac"
+  }
+ },
+ "Frames inside the tank": {
+  "does": {
+   "at": "p. 653, n660, fig. 1753, section A-B: parts 19, 22a, 23, 24",
+   "is": "yes",
+   "of": "60b893e3c73c"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "1de46a858e82"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "40d3d491244a"
+  },
+  "size_from": {
+   "at": "p. 653, n660, fig. 1753",
+   "is": "yes",
+   "of": "9d7b893e80df"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "3fcfaa1a9286"
+  }
+ },
+ "Gold lines": {
+  "does": {
+   "at": "p. 343, n4, lower photograph",
+   "is": "yes",
+   "of": "b7a2f7f4edc3"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "9b002d789236"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "f14cfea04f3d"
+  },
+  "size_from": {
+   "at": "p. 343, n4",
+   "is": "yes",
+   "of": "18136975894c"
+  }
+ },
+ "Grab irons": {
+  "does": {
+   "at": "p. 653, n660, fig. 1753: hand holds at the front corners; p. 122, n131, Tank Hand Hold",
+   "is": "yes",
+   "of": "aef35ac62d22"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "c47b19f1b464"
+  },
+  "learned": {
+   "at": "p. 106, n115, Side-handholds: 7/8 in, length about the height of the tank, clearance 2 in",
+   "is": "yes",
+   "of": "730104f0a627"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "96057f44d30f"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ee288f2bd886"
+  }
+ },
+ "Ladder": {
+  "does": {
+   "at": "p. 123, n132, Tank Ladder: access to the tank top",
+   "is": "yes",
+   "of": "5b9434ad394a"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "a8b8a33faca0"
+  },
+  "learned": {
+   "at": "p. 107, n116: ladder on all tanks more than 48 inches in height",
+   "is": "yes",
+   "of": "08ddb155ee17"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0a93f82a0fc5"
+  },
+  "size_from": {
+   "at": "p. 667, n674, fig. 1793: 14, 18, 3/4, 3, 6 ft 4 1/2",
+   "is": "yes",
+   "of": "6a98e796aa7f"
+  }
+ },
+ "Marker brackets": {
+  "does": {
+   "at": "p. 90, n99, Marker Lamp: on locomotives or trains, to indicate the class of the train",
+   "is": "yes",
+   "of": "4d550e7da165"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "040dbda2bb88"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "7f7943066496"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a769db5efa27"
+  }
+ },
+ "Number on the back": {
+  "does": {
+   "at": "the sentence says so itself: \"Our guess\"",
+   "is": "ours",
+   "of": "b7813d2ff0fc"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "8b5306d6b300"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "4364bdf5adba"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a2e7d3a38678"
+  }
+ },
+ "Oil cans and waste box": {
+  "does": {
+   "at": "the sentence says so itself: \"We assume\"",
+   "is": "ours",
+   "of": "6ad100e915f6"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "eca286f70695"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "f1f5b38ce7cf"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "PENNSYLVANIA": {
+  "does": {
+   "at": "p. 343, n4, lower photograph: the word covers 0.49 of the tank side of 323 in",
+   "is": "yes",
+   "of": "b37a49bf3690"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "6a6de4b3bd0e"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ada030a8f382"
+  },
+  "size_from": {
+   "at": "p. 343, n4",
+   "is": "yes",
+   "of": "0ceded3f2d5a"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "2c22c1177f20"
+  }
+ },
+ "Rack for the fire irons": {
+  "does": {
+   "at": "p. 122, n131, Tank Fire Tools Bracket: to hold the poker, hoe, or any other long-handled tools",
+   "is": "yes",
+   "of": "daacbec823ac"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ccdce728a744"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "74c9308821d8"
+  },
+  "size_from": {
+   "at": "p. 669, n676, fig. 1816 Poker Bracket",
+   "is": "yes",
+   "of": "b3b21cd03368"
+  }
+ },
+ "Rake, slice bar and hook": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e74e0c622949"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "6117ea86238f"
+  },
+  "learned": {
+   "at": "June 1917 p. 303, n22, item 8",
+   "is": "yes",
+   "of": "30850cf30b4e"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "3eb97a6fe2cd"
+  },
+  "size_from": {
+   "at": "July 1914 p. 352, n13: hoe or hook, poker",
+   "is": "yes",
+   "of": "45a6de80b16a"
+  },
+  "surprise": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "70cef13237d8"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "2b28692fb8d4"
+  }
+ },
+ "Scoop bonnet": {
+  "does": {
+   "at": "p. 137, n146: turned over at the top so as to discharge the water downward",
+   "is": "yes",
+   "of": "f1828c4d6ffa"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "bf3a7d53a806"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "748bc885bd29"
+  },
+  "size_from": {
+   "at": "p. 653, n660, fig. 1753",
+   "is": "yes",
+   "of": "33d5b84577f0"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "1283233886be"
+  }
+ },
+ "Scoop pipe": {
+  "does": {
+   "at": "p. 137, n146: trough between the rails; water forced up through the scoop pipe; eight feet is measured on ours",
+   "is": "yes",
+   "of": "18d613e5991b"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "3eff02a05b2d"
+  },
+  "learned": {
+   "at": "Aug. 1914 p. 410, n17: lower the water scoop while the man underneath gages it, neither too high nor too low",
+   "is": "yes",
+   "of": "bff70d66609f"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "89938b8f7655"
+  },
+  "size_from": {
+   "at": "p. 653, n660, fig. 1753: 13 ft 0",
+   "is": "yes",
+   "of": "cb8f443d01a3"
+  },
+  "surprise": {
+   "at": "p. 137, n146, Water Scoop: putting water in the tender while it is in motion",
+   "is": "yes",
+   "of": "ac91ff1c1084"
+  },
+  "why": {
+   "at": "p. 137, n146: 25 to 40 miles per hour; 16 is our sum",
+   "is": "yes",
+   "of": "7d6643f70d1e"
+  }
+ },
+ "Scoop valve": {
+  "does": {
+   "at": "p. 678, n685, fig. 1849: handle Up, Down, air to the cylinders; p. 137, n146",
+   "is": "yes",
+   "of": "cfc9b8f548ac"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e26948e92906"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "e8c43274be9c"
+  },
+  "size_from": {
+   "at": "p. 678, n685, figs. 1846-1849",
+   "is": "yes",
+   "of": "9dd3af197961"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "08ec823265f8"
+  }
+ },
+ "Shovelling door": {
+  "does": {
+   "at": "the sentence says so itself: \"our model\"",
+   "is": "ours",
+   "of": "0f7ab2b94981"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "1807f803689b"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "8301fe51eb5f"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d2c9ff37735c"
+  }
+ },
+ "Shovelling plate": {
+  "does": {
+   "at": "the sentence says so itself: \"our model\"",
+   "is": "ours",
+   "of": "eab33a771d99"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "8c8e0141463e"
+  },
+  "learned": {
+   "at": "p. 199, n44: dry coal fired per hr. 11,813 lb.; p. 278, n324, rule 33: about 15 lb. a shovelful; 11,813 / 15 / 60 = 13",
+   "is": "yes",
+   "of": "edaa8404c0a9"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "cd7beb558952"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Our sum\"",
+   "is": "ours",
+   "of": "830cf2e6d3b9"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "8e0ea250a4bc"
+  }
+ },
+ "Slope sheet": {
+  "does": {
+   "at": "p. 653, n660, fig. 1753: the sheet falls toward the front",
+   "is": "yes",
+   "of": "80e0e028a5c5"
+  },
+  "fails": {
+   "at": "p. 10, n11: Get up on the tank and shovel over some to help get it in. I do this almost every trip",
+   "is": "yes",
+   "of": "a154447eea1d"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d047aee03f92"
+  },
+  "size_from": {
+   "at": "p. 653, n660, fig. 1753: 3/8 sheet",
+   "is": "yes",
+   "of": "9b2855f0eef1"
+  },
+  "why": {
+   "at": "p. 653, n660, fig. 1753: the tank runs on beneath it",
+   "is": "yes",
+   "of": "508e627798c0"
+  }
+ },
+ "Spilled coal": {
+  "does": {
+   "at": "p. 10, n11: coal which falls down in the deck should be thrown back to keep coal from under the men's feet",
+   "is": "yes",
+   "of": "398aadc88a27"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ec774772737c"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"our model\"",
+   "is": "ours",
+   "of": "a0b967fd3e99"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "3631b1c35aad"
+  }
+ },
+ "Sprinkling hose": {
+  "does": {
+   "at": "p. 115, n124, Sprinkler: forcing water through a hose and thus wetting the coal",
+   "is": "yes",
+   "of": "99ac62aeb18a"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "bf42b59aaf23"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "9b450b036ca4"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Swash plates": {
+  "does": {
+   "at": "p. 121, n130, Swash Plate: to prevent any violent surge or rush of water caused by stopping or starting suddenly",
+   "is": "yes",
+   "of": "35cb40146882"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "8e0efad5a6c3"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "bb725c6316be"
+  },
+  "size_from": {
+   "at": "p. 653, n660, fig. 1753: frames with crossed braces, no plates seen",
+   "is": "yes",
+   "of": "d309e2ea7c24"
+  },
+  "surprise": {
+   "at": "the sentence says so itself: \"our sum\"",
+   "is": "ours",
+   "of": "aad77d9c26cd"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "339fdc658709"
+  }
+ },
+ "Tank bottom": {
+  "does": {
+   "at": "p. 345, n6: the tank is of the water bottom type",
+   "is": "yes",
+   "of": "936aa5f513dc"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "634c1e6f28e0"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "c6891500fce5"
+  },
+  "size_from": {
+   "at": "p. 653, n660, fig. 1753: 1/2 sheet",
+   "is": "yes",
+   "of": "86183071dda7"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "129a789e7bb9"
+  }
+ },
+ "Tank cock": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "cc3d8d9fb7f5"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "6137295ee436"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "689a20ce94d6"
+  },
+  "size_from": {
+   "at": "p. 668, n675, fig. 1803 Tank Cock",
+   "is": "yes",
+   "of": "7a16a752c3e3"
+  }
+ },
+ "Tank gauge cocks": {
+  "does": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "2296a6be3c8e"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "cb9b221a2100"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a93f09c96806"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "9dd646657d87"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "fed9373d487f"
+  }
+ },
+ "Tank rivets": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "f64112eec5ca"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "607b7ef818fa"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "7fbfdb591523"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "a66451ecfe34"
+  }
+ },
+ "Tank screen": {
+  "does": {
+   "at": "p. 654, n661, fig. 1754 Tank Screen; p. 653, n660, fig. 1753: Screen, part 20",
+   "is": "yes",
+   "of": "7589931f2a1d"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "a68c4f689075"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "266d8c091426"
+  },
+  "size_from": {
+   "at": "p. 654, n661, fig. 1754: 1/4 tank steel, 5/16 holes, No. 16 key",
+   "is": "yes",
+   "of": "91fae3e3a29b"
+  }
+ },
+ "Tank sides": {
+  "does": {
+   "at": "p. 345, n6: water capacity 7,000 gal., coal capacity 12 1/2 tons; 29 tons is 7,000 x 8.33 lb",
+   "is": "yes",
+   "of": "ba157456e2ad"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "556116153960"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "87671d9dbb59"
+  },
+  "size_from": {
+   "at": "p. 653, n660, fig. 1753: 24 ft 4 1/2, 10 ft 0, 4 ft 9 7/8, back sheet 1/4",
+   "is": "yes",
+   "of": "e88fd46dce28"
+  },
+  "surprise": {
+   "at": "p. 345, n6: 7,000 gal. and 12 1/2 tons; the weight of water is our sum, 58,000 lb",
+   "is": "yes",
+   "of": "8d4ef5fd65cf"
+  },
+  "why": {
+   "at": "p. 199, n44, table: Pacific, water evap. per hr. 65,400 lb.; 58,300 / 65,400 h = 53 min",
+   "is": "yes",
+   "of": "d529858f5b13"
+  }
+ },
+ "Tank steps": {
+  "does": {
+   "at": "the sentence says so itself: \"our model\"",
+   "is": "ours",
+   "of": "7cf6e957efd4"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "6d0b94c1f7ad"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "9daab537bfc2"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1305202a27ac"
+  }
+ },
+ "Tank stops": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "c4683115e9c3"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e8ea5fe765ce"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "99b5277c1152"
+  },
+  "size_from": {
+   "at": "p. 669, n676, fig. 1810: 8, 7, 5 in",
+   "is": "yes",
+   "of": "44820801bf40"
+  }
+ },
+ "Tank ties": {
+  "does": {
+   "at": "p. 667, n674, fig. 1792 Tank Cross Brace; p. 653, n660, fig. 1753, part 18",
+   "is": "yes",
+   "of": "dd6fbf7cc0f2"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "43ea535a6d8c"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "cf225276f590"
+  },
+  "size_from": {
+   "at": "p. 667, n674, fig. 1792: 9 ft 10, 3, 3/8",
+   "is": "yes",
+   "of": "d3f238bf706e"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "bab736746e3e"
+  }
+ },
+ "Tank top and coping": {
+  "does": {
+   "at": "p. 122, n131, Tank Collar: around the top, to prevent coal from spilling off",
+   "is": "yes",
+   "of": "9f0e511baf52"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "62b5c5434f9c"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "8cdc8122ff12"
+  },
+  "size_from": {
+   "at": "p. 653, n660, fig. 1753: 1 ft 3",
+   "is": "yes",
+   "of": "99016bff13d0"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "1f53e6a0f083"
+  }
+ },
+ "Tank valve": {
+  "does": {
+   "at": "p. 123, n132, Tank Valve: bottom of the tank leg on each side, operated by a stem and handle",
+   "is": "yes",
+   "of": "8a73dd1ae6de"
+  },
+  "fails": {
+   "at": "p. 155, n160: broken, dropped down on the seat; opening the heater wide and blowing steam in",
+   "is": "yes",
+   "of": "416933dac111"
+  },
+  "learned": {
+   "at": "p. 155, n160: heater valve immediately closed, danger of bursting the hose",
+   "is": "yes",
+   "of": "249e4f0c29cd"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "9c9eb5b2b35b"
+  },
+  "size_from": {
+   "at": "p. 670, n677, fig. 1819: 9, 5 3/4, 1 3/8, 6 in; p. 668, n675, fig. 1801; p. 669, n676, fig. 1807",
+   "is": "yes",
+   "of": "07881c81ea30"
+  }
+ },
+ "Tank valve strainer": {
+  "does": {
+   "at": "p. 123, n132, Tank Valve Strainer: to prevent dirt or any solid particles getting in the feed pipe",
+   "is": "yes",
+   "of": "95b772cbfca2"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "22a6bf4c2614"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "e102d01a2f30"
+  },
+  "size_from": {
+   "at": "p. 669, n676, fig. 1806: 14 1/4, 4 3/4, 11 in",
+   "is": "yes",
+   "of": "c5ce6f4b35e5"
+  }
+ },
+ "Tank vents": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "43fed8c77529"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "f93aac9efb14"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a3446b3be5a3"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "eb754a262daa"
+  }
+ },
+ "Tank wells and washout": {
+  "does": {
+   "at": "p. 670, n677, fig. 1818; p. 668, n675, figs. 1798 and 1800 Wash-out Well and Plug",
+   "is": "yes",
+   "of": "99f64df856e8"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "014a9c09c7fe"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "c2c132610450"
+  },
+  "size_from": {
+   "at": "p. 668, n675, figs. 1797 and 1798; p. 653, n660, fig. 1753: 4 ft 1",
+   "is": "yes",
+   "of": "ff805ff1a360"
+  }
+ },
+ "Tool boxes": {
+  "does": {
+   "at": "the sentence says so itself: \"our guess\"",
+   "is": "ours",
+   "of": "223708d8171b"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "2a47b68e90c6"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "195ce4c2a9eb"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Water gauge plate": {
+  "does": {
+   "at": "the sentence says so itself: \"We assume\"",
+   "is": "ours",
+   "of": "62d2ab553fb4"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "22de65521931"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "6a9425bb2c6d"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "1dc48271891b"
+  }
+ },
+ "Water legs": {
+  "does": {
+   "at": "p. 123, n132, Tank Legs: front portions of the tank, forming the side of the coal space",
+   "is": "yes",
+   "of": "da8b90cc2eab"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "cc89555fd226"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "f7124b77193c"
+  },
+  "size_from": {
+   "at": "p. 653, n660, fig. 1753: 22 3/8, 19 1/2",
+   "is": "yes",
+   "of": "34b99348140d"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "3de8662999c1"
+  }
+ }
+}

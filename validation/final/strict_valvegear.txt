@@ -1,0 +1,6 @@
+valvegear: 1 pairs of pieces share space and no joint is declared (1 kinds). Worst first; place in inches, engine frame. Counted for both owners when the two are of different files.
+Mend the shape. If it really is a joint, tell the owner of joints.json what kind.
+
+  1. valvegear/reach rod rear bushing  <->  valvegear/reach rod rear end, bent up to the screw
+     0.250 cu in, 13 % of the smaller, 0.020 in thick, at [-227.4, -49.0, 109.5]; as a thread: the fastening has no axis
+     valvegear/reach rod rear bushing#0 | reach rod rear end, bent up to the screw#0

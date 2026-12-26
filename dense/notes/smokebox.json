@@ -1,0 +1,1264 @@
+[
+ {
+  "names": [
+   "smokebox door, pressed"
+  ],
+  "title": "Smokebox door",
+  "surprise": "By our sum, when she works hard the air outside holds this door shut.",
+  "does": "Behind it the blast pulls a vacuum, 18.8 inches of water on the test plant. By our sum the air outside leans on the door with 700 pounds.",
+  "why": "So, we reason, the clamps are there to make it tight, not for strength.",
+  "fails": "Our reasoning: a leak lets in air that never went through the fire, and she steams badly.",
+  "basis": "computed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, April 1915",
+    "p": "p. 199",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n44"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 113",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n122"
+   }
+  ],
+  "made": "Pressed plate, faced at the rim. Assumed: the Dictionary says cast iron or pressed steel.",
+  "size_from": "Scaled from photographs of the class; the load is computed."
+ },
+ {
+  "names": [
+   "door joint rope"
+  ],
+  "title": "Door joint",
+  "does": "A packing between the door and its seat, to make the joint air-tight.",
+  "fails": "Our reasoning: a cinder caught under it lets in air.",
+  "basis": "assumed",
+  "made": "Asbestos rope, pressed into a groove. Assumed.",
+  "size_from": "Assumed.",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 113",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n122"
+   }
+  ]
+ },
+ {
+  "names": [
+   "door clamp claw",
+   "door clamp stud",
+   "door clamp washer",
+   "door clamp nut",
+   "door clamp stud back nut"
+  ],
+  "title": "Door clamps, 20 of them",
+  "does": "Each clamp laps over the door with one end and rests on the front with the other. A nut on its stud pulls it tight.",
+  "why": "Loosen the nut and the clamp turns away. The door opens without taking out a bolt.",
+  "basis": "assumed",
+  "fails": "Our reasoning: one loose clamp lets air in, and the cinders behind the door may catch fire.",
+  "made": "Forged claws on turned studs. Assumed.",
+  "size_from": "Number and place scaled from photographs; section assumed.",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 113",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n122"
+   }
+  ]
+ },
+ {
+  "names": [
+   "smokebox front, pressed plate",
+   "door ring",
+   "door ring stud nut",
+   "door ring stud"
+  ],
+  "title": "Smokebox front",
+  "does": "One round plate, a little domed, with the door in the middle.",
+  "why": "Through the door a man can reach the pipes, the plates and the tubes.",
+  "basis": "assumed",
+  "fails": "Our reasoning: air drawn in here spoils the draught.",
+  "made": "Pressed plate; the ring is turned and studded to it. Assumed.",
+  "size_from": "Outline scaled from photographs; the rest assumed.",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 113",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n122"
+   }
+  ]
+ },
+ {
+  "names": [
+   "front rim bolt",
+   "front rim bolt nut"
+  ],
+  "title": "Bolts round the front",
+  "does": "These hold the whole front plate to the ring of the smokebox. That they come out only for heavy work is our reasoning.",
+  "fails": "Our reasoning: hot gas on one end and rain on the other make them rust.",
+  "basis": "assumed",
+  "made": "Forged heads, cut threads. Assumed.",
+  "size_from": "Spacing scaled from the photograph of No. 1361."
+ },
+ {
+  "names": [
+   "front rim bolt through the stay",
+   "front rim bolt through the stay nut",
+   "stay foot bolt",
+   "stay foot bolt nut",
+   "stay to running board"
+  ],
+  "title": "Front stays",
+  "does": "A heavy steel rod on each side ties the smokebox to the front of the engine. The photograph shows its foot on the running board.",
+  "basis": "measured",
+  "fails": "Our reasoning: the running board shakes and its bolts work loose.",
+  "made": "Round bar, forged flat at the ends. Assumed.",
+  "size_from": "One size measured on the 1914 photograph, the rest assumed.",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 113",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n122"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ]
+ },
+ {
+  "names": [
+   "door hinge strap",
+   "door hinge lug",
+   "door hinge pin",
+   "door hinge pin washer",
+   "door hinge pin cotter",
+   "hinge strap bolt",
+   "hinge strap bolt nut",
+   "hinge lug bolt",
+   "hinge lug bolt nut"
+  ],
+  "title": "Door hinges",
+  "does": "Two straps carry the door when the clamps are off. Shut, by our reasoning, they carry little.",
+  "basis": "measured",
+  "fails": "Our reasoning: the heavy door drops when it is opened.",
+  "made": "Forged straps and lugs, turned pins. Assumed.",
+  "size_from": "Strap scaled from photographs, the rest assumed."
+ },
+ {
+  "names": [
+   "door shield plate",
+   "door shield distance piece",
+   "door shield stud",
+   "door shield nut"
+  ],
+  "title": "Door shield",
+  "does": "A plate inside the door. The hot cinders heaped there touch it, and not the door.",
+  "why": "Without it they would overheat the door.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 113",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n122"
+   }
+  ],
+  "fails": "Our reasoning: an overheated door warps and leaks air.",
+  "made": "Plate on short distance pieces. Assumed.",
+  "size_from": "The Dictionary describes such a plate but none is printed for her: place and size assumed."
+ },
+ {
+  "names": [
+   "number plate, round, with its three posts",
+   "number plate border, polished",
+   "number plate figures 1737",
+   "number plate tap bolt"
+  ],
+  "title": "Number plate",
+  "surprise": "You looked for a keystone? The Dictionary of 1916 prints a round one for this road.",
+  "does": "Raised figures, 1737, on a disc of 16 3/4 inches. The Dictionary calls it the standard front plate of the road. We know of no front view of her own.",
+  "why": "It stands off the door on three posts.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 92",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n101"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 305",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n312"
+   }
+  ],
+  "fails": "Nobody can tell which engine this is. Our reasoning.",
+  "made": "Cast, the figures polished. Assumed.",
+  "size_from": "Printed: Locomotive Dictionary 1916, fig. 379, 16 3/4 in across, three posts. Figures and border finish assumed."
+ },
+ {
+  "names": [
+   "curved grab rail",
+   "grab rail foot",
+   "grab rail collar nut",
+   "grab rail back nut",
+   "grab rail end thread",
+   "grab rail bracket under the door",
+   "grab rail bracket bolt",
+   "grab rail bracket bolt nut"
+  ],
+  "title": "Grab rail on the front",
+  "does": "We take it for the hand hold of a man climbing up to light the headlight or open the door.",
+  "basis": "measured",
+  "fails": "Our reasoning: a man climbing up to the lamp has nothing to hold.",
+  "made": "Bar bent hot, feet forged and drilled. Assumed.",
+  "size_from": "Course scaled from photographs; fittings assumed."
+ },
+ {
+  "names": [
+   "front step bracket",
+   "front step tread plate",
+   "front step bolt",
+   "front step bolt nut"
+  ],
+  "title": "Front steps",
+  "does": "We take it that a man stood here to reach the lamp and the door clamps.",
+  "basis": "measured",
+  "fails": "Our reasoning: the lamp could not be reached from the ground.",
+  "made": "Bent plate and bar, bolted. Assumed.",
+  "size_from": "Scaled from photographs; bolts assumed."
+ },
+ {
+  "names": [
+   "smokebox shell plate",
+   "middle ring",
+   "middle ring rivet",
+   "butt strap of the shell seam",
+   "butt strap rivet",
+   "back seam rivet",
+   "front ring",
+   "front ring rivet"
+  ],
+  "title": "Smokebox",
+  "surprise": "This end of the boiler holds no water, only smoke.",
+  "does": "Smoke from 277 tubes comes together here and goes up the stack. It sits on the cylinder casting, which carries this end of the boiler.",
+  "why": "Plate 3/4 inch thick, with rings at the joints.",
+  "learned": "On her freight sister the gas in here was as a rule under 550 degrees. The report took that as a sign that the boiler took up the heat well.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 113",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n122"
+   },
+   {
+    "t": "Railway Mechanical Engineer, June 1917",
+    "p": "p. 329",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1917-06_91_6/page/n48"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 344",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ],
+  "fails": "Our reasoning: a leak lets air in, and the draught that pulls the fire is weaker.",
+  "made": "Rolled from 3/4 in plate, closed by a strap, the rings turned. Assumed.",
+  "size_from": "Printed: 82 in outside, Engineering 1916, plate XVII, fig. 55; plate 3/4 in, July 1914, p. 344. Rivets scaled or assumed. Under the saddle the rivets are flush outside: assumed, so that the saddle can lie on the shell."
+ },
+ {
+  "names": [
+   "smokebox liner plate"
+  ],
+  "title": "Smokebox liner",
+  "does": "A second plate on the floor. The cinders wear this away and not the shell.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 112",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n121"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 302, fig. 369",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n309"
+   }
+  ],
+  "fails": "Our reasoning: the cinders would wear out the shell itself.",
+  "made": "Thin plate rolled to fit. Assumed.",
+  "size_from": "Shown without a thickness on fig. 369 of the Locomotive Dictionary 1916; ours is scaled from it."
+ },
+ {
+  "names": [
+   "cinders on the smokebox floor"
+  ],
+  "title": "Cinders in the smokebox",
+  "surprise": "Cinders and unburned coal, dragged 19 feet through the tubes.",
+  "does": "The blast carries them here. While a bare spot in the fire is being filled, a hard pull can plug the netting.",
+  "learned": "So a fireman with a bare spot in his fire asked the engineer to ease off before he filled it. That is from a firing course of 1944.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Course in Locomotive Firing, New York State, 1944",
+    "p": "p. 105",
+    "u": "https://www.railarchive.net/firing/p105.htm"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ],
+  "fails": "Our reasoning: piled up to the lowest tubes, they would stop the draught through them.",
+  "made": "Nobody makes them. The size of the heap is our guess.",
+  "size_from": "Assumed heap."
+ },
+ {
+  "names": [
+   "stack casting",
+   "stack base bolt",
+   "stack base bolt nut",
+   "stack base bolt, long",
+   "stack base bolt, long nut",
+   "stack base tap bolt"
+  ],
+  "title": "Stack",
+  "surprise": "Most of it hangs down inside, to below the middle of the smokebox.",
+  "does": "Steam and smoke leave by it together. It is a pump with no moving part.",
+  "why": "For her size the top may be only 15 feet over the rail. So, we reason, the length went inside.",
+  "learned": "The trade paper called it the result of much study.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Railway Mechanical Engineer, June 1917",
+    "p": "p. 328",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1917-06_91_6/page/n47"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 347",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n8"
+   }
+  ],
+  "fails": "Our reasoning: a stack out of line with the nozzle blows on its own wall, and the fire will not draw.",
+  "made": "The upper part is cast iron, the lower part wrought iron. Bored, we assume.",
+  "size_from": "Printed: 15 ft over the rail; foot 33 in across. Bore 24 in at the top, from her sister class. The outside is scaled from the 1914 photograph. Our rim is solid; the 1916 print has it hollow, with twenty small steam holes."
+ },
+ {
+  "names": [
+   "stack extension (petticoat)",
+   "petticoat seam strap",
+   "petticoat seam rivet",
+   "petticoat hanger",
+   "petticoat hanger rivet",
+   "petticoat stay to the diaphragm",
+   "petticoat stay rivet",
+   "petticoat stay bolt",
+   "petticoat stay bolt nut",
+   "petticoat stay rod",
+   "petticoat stay turnbuckle",
+   "petticoat stay lock nut",
+   "petticoat stay eye",
+   "petticoat stay eye rivet",
+   "petticoat stay wall clip",
+   "petticoat stay wall bolt",
+   "petticoat stay wall bolt nut"
+  ],
+  "title": "Petticoat",
+  "does": "The lower end of the stack, which the road called the lift pipe. The jet from the nozzle, 13 1/2 inches below its lip, goes up into it and drags the smoke along.",
+  "fails": "On older engines, if it was too high, the pull went to the lower tubes and the front of the fire. Too low, it went to the upper tubes and the back.",
+  "learned": "So a fireman who saw one end of the fire burn away could tell which way the pipe had moved.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Railway Mechanical Engineer, June 1917",
+    "p": "p. 328",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1917-06_91_6/page/n47"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 129",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n134"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   }
+  ],
+  "made": "Wrought iron plate, riveted to the cast upper part. Rolled to a bell: assumed.",
+  "size_from": "Wrought iron .135 in, 4 ft 0 3/8 in long, 17 in at the waist, 24 at the lip, 6 in radius: Engineering, 18 August 1916, plate XVII. Stays and rivets assumed."
+ },
+ {
+  "names": [
+   "exhaust pipe",
+   "exhaust pipe joint ring"
+  ],
+  "title": "Exhaust pipe",
+  "does": "Used steam from both cylinders comes up here, by our sum four beats to a turn of the wheels.",
+  "why": "Our reasoning: one upright pipe under the middle of the stack keeps the jet in line with it.",
+  "basis": "published",
+  "fails": "Our reasoning: a leak here blows into the smokebox beside the stack and spoils the draught.",
+  "made": "Cast iron. Faced and ground at the joint: assumed.",
+  "size_from": "Printed: height and bore, Locomotive Dictionary 1916, figs. 369 and 398. The round foot is ours, to fit our saddle; the print has a long one.",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 51",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n60"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 302, fig. 369",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n309"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 309, figs. 397 and 398",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n316"
+   }
+  ]
+ },
+ {
+  "names": [
+   "exhaust nozzle with blower ring",
+   "nozzle bolt",
+   "nozzle bolt nut"
+  ],
+  "title": "Exhaust nozzle",
+  "surprise": "Nearly all the pull on her fire comes from this hole. Our reasoning.",
+  "does": "The steam squeezes through 38 square inches and goes up the stack as a jet. Our reasoning: the harder she works, the harder it pulls the fire.",
+  "why": "Our reasoning: a smaller hole pulls harder, but it chokes the cylinders.",
+  "learned": "It was the usual cure for a poor steamer to choke it. The fuel office called that crippling the engine.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, April 1915",
+    "p": "pp. 198-199",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n43"
+   },
+   {
+    "t": "Railway Mechanical Engineer, October 1919",
+    "p": "p. 584",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1919-10_93_10/page/n19"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 310, fig. 401",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n317"
+   }
+  ],
+  "fails": "Our reasoning: too wide, and the fire lies dead; too narrow, and the steam chokes the cylinders.",
+  "made": "Cast in one with a hollow ring for the blower. Bored after: assumed.",
+  "size_from": "Printed: 38.19 square inches of free area, April 1915, p. 199. Shape and teeth from the Dictionary of 1916, fig. 401."
+ },
+ {
+  "names": [
+   "nozzle internal projection",
+   "nozzle projection stud"
+  ],
+  "title": "The four teeth in the nozzle",
+  "surprise": "Four little wedges, and on the test plant she could do a good deal more.",
+  "does": "They stick into the round jet and break it into a Maltese cross.",
+  "why": "Broken up like that, the jet carries more smoke along and pulls a deeper vacuum.",
+  "learned": "Altoona's best run with a plain nozzle gave 2,241 horsepower, and with this one 3,184. The speeds were not the same. Later they were to be welded in, so that nobody could alter the size.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, April 1915",
+    "p": "p. 198",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n43"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, April 1915",
+    "p": "p. 199",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n44"
+   }
+  ],
+  "fails": "Our reasoning: if one breaks off, the jet no longer fills the stack so well.",
+  "made": "Machined to size and fastened in place with studs, as printed in April 1915. Later ones were to be forged and welded in.",
+  "size_from": "Published for the engine as tested: four projections."
+ },
+ {
+  "names": [
+   "blower jet",
+   "blower ring plug"
+  ],
+  "title": "Blower jets",
+  "does": "Sixteen small holes round the nozzle. Steam from the boiler blows up through them when the engine is not using steam.",
+  "why": "At a stand no used steam goes up the stack, so nothing else pulls the fire. It also keeps down black smoke.",
+  "learned": "At a station stop the blower goes on lightly as soon as the throttle is closed.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 14",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n23"
+   },
+   {
+    "t": "Swingle, Cyclopedia of Locomotive Engineering, 1919",
+    "p": "p. 15",
+    "u": "https://archive.org/details/cyclopedialocom00swingoog/page/n14"
+   },
+   {
+    "t": "Master Mechanics' Association, Proceedings, 1915",
+    "p": "p. 273",
+    "u": "https://archive.org/details/reportproceedin32unkngoog/page/n319"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 309, figs. 397 and 398",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n316"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 310, fig. 401",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n317"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 150",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n9"
+   }
+  ],
+  "fails": "They were liable to be blocked by grease and carbon. By 1916 the road had a new pattern, higher up on the stack.",
+  "made": "The hollow ring is cast in one with the nozzle. Its holes drilled: assumed.",
+  "size_from": "Counted and scaled on the prints of this pattern: Locomotive Dictionary 1916, figs. 397 and 401."
+ },
+ {
+  "names": [
+   "blower pipe",
+   "blower pipe union ring",
+   "blower pipe union tail",
+   "blower pipe union spud",
+   "blower pipe elbow coupling",
+   "blower pipe smokebox fitting",
+   "blower fitting bolt",
+   "blower fitting bolt nut",
+   "blower fitting cap",
+   "blower pipe outside",
+   "blower pipe outside union ring",
+   "blower pipe outside union tail",
+   "blower pipe outside union spud",
+   "blower pipe outside coupling"
+  ],
+  "title": "Blower pipe",
+  "does": "It brings steam from a valve in the cab to the ring round the nozzle.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 14",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n23"
+   },
+   {
+    "t": "Sinclair, Locomotive Engine Running",
+    "p": "p. 336",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n388"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   }
+  ],
+  "fails": "At a stand the blower keeps the fire gases out of the cab. Without it they could come in.",
+  "made": "Pipe bent to template, screwed unions. Assumed.",
+  "size_from": "The hole for it in the smokebox side is on plate XVII of Engineering, 1916. Pipe and unions assumed."
+ },
+ {
+  "names": [
+   "pump exhaust boss",
+   "pump exhaust boss bolt",
+   "pump exhaust boss bolt nut",
+   "pump exhaust elbow",
+   "pump exhaust union ring",
+   "pump exhaust union tail",
+   "pump exhaust union spud",
+   "pump exhaust pipe inside",
+   "pump exhaust pipe coupling",
+   "pump exhaust tip",
+   "pump exhaust pipe strap",
+   "pump exhaust strap bolts",
+   "pump exhaust pipe bracket",
+   "pump exhaust bracket bolt",
+   "pump exhaust bracket bolt nut"
+  ],
+  "title": "Air pump exhaust",
+  "does": "We guess that the pump's used steam is let into the stack, out of the way. We have found no print of it.",
+  "why": "Our reasoning: each stroke of the pump then gives the fire a small puff.",
+  "basis": "assumed",
+  "fails": "Our reasoning: steam and wet oil would blow out beside the boiler.",
+  "made": "Pipe bent to template, cast boss, screwed unions. Assumed.",
+  "size_from": "Assumed, to join pump and stack."
+ },
+ {
+  "names": [
+   "superheater damper flap",
+   "damper flap arm",
+   "damper flap bolt",
+   "damper flap bolt nut",
+   "damper opening stop bar",
+   "damper stop bar bolt",
+   "damper stop bar bolt nut",
+   "damper shaft",
+   "damper arm set screw"
+  ],
+  "title": "Superheater damper",
+  "surprise": "It shuts by itself when the steam stops.",
+  "does": "A long flap that lets the fire's gas through the 40 big tubes, or bars it.",
+  "why": "Steam cools the superheater pipes. When none flows, the hot gas must be kept away.",
+  "learned": "The engineer was to look that it closed when he shut off steam.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 120",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n129"
+   },
+   {
+    "t": "American Railway Master Mechanics' Association, Proceedings, 1915",
+    "p": "p. 282",
+    "u": "https://archive.org/details/reportproceedin32unkngoog/page/n328"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 302, fig. 369",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n309"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   }
+  ],
+  "fails": "Stuck open with the blower on, the pipes may burn out. Stuck shut, we reason, the steam would stay cooler.",
+  "made": "Plate flap, forged arms, turned shaft. Assumed.",
+  "size_from": "Place of the shaft measured on the 1914 photograph of this engine: 16 in behind the stack. The Dictionary of 1916 draws it 29 1/2 in behind; the photograph shows her as built. Our flap is 43 in wide, assumed; the 1916 print has 5 ft."
+ },
+ {
+  "names": [
+   "damper balance weight",
+   "balance weight bolt",
+   "balance weight bolt nut"
+  ],
+  "title": "Damper weight",
+  "surprise": "You can read this from the ground. Up is open, down is closed.",
+  "does": "It pulls the damper shut the moment the steam goes off.",
+  "why": "A falling weight needs no steam. Our reasoning.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 120",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n129"
+   },
+   {
+    "t": "Master Mechanics' Association, Proceedings, 1915",
+    "p": "p. 282",
+    "u": "https://archive.org/details/reportproceedin32unkngoog/page/n328"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   }
+  ],
+  "fails": "Our reasoning: the flap would not fall shut when the steam is shut off.",
+  "made": "Iron castings, bolted to the lever. Assumed.",
+  "size_from": "One size scaled from the 1914 photograph, the rest assumed. Engineering, 1916, has a weight on each side; a book of rules names only the right one, as ours."
+ },
+ {
+  "names": [
+   "damper cylinder",
+   "damper cylinder cover",
+   "damper cylinder bottom cover",
+   "damper cylinder cover stud",
+   "damper cylinder cover nut",
+   "damper cylinder bracket",
+   "damper cylinder bracket bolt",
+   "damper cylinder bracket bolt nut",
+   "damper cylinder clamp",
+   "damper cylinder clamp bolt",
+   "damper cylinder clamp bolt nut",
+   "damper cylinder steam pipe",
+   "damper piston",
+   "damper piston rod",
+   "damper rod clevis",
+   "damper clevis pin",
+   "damper clevis cotter",
+   "damper lever, three-cornered",
+   "damper lever key",
+   "damper pipe union ring",
+   "damper pipe union tail",
+   "damper pipe union spud",
+   "damper pipe boss on casing",
+   "damper shaft nut",
+   "damper shaft end"
+  ],
+  "title": "Damper cylinder",
+  "does": "Steam on its way to the cylinders also pushes this small piston, lifts the weight, and opens the damper.",
+  "why": "Open the throttle and it opens. Nobody has to remember it.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 120",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n129"
+   },
+   {
+    "t": "International Railway Fuel Association, Proceedings",
+    "p": "p. 282",
+    "u": "https://archive.org/details/reportproceedin32unkngoog/page/n328"
+   }
+  ],
+  "fails": "The rules asked that its piston always move the full stroke. A piston that leaks lets steam out at the drip pipe.",
+  "made": "Cast iron, bored; piston and rod turned. Assumed.",
+  "size_from": "Outside scaled from the 1914 photograph; inside assumed."
+ },
+ {
+  "names": [
+   "damper shaft bearing",
+   "damper bearing bolt",
+   "damper bearing bolt nut",
+   "damper shaft gland",
+   "damper shaft bushing",
+   "damper bushing bolt",
+   "damper bushing bolt nut"
+  ],
+  "title": "Damper bearings",
+  "does": "They carry the shaft through the wall of the smokebox. A gland to keep the air out is our assumption.",
+  "basis": "assumed",
+  "fails": "Our reasoning: a dry or choked bearing binds the damper.",
+  "made": "Iron castings, bored. Assumed.",
+  "size_from": "Assumed; the place scaled from the 1914 photograph."
+ },
+ {
+  "names": [
+   "damper table plate",
+   "damper table foot angle",
+   "damper box side plate",
+   "damper box corner angle",
+   "damper box side bolt",
+   "damper box side bolt nut",
+   "damper box foot angle"
+  ],
+  "title": "Damper box",
+  "does": "Plates that close off the header and its pipes from the rest of the smokebox. The way out for the gas is through the damper.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 120",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n129"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 302, fig. 369",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n309"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   }
+  ],
+  "fails": "Our reasoning: gas goes round the damper, and the pipes are never shut off from it.",
+  "made": "Plate and angles, bolted. Assumed.",
+  "size_from": "Front and floor plates scaled from fig. 369, the rest assumed. Our side plates stand 26 in from the middle; the print of 1916 has 30 1/2."
+ },
+ {
+  "names": [
+   "table plate, middle",
+   "table plate, wing",
+   "table plate bolt",
+   "table plate bolt nut",
+   "table plate side bracket",
+   "table side angle",
+   "table side angle bolt",
+   "table side angle bolt nut",
+   "nozzle pan",
+   "nozzle pan bolt",
+   "nozzle pan bolt nut",
+   "apron lip of the table plate"
+  ],
+  "title": "Table plate",
+  "does": "A floor across the smokebox at the height of the nozzle. It throws the sparks down and toward the front.",
+  "why": "Our reasoning: the gas has to go forward under it before it can rise to the stack.",
+  "basis": "assumed",
+  "fails": "Our reasoning: a gap here lets gas run up the stack the short way.",
+  "made": "Plate in three parts, so that it passes the door; bolted to angles. Assumed.",
+  "size_from": "Height, front end and pan from fig. 369 and from Engineering, 1916, plate XVII; parts, angles and bolts assumed.",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 122",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n131"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 302, fig. 369",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n309"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   }
+  ]
+ },
+ {
+  "names": [
+   "diaphragm door plate",
+   "diaphragm door bolt",
+   "diaphragm door bolt nut",
+   "diaphragm door handle",
+   "diaphragm door handle foot"
+  ],
+  "title": "Door in the diaphragm",
+  "does": "We assume a door here, to get at the tubes without taking down the whole plate. The print shows only the bent handles.",
+  "basis": "assumed",
+  "fails": "Our reasoning: left open, it lets the gas take the short way to the stack.",
+  "made": "Plate with bent handles, bolted. Assumed.",
+  "size_from": "Handles from fig. 369; the opening and the bolts assumed.",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 302, fig. 369",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n309"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   }
+  ]
+ },
+ {
+  "names": [
+   "diaphragm steam pipe collar plate",
+   "collar plate bolt",
+   "collar plate bolt nut"
+  ],
+  "title": "Collars round the steam pipes",
+  "does": "Our reasoning: they close the plate round each pipe, but leave it free to move as it heats.",
+  "basis": "measured",
+  "fails": "Our reasoning: gas slips through the gap round the pipe.",
+  "made": "Plate in halves, cut to the pipe. Assumed.",
+  "size_from": "Place measured; size assumed."
+ },
+ {
+  "names": [
+   "diaphragm plate, middle",
+   "diaphragm plate, wing",
+   "diaphragm seam strap",
+   "diaphragm seam bolt",
+   "diaphragm seam bolt nut",
+   "diaphragm ring angle",
+   "diaphragm ring bolt",
+   "diaphragm ring bolt nut",
+   "diaphragm foot angle",
+   "diaphragm foot bolt",
+   "diaphragm foot bolt nut",
+   "diaphragm foot side bolt",
+   "diaphragm foot side bolt nut"
+  ],
+  "title": "Diaphragm",
+  "surprise": "It stands square across the way of the smoke, and it is meant to.",
+  "does": "It turns the gas and the sparks down, and it evens out the pull through all the tubes.",
+  "why": "Where the pull is weak, cinders gather in the tubes.",
+  "fails": "It costs pull. On the railroad's engine No. 51, at her hardest, 37 per cent of the draught was spent in getting past it.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "pp. 129-130",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n134"
+   },
+   {
+    "t": "American Railway Master Mechanics' Association, Proceedings, 1915",
+    "p": "p. 210",
+    "u": "https://archive.org/details/reportproceedin32unkngoog/page/n256"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 42",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n51"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 302, fig. 369",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n309"
+   }
+  ],
+  "made": "Plate in three parts, cut round the steam pipes, bolted. Assumed.",
+  "size_from": "Place and shape from fig. 369; seams, bolts and angles assumed."
+ },
+ {
+  "names": [
+   "adjustable apron",
+   "apron slot washer",
+   "apron slotted bolt",
+   "apron slotted bolt nut"
+  ],
+  "title": "Adjustable apron",
+  "does": "A lip under the front edge of the floor plate. It makes the opening below smaller, so that the gas runs fast and blows the cinders out.",
+  "fails": "Too high, and the top tubes pull hardest. Too low, and the bottom ones do.",
+  "learned": "There was no general rule for it. It had to be set by trial.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "pp. 129-130",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n134"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 302, fig. 369",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n309"
+   }
+  ],
+  "made": "Plate with slotted holes. Assumed.",
+  "size_from": "The print shows a fixed lip 3 1/2 in deep. That ours can slide is assumed, after older engines."
+ },
+ {
+  "names": [
+   "smokebox netting, 2 1/2 mesh",
+   "netting frame, back",
+   "netting clamp bar, front",
+   "netting frame bolt",
+   "netting frame bolt nut",
+   "netting frame clip",
+   "netting clip stud bolt",
+   "netting clip stud bolt nut"
+  ],
+  "title": "Netting",
+  "surprise": "This wire is there for the neighbours' sake.",
+  "does": "The smoke must pass it on the way to the stack. It holds back big sparks that could set fire to the land along the line.",
+  "fails": "Too much cylinder oil gums it shut. Then she steams badly, and the fire can blow back into the cab.",
+  "learned": "The cure was a light fire laid on top of it.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 113",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n122"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "pp. 130-131",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n135"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 305",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n312"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 302, fig. 369",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n309"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 132",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n137"
+   }
+  ],
+  "made": "Woven wire in a frame of flat bar. Assumed.",
+  "size_from": "Printed: 2 1/2 meshes to the inch, wire .134 in, Dictionary fig. 378, which names no road. Slope from fig. 369; frame partly assumed."
+ },
+ {
+  "names": [
+   "header joint ring",
+   "steam pipe header branch",
+   "steam pipe header stud",
+   "steam pipe header nut",
+   "steam pipe ball ring",
+   "steam pipe loose flange",
+   "steam pipe flange bolt",
+   "steam pipe flange bolt nut",
+   "steam pipe, inside the smokebox",
+   "steam pipe lower flange",
+   "steam pipe lower ball ring"
+  ],
+  "title": "Steam pipes",
+  "does": "Steam goes from the header to the cylinders, down each side of the smokebox.",
+  "why": "The joints are round like a ball, because the pipe moves as it heats.",
+  "fails": "Our reasoning: a leak here blows straight into the vacuum, and she loses steam and draught together.",
+  "learned": "Open the fire door and listen. That is where you hear it.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 128",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n133"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 116",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n125"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 302, fig. 369",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n309"
+   }
+  ],
+  "made": "Usually cast iron. Balls ground into their rings: assumed.",
+  "size_from": "Course and header outlets from figs. 55 and 56 of Engineering, 1916, and fig. 369. Bore and flanges assumed."
+ },
+ {
+  "names": [
+   "outside steam pipe upper flange",
+   "outside steam pipe",
+   "outside steam pipe foot flange",
+   "lower joint bolt",
+   "lower joint bolt nut"
+  ],
+  "title": "Outside steam pipe",
+  "does": "It leaves the smokebox and goes down to the top of the steam chest in the open air.",
+  "learned": "In her freight sister the steam in here reached 590 degrees.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Mechanical Engineer, June 1917",
+    "p": "p. 329",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1917-06_91_6/page/n48"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 116",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n125"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   }
+  ],
+  "fails": "Our reasoning: a blown joint fills the space round the smokebox with steam and hides the signals.",
+  "made": "Pipe with loose flanges and ground ball rings. Assumed.",
+  "size_from": "Course after fig. 56 of Engineering, 1916; bore, flanges and bolts assumed.",
+  "why": "Outside, it leaves more room in the smokebox."
+ },
+ {
+  "names": [
+   "steam pipe casing",
+   "casing saddle ring, inside",
+   "casing foot angle, inside",
+   "casing foot bolt",
+   "casing flush screw",
+   "casing screw",
+   "steam pipe lagging"
+  ],
+  "title": "Steam pipe casing",
+  "does": "A sheet cover over the wrapped pipe. Our reasoning: where it meets the smokebox it must be tight, or air is sucked in round the pipe.",
+  "basis": "measured",
+  "fails": "Our reasoning: the pipe gives its heat to the wind just before the cylinders.",
+  "made": "Thin sheet rolled and screwed over the lagging. Assumed.",
+  "size_from": "Outline scaled from the 1914 photograph; screws and angles assumed."
+ },
+ {
+  "names": [
+   "cleaning hole flange",
+   "cleaning hole bolt",
+   "cleaning hole bolt nut",
+   "cleaning hole cover",
+   "cleaning hole cover handle",
+   "cleaning hole handle rivet",
+   "cleaning hole cover chain"
+  ],
+  "title": "Cleaning hole",
+  "does": "A small lid on the side of the smokebox. Through it a man pushes the cinders down with a rod.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 32",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n41"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 305",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n312"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 302, fig. 369",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n309"
+   }
+  ],
+  "fails": "Our reasoning: the cinders must then be shovelled out through the front door.",
+  "made": "Cast flange and cover. The chain bent from wire: assumed.",
+  "size_from": "Printed: flange 9 1/8 in across, twelve bolts, handle and chain, Locomotive Dictionary 1916, fig. 382, the road's own cover. Place from the bare circle on fig. 369."
+ },
+ {
+  "names": [
+   "builder's plate",
+   "builder's plate border",
+   "builder's plate lettering",
+   "builder's plate screw"
+  ],
+  "title": "Builder's plate",
+  "surprise": "The railroad built her itself.",
+  "does": "The photograph of 1914 shows an oval plate here. The words on it, Juniata Shops 1914, are our guess, for she was built in those shops.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 345",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n6"
+   }
+  ],
+  "fails": "Nothing breaks. But, we reason, the engine loses her birth certificate.",
+  "made": "Cast brass, the letters left standing and polished. Assumed.",
+  "size_from": "Outside scaled from the 1914 photograph; the rest assumed."
+ },
+ {
+  "names": [
+   "smokebox lifting eye",
+   "lifting eye bolt",
+   "lifting eye bolt nut"
+  ],
+  "title": "Lifting eye",
+  "does": "We take it for the eye where the hook of the shop crane lifts the front of the boiler.",
+  "basis": "measured",
+  "fails": "Our reasoning: the front end could not be hung from the crane.",
+  "made": "Forged, held by bolts through a wide foot. Assumed.",
+  "size_from": "Outline measured on the 1914 photograph, bolts assumed."
+ },
+ {
+  "names": [
+   "smokebox side step rod",
+   "side step rod foot",
+   "side step rod nut"
+  ],
+  "title": "Side step",
+  "does": "A bent rod for one boot. We take it for a step on the way up to the stack.",
+  "basis": "measured",
+  "fails": "A foot slips, high above the rail. Our reasoning.",
+  "made": "Round bar, bent, with nuts inside the shell. Assumed.",
+  "size_from": "Outline measured on the 1914 photograph; feet assumed."
+ },
+ {
+  "names": [
+   "smokebox drain boss",
+   "smokebox drain nipple",
+   "smokebox drain cock body",
+   "smokebox drain cock plug",
+   "smokebox drain cock handle",
+   "smokebox drain cock nut",
+   "smokebox drain spout"
+  ],
+  "title": "Smokebox drain",
+  "does": "Our reasoning: rain comes down the stack when she stands cold, and this lets the water out.",
+  "basis": "assumed",
+  "fails": "Our reasoning: water standing in the ash would eat the floor.",
+  "made": "Small brass cock screwed into a boss. Assumed.",
+  "size_from": "Assumed."
+ },
+ {
+  "names": [
+   "pipe behind the stack",
+   "stack pipe end union ring",
+   "stack pipe end union tail",
+   "stack pipe end union spud",
+   "stack pipe union ring",
+   "stack pipe union tail",
+   "stack pipe union spud",
+   "stack pipe elbow bead",
+   "stack pipe clamp",
+   "stack pipe clamp bolt",
+   "stack pipe clamp bolt nut",
+   "stack pipe pipe strap",
+   "stack pipe strap bolts",
+   "stack pipe chair"
+  ],
+  "title": "Pipe behind the stack",
+  "does": "The engineer opens a valve, and steam goes through it to a hollow rim round the top of the stack. Twenty small jets lift the smoke 8 or 10 feet.",
+  "basis": "measured",
+  "fails": "Our reasoning: without it the engineer must look for his signals through the smoke.",
+  "made": "Pipe bent to template, held in clamps. Assumed.",
+  "size_from": "Course scaled from the 1914 photograph; its use from Engineering, 1916. Fittings assumed. Our stack has no hollow rim and no jets.",
+  "surprise": "Smoke could hide the signals. This pipe helped to throw it clear.",
+  "why": "With steam shut off, the smoke often settled on the boiler in front of the cab.",
+  "src": [
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ]
+ }
+]

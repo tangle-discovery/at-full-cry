@@ -1,0 +1,1242 @@
+{
+ "_": "inches, contract axes: origin at rail level under the main axle, +x forward, +y left, +z up. rot0 = pose in the file at theta 0, full forward gear, radians turning +x toward +z (page: rotation.z).",
+ "axle_z": 40.0,
+ "cyl": [
+  183.875,
+  44.0,
+  41.0
+ ],
+ "valve": [
+  183.875,
+  49.75,
+  67.0
+ ],
+ "nodes": {
+  "mainrod_R": {
+   "pivot": [
+    142.9961,
+    -44.0,
+    41.0
+   ],
+   "rot0": 0.00775,
+   "at": "wrist pin",
+   "surfaces": [
+    "steel",
+    "brass",
+    "fit"
+   ],
+   "has_cut": false,
+   "triangles": 3402
+  },
+  "mainrod_L": {
+   "pivot": [
+    128.1249,
+    44.0,
+    41.0
+   ],
+   "rot0": 0.11654,
+   "at": "wrist pin",
+   "surfaces": [
+    "steel",
+    "brass",
+    "fit"
+   ],
+   "has_cut": false,
+   "triangles": 3402
+  },
+  "siderod_front_R": {
+   "pivot": [
+    14.0,
+    -37.9375,
+    40.0
+   ],
+   "rot0": 0.0,
+   "at": "main crank pin; translates only",
+   "surfaces": [
+    "steel",
+    "brass",
+    "fit"
+   ],
+   "has_cut": false,
+   "triangles": 3986
+  },
+  "siderod_front_L": {
+   "pivot": [
+    0.0,
+    37.9375,
+    26.0
+   ],
+   "rot0": 0.0,
+   "at": "main crank pin; translates only",
+   "surfaces": [
+    "steel",
+    "brass",
+    "fit"
+   ],
+   "has_cut": false,
+   "triangles": 3986
+  },
+  "siderod_rear_R": {
+   "pivot": [
+    -0.5,
+    -37.9375,
+    40.0
+   ],
+   "rot0": 0.0,
+   "at": "knuckle pin; translates only",
+   "surfaces": [
+    "steel",
+    "brass",
+    "fit"
+   ],
+   "has_cut": false,
+   "triangles": 3950
+  },
+  "siderod_rear_L": {
+   "pivot": [
+    -14.5,
+    37.9375,
+    26.0
+   ],
+   "rot0": 0.0,
+   "at": "knuckle pin; translates only",
+   "surfaces": [
+    "steel",
+    "brass",
+    "fit"
+   ],
+   "has_cut": false,
+   "triangles": 3950
+  },
+  "piston_R": {
+   "pivot": [
+    142.9961,
+    -44.0,
+    41.0
+   ],
+   "rot0": 0.0,
+   "at": "wrist pin; slides in x",
+   "surfaces": [
+    "head",
+    "rings",
+    "rod",
+    "nut",
+    "shoe",
+    "xhd",
+    "babbitt",
+    "pin",
+    "key"
+   ],
+   "has_cut": false,
+   "triangles": 11282
+  },
+  "piston_L": {
+   "pivot": [
+    128.1249,
+    44.0,
+    41.0
+   ],
+   "rot0": 0.0,
+   "at": "wrist pin; slides in x",
+   "surfaces": [
+    "head",
+    "rings",
+    "rod",
+    "nut",
+    "shoe",
+    "xhd",
+    "babbitt",
+    "pin",
+    "key"
+   ],
+   "has_cut": false,
+   "triangles": 11282
+  },
+  "valve_R": {
+   "pivot": [
+    185.4818,
+    -49.75,
+    67.0
+   ],
+   "rot0": 0.0,
+   "at": "spool centre; slides in x",
+   "surfaces": [
+    "body",
+    "bull",
+    "follower",
+    "rings",
+    "spindle",
+    "xhd"
+   ],
+   "has_cut": false,
+   "triangles": 7940
+  },
+  "valve_L": {
+   "pivot": [
+    186.9171,
+    49.75,
+    67.0
+   ],
+   "rot0": 0.0,
+   "at": "spool centre; slides in x",
+   "surfaces": [
+    "body",
+    "bull",
+    "follower",
+    "rings",
+    "spindle",
+    "xhd"
+   ],
+   "has_cut": false,
+   "triangles": 7940
+  },
+  "ecc_crank_R": {
+   "pivot": [
+    0.0,
+    0.0,
+    40.0
+   ],
+   "rot0": -0.0,
+   "at": "main axle centre",
+   "surfaces": [
+    "steel",
+    "pins"
+   ],
+   "has_cut": false,
+   "triangles": 808
+  },
+  "ecc_crank_L": {
+   "pivot": [
+    0.0,
+    0.0,
+    40.0
+   ],
+   "rot0": -1.5708,
+   "at": "main axle centre",
+   "surfaces": [
+    "steel",
+    "pins"
+   ],
+   "has_cut": false,
+   "triangles": 808
+  },
+  "ecc_rod_R": {
+   "pivot": [
+    0.0,
+    -51.0,
+    47.0
+   ],
+   "rot0": -0.13221,
+   "at": "eccentric pin",
+   "surfaces": [
+    "steel",
+    "bush",
+    "pins"
+   ],
+   "has_cut": false,
+   "triangles": 2090
+  },
+  "ecc_rod_L": {
+   "pivot": [
+    7.0,
+    51.0,
+    40.0
+   ],
+   "rot0": 0.01108,
+   "at": "eccentric pin",
+   "surfaces": [
+    "steel",
+    "bush",
+    "pins"
+   ],
+   "has_cut": false,
+   "triangles": 2090
+  },
+  "link_R": {
+   "pivot": [
+    54.8959,
+    -51.0,
+    58.11
+   ],
+   "rot0": 0.13996,
+   "at": "trunnion",
+   "surfaces": [
+    "steel",
+    "bush",
+    "pins"
+   ],
+   "has_cut": false,
+   "triangles": 2992
+  },
+  "link_L": {
+   "pivot": [
+    54.8959,
+    51.0,
+    58.11
+   ],
+   "rot0": 0.55283,
+   "at": "trunnion",
+   "surfaces": [
+    "steel",
+    "bush",
+    "pins"
+   ],
+   "has_cut": false,
+   "triangles": 2992
+  },
+  "die_R": {
+   "pivot": [
+    56.5359,
+    -51.0,
+    49.5395
+   ],
+   "rot0": 0.23818,
+   "at": "die pin",
+   "surfaces": [
+    "steel",
+    "bush"
+   ],
+   "has_cut": false,
+   "triangles": 352
+  },
+  "die_L": {
+   "pivot": [
+    59.8281,
+    51.0,
+    50.9292
+   ],
+   "rot0": 0.65089,
+   "at": "die pin",
+   "surfaces": [
+    "steel",
+    "bush"
+   ],
+   "has_cut": false,
+   "triangles": 352
+  },
+  "radius_bar_R": {
+   "pivot": [
+    56.5359,
+    -51.0,
+    49.5395
+   ],
+   "rot0": 0.23364,
+   "at": "die pin",
+   "surfaces": [
+    "steel",
+    "bush",
+    "pins"
+   ],
+   "has_cut": false,
+   "triangles": 2814
+  },
+  "radius_bar_L": {
+   "pivot": [
+    59.8281,
+    51.0,
+    50.9292
+   ],
+   "rot0": 0.2216,
+   "at": "die pin",
+   "surfaces": [
+    "steel",
+    "bush",
+    "pins"
+   ],
+   "has_cut": false,
+   "triangles": 2814
+  },
+  "comb_lever_R": {
+   "pivot": [
+    144.5905,
+    -49.75,
+    67.0
+   ],
+   "rot0": 0.47295,
+   "at": "valve-spindle pin; hangs along -Z",
+   "surfaces": [
+    "steel",
+    "bush",
+    "pins"
+   ],
+   "has_cut": false,
+   "triangles": 1768
+  },
+  "comb_lever_L": {
+   "pivot": [
+    146.0258,
+    49.75,
+    67.0
+   ],
+   "rot0": -0.1445,
+   "at": "valve-spindle pin; hangs along -Z",
+   "surfaces": [
+    "steel",
+    "bush",
+    "pins"
+   ],
+   "has_cut": false,
+   "triangles": 1768
+  },
+  "union_link_R": {
+   "pivot": [
+    142.9961,
+    -51.25,
+    41.0
+   ],
+   "rot0": 0.14042,
+   "at": "wrist-pin extension",
+   "surfaces": [
+    "steel",
+    "bush",
+    "pins"
+   ],
+   "has_cut": false,
+   "triangles": 2380
+  },
+  "union_link_L": {
+   "pivot": [
+    128.1249,
+    51.25,
+    41.0
+   ],
+   "rot0": -0.05124,
+   "at": "wrist-pin extension",
+   "surfaces": [
+    "steel",
+    "bush",
+    "pins"
+   ],
+   "has_cut": false,
+   "triangles": 2380
+  },
+  "lift_link_R": {
+   "pivot": [
+    67.3729,
+    -51.0,
+    65.4795
+   ],
+   "rot0": 0.21572,
+   "at": "lifting-arm pin; hangs along -Z",
+   "surfaces": [
+    "steel",
+    "bush",
+    "pins"
+   ],
+   "has_cut": false,
+   "triangles": 1624
+  },
+  "lift_link_L": {
+   "pivot": [
+    67.3729,
+    51.0,
+    65.4795
+   ],
+   "rot0": 0.48954,
+   "at": "lifting-arm pin; hangs along -Z",
+   "surfaces": [
+    "steel",
+    "bush",
+    "pins"
+   ],
+   "has_cut": false,
+   "triangles": 1624
+  },
+  "wheels_drv1": {
+   "pivot": [
+    83.0,
+    0.0,
+    40.0
+   ],
+   "rot0": 0,
+   "at": "axle centre",
+   "surfaces": [
+    "tyre",
+    "centre",
+    "balance",
+    "axle",
+    "pin",
+    "spokes"
+   ],
+   "has_cut": false,
+   "triangles": 15396
+  },
+  "wheels_drv2": {
+   "pivot": [
+    0.0,
+    0.0,
+    40.0
+   ],
+   "rot0": 0,
+   "at": "axle centre",
+   "surfaces": [
+    "tyre",
+    "centre",
+    "balance",
+    "axle",
+    "pin",
+    "spokes"
+   ],
+   "has_cut": false,
+   "triangles": 15828
+  },
+  "wheels_drv3": {
+   "pivot": [
+    -83.0,
+    0.0,
+    40.0
+   ],
+   "rot0": 0,
+   "at": "axle centre",
+   "surfaces": [
+    "tyre",
+    "centre",
+    "balance",
+    "axle",
+    "pin",
+    "spokes"
+   ],
+   "has_cut": false,
+   "triangles": 15396
+  },
+  "wheels_trk1": {
+   "pivot": [
+    231.875,
+    0.0,
+    18.0
+   ],
+   "rot0": 0,
+   "at": "axle centre",
+   "surfaces": [
+    "tyre",
+    "centre",
+    "axle"
+   ],
+   "has_cut": false,
+   "triangles": 6340
+  },
+  "wheels_trk2": {
+   "pivot": [
+    145.875,
+    0.0,
+    18.0
+   ],
+   "rot0": 0,
+   "at": "axle centre",
+   "surfaces": [
+    "tyre",
+    "centre",
+    "axle"
+   ],
+   "has_cut": false,
+   "triangles": 6340
+  },
+  "wheels_trl": {
+   "pivot": [
+    -202.125,
+    0.0,
+    25.0
+   ],
+   "rot0": 0,
+   "at": "axle centre",
+   "surfaces": [
+    "tyre",
+    "centre",
+    "axle"
+   ],
+   "has_cut": false,
+   "triangles": 7304
+  },
+  "wheels_tnd1": {
+   "pivot": [
+    -338.125,
+    0.0,
+    18.0
+   ],
+   "rot0": 0,
+   "at": "axle centre",
+   "surfaces": [
+    "tyre",
+    "centre",
+    "axle"
+   ],
+   "has_cut": false,
+   "triangles": 6340
+  },
+  "wheels_tnd2": {
+   "pivot": [
+    -404.125,
+    0.0,
+    18.0
+   ],
+   "rot0": 0,
+   "at": "axle centre",
+   "surfaces": [
+    "tyre",
+    "centre",
+    "axle"
+   ],
+   "has_cut": false,
+   "triangles": 6340
+  },
+  "wheels_tnd3": {
+   "pivot": [
+    -564.125,
+    0.0,
+    18.0
+   ],
+   "rot0": 0,
+   "at": "axle centre",
+   "surfaces": [
+    "tyre",
+    "centre",
+    "axle"
+   ],
+   "has_cut": false,
+   "triangles": 6340
+  },
+  "wheels_tnd4": {
+   "pivot": [
+    -630.125,
+    0.0,
+    18.0
+   ],
+   "rot0": 0,
+   "at": "axle centre",
+   "surfaces": [
+    "tyre",
+    "centre",
+    "axle"
+   ],
+   "has_cut": false,
+   "triangles": 6340
+  },
+  "boiler_shell": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "face",
+    "plate",
+    "lagging",
+    "jacket",
+    "band",
+    "tubesheet"
+   ],
+   "has_cut": true,
+   "triangles": 28916
+  },
+  "firebox": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "face",
+    "plate",
+    "fireside",
+    "ring",
+    "lagging",
+    "jacket"
+   ],
+   "has_cut": true,
+   "triangles": 22320
+  },
+  "backhead": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "plate",
+    "door"
+   ],
+   "has_cut": false,
+   "triangles": 608
+  },
+  "tubes": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "steel"
+   ],
+   "has_cut": false,
+   "triangles": 3792
+  },
+  "flues": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "steel"
+   ],
+   "has_cut": false,
+   "triangles": 640
+  },
+  "fine_tube_ends": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "bores and beads of the tube ends at both sheets",
+   "surfaces": [
+    "tubes",
+    "flues"
+   ],
+   "has_cut": false,
+   "triangles": 13936
+  },
+  "superheater": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "header",
+    "ends",
+    "elements",
+    "elements",
+    "elements",
+    "elements",
+    "elements",
+    "elements"
+   ],
+   "has_cut": false,
+   "triangles": 37402
+  },
+  "steam_pipes": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "pipe",
+    "casing"
+   ],
+   "has_cut": false,
+   "triangles": 4320
+  },
+  "dry_pipe": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "steel"
+   ],
+   "has_cut": false,
+   "triangles": 1310
+  },
+  "throttle": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "cast"
+   ],
+   "has_cut": false,
+   "triangles": 1108
+  },
+  "dome": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "face",
+    "plate",
+    "jacket"
+   ],
+   "has_cut": true,
+   "triangles": 6860
+  },
+  "grate": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "frame",
+    "bars"
+   ],
+   "has_cut": false,
+   "triangles": 4396
+  },
+  "brick_arch": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "tubes",
+    "brick"
+   ],
+   "has_cut": false,
+   "triangles": 2720
+  },
+  "smokebox": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "face",
+    "shell",
+    "ring",
+    "front",
+    "plates"
+   ],
+   "has_cut": true,
+   "triangles": 9116
+  },
+  "smokebox_fittings": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "dogs"
+   ],
+   "has_cut": false,
+   "triangles": 616
+  },
+  "stack": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "face",
+    "extension",
+    "cast"
+   ],
+   "has_cut": true,
+   "triangles": 5240
+  },
+  "nozzle": {
+   "pivot": [
+    183.875,
+    0.0,
+    100.1875
+   ],
+   "rot0": 0,
+   "at": "tip centre",
+   "surfaces": [
+    "tip",
+    "projections",
+    "stand"
+   ],
+   "has_cut": false,
+   "triangles": 2038
+  },
+  "cylinders": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "face",
+    "cast",
+    "bore",
+    "heads",
+    "gland",
+    "jacket"
+   ],
+   "has_cut": true,
+   "triangles": 24236
+  },
+  "cylinder_R_section": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "right cylinder cut on the bore and valve planes; piston_R and valve_R work inside it",
+   "surfaces": [
+    "face",
+    "cast",
+    "bore",
+    "heads",
+    "gland"
+   ],
+   "has_cut": false,
+   "triangles": 12382
+  },
+  "fine_cylinder_nuts": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "nuts"
+   ],
+   "has_cut": false,
+   "triangles": 2880
+  },
+  "frame": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "cast",
+    "fit",
+    "boxes",
+    "truck"
+   ],
+   "has_cut": false,
+   "triangles": 7050
+  },
+  "reverse_shaft": {
+   "pivot": [
+    49.7959,
+    0.0,
+    71.25
+   ],
+   "rot0": -0.31721,
+   "at": "reverse shaft; angle = lifting arm",
+   "surfaces": [
+    "steel"
+   ],
+   "has_cut": false,
+   "triangles": 1008
+  },
+  "reach_rod": {
+   "pivot": [
+    57.1261,
+    -40.0,
+    93.5775
+   ],
+   "rot0": 0,
+   "at": "pin on the reverse-shaft arm; follow it in x and z",
+   "surfaces": [
+    "steel"
+   ],
+   "has_cut": false,
+   "triangles": 556
+  },
+  "springs": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "leaf",
+    "hanger"
+   ],
+   "has_cut": false,
+   "triangles": 4304
+  },
+  "brakes": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "shoe",
+    "gear"
+   ],
+   "has_cut": false,
+   "triangles": 3012
+  },
+  "guides": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "bar",
+    "cast",
+    "bolts"
+   ],
+   "has_cut": false,
+   "triangles": 1528
+  },
+  "link_bracket": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "cast",
+    "bush"
+   ],
+   "has_cut": false,
+   "triangles": 3840
+  },
+  "cab": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "paint",
+    "trim",
+    "glass",
+    "wood",
+    "seats",
+    "floor",
+    "handrail",
+    "letters",
+    "rivets"
+   ],
+   "has_cut": false,
+   "triangles": 8140
+  },
+  "cab_fittings": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "brass",
+    "handles",
+    "glass",
+    "cast",
+    "copper"
+   ],
+   "has_cut": false,
+   "triangles": 4402
+  },
+  "running_boards": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "plate"
+   ],
+   "has_cut": false,
+   "triangles": 560
+  },
+  "details": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "jacket",
+    "paint",
+    "brass",
+    "cast",
+    "rail",
+    "glass",
+    "piping",
+    "reflector",
+    "keystone",
+    "letters",
+    "pump"
+   ],
+   "has_cut": false,
+   "triangles": 17510
+  },
+  "injectors": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "brass",
+    "copper"
+   ],
+   "has_cut": false,
+   "triangles": 3960
+  },
+  "pilot": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "slats",
+    "coupler",
+    "rod"
+   ],
+   "has_cut": false,
+   "triangles": 2340
+  },
+  "tender_tank": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "paint",
+    "pipes",
+    "letters"
+   ],
+   "has_cut": false,
+   "triangles": 5914
+  },
+  "tender_frame": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "paint",
+    "boxes",
+    "cast",
+    "springs"
+   ],
+   "has_cut": false,
+   "triangles": 4928
+  },
+  "coal": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "coal",
+    "coal"
+   ],
+   "has_cut": false,
+   "triangles": 4660
+  },
+  "fine_rivets_smokebox": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "rivets"
+   ],
+   "has_cut": false,
+   "triangles": 3614
+  },
+  "fine_rivets_tender": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "rivets"
+   ],
+   "has_cut": false,
+   "triangles": 6760
+  },
+  "fine_staybolts": {
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot0": 0.0,
+   "at": "",
+   "surfaces": [
+    "stays",
+    "stays"
+   ],
+   "has_cut": false,
+   "triangles": 8272
+  }
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "about": "Valves set by the shop method on the solids. Made by dense/valve_setting.py. Not built in metal.",
+ "source": "Machinery's Reference Series No. 84, pp. 21 to 27, leaves n222 to n228, https://archive.org/details/locomotivebuildi00flanrich",
+ "target": "inferred: the four leads of a side equal, as the shop text of 1911-12 wants them on another class (No. 84 p. 23, leaf n224); no printed K4s lead was found",
+ "assumed": {
+  "play_in": 0.03125,
+  "feeler_in": 0.003,
+  "faults": {
+   "right": {
+    "return_crank_deg": 2.0,
+    "eccentric_rod_in": 0.16,
+    "stem_in": 0.19
+   },
+   "left": {
+    "return_crank_deg": -1.5,
+    "eccentric_rod_in": -0.12,
+    "stem_in": -0.14
+   }
+  }
+ },
+ "left": {
+  "right": {
+   "return_crank_deg": 0.319,
+   "eccentric_rod_in": 0.06,
+   "stem_in": -0.03
+  },
+  "left": {
+   "return_crank_deg": 0.257,
+   "eccentric_rod_in": 0.05,
+   "stem_in": -0.025
+  }
+ },
+ "worst_beat_deg": {
+  "before": {
+   "full gear": 9.84,
+   "cut-off half": 11.01,
+   "cut-off quarter": 12.3
+  },
+  "after": {
+   "full gear": 1.12,
+   "cut-off half": 2.76,
+   "cut-off quarter": 7.35
+  }
+ },
+ "forgot_the_play_deg": 0.3,
+ "stages": [
+  {
+   "stage": "dead centres",
+   "leaf": "n222, n223",
+   "marks": {
+    "right": {
+     "front": {
+      "b": 10.946,
+      "d": -10.146,
+      "e": 0.4,
+      "tram": 27.469
+     },
+     "back": {
+      "b": -167.709,
+      "d": -191.3,
+      "e": -179.504,
+      "tram": 0.025
+     }
+    },
+    "left": {
+     "front": {
+      "b": -258.909,
+      "d": -280.292,
+      "e": -269.601,
+      "tram": 27.462
+     },
+     "back": {
+      "b": -437.856,
+      "d": -461.153,
+      "e": -449.504,
+      "tram": 0.019
+     }
+    }
+   }
+  },
+  {
+   "stage": "beats before",
+   "beats": {
+    "full gear": {
+     "events": [
+      {
+       "side": "left",
+       "end": "front",
+       "deg": 52.18
+      },
+      {
+       "side": "right",
+       "end": "front",
+       "deg": 147.08
+      },
+      {
+       "side": "left",
+       "end": "back",
+       "deg": 239.42
+      },
+      {
+       "side": "right",
+       "end": "back",
+       "deg": 319.58
+      }
+     ],
+     "gaps": [
+      94.9,
+      92.34,
+      80.16,
+      92.6
+     ]
+    },
+    "cut-off half": {
+     "events": [
+      {
+       "side": "left",
+       "end": "front",
+       "deg": 21.72
+      },
+      {
+       "side": "right",
+       "end": "front",
+       "deg": 121.21
+      },
+      {
+       "side": "left",
+       "end": "back",
+       "deg": 212.38
+      },
+      {
+       "side": "right",
+       "end": "back",
+       "deg": 291.36
+      }
+     ],
+     "gaps": [
+      99.49,
+      91.17,
+      78.99,
+      90.36
+     ]
+    },
+    "cut-off quarter": {
+     "events": [
+      {
+       "side": "right",
+       "end": "front",
+       "deg": 100.46
+      },
+      {
+       "side": "left",
+       "end": "back",
+       "deg": 194.39
+      },
+      {
+       "side": "right",
+       "end": "back",
+       "deg": 272.55
+      },
+      {
+       "side": "left",
+       "end": "front",
+       "deg": 358.16
+      }
+     ],
+     "gaps": [
+      93.93,
+      78.16,
+      85.61,
+      102.3
+     ]
+    }
+   }
+  },
+  {
+   "stage": "admission points and first leads",
+   "side": "right",
+   "leaf": "n223 to n225",
+   "leads": {
+    "front port, forward gear": 0.643,
+    "front port, back gear": 0.411,
+    "back port, forward gear": 0.133,
+    "back port, back gear": 0.044
+   },
+   "marks": {
+    "front": 152.4021,
+    "back": 149.7811
+   }
+  },
+  {
+   "stage": "valve stem",
+   "side": "right",
+   "leaf": "n226",
+   "change": -0.22,
+   "do": "0.220 in faced off the shoulder of the stem",
+   "leads": {
+    "front port, forward gear": 0.423,
+    "front port, back gear": 0.191,
+    "back port, forward gear": 0.353,
+    "back port, back gear": 0.264
+   }
+  },
+  {
+   "stage": "eccentric rod",
+   "side": "right",
+   "leaf": "n226, n227",
+   "change": -0.1,
+   "trial": 0.05,
+   "lead_per_inch": 0.363,
+   "do": "eccentric rod shorter by 0.10 in",
+   "leads": {
+    "front port, forward gear": 0.383,
+    "front port, back gear": 0.223,
+    "back port, forward gear": 0.394,
+    "back port, back gear": 0.231
+   }
+  },
+  {
+   "stage": "return crank",
+   "side": "right",
+   "leaf": "n226, n227",
+   "change": -0.22,
+   "trial": 0.05,
+   "lead_per_inch": 0.36,
+   "do": "return crank, measured at its pin, swung back by 0.22 in",
+   "leads": {
+    "front port, forward gear": 0.298,
+    "front port, back gear": 0.293,
+    "back port, forward gear": 0.304,
+    "back port, back gear": 0.303
+   }
+  },
+  {
+   "stage": "check",
+   "side": "right",
+   "leads": {
+    "front port, forward gear": 0.298,
+    "front port, back gear": 0.293,
+    "back port, forward gear": 0.304,
+    "back port, back gear": 0.303
+   },
+   "spread": 0.0115,
+   "seen_open": {
+    "front": 0.2978,
+    "back": 0.3043
+   }
+  },
+  {
+   "stage": "admission points and first leads",
+   "side": "left",
+   "leaf": "n223 to n225",
+   "leads": {
+    "front port, forward gear": 0.025,
+    "front port, back gear": 0.315,
+    "back port, forward gear": 0.391,
+    "back port, back gear": 0.431
+   },
+   "marks": {
+    "front": 152.7321,
+    "back": 150.1111
+   }
+  },
+  {
+   "stage": "valve stem",
+   "side": "left",
+   "leaf": "n226",
+   "change": 0.12,
+   "do": "washer 0.120 in behind the shoulder of the stem",
+   "leads": {
+    "front port, forward gear": 0.145,
+    "front port, back gear": 0.435,
+    "back port, forward gear": 0.271,
+    "back port, back gear": 0.311
+   }
+  },
+  {
+   "stage": "eccentric rod",
+   "side": "left",
+   "leaf": "n226, n227",
+   "change": 0.17,
+   "trial": 0.05,
+   "lead_per_inch": 0.363,
+   "do": "eccentric rod longer by 0.17 in",
+   "leads": {
+    "front port, forward gear": 0.212,
+    "front port, back gear": 0.381,
+    "back port, forward gear": 0.201,
+    "back port, back gear": 0.367
+   }
+  },
+  {
+   "stage": "return crank",
+   "side": "left",
+   "leaf": "n226, n227",
+   "change": 0.23,
+   "trial": 0.05,
+   "lead_per_inch": 0.358,
+   "do": "return crank, measured at its pin, swung forward by 0.23 in",
+   "leads": {
+    "front port, forward gear": 0.301,
+    "front port, back gear": 0.308,
+    "back port, forward gear": 0.295,
+    "back port, back gear": 0.292
+   }
+  },
+  {
+   "stage": "valve stem",
+   "side": "left",
+   "leaf": "n226",
+   "change": -0.005,
+   "do": "0.005 in faced off the shoulder of the stem",
+   "leads": {
+    "front port, forward gear": 0.296,
+    "front port, back gear": 0.303,
+    "back port, forward gear": 0.3,
+    "back port, back gear": 0.297
+   }
+  },
+  {
+   "stage": "check",
+   "side": "left",
+   "leads": {
+    "front port, forward gear": 0.296,
+    "front port, back gear": 0.303,
+    "back port, forward gear": 0.3,
+    "back port, back gear": 0.297
+   },
+   "spread": 0.0076,
+   "seen_open": {
+    "front": 0.2958,
+    "back": 0.3001
+   }
+  },
+  {
+   "stage": "beats after",
+   "beats": {
+    "full gear": {
+     "events": [
+      {
+       "side": "left",
+       "end": "front",
+       "deg": 54.02
+      },
+      {
+       "side": "right",
+       "end": "front",
+       "deg": 143.95
+      },
+      {
+       "side": "left",
+       "end": "back",
+       "deg": 235.07
+      },
+      {
+       "side": "right",
+       "end": "back",
+       "deg": 325.04
+      }
+     ],
+     "gaps": [
+      89.93,
+      91.12,
+      89.97,
+      88.97
+     ]
+    },
+    "cut-off half": {
+     "events": [
+      {
+       "side": "left",
+       "end": "front",
+       "deg": 25.38
+      },
+      {
+       "side": "right",
+       "end": "front",
+       "deg": 115.27
+      },
+      {
+       "side": "left",
+       "end": "back",
+       "deg": 208.03
+      },
+      {
+       "side": "right",
+       "end": "back",
+       "deg": 298.1
+      }
+     ],
+     "gaps": [
+      89.89,
+      92.76,
+      90.07,
+      87.28
+     ]
+    },
+    "cut-off quarter": {
+     "events": [
+      {
+       "side": "left",
+       "end": "front",
+       "deg": 2.86
+      },
+      {
+       "side": "right",
+       "end": "front",
+       "deg": 92.72
+      },
+      {
+       "side": "left",
+       "end": "back",
+       "deg": 190.07
+      },
+      {
+       "side": "right",
+       "end": "back",
+       "deg": 280.2
+      }
+     ],
+     "gaps": [
+      89.86,
+      97.35,
+      90.13,
+      82.67
+     ]
+    }
+   }
+  }
+ ],
+ "ok": true
+}

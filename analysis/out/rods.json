@@ -1,0 +1,366 @@
+{
+ "results": [
+  {
+   "id": "piston.load_back_face",
+   "value": 114113.444403128,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "205 psi, 27 in bore, 4.5 in rod",
+   "note": "The published 114,000 lb is the back face, rod area taken off; the front face carries more.",
+   "published": 114000.0,
+   "script": "analysis/rods.py",
+   "error_pct": 0.1
+  },
+  {
+   "id": "piston.load_front_face",
+   "value": 115401.49739109981,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "tail rod 3.75 in",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.shank_stress_front",
+   "value": 10577.982998436448,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "7.75 x 3.625 I, web 7/16, R 1/2",
+   "note": "smallest section",
+   "published": 10500,
+   "script": "analysis/rods.py",
+   "error_pct": 0.74
+  },
+  {
+   "id": "main_rod.shank_stress_back",
+   "value": 9055.091771731855,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "piston_rod.shank_stress",
+   "value": 10367.807721414896,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "4.5 od, 2.5 bore",
+   "note": "",
+   "published": 10400,
+   "script": "analysis/rods.py",
+   "error_pct": -0.31
+  },
+  {
+   "id": "main_pin.bearing_pressure",
+   "value": 1781.25,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "8 x 8 in",
+   "note": "",
+   "published": 1780,
+   "script": "analysis/rods.py",
+   "error_pct": 0.07
+  },
+  {
+   "id": "crosshead_pin.bearing_pressure",
+   "value": 3768.595041322314,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "5.5 x 5.5 in",
+   "note": "",
+   "published": 3700,
+   "script": "analysis/rods.py",
+   "error_pct": 1.85
+  },
+  {
+   "id": "knuckle_pin.bearing_pressure",
+   "value": 5700.0,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "7 x 2 in, 70 % of piston load",
+   "note": "",
+   "published": 5710,
+   "script": "analysis/rods.py",
+   "error_pct": -0.18
+  },
+  {
+   "id": "coupled_pin.bearing_pressure",
+   "value": 1333.3333333333333,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "6 x 4.75 in, one third of piston load",
+   "note": "",
+   "published": 1330,
+   "script": "analysis/rods.py",
+   "error_pct": 0.25
+  },
+  {
+   "id": "main_pin_side.bearing_pressure",
+   "value": 1407.4074074074074,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "9 x 6 in, two thirds of piston load",
+   "note": "",
+   "published": 1400,
+   "script": "analysis/rods.py",
+   "error_pct": 0.53
+  },
+  {
+   "id": "side_rod.shank_stress",
+   "value": 10601.689964117542,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "7 x 3.5 I, flange 3/4, web 3/8",
+   "note": "",
+   "published": 10600,
+   "script": "analysis/rods.py",
+   "error_pct": 0.02
+  },
+  {
+   "id": "side_rod.eye_bending_prr_method",
+   "value": 31666.666666666668,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "P*D/16/Z, mean dia 9.5, section 4 x 1.5",
+   "note": "Reproduces the PRR 31,700: a curved bar with no bushing. RAG May 1915 p209 letter says the method is wrong; rods_fe.py settles it.",
+   "published": 31700,
+   "script": "analysis/rods.py",
+   "error_pct": -0.11
+  },
+  {
+   "id": "side_rod.eye_tension",
+   "value": 6666.666666666667,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "gross section 2 x 1.5 x 4 in",
+   "note": "MISS. The published 9,400 needs 8.5 in2; the oil hole at the top of the eye would have to take out 3.5 in2. Not explained.",
+   "published": 9400,
+   "script": "analysis/rods.py",
+   "error_pct": -29.08
+  },
+  {
+   "id": "main_rod.whip_70mph",
+   "value": 4357.6960001181415,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "30.80 rad/s",
+   "note": "at 72 in from the wrist pin",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.whip_70mph",
+   "value": 3802.0714965105667,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "83 in back span",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.combined_static_plus_whip_70mph",
+   "value": 13994.764480545151,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "conservative: full piston load at the instant of greatest whip",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.combined_70mph",
+   "value": 14403.76146062811,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "conservative, as above",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "recip.inertia_force_70mph",
+   "value": 52469.349080956956,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "1,376 lb a side, front dead centre",
+   "note": "what the rod must hold with the throttle shut",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.whip_90mph",
+   "value": 7203.538285909595,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "39.60 rad/s",
+   "note": "at 72 in from the wrist pin",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.whip_90mph",
+   "value": 6285.05696361951,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "83 in back span",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.combined_static_plus_whip_90mph",
+   "value": 16840.606766336605,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "conservative: full piston load at the instant of greatest whip",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.combined_90mph",
+   "value": 16886.74692773705,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "conservative, as above",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "recip.inertia_force_90mph",
+   "value": 86735.04643994929,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "1,376 lb a side, front dead centre",
+   "note": "what the rod must hold with the throttle shut",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.whip_100mph",
+   "value": 8893.257143098257,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "44.00 rad/s",
+   "note": "at 72 in from the wrist pin",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.whip_100mph",
+   "value": 7759.329584715443,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "83 in back span",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.combined_static_plus_whip_100mph",
+   "value": 18530.325623525267,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "conservative: full piston load at the instant of greatest whip",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.combined_100mph",
+   "value": 18361.019548832985,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "conservative, as above",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "recip.inertia_force_100mph",
+   "value": 107080.30424685095,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "1,376 lb a side, front dead centre",
+   "note": "what the rod must hold with the throttle shut",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "recip.speed_inertia_equals_design_load",
+   "value": 103.18049984564855,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.speed_to_elastic_limit",
+   "value": 213.03988824654897,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "elastic limit 50,000 psi (published, p111)",
+   "note": "on combined stress",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.speed_to_elastic_limit",
+   "value": 225.33398492835698,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.buckling_strong",
+   "value": 17.234883890221713,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "",
+   "note": "Euler, pinned, in the plane of motion",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.buckling_weak_pinned",
+   "value": 1.5324300833251017,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "",
+   "note": "sideways, brasses slack: the thin margin",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.buckling_weak_fixed",
+   "value": 6.129720333300407,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "",
+   "note": "sideways, brasses snug on long pins",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.buckling_weak_pinned",
+   "value": 2.851221955136049,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  }
+ ],
+ "data": null
+}

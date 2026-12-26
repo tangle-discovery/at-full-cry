@@ -1,0 +1,167 @@
+{
+ "body": "yoke",
+ "points": 126709,
+ "tets": 507945,
+ "dof": 2508336,
+ "volume": 2879.0,
+ "cases": {
+  "right guide pressing up": {
+   "zones": {
+    "arm, outer part": {
+     "pull": 17257,
+     "at": [
+      125.5,
+      -39.0,
+      59.9
+     ],
+     "pull_beyond": 12171,
+     "squeeze": -20781,
+     "squeeze_at": [
+      125.5,
+      -38.9,
+      61.6
+     ],
+     "mises": 18332
+    },
+    "arm at the foot": {
+     "pull": 33087,
+     "at": [
+      123.5,
+      -25.3,
+      51.4
+     ],
+     "pull_beyond": 10156,
+     "squeeze": -13667,
+     "squeeze_at": [
+      123.5,
+      -25.5,
+      51.5
+     ],
+     "mises": 25288
+    },
+    "foot": {
+     "pull": 348802,
+     "at": [
+      125.9,
+      -24.0,
+      51.9
+     ],
+     "pull_beyond": 13132,
+     "squeeze": -70790,
+     "squeeze_at": [
+      125.1,
+      -24.0,
+      51.9
+     ],
+     "mises": 250562
+    },
+    "between the frames": {
+     "pull": 208894,
+     "at": [
+      125.0,
+      0.0,
+      51.5
+     ],
+     "pull_beyond": 12264,
+     "squeeze": -45108,
+     "squeeze_at": [
+      125.9,
+      -0.0,
+      51.6
+     ],
+     "mises": 141536
+    }
+   },
+   "moves_in": 0.0213,
+   "soft_spring_lb": [
+    0,
+    2,
+    2
+   ],
+   "rests": {
+    "foot bolts x": 0,
+    "foot bolts y": 2,
+    "foot bolts z": -12466
+   }
+  },
+  "both guides, .7 of it each": {
+   "zones": {
+    "arm, outer part": {
+     "pull": 12200,
+     "at": [
+      125.5,
+      -39.0,
+      59.9
+     ],
+     "pull_beyond": 10068,
+     "squeeze": -14398,
+     "squeeze_at": [
+      125.5,
+      -38.9,
+      61.6
+     ],
+     "mises": 12985
+    },
+    "arm at the foot": {
+     "pull": 39184,
+     "at": [
+      123.5,
+      25.3,
+      51.4
+     ],
+     "pull_beyond": 9700,
+     "squeeze": -14539,
+     "squeeze_at": [
+      127.5,
+      25.5,
+      51.5
+     ],
+     "mises": 30144
+    },
+    "foot": {
+     "pull": 198211,
+     "at": [
+      125.0,
+      24.0,
+      51.9
+     ],
+     "pull_beyond": 11694,
+     "squeeze": -102374,
+     "squeeze_at": [
+      125.0,
+      24.0,
+      52.0
+     ],
+     "mises": 139288
+    },
+    "between the frames": {
+     "pull": 295178,
+     "at": [
+      125.0,
+      0.0,
+      51.5
+     ],
+     "pull_beyond": 12087,
+     "squeeze": -63209,
+     "squeeze_at": [
+      125.9,
+      -0.0,
+      51.6
+     ],
+     "mises": 198796
+    }
+   },
+   "moves_in": 0.0148,
+   "soft_spring_lb": [
+    0,
+    0,
+    2
+   ],
+   "rests": {
+    "foot bolts x": 0,
+    "foot bolts y": 0,
+    "foot bolts z": -17452
+   }
+  }
+ }
+}

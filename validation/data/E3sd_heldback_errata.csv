@@ -1,0 +1,11 @@
+# SEALED, held-back runs.
+# Misprints in the bulletin corrected in the run table: run, column, what the page prints, what is used, why.
+run,col,name,printed,used,why
+3113,214,steam_to_engines_lb_h,33422,23422,col 341 less col 216; col 381 x col 379
+3139,350,boiler_efficiency_pct,15.31,51.31,from cols 347 and 248; Bulletin 23 p37 prints 51.3
+3139,385,steam_lb_dhp_h,31.27,21.37,col 214 / col 383; Bulletin 23 p37 prints 21.4
+3139,307,p_cutoff_R_crank_psig,221.6,121.6,above boiler pressure as printed; 121.6 is a one-digit slip and fits the neighbouring tests
+3135,382,Btu_per_ihp_h,33474,33974,col 380 x col 248
+3128,237,ash_total_lb,357,257,col 233 x col 244
+3128,367,ihp_L_head,413.13,419.13,"no left-hand cards were taken: every left value is 1.04 x right, and cols 378 and 379 only add up with 419.13"
+3111,342,dry_steam_lb_ft2_h,6.53,6.35,col 341 / 2381.52

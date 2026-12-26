@@ -1,0 +1,312 @@
+{
+ "about": "PRR E6s No. 51 for physics/params.mjs. Units in, ft2, lb, psi. Names follow K4S in params.mjs. The drawings in the 1915 reprint were lost in scanning, so gear dimensions come from the 1914 journal drawing of the same class.",
+ "bore": {
+  "value": 23.5,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234"
+ },
+ "stroke": {
+  "value": 26,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234"
+ },
+ "driver": {
+  "value": 80,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234"
+ },
+ "rodD": {
+  "value": 4,
+  "tag": "published",
+  "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11",
+  "note": "as drawn"
+ },
+ "tailD": {
+  "value": 3.25,
+  "tag": "published",
+  "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11",
+  "note": "fraction small in the print; rods of 4 and 3.25 in give net area 0.9760, and 28 test rows give 0.9748, so 3.25 or 3.5 fits and 3.75 does not"
+ },
+ "clear": {
+  "value": 0.104,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p238, https://archive.org/details/reportproceedin32unkngoog/page/n284",
+  "note": "par. 64: average of the four ends, fraction of piston displacement"
+ },
+ "valveD": {
+  "value": 12,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234"
+ },
+ "valveTravelMax": {
+  "value": 7,
+  "tag": "published",
+  "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p69, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n12"
+ },
+ "lap": {
+  "value": 1.3125,
+  "tag": "published",
+  "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p69, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n12 and p68 drawing"
+ },
+ "lead": {
+  "value": null,
+  "tag": "not found",
+  "source": "",
+  "note": "no printed lead. The scaled gear gives lap+lead = 13 x 3.6/25 = 1.86 +/- 0.06 in, so lead about 0.55 +/- 0.06; use with care"
+ },
+ "exh": {
+  "value": null,
+  "tag": "not found",
+  "source": "",
+  "note": "no printed exhaust lap or clearance for the E6s. The journal (p67) says one standard 12 in valve fits 14 classes with only its overall length changed, so the K4s value is a reasonable assumption, not a fact"
+ },
+ "gear": {
+  "crank": {
+   "value": 13,
+   "tag": "published",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11"
+  },
+  "rod": {
+   "value": 135.875,
+   "tag": "published",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11"
+  },
+  "cylZ": {
+   "value": 1,
+   "tag": "published",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11",
+   "note": "cylinder centre above axle centre"
+  },
+  "ecc": {
+   "value": 7,
+   "tag": "published",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11",
+   "note": "14 in eccentric circle"
+  },
+  "eccRod": {
+   "value": 55,
+   "tag": "published",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11"
+  },
+  "foot": {
+   "value": 16.5,
+   "tag": "published",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11",
+   "note": "link foot pin, vertical drop from trunnion; the same 16 1/2 is also printed along the slope"
+  },
+  "footOff": {
+   "value": 4.1,
+   "tag": "measured",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11",
+   "err": 0.2,
+   "note": "scaled at 10.33 px per in, trunnion to foot pin, link as drawn"
+  },
+  "bar": {
+   "value": 91.78125,
+   "tag": "published",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11",
+   "note": "7 ft 7 25/32 in, link radius and radius bar"
+  },
+  "lapArm": {
+   "value": 3.6,
+   "tag": "measured",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11",
+   "err": 0.1,
+   "note": "scaled"
+  },
+  "valveArm": {
+   "value": 25,
+   "tag": "published",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11",
+   "note": "2 ft 0 in + 1 in, valve centre to crosshead arm pin; lever vertical"
+  },
+  "union": {
+   "value": 13.125,
+   "tag": "published",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11"
+  },
+  "liftAt": {
+   "value": 13.75,
+   "tag": "measured",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11",
+   "err": 0.2,
+   "note": "trunnion to hanger pin along the bar, scaled"
+  },
+  "liftLink": {
+   "value": 13.1875,
+   "tag": "published",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11"
+  },
+  "liftArm": {
+   "value": 18.5,
+   "tag": "published",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11"
+  },
+  "shaftX": {
+   "value": 53,
+   "tag": "published",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11",
+   "note": "reverse shaft ahead of main axle; origin at the axle here"
+  },
+  "shaftZ": {
+   "value": 31.25,
+   "tag": "published",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11",
+   "note": "above the axle and foot-pin line"
+  },
+  "trX": {
+   "value": 58.1,
+   "tag": "measured",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11",
+   "err": 0.2,
+   "note": "link trunnion ahead of main axle, scaled"
+  },
+  "trZ": {
+   "value": 16.5,
+   "tag": "published",
+   "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p68, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n11"
+  }
+ },
+ "nozzle": {
+  "value": 28.27,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p199, https://archive.org/details/reportproceedin32unkngoog/page/n245",
+  "note": "\"The nozzle is circular and the area is equivalent to that of a 6-inch circle\"; four partial wedge bridges project into it (Fig. 10)"
+ },
+ "choke": {
+  "value": 18.5,
+  "tag": "measured",
+  "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p64, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n7",
+  "err": 1.0,
+  "note": "stack waist scales 20 in OUTSIDE; bore assumes 3/4 in wall. No printed bore found"
+ },
+ "stackTop": {
+  "value": 20.0,
+  "tag": "measured",
+  "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p64, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n7",
+  "err": 1.0,
+  "note": "barrel just under the lip scales 21.6 in outside; same wall assumption"
+ },
+ "stackLen": {
+  "value": null,
+  "tag": "not found",
+  "source": "",
+  "note": "height above the shell scales 25 in; the length inside the smokebox is not printed"
+ },
+ "smokeboxD": {
+  "value": 82,
+  "tag": "published",
+  "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p64, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n7"
+ },
+ "tubes": {
+  "value": 242,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234"
+ },
+ "tubeOD": {
+  "value": 2,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234"
+ },
+ "tubeW": {
+  "value": 0.125,
+  "tag": "published",
+  "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p69, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n12"
+ },
+ "flues": {
+  "value": 36,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234"
+ },
+ "flueOD": {
+  "value": 5.375,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234"
+ },
+ "flueW": {
+  "value": 0.148,
+  "tag": "published",
+  "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p69, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n12"
+ },
+ "len": {
+  "value": 179.71,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234",
+  "note": "between tube sheets; nominal 15 ft"
+ },
+ "grate": {
+  "value": 55.79,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234",
+  "note": "55.13 in the 1914 journal; the test rates per ft2 use 55.79"
+ },
+ "ashpan": {
+  "value": 7.85,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p209, https://archive.org/details/reportproceedin32unkngoog/page/n255",
+  "note": "air inlet ft2. The text calls it 15 per cent of grate; 7.85/55.79 is 14.1"
+ },
+ "hsFb": {
+  "value": 232.74,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234",
+  "note": "includes arch tubes; 195.7 without them in the 1914 journal, which is the basis of the K4s 288.6"
+ },
+ "hsTube": {
+  "value": 2634.5,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234",
+  "note": "water side; 2,660.5 in the journal"
+ },
+ "hsSh": {
+  "value": 810.6,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234",
+  "note": "fire side; the journal prints 721 with no side stated. K4s 1,153.9 is a journal figure, so 721 is its like-for-like twin"
+ },
+ "hsShJournal": {
+  "value": 721,
+  "tag": "published",
+  "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p69, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n12"
+ },
+ "firebox": {
+  "value": [
+   72,
+   110.25
+  ],
+  "tag": "published",
+  "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p69, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n12",
+  "note": "inside width x length"
+ },
+ "pBoiler": {
+  "value": 205,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234"
+ },
+ "weight": {
+  "value": 240000,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234"
+ },
+ "onDrivers": {
+  "value": 133100,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p188, https://archive.org/details/reportproceedin32unkngoog/page/n234"
+ },
+ "tender": {
+  "value": 158000,
+  "tag": "computed",
+  "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p69, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n12",
+  "note": "398,000 engine and tender less 240,000"
+ },
+ "pistonRodKeyWeight": {
+  "value": 402.5,
+  "tag": "published",
+  "source": "1915 Master Mechanics proceedings (Bulletin 27 reprint) p198, https://archive.org/details/reportproceedin32unkngoog/page/n244"
+ },
+ "crossheadWeight": {
+  "value": 312,
+  "tag": "published",
+  "source": "Railway Age Gazette, Mechanical Edition, Feb 1914 p69, https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n12"
+ }
+}

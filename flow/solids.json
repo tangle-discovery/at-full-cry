@@ -1,0 +1,46 @@
+{
+"clear": [
+0.1003,
+0.0561
+],
+"V": {
+"head": 0.39229634882508796,
+"chest": 0.10231506844782212,
+"exh": 0.12196375538313231,
+"pipe": 0.024428665915536125
+},
+"Kside": 1001.5660575508845,
+"Aexh": 0.0297805856,
+"weights_lb": {
+"piston": 1061.1,
+"valve": 269.6,
+"mainrod": 944.7,
+"siderod_front": 475.3,
+"siderod_rear": 332.8,
+"ecc_rod": 55.8
+},
+"read": {
+"dry pipe bore, length": [
+8.473795544243591,
+165.8
+],
+"superheater elements: length for 1,153.9 sq ft of 1 1/2 in pipe, volume (bore 1.2 assumed)": [
+35260.5866560777,
+39878.784
+],
+"steam pipe of one side: length, clear area at the casting": [
+89.22619347707673,
+38.4
+],
+"live steam space, exhaust passages of one side": [
+1119.0,
+5848.0
+]
+},
+"assumed": [
+"superheater bore 1.2 in",
+"half of the superheater counts to the space ahead of the chests, 4,000 cu in for its header",
+"steam pipe loss: friction .018, entry .5, two bends .25 each",
+"exhaust pipe entered at .8 of its half area"
+]
+}

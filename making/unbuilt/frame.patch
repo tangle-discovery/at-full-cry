@@ -1,0 +1,22 @@
+diff --git a/dense/frame.py b/dense/frame.py
+index 62069a3..1ff7e26 100644
+--- a/dense/frame.py
++++ b/dense/frame.py
+@@ -17,7 +17,7 @@ JOINTS  (right side; the left is its mirror)
+   guide yoke      bar top level at z=55 to x=137.5; pad on y=-24 x 122.7 to 133.3, z 47.6 to 54.6; rods brings yoke and bolts (x 124.5 and 130.5). Tread strap foot x 142.7 to 145.7, z 39 to 45.6.
+   link bracket    pad on y=-24, x 34 to 50, z 51 to 54.6; reverse shaft pedestal pad z=55, x 44.5 to 56; spring cradle on the valve gear cross-tie, top z=55, x 31.1 to 46.7
+   boiler          waist sheets .4 thick at x 38, -41.5, 103.6; their curved angles bear on the boiler's waist castings at radius 46.36 about z=121. Front bearer: mud ring shoe top z=56.98, x -131.8 to -125.6. Back: sheet at x -260.9 to -260.3, open in the middle, angle bolted under the mud ring.
+-  brakes          hanger brackets on y=-24 at x -41.5 (z 50.6 to 55) and -124.5 (z 45 to 51), nuts inside; brake cylinder deck casting on the inner faces x 47 to 99; shaft bracket x 106 to 120; two ringed holes 4 dia in the front waist sheet at y -14.3 and +7.3, z=68; pipe comb in the cab bracket at x=-246, reservoir pipe over its web at y -47.6, z 66; pipe hangers on the rear bar's inner face (|y| 19.7) at x -181, -222 and -258, bolts at z 40.4 and 43 through the bar.
++  brakes          hanger brackets on y=-24 at x -41.5 (z 50.6 to 55) and -124.5 (z 45 to 51), nuts inside; brake cylinder deck casting on the inner faces x 47 to 99; shaft bracket x 106 to 120; two ringed holes 4 dia in the front waist sheet at y -14.3 and +7.3, z=68; pipe comb in the cab bracket at x=-246, reservoir pipe over its web at y -47.6, z 66; pipe hangers on the rear bar's inner face (|y| 19.7) at x -181, -222 and -259.2, bolts at z 40.4 and 43 through the bar.
+   trailing truck  hinge pin 4 dia at (-121,0), eye between z 17 and 23.1; cross equaliser at x=-150 bears on the truck's pads at |y| 39, z=25; rocker brackets on y=-23.9, x -170 to -154; stop brackets under the bar, z=37.5, x -258 to -249
+   drawbar         pin 3.5 dia at (-280.25,0), slot z 30 to 36, open to the rear at x=-290; safety bar pins 2.5 dia at |y| 12.5; chafing plate face x=-291.6, z 39.3 to 48.3, |y| 13
+   cab             brackets at x -246 and -277.5: seat z=66 under the cab's side angle, |y| 50.6 to 57.7, two bolts through lug and angle at z=67.4; feet on y=-23.9, z 43.3 to 51.4
+@@ -121,7 +121,7 @@ TOP=[(44.5,56),(103,111.5)]
+ for x0,x1 in TOP: add('machined pad','steel',bx(x0,x1,-23.7,-18.3,54.85,55.,.03),both=True); cut=cut+bx(x0-.02,x1+.02,-26,-15,54.85,56,0)
+ cut=cut+U(*[cyl(1.06,9,'y',c=0,at=(x,-Y,z)) for x in(124.5,130.5) for z in(48.6,51.4)],*[cyl(1.06,5,c=0,at=(x,-Y,55)) for x in(124.1,131.9)])
+ hub=U(*[cyl(1.2,9,c=0,at=(x,y,30)) for x,y in HB8]+[cyl(2.5,1.2,c=0,at=(x,y,ZL1+.65)) for x,y in HB8])
+-main_=main-hub-cut-rcut+text('1737',2.6,.3,plane='right').translate((66,-23.95,52.8)); add('main frame','cast',main_,both=True); add('front frame extension','cast',front-cut+text('1737',3,.3,plane='right').translate((234.5,-22.1,42.5)),both=True); add('rear frame','cast',rear-rcut+text('K4s 1737',2.6,.3,plane='right').translate((-232,-23.95,44.5)),both=True)
++main_=main-hub-cut-rcut+text('1737',2.6,.3,plane='right').translate((-14.7,-23.95,52.8)); add('main frame','cast',main_,both=True); add('front frame extension','cast',front-cut+text('1737',3,.3,plane='right').translate((234.5,-22.1,42.5)),both=True); add('rear frame','cast',rear-rcut+text('K4s 1737',2.6,.3,plane='right').translate((-232,-23.95,44.5)),both=True)
+ FI=18.14   # half width between the bars: their raw inner faces are at |y| 18.15
+ def outer(x,z): "outer face of the bar at x,z: 24 on a machined pad, 23.85 on the raw bar"; return 24. if any(a<=x<=b and c<=z<=d for a,b,c,d in PADS) else 23.85
+ def tie_bolts(name,d,pts,flange=1.25,nuts=True):

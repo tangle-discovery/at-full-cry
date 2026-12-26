@@ -1,0 +1,10 @@
+# PUBLISHED. Railway Mechanical Engineer, April 1917, pp 178-180 (PRR Bulletin 27); https://archive.org/details/sim_railway-locomotives-and-cars_1917-04_91_4/page/n8 . Read by eye from the page image. Locomotive E6s No. 51: 80 in drivers, 23.5x26 cylinders, 205 psi.
+# Table A p179 indicated; Table B p180 at the drawbar (the A and B rows are printed in separate tables; matching rows is our inference, supported by steam lb/h agreeing). Series 1 = June-July 1914, 2 = December 1914.
+series,boiler_psi,superheat_F,steam_lb_h,ihp,coal_lb_ihp_h,steam_lb_ihp_h,speed_mph,drawbar_pull_lb,dhp,coal_lb_dhp_h,steam_lb_dhp_h,machine_eff_pct
+1,206.0,145.6,18627,1011.7,2.0,18.4,56.4,5201,782.6,2.6,23.8,77.4
+1,202.6,246.7,41208,2302.1,3.1,17.9,56.4,13691,2060.2,3.5,20.0,89.5
+1,204.9,204.2,44530,2304.8,3.6,19.3,46.9,17293,2162.3,3.8,20.6,93.8
+1,206.0,216.0,41631,2357.2,2.5,17.7,75.0,10129,2026.4,2.9,20.5,86.0
+2,205.0,139.8,17826,1015.8,2.0,17.6,55.7,4819,716.4,2.8,24.9,70.5
+2,204.5,179.6,41986,2366.3,2.9,17.7,55.7,14297,2125.3,3.2,19.8,89.8
+2,201.7,228.3,44583,2488.9,3.4,17.9,55.7,15138,2250.4,3.8,19.8,90.4

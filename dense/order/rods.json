@@ -1,0 +1,2252 @@
+[
+ {
+  "id": "guide_yoke.halves",
+  "shop": "frame gang",
+  "title": "Bolt the two halves of the guide yoke together",
+  "do": "Two castings meet on the middle line. Two plates and twelve bolts hold them.",
+  "after": [],
+  "bench": "guide yoke",
+  "add": [
+   "rods/guide yoke",
+   "rods/yoke splice plate",
+   "rods/yoke splice bolt",
+   "rods/yoke splice bolt nut"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "fg_motion.yoke",
+  "shop": "frame gang",
+  "title": "Stand the yoke on the frames",
+  "do": "It comes down over both frames. Its feet lie against their outer faces.",
+  "after": [
+   "guide_yoke.halves",
+   "fg_frames.front_bolts",
+   "fg_frames.yoke_tie",
+   "fg_cylinders.left_bolts"
+  ],
+  "bench": "",
+  "add": [
+   "bench:guide yoke"
+  ],
+  "way": [
+   0,
+   0,
+   -1
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane",
+  "src": "Machinery No. 84 p. 7, leaf n208, only lists the guides among the work of the frame gang"
+ },
+ {
+  "id": "fg_motion.right_foot_1",
+  "shop": "frame gang",
+  "title": "Bolt the foot of the yoke to the frame, right side: yoke foot bolt",
+  "do": "Six fitted bolts, driven from outside. The inner four also hold the cross casting.",
+  "after": [
+   "fg_motion.yoke"
+  ],
+  "bench": "",
+  "add": [
+   "rods/yoke foot bolt#0-3",
+   "rods/yoke foot bolt#8-9"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.right_foot_2",
+  "shop": "frame gang",
+  "title": "Bolt the foot of the yoke to the frame, right side: yoke foot bolt nut",
+  "do": "In from below, then sideways.",
+  "after": [
+   "fg_motion.right_foot_1"
+  ],
+  "bench": "",
+  "add": [
+   "rods/yoke foot bolt nut#0",
+   "rods/yoke foot bolt nut#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    3.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.right_foot_3",
+  "shop": "frame gang",
+  "title": "Bolt the foot of the yoke to the frame, right side: yoke foot bolt nut",
+  "do": "In from below, then sideways.",
+  "after": [
+   "fg_motion.right_foot_2"
+  ],
+  "bench": "",
+  "add": [
+   "rods/yoke foot bolt nut#1",
+   "rods/yoke foot bolt nut#3"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.right_foot",
+  "shop": "frame gang",
+  "title": "Bolt the foot of the yoke to the frame, right side: yoke foot bolt nut",
+  "do": "In from above, then sideways.",
+  "after": [
+   "fg_motion.right_foot_3"
+  ],
+  "bench": "",
+  "add": [
+   "rods/yoke foot bolt nut#8-9"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    -1.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.left_foot_1",
+  "shop": "frame gang",
+  "title": "Bolt the foot of the yoke to the frame, left side: yoke foot bolt",
+  "do": "Six fitted bolts, driven from outside. The inner four also hold the cross casting.",
+  "after": [
+   "fg_motion.yoke"
+  ],
+  "bench": "",
+  "add": [
+   "rods/yoke foot bolt#4-7",
+   "rods/yoke foot bolt#10-11"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.left_foot_2",
+  "shop": "frame gang",
+  "title": "Bolt the foot of the yoke to the frame, left side: yoke foot bolt nut",
+  "do": "In from below, then sideways.",
+  "after": [
+   "fg_motion.left_foot_1"
+  ],
+  "bench": "",
+  "add": [
+   "rods/yoke foot bolt nut#4-7",
+   "rods/yoke foot bolt nut#11"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.left_foot",
+  "shop": "frame gang",
+  "title": "Bolt the foot of the yoke to the frame, left side: yoke foot bolt nut",
+  "do": "In from above, then sideways.",
+  "after": [
+   "fg_motion.left_foot_2"
+  ],
+  "bench": "",
+  "add": [
+   "rods/yoke foot bolt nut#10"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    -1.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "fg_motion.yoke_bolts",
+  "shop": "frame gang",
+  "title": "Split pins in the bolts of the yoke",
+  "do": "Last, when frame, cross casting and yoke are pulled up together.",
+  "after": [
+   "fg_motion.right_foot",
+   "fg_motion.left_foot",
+   "fg_frames.yoke_plate_bolts"
+  ],
+  "bench": "",
+  "add": [
+   "rods/yoke foot bolt split pin"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "the legs are spread when it is in"
+ },
+ {
+  "id": "fg_motion.right_upper",
+  "shop": "frame gang",
+  "title": "Raise the guide, right side",
+  "do": "It hangs from the yoke, and its front end lies on the tongue of the cylinder cover. Thin sheets set its height.",
+  "after": [
+   "fg_motion.yoke_bolts",
+   "fg_cylinders.right_cover_back"
+  ],
+  "bench": "",
+  "add": [
+   "rods/yoke liner y<0",
+   "rods/guide liner y<0 z>51",
+   "rods/upper guide bar y<0"
+  ],
+  "way": [
+   [
+    0,
+    0,
+    1,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    8
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "src": "Machinery No. 84 p. 7, leaf n208, only lists the guides among the work of the frame gang"
+ },
+ {
+  "id": "fg_motion.right_upper_bolts",
+  "shop": "frame gang",
+  "title": "Bolt the guide to the yoke, right side",
+  "do": "Two bolts, heads sunk in the face the crosshead rubs on.",
+  "after": [
+   "fg_motion.right_upper"
+  ],
+  "bench": "",
+  "add": [
+   "rods/guide bolt y<0",
+   "rods/guide bolt castle nut y<0",
+   "rods/guide bolt split pin y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_motion.left_upper",
+  "shop": "frame gang",
+  "title": "Raise the guide, left side",
+  "do": "It hangs from the yoke, and its front end lies on the tongue of the cylinder cover. Thin sheets set its height.",
+  "after": [
+   "fg_motion.yoke_bolts",
+   "fg_cylinders.left_cover_back"
+  ],
+  "bench": "",
+  "add": [
+   "rods/yoke liner y>0",
+   "rods/guide liner y>0 z>51",
+   "rods/upper guide bar y>0"
+  ],
+  "way": [
+   [
+    0,
+    0,
+    1,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    8
+   ]
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "src": "Machinery No. 84 p. 7, leaf n208, only lists the guides among the work of the frame gang"
+ },
+ {
+  "id": "fg_motion.left_upper_bolts",
+  "shop": "frame gang",
+  "title": "Bolt the guide to the yoke, left side",
+  "do": "Two bolts, heads sunk in the face the crosshead rubs on.",
+  "after": [
+   "fg_motion.left_upper"
+  ],
+  "bench": "",
+  "add": [
+   "rods/guide bolt y>0",
+   "rods/guide bolt castle nut y>0",
+   "rods/guide bolt split pin y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "crossheads.right_tin",
+  "shop": "machine shop",
+  "title": "Tin the shoe of the crosshead, right side",
+  "do": "The faces that slide are lined with soft tin. It holds in round pits.",
+  "after": [],
+  "bench": "crosshead, right",
+  "add": [
+   "rods/crosshead body y<0",
+   "rods/tin anchor in shoe y<0",
+   "rods/crosshead shoe tin, top face y<0",
+   "rods/crosshead shoe tin, lower face y<0",
+   "rods/crosshead web tin y<0"
+  ],
+  "how": "poured",
+  "is": "assumed",
+  "why_not_tested": "poured on as metal and planed",
+  "held": "blocks"
+ },
+ {
+  "id": "crossheads.right_plugs",
+  "shop": "machine shop",
+  "title": "Plug the drilled oil holes, right side",
+  "do": "The oil holes are drilled through from outside and their mouths closed.",
+  "after": [
+   "crossheads.right_tin"
+  ],
+  "bench": "crosshead, right",
+  "add": [
+   "rods/oil hole plug in crosshead neck y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "rods.right_main_mark",
+  "shop": "rod shop",
+  "title": "Stamp and oil the main rod, right side",
+  "do": "Number and side are struck into its end with letter punches.",
+  "after": [],
+  "bench": "main rod, right",
+  "add": [
+   "rods/main rod y<0",
+   "rods/oiled skin of main rod flute y<0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "marks and oil, no pieces",
+  "held": "trestles"
+ },
+ {
+  "id": "rods.right_main_front_1",
+  "shop": "rod shop",
+  "title": "Fit the brasses of the wrist pin end, right side: wrist pin wedge block",
+  "do": "The wedge block goes in first. Brasses, key and nuts follow.",
+  "after": [
+   "rods.right_main_mark"
+  ],
+  "bench": "main rod, right",
+  "add": [
+   "rods/wrist pin wedge block#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 79 p. 19, leaf n22, shows the pieces and says they are fitted with file and vise; the order is ours",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0,
+    0,
+    0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "rods.right_main_front",
+  "shop": "rod shop",
+  "title": "Fit the brasses of the wrist pin end, right side: wrist pin front brass, wrist brass liner, wrist pin back brass and more",
+  "do": "Brasses and liners, then the key that draws the wedge block, and its nuts.",
+  "after": [
+   "rods.right_main_front_1"
+  ],
+  "bench": "main rod, right",
+  "add": [
+   "rods/wrist pin front brass#0",
+   "rods/wrist brass liner#0-1",
+   "rods/wrist pin back brass#0",
+   "rods/wrist pin key#0",
+   "rods/wrist pin key dished washer#0",
+   "rods/wrist pin key nut#0",
+   "rods/wrist pin key lock nut#0",
+   "rods/wrist pin key cotter#0",
+   "rods/wrist pin key set screw#0",
+   "rods/wrist pin grease plug#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "src": "Machinery No. 79 p. 19, leaf n22, shows the pieces and says they are fitted with file and vise; the order is ours"
+ },
+ {
+  "id": "rods.right_main_back_1",
+  "shop": "rod shop",
+  "title": "Fit the brasses of the crank pin end, right side: main rod front brass, main brass liner",
+  "do": "The fork of the rod is open behind. The front brass goes in with its first liners.",
+  "after": [
+   "rods.right_main_front"
+  ],
+  "bench": "main rod, right",
+  "add": [
+   "rods/main rod front brass#0",
+   "rods/main brass liner#0",
+   "rods/main brass liner#4"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "src": "Machinery No. 79 p. 19, leaf n22, shows the pieces and says they are fitted with file and vise; the order is ours"
+ },
+ {
+  "id": "rods.right_main_back_2",
+  "shop": "rod shop",
+  "title": "Fit the brasses of the crank pin end, right side: main brass liner",
+  "do": "In from the side, then each into its own hole.",
+  "after": [
+   "rods.right_main_back_1"
+  ],
+  "bench": "main rod, right",
+  "add": [
+   "rods/main brass liner#1",
+   "rods/main brass liner#5"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 79 p. 19, leaf n22, shows the pieces and says they are fitted with file and vise; the order is ours",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0,
+    0,
+    0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "rods.right_main_back",
+  "shop": "rod shop",
+  "title": "Fit the brasses of the crank pin end, right side: main rod back brass, liner behind main brass, main rod filler block and more",
+  "do": "Back brass, block and wedge fill the fork, one long bolt closes it.",
+  "after": [
+   "rods.right_main_back_2"
+  ],
+  "bench": "main rod, right",
+  "add": [
+   "rods/main rod back brass#0",
+   "rods/liner behind main brass#0",
+   "rods/main rod filler block#0",
+   "rods/main rod stub bolt#0",
+   "rods/stub bolt washer#0",
+   "rods/stub bolt nut#0",
+   "rods/stub bolt lock nut#0",
+   "rods/stub bolt cotter#0",
+   "rods/main rod wedge#0",
+   "rods/wedge set screw washer#0-1",
+   "rods/wedge set screw#0-1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "src": "Machinery No. 79 p. 19, leaf n22, shows the pieces and says they are fitted with file and vise; the order is ours"
+ },
+ {
+  "id": "rods.right_main_grease_ways",
+  "shop": "rod shop",
+  "title": "Fill the grease ways of the brass, right side",
+  "do": "Hard grease pressed into the grooves.",
+  "after": [
+   "rods.right_main_back"
+  ],
+  "bench": "main rod, right",
+  "add": [
+   "rods/grease stick in main brass y<0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "grease pressed into its groove, no piece"
+ },
+ {
+  "id": "rods.right_main_grease",
+  "shop": "rod shop",
+  "title": "Fill the grease cup, right side",
+  "do": "A stick of hard grease under a screw plug.",
+  "after": [
+   "rods.right_main_grease_ways"
+  ],
+  "bench": "main rod, right",
+  "add": [
+   "rods/grease charge y<0 node=mainrod_*",
+   "rods/grease cup follower y<0 node=mainrod_*",
+   "rods/grease cup spring y<0 node=mainrod_*",
+   "rods/grease cup screw plug y<0 node=mainrod_*",
+   "rods/grease cup lock nut y<0 node=mainrod_*"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "rods.right_main_crosshead",
+  "shop": "erecting gang",
+  "title": "Hang the crosshead on the main rod, right side",
+  "do": "The wrist pin goes through both. It carries a sleeve for the small rod of the valve gear.",
+  "after": [
+   "rods.right_main_grease",
+   "crossheads.right_plugs"
+  ],
+  "bench": "main rod, right",
+  "add": [
+   "bench:crosshead, right"
+  ],
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "rods.right_main_wrist_pin",
+  "shop": "machine shop",
+  "title": "Lay the key in the wrist pin, right side",
+  "do": "It goes in with the pin.",
+  "after": [],
+  "bench": "wrist pin, right",
+  "add": [
+   "rods/wrist pin y<0",
+   "rods/wrist pin key fast in crosshead y<0",
+   "rods/wrist pin oil passage plug y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "rods.right_main_wrist",
+  "shop": "erecting gang",
+  "title": "Drive the wrist pin, right side",
+  "do": "A key stops it from turning, a plate from coming out.",
+  "after": [
+   "rods.right_main_crosshead",
+   "rods.right_main_wrist_pin"
+  ],
+  "bench": "main rod, right",
+  "add": [
+   "bench:wrist pin, right",
+   "rods/wrist pin retaining plate y<0",
+   "rods/wrist pin retaining bolt y<0",
+   "rods/wrist pin dust cap y<0",
+   "rods/union link sleeve on wrist pin y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "rods.right_main_wire",
+  "shop": "erecting gang",
+  "title": "Wire the bolts of the wrist pin, right side",
+  "do": "One wire through all their heads, so that none can turn.",
+  "after": [
+   "rods.right_main_wrist"
+  ],
+  "bench": "main rod, right",
+  "add": [
+   "rods/locking wire y<0"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "the wire is drawn through the heads and twisted"
+ },
+ {
+  "id": "rods.right_front_bush",
+  "shop": "rod shop",
+  "title": "Press the bushes into the front side rod, right side",
+  "do": "Solid bronze. When worn they are pressed out and new ones pressed in.",
+  "after": [],
+  "bench": "front side rod, right",
+  "add": [
+   "rods/front side rod y<0",
+   "rods/main bush of side rod y<0 node=siderod_front_*",
+   "rods/end bush of side rod y<0 node=siderod_front_*",
+   "rods/knuckle bush y<0 node=siderod_front_*"
+  ],
+  "how": "press",
+  "is": "borrowed",
+  "held": "trestles",
+  "src": "Machinery No. 79 p. 19 and 31, leaves n22 and n34"
+ },
+ {
+  "id": "rods.right_front_marks",
+  "shop": "rod shop",
+  "title": "Stamp the front side rod, right side",
+  "do": "Number, side and place, struck in with letter punches.",
+  "after": [
+   "rods.right_front_bush"
+  ],
+  "bench": "front side rod, right",
+  "add": [
+   "rods/oiled skin of side rod flute y<0 node=siderod_front_*"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "marks and oil, no pieces"
+ },
+ {
+  "id": "rods.right_front_grease",
+  "shop": "rod shop",
+  "title": "Plugs and grease of the front side rod, right side",
+  "do": "The bush is drilled through the hole in the eye. A hollow plug drops in and reaches into the bush. Hard grease goes on top.",
+  "after": [
+   "rods.right_front_marks"
+  ],
+  "bench": "front side rod, right",
+  "add": [
+   "rods/hollow plug under the grease cup y<0 node=siderod_front_*",
+   "rods/grease charge y<0 node=siderod_front_*",
+   "rods/grease cup follower y<0 node=siderod_front_*",
+   "rods/grease cup spring y<0 node=siderod_front_*",
+   "rods/grease cup screw plug y<0 node=siderod_front_*",
+   "rods/grease cup lock nut y<0 node=siderod_front_*",
+   "rods/knuckle oil cup y<0 node=siderod_front_*"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "rods.right_front_grease_ways",
+  "shop": "rod shop",
+  "title": "Fill the grease ways of the front side rod, right side",
+  "do": "Hard grease pressed into the grooves of the bushes.",
+  "after": [
+   "rods.right_front_grease"
+  ],
+  "bench": "front side rod, right",
+  "add": [
+   "rods/grease stick in side rod bush y<0 node=siderod_front_*"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "grease pressed into its groove, no piece"
+ },
+ {
+  "id": "rods.right_rear_bush",
+  "shop": "rod shop",
+  "title": "Press the bushes into the rear side rod, right side",
+  "do": "Solid bronze. When worn they are pressed out and new ones pressed in.",
+  "after": [],
+  "bench": "rear side rod, right",
+  "add": [
+   "rods/rear side rod y<0",
+   "rods/end bush of side rod y<0 node=siderod_rear_*"
+  ],
+  "how": "press",
+  "is": "borrowed",
+  "held": "trestles",
+  "src": "Machinery No. 79 p. 19 and 31, leaves n22 and n34"
+ },
+ {
+  "id": "rods.right_rear_marks",
+  "shop": "rod shop",
+  "title": "Stamp the rear side rod, right side",
+  "do": "Number, side and place, struck in with letter punches.",
+  "after": [
+   "rods.right_rear_bush"
+  ],
+  "bench": "rear side rod, right",
+  "add": [
+   "rods/oiled skin of side rod flute y<0 node=siderod_rear_*"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "marks and oil, no pieces"
+ },
+ {
+  "id": "rods.right_rear_grease",
+  "shop": "rod shop",
+  "title": "Plugs and grease of the rear side rod, right side",
+  "do": "The bush is drilled through the hole in the eye. A hollow plug drops in and reaches into the bush. Hard grease goes on top.",
+  "after": [
+   "rods.right_rear_marks"
+  ],
+  "bench": "rear side rod, right",
+  "add": [
+   "rods/hollow plug under the grease cup y<0 node=siderod_rear_*",
+   "rods/grease charge y<0 node=siderod_rear_*",
+   "rods/grease cup follower y<0 node=siderod_rear_*",
+   "rods/grease cup spring y<0 node=siderod_rear_*",
+   "rods/grease cup screw plug y<0 node=siderod_rear_*",
+   "rods/grease cup lock nut y<0 node=siderod_rear_*"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "rods.right_rear_grease_ways",
+  "shop": "rod shop",
+  "title": "Fill the grease ways of the rear side rod, right side",
+  "do": "Hard grease pressed into the grooves of the bushes.",
+  "after": [
+   "rods.right_rear_grease"
+  ],
+  "bench": "rear side rod, right",
+  "add": [
+   "rods/grease stick in side rod bush y<0 node=siderod_rear_*"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "grease pressed into its groove, no piece"
+ },
+ {
+  "id": "rods.right_join_1",
+  "shop": "rod shop",
+  "title": "Bring the two side rods together, right side: front side rod",
+  "do": "The front rod is laid down. Its tongue will go into the fork of the rear one.",
+  "after": [
+   "rods.right_front_grease_ways",
+   "rods.right_rear_grease_ways"
+  ],
+  "bench": "side rods, right",
+  "add": [
+   "bench:front side rod, right"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "trestles",
+  "way": [
+   [
+    0,
+    1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    12
+   ]
+  ]
+ },
+ {
+  "id": "rods.right_join",
+  "shop": "rod shop",
+  "title": "Bring the two side rods together, right side: rear side rod",
+  "do": "The fork of the rear rod takes the tongue of the front one. The pin follows.",
+  "after": [
+   "rods.right_join_1"
+  ],
+  "bench": "side rods, right",
+  "add": [
+   "bench:rear side rod, right"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "trestles"
+ },
+ {
+  "id": "rods.right_knuckle_pin",
+  "shop": "machine shop",
+  "title": "Lay the key in the knuckle pin, right side",
+  "do": "It goes in with the pin.",
+  "after": [],
+  "bench": "knuckle pin, right",
+  "add": [
+   "rods/knuckle pin y<0",
+   "rods/knuckle pin key y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "rods.right_knuckle",
+  "shop": "rod shop",
+  "title": "Join the side rods with the knuckle pin, right side",
+  "do": "Its nut is locked by a second one and a taper pin.",
+  "after": [
+   "rods.right_join",
+   "rods.right_knuckle_pin"
+  ],
+  "bench": "side rods, right",
+  "add": [
+   "bench:knuckle pin, right",
+   "rods/knuckle pin washer y<0",
+   "rods/knuckle pin nut y<0",
+   "rods/knuckle pin lock nut y<0",
+   "rods/knuckle taper pin y<0",
+   "rods/knuckle dust cap y<0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "crossheads.left_tin",
+  "shop": "machine shop",
+  "title": "Tin the shoe of the crosshead, left side",
+  "do": "The faces that slide are lined with soft tin. It holds in round pits.",
+  "after": [],
+  "bench": "crosshead, left",
+  "add": [
+   "rods/crosshead body y>0",
+   "rods/tin anchor in shoe y>0",
+   "rods/crosshead shoe tin, top face y>0",
+   "rods/crosshead shoe tin, lower face y>0",
+   "rods/crosshead web tin y>0"
+  ],
+  "how": "poured",
+  "is": "assumed",
+  "why_not_tested": "poured on as metal and planed",
+  "held": "blocks"
+ },
+ {
+  "id": "crossheads.left_plugs",
+  "shop": "machine shop",
+  "title": "Plug the drilled oil holes, left side",
+  "do": "The oil holes are drilled through from outside and their mouths closed.",
+  "after": [
+   "crossheads.left_tin"
+  ],
+  "bench": "crosshead, left",
+  "add": [
+   "rods/oil hole plug in crosshead neck y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "rods.left_main_mark",
+  "shop": "rod shop",
+  "title": "Stamp and oil the main rod, left side",
+  "do": "Number and side are struck into its end with letter punches.",
+  "after": [],
+  "bench": "main rod, left",
+  "add": [
+   "rods/main rod y>0",
+   "rods/oiled skin of main rod flute y>0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "marks and oil, no pieces",
+  "held": "trestles"
+ },
+ {
+  "id": "rods.left_main_front_1",
+  "shop": "rod shop",
+  "title": "Fit the brasses of the wrist pin end, left side: wrist pin wedge block",
+  "do": "The wedge block goes in first. Brasses, key and nuts follow.",
+  "after": [
+   "rods.left_main_mark"
+  ],
+  "bench": "main rod, left",
+  "add": [
+   "rods/wrist pin wedge block#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 79 p. 19, leaf n22, shows the pieces and says they are fitted with file and vise; the order is ours",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0,
+    0,
+    0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "rods.left_main_front",
+  "shop": "rod shop",
+  "title": "Fit the brasses of the wrist pin end, left side: wrist pin front brass, wrist brass liner, wrist pin back brass and more",
+  "do": "Brasses and liners, then the key that draws the wedge block, and its nuts.",
+  "after": [
+   "rods.left_main_front_1"
+  ],
+  "bench": "main rod, left",
+  "add": [
+   "rods/wrist pin front brass#1",
+   "rods/wrist brass liner#2-3",
+   "rods/wrist pin back brass#1",
+   "rods/wrist pin key#1",
+   "rods/wrist pin key dished washer#1",
+   "rods/wrist pin key nut#1",
+   "rods/wrist pin key lock nut#1",
+   "rods/wrist pin key cotter#1",
+   "rods/wrist pin key set screw#1",
+   "rods/wrist pin grease plug#1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "src": "Machinery No. 79 p. 19, leaf n22, shows the pieces and says they are fitted with file and vise; the order is ours"
+ },
+ {
+  "id": "rods.left_main_back_1",
+  "shop": "rod shop",
+  "title": "Fit the brasses of the crank pin end, left side: main rod front brass, main brass liner",
+  "do": "The fork of the rod is open behind. The front brass goes in with its first liners.",
+  "after": [
+   "rods.left_main_front"
+  ],
+  "bench": "main rod, left",
+  "add": [
+   "rods/main rod front brass#1",
+   "rods/main brass liner#2",
+   "rods/main brass liner#6"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "src": "Machinery No. 79 p. 19, leaf n22, shows the pieces and says they are fitted with file and vise; the order is ours"
+ },
+ {
+  "id": "rods.left_main_back_2",
+  "shop": "rod shop",
+  "title": "Fit the brasses of the crank pin end, left side: main brass liner",
+  "do": "In from the side, then each into its own hole.",
+  "after": [
+   "rods.left_main_back_1"
+  ],
+  "bench": "main rod, left",
+  "add": [
+   "rods/main brass liner#3",
+   "rods/main brass liner#7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "src": "Machinery No. 79 p. 19, leaf n22, shows the pieces and says they are fitted with file and vise; the order is ours",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0,
+    0,
+    0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "rods.left_main_back",
+  "shop": "rod shop",
+  "title": "Fit the brasses of the crank pin end, left side: main rod back brass, liner behind main brass, main rod filler block and more",
+  "do": "Back brass, block and wedge fill the fork, one long bolt closes it.",
+  "after": [
+   "rods.left_main_back_2"
+  ],
+  "bench": "main rod, left",
+  "add": [
+   "rods/main rod back brass#1",
+   "rods/liner behind main brass#1",
+   "rods/main rod filler block#1",
+   "rods/main rod stub bolt#1",
+   "rods/stub bolt washer#1",
+   "rods/stub bolt nut#1",
+   "rods/stub bolt lock nut#1",
+   "rods/stub bolt cotter#1",
+   "rods/main rod wedge#1",
+   "rods/wedge set screw washer#2-3",
+   "rods/wedge set screw#2-3"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "src": "Machinery No. 79 p. 19, leaf n22, shows the pieces and says they are fitted with file and vise; the order is ours"
+ },
+ {
+  "id": "rods.left_main_grease_ways",
+  "shop": "rod shop",
+  "title": "Fill the grease ways of the brass, left side",
+  "do": "Hard grease pressed into the grooves.",
+  "after": [
+   "rods.left_main_back"
+  ],
+  "bench": "main rod, left",
+  "add": [
+   "rods/grease stick in main brass y>0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "grease pressed into its groove, no piece"
+ },
+ {
+  "id": "rods.left_main_grease",
+  "shop": "rod shop",
+  "title": "Fill the grease cup, left side",
+  "do": "A stick of hard grease under a screw plug.",
+  "after": [
+   "rods.left_main_grease_ways"
+  ],
+  "bench": "main rod, left",
+  "add": [
+   "rods/grease charge y>0 node=mainrod_*",
+   "rods/grease cup follower y>0 node=mainrod_*",
+   "rods/grease cup spring y>0 node=mainrod_*",
+   "rods/grease cup screw plug y>0 node=mainrod_*",
+   "rods/grease cup lock nut y>0 node=mainrod_*"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "rods.left_main_crosshead",
+  "shop": "erecting gang",
+  "title": "Hang the crosshead on the main rod, left side",
+  "do": "The wrist pin goes through both. It carries a sleeve for the small rod of the valve gear.",
+  "after": [
+   "rods.left_main_grease",
+   "crossheads.left_plugs"
+  ],
+  "bench": "main rod, left",
+  "add": [
+   "bench:crosshead, left"
+  ],
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "rods.left_main_wrist_pin",
+  "shop": "machine shop",
+  "title": "Lay the key in the wrist pin, left side",
+  "do": "It goes in with the pin.",
+  "after": [],
+  "bench": "wrist pin, left",
+  "add": [
+   "rods/wrist pin y>0",
+   "rods/wrist pin key fast in crosshead y>0",
+   "rods/wrist pin oil passage plug y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "rods.left_main_wrist",
+  "shop": "erecting gang",
+  "title": "Drive the wrist pin, left side",
+  "do": "A key stops it from turning, a plate from coming out.",
+  "after": [
+   "rods.left_main_crosshead",
+   "rods.left_main_wrist_pin"
+  ],
+  "bench": "main rod, left",
+  "add": [
+   "bench:wrist pin, left",
+   "rods/wrist pin retaining plate y>0",
+   "rods/wrist pin retaining bolt y>0",
+   "rods/wrist pin dust cap y>0",
+   "rods/union link sleeve on wrist pin y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "rods.left_main_wire",
+  "shop": "erecting gang",
+  "title": "Wire the bolts of the wrist pin, left side",
+  "do": "One wire through all their heads, so that none can turn.",
+  "after": [
+   "rods.left_main_wrist"
+  ],
+  "bench": "main rod, left",
+  "add": [
+   "rods/locking wire y>0"
+  ],
+  "how": "bent",
+  "is": "assumed",
+  "why_not_tested": "the wire is drawn through the heads and twisted"
+ },
+ {
+  "id": "rods.left_front_bush",
+  "shop": "rod shop",
+  "title": "Press the bushes into the front side rod, left side",
+  "do": "Solid bronze. When worn they are pressed out and new ones pressed in.",
+  "after": [],
+  "bench": "front side rod, left",
+  "add": [
+   "rods/front side rod y>0",
+   "rods/main bush of side rod y>0 node=siderod_front_*",
+   "rods/end bush of side rod y>0 node=siderod_front_*",
+   "rods/knuckle bush y>0 node=siderod_front_*"
+  ],
+  "how": "press",
+  "is": "borrowed",
+  "held": "trestles",
+  "src": "Machinery No. 79 p. 19 and 31, leaves n22 and n34"
+ },
+ {
+  "id": "rods.left_front_marks",
+  "shop": "rod shop",
+  "title": "Stamp the front side rod, left side",
+  "do": "Number, side and place, struck in with letter punches.",
+  "after": [
+   "rods.left_front_bush"
+  ],
+  "bench": "front side rod, left",
+  "add": [
+   "rods/oiled skin of side rod flute y>0 node=siderod_front_*"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "marks and oil, no pieces"
+ },
+ {
+  "id": "rods.left_front_grease",
+  "shop": "rod shop",
+  "title": "Plugs and grease of the front side rod, left side",
+  "do": "The bush is drilled through the hole in the eye. A hollow plug drops in and reaches into the bush. Hard grease goes on top.",
+  "after": [
+   "rods.left_front_marks"
+  ],
+  "bench": "front side rod, left",
+  "add": [
+   "rods/hollow plug under the grease cup y>0 node=siderod_front_*",
+   "rods/grease charge y>0 node=siderod_front_*",
+   "rods/grease cup follower y>0 node=siderod_front_*",
+   "rods/grease cup spring y>0 node=siderod_front_*",
+   "rods/grease cup screw plug y>0 node=siderod_front_*",
+   "rods/grease cup lock nut y>0 node=siderod_front_*",
+   "rods/knuckle oil cup y>0 node=siderod_front_*"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "rods.left_front_grease_ways",
+  "shop": "rod shop",
+  "title": "Fill the grease ways of the front side rod, left side",
+  "do": "Hard grease pressed into the grooves of the bushes.",
+  "after": [
+   "rods.left_front_grease"
+  ],
+  "bench": "front side rod, left",
+  "add": [
+   "rods/grease stick in side rod bush y>0 node=siderod_front_*"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "grease pressed into its groove, no piece"
+ },
+ {
+  "id": "rods.left_rear_bush",
+  "shop": "rod shop",
+  "title": "Press the bushes into the rear side rod, left side",
+  "do": "Solid bronze. When worn they are pressed out and new ones pressed in.",
+  "after": [],
+  "bench": "rear side rod, left",
+  "add": [
+   "rods/rear side rod y>0",
+   "rods/end bush of side rod y>0 node=siderod_rear_*"
+  ],
+  "how": "press",
+  "is": "borrowed",
+  "held": "trestles",
+  "src": "Machinery No. 79 p. 19 and 31, leaves n22 and n34"
+ },
+ {
+  "id": "rods.left_rear_marks",
+  "shop": "rod shop",
+  "title": "Stamp the rear side rod, left side",
+  "do": "Number, side and place, struck in with letter punches.",
+  "after": [
+   "rods.left_rear_bush"
+  ],
+  "bench": "rear side rod, left",
+  "add": [
+   "rods/oiled skin of side rod flute y>0 node=siderod_rear_*"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "marks and oil, no pieces"
+ },
+ {
+  "id": "rods.left_rear_grease",
+  "shop": "rod shop",
+  "title": "Plugs and grease of the rear side rod, left side",
+  "do": "The bush is drilled through the hole in the eye. A hollow plug drops in and reaches into the bush. Hard grease goes on top.",
+  "after": [
+   "rods.left_rear_marks"
+  ],
+  "bench": "rear side rod, left",
+  "add": [
+   "rods/hollow plug under the grease cup y>0 node=siderod_rear_*",
+   "rods/grease charge y>0 node=siderod_rear_*",
+   "rods/grease cup follower y>0 node=siderod_rear_*",
+   "rods/grease cup spring y>0 node=siderod_rear_*",
+   "rods/grease cup screw plug y>0 node=siderod_rear_*",
+   "rods/grease cup lock nut y>0 node=siderod_rear_*"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "rods.left_rear_grease_ways",
+  "shop": "rod shop",
+  "title": "Fill the grease ways of the rear side rod, left side",
+  "do": "Hard grease pressed into the grooves of the bushes.",
+  "after": [
+   "rods.left_rear_grease"
+  ],
+  "bench": "rear side rod, left",
+  "add": [
+   "rods/grease stick in side rod bush y>0 node=siderod_rear_*"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "grease pressed into its groove, no piece"
+ },
+ {
+  "id": "rods.left_join_1",
+  "shop": "rod shop",
+  "title": "Bring the two side rods together, left side: front side rod",
+  "do": "The front rod is laid down. Its tongue will go into the fork of the rear one.",
+  "after": [
+   "rods.left_front_grease_ways",
+   "rods.left_rear_grease_ways"
+  ],
+  "bench": "side rods, left",
+  "add": [
+   "bench:front side rod, left"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "trestles",
+  "way": [
+   [
+    0,
+    -1,
+    0,
+    60
+   ],
+   [
+    1,
+    0,
+    0,
+    12
+   ]
+  ]
+ },
+ {
+  "id": "rods.left_join",
+  "shop": "rod shop",
+  "title": "Bring the two side rods together, left side: rear side rod",
+  "do": "The fork of the rear rod takes the tongue of the front one. The pin follows.",
+  "after": [
+   "rods.left_join_1"
+  ],
+  "bench": "side rods, left",
+  "add": [
+   "bench:rear side rod, left"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "trestles"
+ },
+ {
+  "id": "rods.left_knuckle_pin",
+  "shop": "machine shop",
+  "title": "Lay the key in the knuckle pin, left side",
+  "do": "It goes in with the pin.",
+  "after": [],
+  "bench": "knuckle pin, left",
+  "add": [
+   "rods/knuckle pin y>0",
+   "rods/knuckle pin key y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "rods.left_knuckle",
+  "shop": "rod shop",
+  "title": "Join the side rods with the knuckle pin, left side",
+  "do": "Its nut is locked by a second one and a taper pin.",
+  "after": [
+   "rods.left_join",
+   "rods.left_knuckle_pin"
+  ],
+  "bench": "side rods, left",
+  "add": [
+   "bench:knuckle pin, left",
+   "rods/knuckle pin washer y>0",
+   "rods/knuckle pin nut y>0",
+   "rods/knuckle pin lock nut y>0",
+   "rods/knuckle taper pin y>0",
+   "rods/knuckle dust cap y>0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.right_side_front",
+  "shop": "erecting gang",
+  "title": "Push the side rods on their three pins, right side",
+  "do": "The pins must stand as far apart as the axles.",
+  "after": [
+   "rods.right_knuckle",
+   "er_wheel.wedges"
+  ],
+  "bench": "",
+  "add": [
+   "bench:side rods, right"
+  ],
+  "way": [
+   0,
+   1,
+   0
+  ],
+  "how": "straight",
+  "is": "borrowed",
+  "held": "crane",
+  "src": "Machinery No. 84 p. 20, leaf n221: the rods go on when the engine stands on its wheels"
+ },
+ {
+  "id": "er_rods.right_main",
+  "shop": "erecting gang",
+  "title": "Bring main rod and crosshead in together, right side",
+  "do": "The big end goes on the crank pin, the shoe of the crosshead under the guide.",
+  "after": [
+   "er_rods.right_side_front",
+   "rods.right_main_wire",
+   "fg_motion.right_upper_bolts",
+   "fg_cylinders.right_jacket"
+  ],
+  "bench": "",
+  "add": [
+   "bench:main rod, right"
+  ],
+  "way": [
+   0,
+   1,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane",
+  "why": "Our test moves things straight, so the two come together. A shop may have had the crosshead in its guides first and swung the rod into it."
+ },
+ {
+  "id": "er_rods.right_lower_bars_1",
+  "shop": "erecting gang",
+  "title": "Put up the two lower strips of the guide, right side: guide liner, lower guide bar",
+  "do": "The liners and the first strip.",
+  "after": [
+   "er_rods.right_main"
+  ],
+  "bench": "",
+  "add": [
+   "rods/guide liner#0",
+   "rods/guide liner#2",
+   "rods/lower guide bar#0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.right_lower_bars",
+  "shop": "erecting gang",
+  "title": "Put up the two lower strips of the guide, right side: lower guide bar",
+  "do": "In from below, then sideways.",
+  "after": [
+   "er_rods.right_lower_bars_1"
+  ],
+  "bench": "",
+  "add": [
+   "rods/lower guide bar#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_front_bolts_1",
+  "shop": "erecting gang",
+  "title": "Bolt guide and strips to the cylinder cover, right side: front guide bolt, front guide bolt castle nut",
+  "do": "Two bolts go up through strip, tongue and bar.",
+  "after": [
+   "er_rods.right_lower_bars"
+  ],
+  "bench": "",
+  "add": [
+   "rods/front guide bolt#0-1",
+   "rods/front guide bolt castle nut#1"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.right_front_bolts_2",
+  "shop": "erecting gang",
+  "title": "Bolt guide and strips to the cylinder cover, right side: front guide bolt castle nut",
+  "do": "In from below, then sideways, then down.",
+  "after": [
+   "er_rods.right_front_bolts_1"
+  ],
+  "bench": "",
+  "add": [
+   "rods/front guide bolt castle nut#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    12.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_front_bolts",
+  "shop": "erecting gang",
+  "title": "Bolt guide and strips to the cylinder cover, right side: front guide bolt split pin",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.right_front_bolts_2"
+  ],
+  "bench": "",
+  "add": [
+   "rods/front guide bolt split pin#0-1"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.right_gland_studs",
+  "shop": "erecting gang",
+  "title": "Studs of the gland, right side",
+  "do": "Here they come after the guide bolts.",
+  "after": [
+   "er_rods.right_front_bolts"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/gland stud y<0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.right_hanger_1",
+  "shop": "erecting gang",
+  "title": "Hang the stirrup round the main rod, right side: main rod safety stirrup, side bar packing, side bar bolt and more",
+  "do": "It goes round the main rod and holds the back ends of the strips.",
+  "after": [
+   "er_rods.right_gland_studs"
+  ],
+  "bench": "",
+  "add": [
+   "rods/main rod safety stirrup#0",
+   "rods/side bar packing#0",
+   "rods/side bar packing#2",
+   "rods/side bar bolt#0",
+   "rods/side bar bolt#2",
+   "rods/side bar bolt castle nut#2"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.right_hanger_2",
+  "shop": "erecting gang",
+  "title": "Hang the stirrup round the main rod, right side: side bar bolt castle nut",
+  "do": "In from below, then sideways.",
+  "after": [
+   "er_rods.right_hanger_1"
+  ],
+  "bench": "",
+  "add": [
+   "rods/side bar bolt castle nut#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_hanger_3",
+  "shop": "erecting gang",
+  "title": "Hang the stirrup round the main rod, right side: side bar bolt split pin, stirrup bolt, stirrup bolt castle nut",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.right_hanger_2"
+  ],
+  "bench": "",
+  "add": [
+   "rods/side bar bolt split pin#0",
+   "rods/side bar bolt split pin#2",
+   "rods/stirrup bolt#0-1",
+   "rods/stirrup bolt castle nut#1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.right_hanger_4",
+  "shop": "erecting gang",
+  "title": "Hang the stirrup round the main rod, right side: stirrup bolt castle nut",
+  "do": "In from the side, then down.",
+  "after": [
+   "er_rods.right_hanger_3"
+  ],
+  "bench": "",
+  "add": [
+   "rods/stirrup bolt castle nut#0"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_hanger",
+  "shop": "erecting gang",
+  "title": "Hang the stirrup round the main rod, right side: stirrup bolt split pin",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.right_hanger_4"
+  ],
+  "bench": "",
+  "add": [
+   "rods/stirrup bolt split pin#0-1"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.left_side_front",
+  "shop": "erecting gang",
+  "title": "Push the side rods on their three pins, left side",
+  "do": "The pins must stand as far apart as the axles.",
+  "after": [
+   "rods.left_knuckle",
+   "er_wheel.wedges"
+  ],
+  "bench": "",
+  "add": [
+   "bench:side rods, left"
+  ],
+  "way": [
+   0,
+   -1,
+   0
+  ],
+  "how": "straight",
+  "is": "borrowed",
+  "held": "crane",
+  "src": "Machinery No. 84 p. 20, leaf n221: the rods go on when the engine stands on its wheels"
+ },
+ {
+  "id": "er_rods.left_main",
+  "shop": "erecting gang",
+  "title": "Bring main rod and crosshead in together, left side",
+  "do": "The big end goes on the crank pin, the shoe of the crosshead under the guide.",
+  "after": [
+   "er_rods.left_side_front",
+   "rods.left_main_wire",
+   "fg_motion.left_upper_bolts",
+   "fg_cylinders.left_jacket"
+  ],
+  "bench": "",
+  "add": [
+   "bench:main rod, left"
+  ],
+  "way": [
+   0,
+   -1,
+   0
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "crane",
+  "why": "Our test moves things straight, so the two come together. A shop may have had the crosshead in its guides first and swung the rod into it."
+ },
+ {
+  "id": "er_rods.left_lower_bars",
+  "shop": "erecting gang",
+  "title": "Put up the two lower strips of the guide, left side",
+  "do": "Now the crosshead is held above and below.",
+  "after": [
+   "er_rods.left_main"
+  ],
+  "bench": "",
+  "add": [
+   "rods/guide liner y>0 z<51",
+   "rods/lower guide bar y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.left_front_bolts_1",
+  "shop": "erecting gang",
+  "title": "Bolt guide and strips to the cylinder cover, left side: front guide bolt, front guide bolt castle nut",
+  "do": "Two bolts go up through strip, tongue and bar.",
+  "after": [
+   "er_rods.left_lower_bars"
+  ],
+  "bench": "",
+  "add": [
+   "rods/front guide bolt#2-3",
+   "rods/front guide bolt castle nut#3"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.left_front_bolts_2",
+  "shop": "erecting gang",
+  "title": "Bolt guide and strips to the cylinder cover, left side: front guide bolt castle nut",
+  "do": "In from below, then sideways, then down.",
+  "after": [
+   "er_rods.left_front_bolts_1"
+  ],
+  "bench": "",
+  "add": [
+   "rods/front guide bolt castle nut#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    12.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    8.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_front_bolts",
+  "shop": "erecting gang",
+  "title": "Bolt guide and strips to the cylinder cover, left side: front guide bolt split pin",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.left_front_bolts_2"
+  ],
+  "bench": "",
+  "add": [
+   "rods/front guide bolt split pin#2-3"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.left_gland_studs",
+  "shop": "erecting gang",
+  "title": "Studs of the gland, left side",
+  "do": "Here they come after the guide bolts.",
+  "after": [
+   "er_rods.left_front_bolts"
+  ],
+  "bench": "",
+  "add": [
+   "cylinders/gland stud y>0"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "blocks"
+ },
+ {
+  "id": "er_rods.left_hanger_1",
+  "shop": "erecting gang",
+  "title": "Hang the stirrup round the main rod, left side: main rod safety stirrup, side bar packing, side bar bolt and more",
+  "do": "It goes round the main rod and holds the back ends of the strips.",
+  "after": [
+   "er_rods.left_gland_studs"
+  ],
+  "bench": "",
+  "add": [
+   "rods/main rod safety stirrup#1",
+   "rods/side bar packing#1",
+   "rods/side bar packing#3",
+   "rods/side bar bolt#1",
+   "rods/side bar bolt#3",
+   "rods/side bar bolt castle nut#3"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.left_hanger_2",
+  "shop": "erecting gang",
+  "title": "Hang the stirrup round the main rod, left side: side bar bolt castle nut",
+  "do": "In from below, then sideways.",
+  "after": [
+   "er_rods.left_hanger_1"
+  ],
+  "bench": "",
+  "add": [
+   "rods/side bar bolt castle nut#1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    60.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_hanger_3",
+  "shop": "erecting gang",
+  "title": "Hang the stirrup round the main rod, left side: side bar bolt split pin, stirrup bolt, stirrup bolt castle nut",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.left_hanger_2"
+  ],
+  "bench": "",
+  "add": [
+   "rods/side bar bolt split pin#1",
+   "rods/side bar bolt split pin#3",
+   "rods/stirrup bolt#2-3",
+   "rods/stirrup bolt castle nut#3"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.left_hanger_4",
+  "shop": "erecting gang",
+  "title": "Hang the stirrup round the main rod, left side: stirrup bolt castle nut",
+  "do": "In from the side, then down.",
+  "after": [
+   "er_rods.left_hanger_3"
+  ],
+  "bench": "",
+  "add": [
+   "rods/stirrup bolt castle nut#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "held": "jacks",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_hanger",
+  "shop": "erecting gang",
+  "title": "Hang the stirrup round the main rod, left side: stirrup bolt split pin",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.left_hanger_4"
+  ],
+  "bench": "",
+  "add": [
+   "rods/stirrup bolt split pin#2-3"
+  ],
+  "how": "straight",
+  "is": "assumed",
+  "held": "jacks"
+ },
+ {
+  "id": "er_rods.right_step_1",
+  "shop": "erecting gang",
+  "title": "Step below the crosshead, right side: strap of crosshead tread",
+  "do": "The strap that will carry the tread.",
+  "after": [
+   "er_rods.right_hanger"
+  ],
+  "bench": "",
+  "add": [
+   "rods/strap of crosshead tread#0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.right_step_2",
+  "shop": "erecting gang",
+  "title": "Step below the crosshead, right side: tread strap bolt",
+  "do": "In from the side, then down, then sideways.",
+  "after": [
+   "er_rods.right_step_1"
+  ],
+  "bench": "",
+  "add": [
+   "rods/tread strap bolt#0-1"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    26.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    12.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_step_3",
+  "shop": "erecting gang",
+  "title": "Step below the crosshead, right side: crosshead tread, tread bolt",
+  "do": "The tread for the man who oils, and its bolts.",
+  "after": [
+   "er_rods.right_step_2"
+  ],
+  "bench": "",
+  "add": [
+   "rods/crosshead tread#0",
+   "rods/tread bolt#0-3"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.right_step",
+  "shop": "erecting gang",
+  "title": "Step below the crosshead, right side: tread bolt nut",
+  "do": "In from the side, then down.",
+  "after": [
+   "er_rods.right_step_3"
+  ],
+  "bench": "",
+  "add": [
+   "rods/tread bolt nut#0-3"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_guide_oil_1",
+  "shop": "pipe fitters",
+  "title": "Oil cups of the guide, right side: guide cup",
+  "do": "They stand on top of the bar and drip on the shoe.",
+  "after": [
+   "er_rods.right_hanger"
+  ],
+  "bench": "",
+  "add": [
+   "rods/guide cup#0",
+   "rods/guide cup#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.right_guide_oil",
+  "shop": "pipe fitters",
+  "title": "Oil cups of the guide, right side: guide cup lid, guide middle cup, guide middle cup lid",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.right_guide_oil_1"
+  ],
+  "bench": "",
+  "add": [
+   "rods/guide cup lid#0",
+   "rods/guide cup lid#2",
+   "rods/guide middle cup#0",
+   "rods/guide middle cup lid#0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "steam_up.right_oil",
+  "shop": "erecting gang",
+  "title": "Oil on the running gear, right side",
+  "do": "After the first miles it shows where the pins turn.",
+  "after": [
+   "er_rods.right_bar_front"
+  ],
+  "bench": "",
+  "add": [
+   "rods/oil film on main brass y<0",
+   "rods/oil thrown on main brass y<0",
+   "rods/oil thrown on main rod stub y<0",
+   "rods/oil film on side rod bush y<0",
+   "rods/oil thrown on side rod eye y<0",
+   "rods/oil drop y<0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "oil, no piece"
+ },
+ {
+  "id": "er_rods.left_step_1",
+  "shop": "erecting gang",
+  "title": "Step below the crosshead, left side: strap of crosshead tread, tread strap bolt",
+  "do": "The strap that will carry the tread.",
+  "after": [
+   "er_rods.left_hanger"
+  ],
+  "bench": "",
+  "add": [
+   "rods/strap of crosshead tread#1",
+   "rods/tread strap bolt#3"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.left_step_2",
+  "shop": "erecting gang",
+  "title": "Step below the crosshead, left side: tread strap bolt",
+  "do": "In from the side, then down, then sideways.",
+  "after": [
+   "er_rods.left_step_1"
+  ],
+  "bench": "",
+  "add": [
+   "rods/tread strap bolt#2"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    26.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0,
+    12.0
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_step_3",
+  "shop": "erecting gang",
+  "title": "Step below the crosshead, left side: crosshead tread, tread bolt",
+  "do": "The tread for the man who oils, and its bolts.",
+  "after": [
+   "er_rods.left_step_2"
+  ],
+  "bench": "",
+  "add": [
+   "rods/crosshead tread#1",
+   "rods/tread bolt#4-7"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_rods.left_step",
+  "shop": "erecting gang",
+  "title": "Step below the crosshead, left side: tread bolt nut",
+  "do": "In from the side, then down.",
+  "after": [
+   "er_rods.left_step_3"
+  ],
+  "bench": "",
+  "add": [
+   "rods/tread bolt nut#4-7"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    1.2
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_guide_oil_1",
+  "shop": "pipe fitters",
+  "title": "Oil cups of the guide, left side: guide cup",
+  "do": "They stand on top of the bar and drip on the shoe.",
+  "after": [
+   "er_rods.left_hanger"
+  ],
+  "bench": "",
+  "add": [
+   "rods/guide cup#1",
+   "rods/guide cup#3"
+  ],
+  "how": "legs",
+  "is": "assumed",
+  "way": [
+   [
+    0.0,
+    -1.0,
+    0.0,
+    60.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "er_rods.left_guide_oil",
+  "shop": "pipe fitters",
+  "title": "Oil cups of the guide, left side: guide cup lid, guide middle cup, guide middle cup lid",
+  "do": "Straight to its place.",
+  "after": [
+   "er_rods.left_guide_oil_1"
+  ],
+  "bench": "",
+  "add": [
+   "rods/guide cup lid#1",
+   "rods/guide cup lid#3",
+   "rods/guide middle cup#1",
+   "rods/guide middle cup lid#1"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "steam_up.left_oil",
+  "shop": "erecting gang",
+  "title": "Oil on the running gear, left side",
+  "do": "After the first miles it shows where the pins turn.",
+  "after": [
+   "er_rods.left_bar_front"
+  ],
+  "bench": "",
+  "add": [
+   "rods/oil film on main brass y>0",
+   "rods/oil thrown on main brass y>0",
+   "rods/oil thrown on main rod stub y>0",
+   "rods/oil film on side rod bush y>0",
+   "rods/oil thrown on side rod eye y>0",
+   "rods/oil drop y>0"
+  ],
+  "how": "laid",
+  "is": "assumed",
+  "why_not_tested": "oil, no piece"
+ }
+]

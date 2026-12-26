@@ -1,0 +1,40 @@
+diff -ru a/physics/engine.mjs b/physics/engine.mjs
+--- a/physics/engine.mjs	2026-12-24 01:42:22.890797002 +0000
++++ b/physics/engine.mjs	2026-12-24 01:42:22.911796899 +0000
+@@ -41,7 +41,7 @@
+     const pt=Math.max(pOut,e.p*0.5457), vt=(e.v-S.b)*Math.pow(e.p/pt,1/S.g), ut=dt>0?out/dt*vt/this.An:0;
+     this.J=out/dt*ut+(pt-pOut)*this.An; this.md=out/dt; this.imp+=this.J*dt; this.ut=ut;
+     s.m+=ds; s.U+=dUs; e.m+=de; e.U+=dUe;
+-    for(const q of [c[0],c[1],c[2],c[3],s,e]){ q.v=q.V/q.m; q.p=S.pOf(q.U/q.m,q.v); q.T=S.TOf(q.p,q.v); }
++    for(const q of [c[0],c[1],c[2],c[3],s,e]){ q.v=q.V/q.m; [q.p,q.T]=S.state(q.U/q.m,q.v); }
+     for(let i=0;i<4;i++){ const w=(c[i].p0+c[i].p)/2*c[i].dV; this.W+=w; this.W4[i]+=w; } // trapezoid: a start-of-step sum reads 1 % high
+     this.mBoil=(this.mBoil||0)+mi*dt; return mi; }
+   zero(){ this.W=this.mIn=this.mEx=this.mBoil=this.imp=this.Qw=0; this.W4=[0,0,0,0]; }
+diff -ru a/physics/params.mjs b/physics/params.mjs
+--- a/physics/params.mjs	2026-12-24 01:42:22.890797002 +0000
++++ b/physics/params.mjs	2026-12-24 01:42:22.911796899 +0000
+@@ -12,8 +12,8 @@
+ export const E6S={...K4S, name:'E6s', clear:.104, bore:23.5, stroke:26, rodD:4, tailD:3.25, nozzle:28.27, choke:16.5, grate:55.79, hsFb:195.7, tubes:242, tubeOD:2, flues:36, flueOD:5.375, len:179.71, hsSh:721, weight:240000, onDrivers:133100,
+   gear:{...K4S_GEAR, crank:13, rod:135.875, eccRod:55, bar:91.78125, foot:17, footOff:2.6, lapArm:3.5, valveArm:25, valveZ:25, trZ:16.5, union:13.125, liftLink:13.1875} };
+ export const CAL={
+-  // cylinders: handbook values, not fitted. cdPort sharp-edged port; hCyl wall film at 5 bar, W/m2K; perim open share of the port ring: 29.94 in of 37.7 measured on the L1s (Bulletin 30); kPipe steam pipe and superheater loss
+-  cdPort:0.62, cdNoz:0.95, hCyl:1200, perim:0.794, kPipe:4500,
++  // cylinders: handbook values, not fitted. cdPort sharp-edged port; hCyl wall film at 5 bar, W/m2K; perim open share of the port ring: 29.94 in of 37.7 measured on the L1s (Bulletin 30); kPipe boiler to branch pipe, dp = K m2 v: least squares on eleven L1s runs of Bulletin 30, same boiler
++  cdPort:0.62, cdNoz:0.95, hCyl:1200, perim:0.794, kPipe:17700,
+   // gas side: fitted to the L1s curves of Bulletin 28 and the gas flow of eight L1s runs (Vincent 1938), nothing from the K4s (validation/fit_boiler.mjs)
+   spark:0.304, sparkN:0.857, lambdaMin:1.19, kTube:1.52, kSh:0.411, epsF:0.366, kGrate:5.55, kFront:11.3, kLoss:1.40, kAsh:3.71,
+   // jet: jetEff on eight L1s runs with the lugged nozzle (validation/vincent.mjs fit), jetPlain on the one L1s run with a plain nozzle (same script). No K4s run is used.
+diff -ru a/physics/steam.mjs b/physics/steam.mjs
+--- a/physics/steam.mjs	2026-12-24 01:42:22.890797002 +0000
++++ b/physics/steam.mjs	2026-12-24 01:42:22.911796899 +0000
+@@ -14,5 +14,9 @@
+   if(r<=RC) return GC*Math.sqrt(p1/v1);
+   return Math.sqrt(2/G1*p1/v1*Math.max(0,Math.pow(r,2/g)-Math.pow(r,(g+1)/g))); }
+ // saturation line, 0.7 to 25 bar: fits to IAPWS-IF97, checked in validation/steam_check.py
+-export const Tsat=p=>{const y=Math.log10(p/1e5); return 372.76+y*(64.55+y*(9.83+y*(1.15+y*0.55)));};
++export const Tsat=p=>{const y=Math.log10(p/1e5); return 372.754+y*(64.36+y*(12.857+y*(2.232+y*0.824)));};
+ export const psi=6894.757, inch=0.0254, lb=0.45359237, ATM=101325;
++// Below the saturation line: water and steam in equilibrium. pg(v) = pressure of dry saturated steam of volume v, Rankine's power law through this file's own steam. Returns [p,T].
++const vs=p=>vOf(p,Tsat(p)), ka=Math.log(vs(20e5)/vs(1e5))/Math.log(20), v1=vs(1e5), uf=p=>{const T=Tsat(p); return (4212+(T-373.15))*(T-273.15);};
++export function state(u,v){ const p=pOf(u,v), pg=1e5*Math.pow(v/v1,1/ka); if(p>=pg||p<=500) return [p,TOf(p,v)];
++  const f=q=>{const a=uf(q); return a+(v-b)/(vs(q)-b)*(uOf(q,Tsat(q))-a)-u;}; let q0=pg*.97,q1=pg,f0=f(q0),f1=f(q1); for(let i=0;i<3&&Math.abs(f1)>50;i++){ const q=Math.max(3000,q1-f1*(q1-q0)/(f1-f0)); q0=q1;f0=f1;q1=q;f1=f(q1); } return [q1,Tsat(q1)]; }

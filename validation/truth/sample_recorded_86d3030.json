@@ -1,0 +1,774 @@
+{
+ "commit": "86d30300138047360df699f8c778182cb2c175da",
+ "seed": 1737,
+ "recorded": [
+  {
+   "file": "dense/order/brakes.json",
+   "index": 29,
+   "id": "er_brake.rods_4",
+   "shop": "erecting gang",
+   "title": "Join the levers with their rods: main pull rod front pin washers",
+   "do": "Bring the main pull rod front pin washers forward until they stand 1.5 in off, then home.",
+   "bench": "",
+   "is": "recorded",
+   "src": "Machinery No. 81 p. 22, leaf n107",
+   "held": "jacks",
+   "after": [
+    "er_brake.rods_3"
+   ],
+   "add": [
+    "brakes/main pull rod front pin washer#0-1"
+   ],
+   "how": "legs",
+   "way": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     60.0
+    ],
+    [
+     0,
+     0,
+     0,
+     1.5
+    ]
+   ]
+  },
+  {
+   "file": "dense/order/frame.json",
+   "index": 69,
+   "id": "fg_rigging.springs",
+   "shop": "frame gang",
+   "title": "Lay the driving springs on their saddles",
+   "do": "Lower each on its roller.",
+   "after": [
+    "fg_rigging.saddle",
+    "fg_rigging.cross_beam_up",
+    "fg_rigging.loops_front_right",
+    "fg_rigging.loops_front_left",
+    "fg_rigging.loops_main_right",
+    "fg_rigging.loops_main_left",
+    "fg_rigging.loops_rear_right",
+    "fg_rigging.loops_rear_left"
+   ],
+   "bench": "",
+   "add": [
+    "bench:front driving spring, right",
+    "bench:front driving spring, left",
+    "bench:main driving spring, right",
+    "bench:main driving spring, left",
+    "bench:rear driving spring, right",
+    "bench:rear driving spring, left"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "how": "straight",
+   "is": "recorded",
+   "src": "Machinery No. 81 p. 22, leaf n107",
+   "held": "crane"
+  },
+  {
+   "file": "dense/order/drivers.json",
+   "index": 33,
+   "id": "boxes.front_left_brass_dowels",
+   "shop": "machine shop",
+   "title": "Dowel the crown brass in the front box, left",
+   "do": "Drive the two brass plugs down through box and brass.",
+   "after": [
+    "boxes.front_left_brass"
+   ],
+   "bench": "front box, left",
+   "add": [
+    "drivers/brass dowel, holds the crown brass x>58 x<108 y>0"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "how": "straight",
+   "is": "recorded",
+   "src": "Machinery No. 80 p. 37, leaf n74",
+   "no_tool": "hand hammer"
+  },
+  {
+   "file": "dense/order/drivers.json",
+   "index": 78,
+   "id": "boxes.main_left_liner",
+   "shop": "machine shop",
+   "title": "Drive the hub liner into the main box, left",
+   "do": "Drive it into its recess and rivet over its studs.",
+   "after": [
+    "boxes.main_left_brass_babbitt"
+   ],
+   "bench": "main box, left",
+   "add": [
+    "drivers/hub liner, bronze x>-25 x<25 y>0",
+    "drivers/hub liner stud, riveted over x>-25 x<25 y>0"
+   ],
+   "how": "press",
+   "is": "recorded",
+   "src": "Machinery No. 80 p. 40, leaf n77",
+   "no_tool": "press, hand hammer"
+  },
+  {
+   "file": "dense/order/drivers.json",
+   "index": 61,
+   "id": "quarter.main",
+   "shop": "wheel gang",
+   "title": "Bore and press in the main crank pins",
+   "do": "Both holes are bored at one setting, a quarter turn apart. Then the pins go in with 75 to 100 tons.",
+   "after": [
+    "shrink_tyres.main_clips"
+   ],
+   "bench": "main drivers",
+   "add": [
+    "drivers/main crank pin node=wheels_drv2"
+   ],
+   "how": "press",
+   "is": "recorded",
+   "src": "Machinery No. 80 p. 26, leaf n63",
+   "no_tool": "quartering machine, wheel press"
+  },
+  {
+   "file": "dense/order/brakes.json",
+   "index": 2,
+   "id": "fg_rigging.brake_deck",
+   "shop": "frame gang",
+   "title": "Bolt the brake cylinder casting between the frames",
+   "do": "It carries both cylinders. Its open bay goes round the spring of the valve gear.",
+   "after": [
+    "fg_frames.front_bolts"
+   ],
+   "bench": "",
+   "add": [
+    "brakes/brake cylinder deck casting",
+    "brakes/deck casting bolt",
+    "brakes/deck casting bolt nut"
+   ],
+   "how": "straight",
+   "is": "recorded",
+   "src": "Machinery No. 84 p. 7, leaf n208",
+   "held": "jacks"
+  },
+  {
+   "file": "dense/order/drivers.json",
+   "index": 87,
+   "id": "press_wheels.rear_right_lead",
+   "shop": "wheel gang",
+   "title": "Pour the counterweight, rear right",
+   "do": "Pour lead into the open pockets of the wheel centre.",
+   "after": [
+    "press_wheels.rear_right_centre"
+   ],
+   "bench": "rear wheel, right",
+   "add": [
+    "drivers/lead in the counterbalance pocket node=wheels_drv3 y<0"
+   ],
+   "how": "poured",
+   "is": "recorded",
+   "src": "Machinery No. 80 p. 17, leaf n54",
+   "why_not_tested": "poured in as metal"
+  },
+  {
+   "file": "dense/order/frame.json",
+   "index": 0,
+   "id": "fg_frames.stand",
+   "shop": "frame gang",
+   "title": "Set the two frames on the blocking",
+   "do": "Each side is one casting from the front beam to behind the hinge of the trailing truck. Lay both on blocks, level and true to a line.",
+   "after": [],
+   "bench": "",
+   "add": [
+    "frame/main frame"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "how": "straight",
+   "is": "recorded",
+   "src": "Machinery No. 84 p. 7, leaf n208",
+   "why": "Everything else is measured from the jaws.",
+   "held": "trestles",
+   "tool": "crane, jacks, line, straightedge"
+  },
+  {
+   "file": "dense/order/drivers.json",
+   "index": 63,
+   "id": "quarter.main_turn",
+   "shop": "wheel gang",
+   "title": "Turn the main tyres and paint the wheels",
+   "do": "Passenger tyres are turned on their centres when they are on the wheels.",
+   "after": [
+    "quarter.main_plates"
+   ],
+   "bench": "main drivers",
+   "add": [
+    "drivers/tyre tread, polished band node=wheels_drv2",
+    "drivers/tyre tread, outer edge node=wheels_drv2",
+    "drivers/painted line at the tyre joint node=wheels_drv2",
+    "drivers/hub step ring, turned node=wheels_drv2",
+    "drivers/hub ring, painted line node=wheels_drv2",
+    "drivers/crank boss face, machined node=wheels_drv2",
+    "drivers/axle end, blackened with oil node=wheels_drv2",
+    "drivers/class letters on the counterbalance node=wheels_drv2",
+    "drivers/tyre stamp, right node=wheels_drv2",
+    "drivers/tyre stamp, left node=wheels_drv2"
+   ],
+   "how": "laid",
+   "is": "recorded",
+   "src": "Machinery No. 80 p. 25, leaf n62",
+   "why_not_tested": "a machined or painted surface of the piece it lies on, drawn as a skin; no separate piece goes in"
+  },
+  {
+   "file": "dense/order/frame.json",
+   "index": 6,
+   "id": "fg_frames.lower_bolts",
+   "shop": "frame gang",
+   "title": "Nuts of the same bolts: drive the foot bolts of the cross-ties",
+   "do": "Nut and cotter on each.",
+   "after": [
+    "fg_frames.lower_bolts_drive"
+   ],
+   "bench": "",
+   "add": [
+    "frame/cross-tie foot bolt nut",
+    "frame/cross-tie foot bolt cotter"
+   ],
+   "how": "straight",
+   "is": "recorded",
+   "src": "Machinery No. 84 p. 9, leaf n210"
+  },
+  {
+   "file": "dense/order/brakes.json",
+   "index": 6,
+   "id": "fg_rigging.brake_shaft",
+   "shop": "frame gang",
+   "title": "Raise the brake shaft",
+   "do": "Lift it between the bars and bolt its brackets to the inside of the frames.",
+   "bench": "",
+   "is": "recorded",
+   "src": "Machinery No. 84 p. 7, leaf n208",
+   "held": "jacks",
+   "after": [
+    "brake_parts.shaft",
+    "fg_rigging.brake_cylinders"
+   ],
+   "add": [
+    "bench:brake shaft",
+    "brakes/shaft bracket bolt#0-11"
+   ],
+   "how": "straight"
+  },
+  {
+   "file": "dense/order/frame.json",
+   "index": 65,
+   "id": "fg_rigging.equaliser",
+   "shop": "frame gang",
+   "title": "Raise the equaliser between drivers 2 and 3",
+   "do": "Lay the roller in its half round and raise the bar until it bears. Hold it with a jack.",
+   "after": [
+    "fg_rigging.fulcrum"
+   ],
+   "bench": "",
+   "add": [
+    "frame/equaliser fulcrum roller",
+    "frame/driving equaliser"
+   ],
+   "how": "straight",
+   "is": "recorded",
+   "src": "Machinery No. 81 p. 22, leaf n107",
+   "held": "jacks"
+  },
+  {
+   "file": "dense/order/drivers.json",
+   "index": 118,
+   "id": "boxes.rear_left_brass",
+   "shop": "machine shop",
+   "title": "Force the crown brass into the rear box, left",
+   "do": "Under the press, before anything is planed.",
+   "after": [],
+   "bench": "rear box, left",
+   "add": [
+    "drivers/driving box, cast steel x>-108 x<-58 y>0",
+    "drivers/crown brass x>-108 x<-58 y>0"
+   ],
+   "how": "press",
+   "is": "recorded",
+   "src": "Machinery No. 80 p. 37, leaf n74",
+   "why": "The force springs the box, so it is planed after.",
+   "held": "blocks",
+   "no_tool": "hydraulic press"
+  },
+  {
+   "file": "dense/order/drivers.json",
+   "index": 99,
+   "id": "shrink_tyres.rear",
+   "shop": "wheel gang",
+   "title": "Shrink the tyres on the rear wheels",
+   "do": "Heat two at a time on the turntable until the gauge goes in any way. Lower the wheel into the first, drop the second on the other wheel.",
+   "after": [
+    "press_wheels.rear_left"
+   ],
+   "bench": "rear drivers",
+   "add": [
+    "drivers/tyre node=wheels_drv3"
+   ],
+   "how": "shrink",
+   "is": "recorded",
+   "src": "Machinery No. 80 p. 21, leaf n58",
+   "no_tool": "crane, oil flame, gauge"
+  },
+  {
+   "file": "dense/order/brakes.json",
+   "index": 33,
+   "id": "er_brake.rods",
+   "shop": "erecting gang",
+   "title": "Join the levers with their rods: middle pull rod pin washers and middle pull rod pin split pins",
+   "do": "Put in the main pull rod pin washers, main pull rod pin split pins, main pull rod front pin split pins, middle pull rod pin washers and the small parts that belong to them.",
+   "bench": "",
+   "is": "recorded",
+   "src": "Machinery No. 81 p. 22, leaf n107",
+   "held": "jacks",
+   "after": [
+    "er_brake.rods_7"
+   ],
+   "add": [
+    "brakes/main pull rod pin washer#0-1",
+    "brakes/main pull rod pin split pin#0-1",
+    "brakes/main pull rod front pin split pin#0-1",
+    "brakes/middle pull rod pin washer#0-3",
+    "brakes/middle pull rod pin split pin#0-3",
+    "brakes/rear pull rod pin washer#0-3",
+    "brakes/rear pull rod pin split pin#0-3"
+   ],
+   "how": "straight"
+  }
+ ],
+ "borrowed": [
+  {
+   "file": "dense/order/rods.json",
+   "index": 66,
+   "id": "er_rods.right_side_front",
+   "shop": "erecting gang",
+   "title": "Push the side rods on their three pins, right side",
+   "do": "The pins must stand as far apart as the axles.",
+   "after": [
+    "rods.right_knuckle",
+    "er_wheel.wedges"
+   ],
+   "bench": "",
+   "add": [
+    "bench:side rods, right"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ],
+   "how": "straight",
+   "is": "borrowed",
+   "held": "crane",
+   "src": "Machinery No. 84 p. 20, leaf n221"
+  },
+  {
+   "file": "dense/order/cylinders.json",
+   "index": 155,
+   "id": "er_boiler.saddle_bolts_11",
+   "shop": "boiler mounting gang",
+   "title": "Nuts under the saddle: smokebox bolt lock nut",
+   "do": "In from the side, then forward, then each into its own hole.",
+   "after": [
+    "er_boiler.saddle_bolts_10"
+   ],
+   "bench": "",
+   "add": [
+    "cylinders/smokebox bolt lock nut#2-6"
+   ],
+   "how": "legs",
+   "is": "borrowed",
+   "src": "Machinery No. 84 p. 20, leaf n221",
+   "way": [
+    [
+     0.0,
+     1.0,
+     0.0,
+     60.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0,
+     0,
+     0,
+     3.0
+    ]
+   ]
+  },
+  {
+   "file": "dense/order/rods.json",
+   "index": 20,
+   "id": "rods.right_main_back_2",
+   "shop": "rod shop",
+   "title": "Fit the brasses of the crank pin end, right side: main brass liner",
+   "do": "In from the side, then each into its own hole.",
+   "after": [
+    "rods.right_main_back_1"
+   ],
+   "bench": "main rod, right",
+   "add": [
+    "rods/main brass liner#1",
+    "rods/main brass liner#5"
+   ],
+   "how": "legs",
+   "is": "borrowed",
+   "src": "Machinery No. 79 p. 19, leaf n22",
+   "way": [
+    [
+     0.0,
+     1.0,
+     0.0,
+     60.0
+    ],
+    [
+     0,
+     0,
+     0,
+     2.0
+    ]
+   ]
+  },
+  {
+   "file": "dense/order/cylinders.json",
+   "index": 160,
+   "id": "er_boiler.saddle_bolts_16",
+   "shop": "boiler mounting gang",
+   "title": "Nuts under the saddle: smokebox bolt lock nut",
+   "do": "In from the side, then forward, then each into its own hole.",
+   "after": [
+    "er_boiler.saddle_bolts_15"
+   ],
+   "bench": "",
+   "add": [
+    "cylinders/smokebox bolt lock nut#18-20",
+    "cylinders/smokebox bolt lock nut#22"
+   ],
+   "how": "legs",
+   "is": "borrowed",
+   "src": "Machinery No. 84 p. 20, leaf n221",
+   "way": [
+    [
+     0.0,
+     -1.0,
+     0.0,
+     60.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0,
+     0,
+     0,
+     3.0
+    ]
+   ]
+  },
+  {
+   "file": "dense/order/brakes.json",
+   "index": 176,
+   "id": "er_pipe.air_pipes_19",
+   "shop": "pipe fitters",
+   "title": "Lay the small air pipes: pipe clip nuts",
+   "do": "Put in the pipe clip nuts.",
+   "bench": "",
+   "is": "borrowed",
+   "src": "Machinery No. 84 p. 21, leaf n222",
+   "held": "jacks",
+   "after": [
+    "er_pipe.air_pipes_18"
+   ],
+   "add": [
+    "brakes/pipe clip nut#42-43"
+   ],
+   "how": "straight"
+  },
+  {
+   "file": "dense/order/frame.json",
+   "index": 3,
+   "id": "fg_frames.tie_bolts_drive",
+   "shop": "frame gang",
+   "title": "Ream, and drive the bolts: ream and drive the upper bolts of the cross-ties",
+   "do": "Ream through both pieces together, then drive each bolt home with the sledge. It fits its hole the whole length, so nobody holds its head.",
+   "after": [
+    "fg_frames.tie3"
+   ],
+   "bench": "",
+   "add": [
+    "frame/cross-tie bolt"
+   ],
+   "how": "straight",
+   "is": "borrowed",
+   "src": "Machinery No. 84 p. 9, leaf n210",
+   "no_tool": "sledge: a bolt driven into a reamed hole is held by its fit"
+  },
+  {
+   "file": "dense/order/smokebox.json",
+   "index": 2,
+   "id": "smokebox.on",
+   "shop": "boiler shop",
+   "title": "Slide the smokebox over the front ring",
+   "do": "The back edge of the shell laps round the ring of the barrel.",
+   "after": [
+    "smokebox.shell_rivets",
+    "barrel.ring_rivets",
+    "tubes.front_rivets"
+   ],
+   "bench": "boiler",
+   "add": [
+    "bench:smokebox"
+   ],
+   "way": [
+    -1,
+    0,
+    0
+   ],
+   "how": "straight",
+   "tool": "crane",
+   "is": "borrowed",
+   "src": "Machinery Reference Series, collected as Locomotive Building, archive.org/details/locomotivebuildi00flanrich, No. 83, leaf n197: the ring joins barrel, tube sheet and smokebox (H-8-B); Railway Age Gazette, Mechanical Edition, July 1914, p. 344: the shell laps round the ring here",
+   "why": "The front tube sheet is riveted, and its rivets would be hard to reach afterwards."
+  },
+  {
+   "file": "dense/order/tendertrucks.json",
+   "index": 13,
+   "id": "small_wheels.tnd4_right",
+   "shop": "wheel gang",
+   "title": "Press the right wheel on tender axle 4",
+   "do": "Cold, under the wheel press.",
+   "after": [
+    "small_wheels.tnd4"
+   ],
+   "bench": "tender wheels 4",
+   "add": [
+    "tendertrucks/rolled steel tender wheel node=wheels_tnd4 y<0"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ],
+   "how": "press",
+   "is": "borrowed",
+   "src": "Machinery No. 80 p. 20, leaf n57",
+   "held": "crane",
+   "no_tool": "wheel press"
+  },
+  {
+   "file": "dense/order/trucks.json",
+   "index": 11,
+   "id": "small_wheels.trk2_turn",
+   "shop": "wheel gang",
+   "title": "Turn the back truck wheels",
+   "do": "On their own centres.",
+   "after": [
+    "small_wheels.trk2_left"
+   ],
+   "bench": "engine truck back wheels",
+   "add": [
+    "trucks/tread and flange of the rolled wheel node=wheels_trk2",
+    "trucks/tread of the rolled wheel, run bright node=wheels_trk2",
+    "trucks/turned line on the rim node=wheels_trk2",
+    "trucks/hub face ring, engine truck wheel node=wheels_trk2",
+    "trucks/painted end of the truck axle node=wheels_trk2",
+    "trucks/date stamped on the rim node=wheels_trk2"
+   ],
+   "how": "laid",
+   "is": "borrowed",
+   "src": "Machinery No. 80 p. 25, leaf n62",
+   "why_not_tested": "a machined or painted surface of the piece it lies on, drawn as a skin; no separate piece goes in"
+  },
+  {
+   "file": "dense/order/cylinders.json",
+   "index": 24,
+   "id": "fg_cylinders.left_bolts",
+   "shop": "frame gang",
+   "title": "Ream and drive the cylinder bolts, left side",
+   "do": "Twelve through each frame, driven outward from between the frames into reamed holes, then pulled up.",
+   "after": [
+    "fg_cylinders.left_nuts"
+   ],
+   "bench": "",
+   "add": [
+    "cylinders/cylinder frame bolt y>0"
+   ],
+   "way": [
+    [
+     0,
+     0,
+     1,
+     60
+    ],
+    [
+     0,
+     1,
+     0,
+     12
+    ]
+   ],
+   "how": "legs",
+   "is": "borrowed",
+   "src": "Machinery No. 81 p. 35, leaf n120"
+  },
+  {
+   "file": "dense/order/rods.json",
+   "index": 47,
+   "id": "rods.left_main_back",
+   "shop": "rod shop",
+   "title": "Fit the brasses of the crank pin end, left side: main rod back brass, liner behind main brass, main rod filler block and more",
+   "do": "Straight to its place.",
+   "after": [
+    "rods.left_main_back_2"
+   ],
+   "bench": "main rod, left",
+   "add": [
+    "rods/main rod back brass#1",
+    "rods/liner behind main brass#1",
+    "rods/main rod filler block#1",
+    "rods/main rod stub bolt#1",
+    "rods/stub bolt washer#1",
+    "rods/stub bolt nut#1",
+    "rods/stub bolt lock nut#1",
+    "rods/stub bolt cotter#1",
+    "rods/main rod wedge#1",
+    "rods/wedge set screw washer#2-3",
+    "rods/wedge set screw#2-3"
+   ],
+   "how": "straight",
+   "is": "borrowed",
+   "src": "Machinery No. 79 p. 19, leaf n22"
+  },
+  {
+   "file": "dense/order/frontend.json",
+   "index": 11,
+   "id": "fg_rigging.pilot",
+   "shop": "frame gang",
+   "title": "Bolt the pilot to the beam",
+   "do": "The finished pilot is lifted against the beam and bolted.",
+   "after": [
+    "fg_rigging.side_steps"
+   ],
+   "bench": "",
+   "add": [
+    "bench:pilot",
+    "frontend/back brace beam lug#0-5",
+    "frontend/back brace lug stud#0-23",
+    "frontend/back brace lug nut#0-23",
+    "frontend/pilot bracket bolt nut#0-11"
+   ],
+   "how": "straight",
+   "is": "borrowed",
+   "src": "Machinery No. 84 p. 7, leaf n208: one gang attaches brackets, brake rigging, pilot, guides, crosshead, piston. Which of them first is not said; that beam and pilot follow the pistons is ours, because the tail rods go in from the front",
+   "held": "crane"
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 27,
+   "id": "tubes.front_sheet",
+   "shop": "boiler shop",
+   "title": "Set the front tube sheet",
+   "do": "The sheet, its flange pointing forward, is pushed into the front ring.",
+   "after": [
+    "barrel.pad_rivets",
+    "stays.nuts",
+    "bm_fit.throttle_rod_pin",
+    "bm_fit.crank"
+   ],
+   "bench": "boiler",
+   "add": [
+    "firebox/front tube sheet"
+   ],
+   "way": [
+    -1,
+    0,
+    0
+   ],
+   "how": "straight",
+   "tool": "crane",
+   "is": "borrowed",
+   "src": "Machinery Reference Series, collected as Locomotive Building, archive.org/details/locomotivebuildi00flanrich, No. 83, leaf n197: its flange is trimmed on the boring mill to fit the ring",
+   "why": "The way through the barrel to the firebox is no longer needed."
+  },
+  {
+   "file": "dense/order/brakes.json",
+   "index": 148,
+   "id": "er_pipe.valve_pipes_12",
+   "shop": "pipe fitters",
+   "title": "Pipe the distributing valve: pipe coupling",
+   "do": "Bring the pipe coupling to the right until it stands 1.5 in off, then home. Blocks and jacks carry it meanwhile.",
+   "bench": "",
+   "is": "borrowed",
+   "src": "Machinery No. 84 p. 21, leaf n222",
+   "held": "jacks",
+   "after": [
+    "er_pipe.valve_pipes_11"
+   ],
+   "add": [
+    "brakes/pipe coupling#14"
+   ],
+   "how": "legs",
+   "way": [
+    [
+     0.0,
+     -1.0,
+     0.0,
+     60.0
+    ],
+    [
+     0,
+     0,
+     0,
+     1.5
+    ]
+   ]
+  },
+  {
+   "file": "dense/order/boiler.json",
+   "index": 10,
+   "id": "barrel.ring",
+   "shop": "boiler shop",
+   "title": "Slide on the front ring",
+   "do": "The ring, finished all over on the boring mill, goes round the end of the third course.",
+   "after": [
+    "barrel.third_seam"
+   ],
+   "bench": "boiler",
+   "add": [
+    "boiler/front ring"
+   ],
+   "way": [
+    -1,
+    0,
+    0
+   ],
+   "how": "straight",
+   "tool": "crane",
+   "is": "borrowed",
+   "src": "Machinery Reference Series, collected as Locomotive Building, archive.org/details/locomotivebuildi00flanrich, No. 83, leaf n197 and fig. 14, leaves n181 and n182: ring C joins barrel, front tube sheet and smokebox (H-8-B boiler)",
+   "why": "It must be there before the tube sheet and the smokebox, for both are riveted to it."
+  }
+ ]
+}

@@ -1,0 +1,1195 @@
+[
+ {
+  "names": [
+   "dome course, upper sheet"
+  ],
+  "title": "Dome course",
+  "surprise": "The widest ring of the barrel: 87 inches inside, of one-inch plate.",
+  "does": "It joins the round barrel to the square firebox end and carries the steam dome. Its upper half is flanged in one piece with the square shoulders behind.",
+  "why": "At 205 pounds the steam tries to split it lengthwise with 8,900 pounds on every inch. That is pressure times radius, our sum.",
+  "made": "Upper and lower half meet at the level of the centre line. The lower one is a single flanged piece with the sloping throat sheet, so the boiler could be set lower and still clear the rear driving wheels.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, figs. 10, 11 and 13",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   }
+  ],
+  "fails": "Our reasoning: a crack along its seam would tear it open from end to end, and all the hot water would flash into steam.",
+  "size_from": "Published: 1 in plate, Engineering 1916, p. 147; 87 in inside, July 1914, p. 343. The length of the seams and the curves of the hip are scaled from plate XIV."
+ },
+ {
+  "names": [
+   "second course sheet",
+   "third course sheet"
+  ],
+  "title": "Barrel courses",
+  "does": "Each course is one sheet of 15/16-inch steel rolled into a ring. The boiler of the L1s freight engine is the same, and the two can be exchanged.",
+  "made": "Every sheet for a Juniata boiler gave two test pieces, tried at Altoona. Edges were planed, holes punched and drilled in the flat sheet, then it was rolled to a curved pattern. Told of an older class; assumed for her.",
+  "fails": "A ring not rolled true struggles to become round when the pressure comes up, and that is sure to make trouble.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "p. 8",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n9"
+   },
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "p. 11",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n12"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, fig. 10",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 344",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   },
+   {
+    "t": "Engineering, 4 August 1916",
+    "p": "p. 99",
+    "u": "https://archive.org/details/sim_engineering_1916-08-04_102_2640/page/n6"
+   },
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "pp. 9-10",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n10"
+   }
+  ],
+  "size_from": "Printed: 15/16 in plate; 81 15/16 and 78 1/2 in across. Outside or inside? Engineering 1916 says 6 ft 6 1/2 in outside (p. 147) and 6 ft 4 5/8 in least inside (4 August, p. 99): that is 78 1/2 less two plates. July 1914, p. 343, calls 78 1/2 the inside. We follow Engineering."
+ },
+ {
+  "names": [
+   "dome course outside butt strap",
+   "second course outside butt strap",
+   "third course outside butt strap",
+   "dome course inside butt strap",
+   "second course inside butt strap",
+   "third course inside butt strap"
+  ],
+  "title": "Straps over the long seam",
+  "surprise": "The plate edges meet and do not overlap.",
+  "does": "One strap outside and a wider one inside carry the pull straight across the joint.",
+  "why": "Where one plate laps over the other, pressure bends the sheet beside the lap. The bending is repeated each time the pressure changes, and a groove and then a crack can form there.",
+  "learned": "With straps there is no such bending.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "pp. 115-116",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n120"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 123",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n128"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   }
+  ],
+  "fails": "Our reasoning: a strap too thin, or too few rivets, makes the seam the weakest line of the boiler.",
+  "made": "Sheared from boiler plate, bent to the curve and drilled together with the sheet. Assumed.",
+  "size_from": "Printed: 12 5/8 in wide outside, 20 5/8 inside, both 5/8 thick, with the lines of the rivets, Engineering 1916, fig. 43 on p. 149. The text on p. 147 says 12 3/8 for the outer one; the parts of the drawing add up to 12 5/8."
+ },
+ {
+  "names": [
+   "dome course long seam rivet",
+   "second course long seam rivet",
+   "third course long seam rivet",
+   "dome course long seam outer row rivet",
+   "second course long seam outer row rivet",
+   "third course long seam outer row rivet"
+  ],
+  "title": "Rivets of the long seam",
+  "does": "These rows hold the barrel shut along its length. Our reasoning: this seam carries twice the pull of the seams that run round.",
+  "why": "Our reasoning: the outer row is set wide so that fewer holes weaken the plate where it first takes the load.",
+  "made": "At Juniata the holes were punched small and drilled out to size, so that no fine cracks were left. Forcing bad holes into line with a pin was forbidden. That the rivets were closed hot is assumed.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "pp. 9-10",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n10"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   },
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "p. 10",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n11"
+   }
+  ],
+  "fails": "Our reasoning: a loose rivet weeps; if a row shears, the seam opens.",
+  "size_from": "Printed: 1 1/4 in rivets in 1 5/16 in holes, 12 in apart in the outer rows and 6 in the inner ones, Engineering 1916, p. 147."
+ },
+ {
+  "names": [
+   "girth seam rivet, dome to second course",
+   "girth seam rivet, second to third course"
+  ],
+  "title": "Rivets round the barrel",
+  "does": "They join one ring of the barrel to the next.",
+  "why": "Here the plates simply lap. Our reasoning: the pull along a boiler is half the pull around it, so this seam can be the plain one.",
+  "made": "At Juniata the holes were made in the flat sheet and were expected to meet when the rings were put together. That the rivets were closed hot is assumed.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "p. 9",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n10"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   }
+  ],
+  "fails": "Our reasoning: it leaks, and the leak eats the plate beside it.",
+  "size_from": "Printed, Engineering 1916, p. 147: 1 1/8 in rivets in 1 3/16 in holes, 75, 74 and 72 in a row, two rows 2 in apart, laps 5 3/4 in. The lap in the front ring is 4 3/4 in ours, an inch short of the print, because our tube sheet stands in the way."
+ },
+ {
+  "names": [
+   "front ring",
+   "front ring rivet"
+  ],
+  "title": "Front ring",
+  "does": "A narrow ring that joins the last barrel course to the smokebox, at the line of the front tube sheet.",
+  "why": "An older Juniata boiler, class H-8-B, had such a ring of charcoal iron, because the bottom rusted badly just there. What hers was made of is not known.",
+  "basis": "published",
+  "fails": "Our reasoning: a cracked ring would let the smokebox sag on the barrel.",
+  "made": "At Juniata such a ring was turned to size on a boring mill. Holes drilled in place: assumed.",
+  "size_from": "Published: 1 in thick, 78 1/2 in inside, 23 1/4 in long, July 1914, p. 344. Rivets scaled.",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 344",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+   },
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "p. 7",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n8"
+   },
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "p. 32",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n33"
+   }
+  ]
+ },
+ {
+  "names": [
+   "steam dome",
+   "dome flange rivet"
+  ],
+  "title": "Steam dome",
+  "surprise": "A flat sheet of steel was pressed into this, without a seam.",
+  "does": "Steam is taken off up here, above the water. The dome is very shallow, because of the height allowed on the line.",
+  "made": "At Juniata a round blank was drawn to a cup in about three heats, then its foot was bent to the curve of the barrel in one more. All flanged work there was annealed at a light red.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "p. 14",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n15"
+   },
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "pp. 25-28",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n26"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   }
+  ],
+  "fails": "Our reasoning: a torn foot would let the steam out on top.",
+  "size_from": "Printed on figs. 41 and 42, Engineering 1916, p. 149: opening 21 1/2 in, oval foot 51 3/4 by 47 in, rows of 1 in rivets 22 and 24 1/4 in from the middle. Measured there: the rivets stand about 8.2 degrees apart, 44 to a full row; that they go on so all round is assumed. The outline of the neck is scaled.",
+  "learned": "The rules of 1915 (rule 33) want the boiler's number, if known, stamped on the dome. We do not know hers, so the place is blank."
+ },
+ {
+  "names": [
+   "dome joint ring",
+   "dome cap",
+   "dome cap stud",
+   "dome cap nut",
+   "dome cap lifting plug"
+  ],
+  "title": "Dome cap and its 20 studs",
+  "surprise": "With steam up, 37 tons push on this lid, by our sum.",
+  "does": "It closes the opening to the steam space. The rules had it taken off for the yearly cold water test, to look inside.",
+  "why": "The hole is 21 1/2 inches across. At 205 pounds that is 74,400 pounds, or 3,700 on each stud, by our sum.",
+  "fails": "Our reasoning: the joint blows steam, or a stud lets go.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "p. 10",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n14"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   }
+  ],
+  "made": "Cast or pressed steel, faced and scraped to the ring; the studs turned and screwed in. Assumed.",
+  "size_from": "Hole, 20 studs of 7/8 in and their circle of 24 1/2 in: printed, Engineering 1916, p. 149. The same print has the joint face inside the studs, from 21 1/2 to 23 in across. The holes in the cap are wider than the studs, so the face alone keeps the steam in. The shape of the cap is assumed; the load is computed."
+ },
+ {
+  "names": [
+   "dome casing skirt",
+   "dome casing top",
+   "dome casing bead",
+   "dome casing screw",
+   "dome casing foot screw"
+  ],
+  "title": "Dome casing",
+  "surprise": "What you see is a hat. The dome is inside it.",
+  "does": "Thin sheet over the lagging. Small screws hold it, so that a man can lift it off to reach the dome studs: our assumption.",
+  "basis": "measured",
+  "fails": "Our reasoning: the lagging gets wet and stops keeping the heat in.",
+  "made": "Thin sheet steel spun or beaten to shape, screwed on. Assumed.",
+  "size_from": "Outline scaled from the photograph of No. 1737, July 1914, p. 343; screws assumed.",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ]
+ },
+ {
+  "names": [
+   "dome lagging stave",
+   "dome lagging crown segment",
+   "dome lagging wire"
+  ],
+  "title": "Dome lagging",
+  "does": "Blocks of magnesia keep the heat in. Their shape, like barrel staves, is assumed.",
+  "made": "The magnesia came in sections, held by wires and thin metal straps until the casing went on. The moulding is assumed.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Flanders, Erecting Practice (Juniata shops), Machinery's Reference No. 84",
+    "p": "p. 13",
+    "u": "https://archive.org/details/machinerysreferenceseriesno84locomotivebuildingpart6erectingpractice/page/n14"
+   }
+  ],
+  "fails": "Our reasoning: bare metal gives heat to the wind, and coal is burnt for it.",
+  "size_from": "Assumed: it fills the space between dome and casing."
+ },
+ {
+  "names": [
+   "throttle valve, balanced, two discs",
+   "throttle upper seat ring",
+   "throttle lower seat ring",
+   "throttle box"
+  ],
+  "title": "Throttle valve",
+  "surprise": "Two discs on one stem. Steam presses on both, one against the other.",
+  "does": "Opened, it lets steam from the boiler to the dry pipe. The upper disc is a little larger, so the steam holds the valve shut.",
+  "why": "It is usually placed high in the dome, where the steam is dry.",
+  "made": "The coned seats were ground in with emery.",
+  "fails": "Is it the valve that leaks, or the dry pipe below it? The valve stands well above the water and leaks dry steam. The dry pipe lies near the water and leaks wet.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 126",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n135"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 127",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n132"
+   }
+  ],
+  "size_from": "Assumed, to suit the printed 8 1/2 in dry pipe."
+ },
+ {
+  "names": [
+   "throttle stem",
+   "throttle stem nut",
+   "throttle stem end",
+   "throttle stem jaw",
+   "throttle stem pin",
+   "throttle stem pin cotter",
+   "bell crank",
+   "bell crank shaft",
+   "bell crank shaft collar",
+   "bell crank shaft taper pin",
+   "bell crank bracket",
+   "bell crank bracket tap bolt"
+  ],
+  "title": "Throttle stem and bell crank",
+  "does": "The crank turns the engineer's pull along the boiler into a lift inside the dome.",
+  "fails": "The pins here working out was the most frequent way for a throttle to come loose. If the valve was shut the engine was helpless. If it was open, he could not shut it.",
+  "learned": "To put the pins back the steam had to be let down and the dome cap lifted.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 126",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n131"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 126",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n135"
+   }
+  ],
+  "made": "Forged, the holes drilled and reamed, the pins turned. Assumed.",
+  "size_from": "Assumed, to give the valve its lift."
+ },
+ {
+  "names": [
+   "standpipe joint tap bolt",
+   "standpipe joint ring",
+   "standpipe and elbow"
+  ],
+  "title": "Standpipe",
+  "does": "It carries steam from the throttle down to the dry pipe.",
+  "why": "The joint to the dry pipe was usually a ground ball ring. Our reasoning: such a ring seats even if the pipes do not line up exactly.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 126",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n135"
+   }
+  ],
+  "fails": "Our reasoning: a leak here feeds steam to the engine with the throttle shut.",
+  "made": "Cast iron, bored and faced at both joints. Assumed.",
+  "size_from": "Assumed, from the height of the dome and of the dry pipe. Bolts and flanges sized so that a spanner goes round them."
+ },
+ {
+  "names": [
+   "dry pipe joint ring",
+   "dry pipe flange",
+   "dry pipe flange bolt",
+   "dry pipe flange bolt nut",
+   "dry pipe, back length",
+   "dry pipe, front length",
+   "dry pipe sleeve",
+   "dry pipe sleeve rivet",
+   "dry pipe collar at the tube sheet",
+   "dry pipe collar rivet",
+   "dry pipe collar tap bolt",
+   "dry pipe hanger",
+   "dry pipe hanger cap",
+   "dry pipe hanger bolt",
+   "dry pipe hanger bolt nut",
+   "dry pipe hanger rivet"
+  ],
+  "title": "Dry pipe",
+  "surprise": "On the test plant a K4s boiled off 65,400 pounds of water an hour: 18 pounds of steam through this pipe every second, by our sum.",
+  "does": "It carries the engine's steam from the dome, through the boiler, to the smokebox.",
+  "why": "Our reasoning: it lies in the steam space, so the pipe loses no heat to the air.",
+  "fails": "If it collapses, it is as if the throttle had come loose. If it leaks, more or less water comes through with the steam.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 126",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n135"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, April 1915",
+    "p": "p. 199",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n44"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 126",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n131"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 127",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n132"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 346",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n7"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII, fig. 55",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   }
+  ],
+  "made": "Rolled plate or lap welded pipe with riveted collars. With its elbow it is wider than the hole in the tube sheet, so ours goes in before that sheet. Assumed.",
+  "size_from": "Printed: bore 8 1/2 in, July 1914, p. 346, and Engineering 1916, fig. 55; its middle stands 2 ft 5 in above the middle of the smokebox. Collars, hangers and rivets are assumed."
+ },
+ {
+  "names": [
+   "throttle rod",
+   "throttle rod jaw",
+   "throttle rod pin",
+   "throttle rod pin cotter",
+   "throttle rod adjusting sleeve",
+   "throttle rod lock nut"
+  ],
+  "title": "Throttle rod inside the boiler",
+  "does": "It runs from the lever in the cab, through the steam, to the bell crank in the dome.",
+  "why": "Our reasoning: the threaded sleeve sets its length, so that the lever is shut when the valve is shut.",
+  "basis": "assumed",
+  "fails": "Our reasoning: if a pin shears, the engineer pulls the lever and nothing happens. Worse, he cannot shut off.",
+  "made": "Round bar, forged at the ends and threaded for the sleeve. Assumed.",
+  "size_from": "Length from our own drawing, between lever and bell crank; section assumed.",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 126",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n135"
+   }
+  ]
+ },
+ {
+  "names": [
+   "inside feed pipe, front length",
+   "feed pipe union tail",
+   "feed pipe coupling",
+   "feed pipe hanger",
+   "feed pipe hanger rivet"
+  ],
+  "title": "Feed pipe inside the boiler",
+  "surprise": "As we read the print, the cold water goes in at the cab end and travels forward inside the boiler.",
+  "does": "Two pipes run from the back sheet, above the firebox, almost to the front. We take them for the feed pipes; the print does not name them.",
+  "why": "Our reasoning: the feed warms on the way, and comes out far from the hot firebox sheets. On the photograph there is no check valve on the side of the barrel.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 344",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, figs. 10 and 11",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 269, fig. 248",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n276"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ],
+  "fails": "Our reasoning: if one breaks off near the firebox, cold water strikes hot plates and tubes, and they leak.",
+  "made": "Pipe bent to template, screwed together inside the boiler. Assumed.",
+  "size_from": "Course and hangers after figs. 10 and 11 of plate XIV; there a pipe lies 1 ft 7 1/2 in above the middle. Bore, thickness and couplings assumed. Form of the hangers after another print."
+ },
+ {
+  "names": [
+   "inner lagging block",
+   "outer lagging block",
+   "hip lagging block",
+   "belly lagging block",
+   "firebox side lagging block",
+   "firebox roof lagging block"
+  ],
+  "title": "Lagging",
+  "does": "Blocks, usually of magnesia and asbestos, keep the heat in the boiler. Earlier engines wore wood.",
+  "made": "At Juniata the magnesia came in sections, held by wires and thin straps. It was put on after the boiler had been tried with cold water and then with steam.",
+  "learned": "The federal rules had jacket and lagging off at least every five years, and the bare shell looked over.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Flanders, Erecting Practice (Juniata shops), Machinery's Reference No. 84",
+    "p": "p. 13",
+    "u": "https://archive.org/details/machinerysreferenceseriesno84locomotivebuildingpart6erectingpractice/page/n14"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "pp. 65-66",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n74"
+   },
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "p. 10",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n14"
+   }
+  ],
+  "fails": "Our reasoning: wet or missing blocks cost coal.",
+  "size_from": "Assumed: about 2 in, the space between shell and jacket."
+ },
+ {
+  "names": [
+   "lagging wire"
+  ],
+  "title": "Lagging wire",
+  "does": "It ties the blocks round the barrel until the jacket holds them.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Flanders, Erecting Practice (Juniata shops), Machinery's Reference No. 84",
+    "p": "p. 13",
+    "u": "https://archive.org/details/machinerysreferenceseriesno84locomotivebuildingpart6erectingpractice/page/n14"
+   }
+  ],
+  "fails": "Our reasoning: the blocks slip down and leave the top bare.",
+  "made": "Soft steel wire off the reel, twisted by hand. Assumed.",
+  "size_from": "Assumed."
+ },
+ {
+  "names": [
+   "lagging end strip"
+  ],
+  "title": "Lagging end strip",
+  "does": "It closes the open end of the lagging inside the cab. Our assumption.",
+  "basis": "assumed",
+  "fails": "Our reasoning: dust from the blocks falls into the cab.",
+  "made": "Cut from jacket sheet, with nicks round the bolt and rivet heads. Assumed.",
+  "size_from": "Assumed. No drawing we saw shows this end."
+ },
+ {
+  "names": [
+   "jacket sheet, barrel, right",
+   "jacket sheet, barrel, left",
+   "jacket sheet, firebox side, left",
+   "jacket sheet, firebox side, right",
+   "jacket sheet, firebox roof",
+   "belly jacket sheet",
+   "belly jacket sheet, throat",
+   "jacket screw",
+   "throat casing plate",
+   "throat casing screw"
+  ],
+  "title": "Jacket",
+  "surprise": "This is not the boiler. It is a thin sheet over the lagging.",
+  "does": "It covers the lagging. Some jackets were polished Russia iron; more often they were of steel sheet, painted.",
+  "made": "Soft steel, fitted by the jacket gang at Juniata while the engine was still being built round them. The writer called it fussy work.",
+  "basis": "measured",
+  "src": [
+   {
+    "t": "Flanders, Erecting Practice (Juniata shops), Machinery's Reference No. 84",
+    "p": "p. 16",
+    "u": "https://archive.org/details/machinerysreferenceseriesno84locomotivebuildingpart6erectingpractice/page/n17"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 64",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n73"
+   }
+  ],
+  "fails": "Our reasoning: rain gets into the lagging, and rust starts on the boiler where nobody sees it.",
+  "size_from": "Outline scaled from the photograph of No. 1737, July 1914, p. 343; thickness and laps assumed."
+ },
+ {
+  "names": [
+   "jacket band",
+   "band clamp lug",
+   "band clamp lug rivet",
+   "band clamp bolt",
+   "band clamp bolt nut",
+   "jacket band, firebox",
+   "band draw bolt ear",
+   "band draw bolt",
+   "band draw bolt nut",
+   "band draw bolt anchor"
+  ],
+  "title": "Jacket bands",
+  "does": "They cover the joint between two jacket sheets and hold it down. That the clamps pull up underneath, out of sight, is assumed.",
+  "why": "The boiler grows about an inch in length from cold to hot, by our sum. Our reasoning: bands let the thin sheets slide.",
+  "basis": "measured",
+  "fails": "Our reasoning: the jacket sheets rattle loose.",
+  "made": "Strip steel, bent on the engine, the lugs riveted on. Assumed.",
+  "size_from": "Two bands scaled from the photograph of No. 1737, July 1914, p. 343; the others and the lugs assumed.",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 64",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n73"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ]
+ },
+ {
+  "names": [
+   "hip casing",
+   "hip casing heel plate",
+   "hip casing screw"
+  ],
+  "title": "Hip casing",
+  "does": "The painted sheet over the step in front of the square firebox.",
+  "basis": "measured",
+  "fails": "Our reasoning: rain runs in at the shoulder of the boiler.",
+  "made": "Pressed in one piece from thin sheet. Assumed.",
+  "size_from": "Scaled from the photograph of No. 1737, July 1914, p. 343, and from a print of the E6s.",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ]
+ },
+ {
+  "names": [
+   "jacket foot screw",
+   "jacket foot angle",
+   "jacket foot angle stud"
+  ],
+  "title": "Foot of the firebox jacket",
+  "does": "Studs hold an angle here, and the angle holds the bottom edge of the jacket off the hot side sheet. Our assumption.",
+  "basis": "assumed",
+  "fails": "Our reasoning: the lower edge flaps, and wash water creeps up behind it.",
+  "made": "Rolled angle, notched round the stay heads, held by studs. Assumed.",
+  "size_from": "Assumed."
+ },
+ {
+  "names": [
+   "washout sleeve",
+   "washout sleeve body",
+   "washout plug",
+   "belly washout pad"
+  ],
+  "title": "Washout plugs",
+  "does": "Taken out, they let the boiler be washed clean inside.",
+  "fails": "Tightening one with steam up caused numerous accidents. If one blew out on the road, a plug of soft pine could be driven in.",
+  "learned": "The federal rules asked for a washing once a month at least, with every plug out. A government inspector said poor washing caused more boiler failures than anything else.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "p. 15",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n19"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, January 1914",
+    "p": "p. 13",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-01_88_1/page/n12"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, January 1914",
+    "p": "p. 15",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-01_88_1/page/n14"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 124",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n129"
+   }
+  ],
+  "made": "Brass, turned with a taper thread, the square forged on. Assumed.",
+  "size_from": "Those on the firebox stand where plate XIV shows them. On the barrel the one on the front course is seen on photographs of the class; the one in the belly is measured on fig. 10. At x -74 the print shows an opening about 5 in wide under a round liner plate, not named; ours is a plug there, smaller than drawn. Sizes assumed."
+ },
+ {
+  "names": [
+   "hand hole casing ring",
+   "hand hole ring",
+   "hand hole plate",
+   "hand hole yoke",
+   "hand hole bolt",
+   "hand hole nut"
+  ],
+  "title": "Hand hole",
+  "surprise": "The plate is inside. Steam pushes it shut.",
+  "does": "It is an opening for cleaning out mud and scale.",
+  "fails": "If the plate blew off, it was usually because its bolt had broken. The men put the plate back with another bolt, or set sound wood in its place.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 124",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n129"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 61",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n70"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, fig. 10",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 269, fig. 245",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n276"
+   }
+  ],
+  "made": "Pressed plate with a turned ring; the bolt forged with its head. Assumed.",
+  "size_from": "Its place under the barrel and its opening are on the print, Engineering 1916, plate XIV; the plate, yoke and bolt are assumed, after a drawing for an Atlantic engine of this railroad."
+ },
+ {
+  "names": [
+   "hand rail post socket",
+   "hand rail socket screw"
+  ],
+  "title": "Hand rail socket",
+  "does": "It carries the rail clear of the jacket. That it is screwed to the boiler, and not to the thin sheet, is assumed.",
+  "basis": "measured",
+  "fails": "Our reasoning: a loose post lets the rail give way under a man's hand.",
+  "made": "Turned from bar, screwed in, held by set screws. Assumed.",
+  "size_from": "Height scaled from the photograph of No. 1737, July 1914, p. 343.",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ]
+ },
+ {
+  "names": [
+   "step bracket",
+   "step tread",
+   "step tread rib",
+   "step bracket foot",
+   "step bracket stud"
+  ],
+  "title": "Boiler steps",
+  "does": "They take a man up to the sand box and the bell. The raised ribs, for oily boots, are our guess.",
+  "basis": "assumed",
+  "fails": "Our reasoning: a man slips and falls to the ballast.",
+  "made": "Bent plate and forged brackets, riveted and studded. Assumed.",
+  "size_from": "Two pieces scaled from the photograph of No. 1737, July 1914, p. 343, the rest assumed.",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ]
+ },
+ {
+  "names": [
+   "roof post",
+   "roof post stem"
+  ],
+  "title": "Post under the cab roof",
+  "does": "It steadies the front of the cab roof from the top of the boiler. Our guess.",
+  "basis": "assumed",
+  "fails": "Our reasoning: the cab roof sags and drums.",
+  "made": "A casting on a screwed stem. Assumed.",
+  "size_from": "Assumed, from the gap it fills."
+ },
+ {
+  "names": [
+   "safety valve casting",
+   "safety valve saddle",
+   "safety valve joint",
+   "safety valve stud",
+   "safety valve nut"
+  ],
+  "title": "Safety valves",
+  "surprise": "Roaring, they throw coal away.",
+  "does": "Two valves, side by side on the roof. The federal rules asked for two at least, big enough that the pressure could never climb more than 6 per cent over.",
+  "fails": "Our reasoning: stuck shut, they let the pressure climb until the boiler gives way.",
+  "learned": "One 2 1/2-inch valve blowing wastes about 100 pounds of steam a minute, the work of 15 pounds of coal. Injectors, dampers and fire door, rightly used, prevent it.",
+  "basis": "measured",
+  "src": [
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "p. 13",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n17"
+   },
+   {
+    "t": "Henderson, Locomotive Operation, 1904",
+    "p": "p. 439",
+    "u": "https://archive.org/details/locomotiveopera00hendgoog/page/n451"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, fig. 11",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ],
+  "made": "Cast body, bored, the seats pressed in, set under steam. Assumed.",
+  "size_from": "Places scaled on fig. 11 of plate XIV. Outside scaled from the photograph of No. 1737, July 1914, p. 343; inside after valves of the time."
+ },
+ {
+  "names": [
+   "safety valve seat",
+   "safety valve disc"
+  ],
+  "title": "Seat and disc",
+  "does": "The disc has a lip. Once the valve opens, steam pushes on a larger surface and lifts it further.",
+  "why": "With an adjusting ring it can be made to shut again within a pound or two of the pressure at which it opened.",
+  "learned": "Men looking through small windows into a steaming boiler saw the water rise an inch or two when the safety valves lifted.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 107",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n116"
+   },
+   {
+    "t": "Railway Mechanical Engineer, October 1920",
+    "p": "p. 631",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1920-10_94_10/page/n14"
+   }
+  ],
+  "fails": "Our reasoning: a cut seat leaks all day and wastes water and coal.",
+  "made": "Turned and ground in together. Assumed.",
+  "size_from": "Scaled after valves of the time; not from the drawing of this one."
+ },
+ {
+  "names": [
+   "safety valve spring",
+   "safety valve spring button",
+   "safety valve spindle",
+   "safety valve adjusting bolt",
+   "safety valve lock nut"
+  ],
+  "title": "Spring that sets the pressure",
+  "does": "The bolt squeezes the spring until the valve lifts at the right pressure. The lock nut keeps it there. Our reading of such valves.",
+  "why": "The two valves were not set alike. The master mechanics' standard put the second 2 pounds above the first.",
+  "learned": "For the cold water test the spring should not be screwed down. The valves come off, and caps or plugs go on.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 108",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n117"
+   },
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "p. 13",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n17"
+   }
+  ],
+  "fails": "Our reasoning: a tired spring lifts too early. Screwed down too far, it lets the pressure climb past what the shell was built for.",
+  "made": "Coiled hot from round steel, hardened and tempered, then tried on a gauge. Assumed.",
+  "size_from": "Scaled after valves of the time. Not from a drawing of this one."
+ },
+ {
+  "names": [
+   "safety valve cap",
+   "safety valve cap screw",
+   "safety valve easing lever"
+  ],
+  "title": "Cap and easing lever",
+  "does": "Our reasoning: the cap keeps cinders out of the spring, and the lever lifts the valve by hand to prove that it is free.",
+  "basis": "assumed",
+  "fails": "Our reasoning: without the cap, anybody could turn the screw.",
+  "made": "Cast and turned; the lever forged. Assumed.",
+  "size_from": "Scaled after valves of the time."
+ },
+ {
+  "names": [
+   "sand box skirt",
+   "sand box top",
+   "sand box bead",
+   "sand box seam screw",
+   "sand box base flange",
+   "sand box base flange bolt"
+  ],
+  "title": "Sand box",
+  "does": "It looks like a second dome, but there is only dry sand in it.",
+  "why": "Our reasoning: up here the sand has a clear fall to the rail, and the boiler keeps it dry.",
+  "basis": "measured",
+  "fails": "Our reasoning: wet sand cakes, and none comes out when the wheels slip.",
+  "made": "Thin sheet, beaten and riveted on a cast base. Assumed.",
+  "size_from": "Outline scaled from the photograph of No. 1737, July 1914, p. 343. Its place, 6 ft 11 in ahead of the dome, is printed in Engineering, 4 August 1916, p. 98, fig. 2.",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Engineering, 4 August 1916",
+    "p": "p. 98, fig. 2",
+    "u": "https://archive.org/details/sim_engineering_1916-08-04_102_2640/page/n5"
+   }
+  ]
+ },
+ {
+  "names": [
+   "sand tank",
+   "sand",
+   "sand strainer",
+   "sand strainer bar",
+   "sand outlet casting"
+  ],
+  "title": "Sand",
+  "does": "A little of it on the rail prevents slipping.",
+  "why": "Our reasoning: the strainer keeps out pebbles, which would choke the pipe.",
+  "learned": "A light sprinkle often does as well as a heavy coat, which drags on every wheel in the train. Shut the steam off first. Catch the wheels suddenly on sand, and the side rods may bend.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Sinclair, Locomotive Engine Running and Management, 1908",
+    "p": "p. 62",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n112"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "pp. 168-169",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n174"
+   }
+  ],
+  "fails": "Our reasoning: no sand on a wet hill, and the wheels spin.",
+  "made": "Sharp sand, dried in a stove and sifted. The tank is riveted sheet. Assumed.",
+  "size_from": "Assumed: it fills the box to a hand below the lid."
+ },
+ {
+  "names": [
+   "sand box filling ring",
+   "sand box lid",
+   "sand box lid handle",
+   "sand box lid hinge",
+   "sand box lid strap",
+   "sand box lid strap rivet",
+   "sand box lid hasp",
+   "sand box hinge pin"
+  ],
+  "title": "Sand box lid",
+  "does": "Sand is poured in here. Our reasoning: the lid keeps the rain out, for wet sand does not run.",
+  "basis": "assumed",
+  "fails": "Our reasoning: rain gets in, and frost makes a lump of the sand.",
+  "made": "Sheet and strap, riveted, with a pin for the hinge. Assumed.",
+  "size_from": "Assumed, over the outline in the photograph of No. 1737."
+ },
+ {
+  "names": [
+   "blow-off cock flange",
+   "blow-off cock stud",
+   "blow-off cock nut",
+   "blow-off cock body",
+   "blow-off cock plug",
+   "blow-off cock gland",
+   "blow-off cock gland stud",
+   "blow-off cock gland nut",
+   "blow-off cock lever",
+   "blow-off pipe",
+   "blow-off pipe union"
+  ],
+  "title": "Blow-off cock at the throat",
+  "does": "Opened with steam up, it blows out mud that has settled low in the water space. Our reading.",
+  "fails": "Our reasoning: left shut too long, the mud stays and bakes on. Stuck open, it empties the boiler.",
+  "learned": "In the year to June 1915 defective blow-off cocks caused 20 accidents, one man killed and 19 hurt. The government said reasonable inspection could have found every defect.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Mechanical Engineer, January 1916",
+    "p": "p. 41",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1916-01_90_1/page/n42"
+   }
+  ],
+  "made": "Cast body, taper plug ground in, gland packed. Assumed.",
+  "size_from": "Assumed."
+ },
+ {
+  "names": [
+   "waist tee",
+   "waist tee liner inside the shell",
+   "waist tee rivet"
+  ],
+  "title": "Waist tees",
+  "does": "Riveted tee irons under the barrel, to which the thin plates that steady the boiler are bolted.",
+  "why": "The boiler is bolted fast at the cylinders. Our reasoning: behind that it must be free to grow about an inch, so what else holds it bends or slides.",
+  "basis": "measured",
+  "src": [
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, fig. 10",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   },
+   {
+    "t": "Flanders, Erecting Practice (Juniata shops), Machinery's Reference No. 84",
+    "p": "p. 20",
+    "u": "https://archive.org/details/machinerysreferenceseriesno84locomotivebuildingpart6erectingpractice/page/n21"
+   }
+  ],
+  "fails": "Our reasoning: a loose tee would let the plate rub on the shell and wear it.",
+  "made": "Rolled tee, cut and bent to the barrel, hot riveted. Assumed.",
+  "size_from": "Places printed on fig. 10; where the two classes differ, those of the K4s. Section scaled there, liner assumed."
+ },
+ {
+  "names": [
+   "whistle elbow stub",
+   "whistle stub joint",
+   "whistle flange stud",
+   "whistle flange nut"
+  ],
+  "title": "Steam to the whistle",
+  "does": "A short elbow from the steam space of the dome to the whistle on its side. Our assumption but for the hole.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 344",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149, fig. 42",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   }
+  ],
+  "fails": "Our reasoning: no whistle, and a leak on top where nobody can close it.",
+  "made": "Pipe elbow with a turned flange. Assumed.",
+  "size_from": "Assumed. The print of 1916 gives only the words \"Hole for Whistle Connection\" on the dome. That the stub is screwed in is our assumption too."
+ },
+ {
+  "names": [
+   "roof gusset plate",
+   "roof gusset angle",
+   "roof gusset angle rivet",
+   "roof gusset shell rivet"
+  ],
+  "title": "Roof gussets",
+  "surprise": "In our model six hidden plates hold what ten long rods pull on.",
+  "does": "The long stays over the firebox end here, on brackets riveted to the first ring of the barrel.",
+  "why": "Our reasoning: a round ring under pressure holds itself. A flat sheet does not, and must be tied to something.",
+  "basis": "measured",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 344",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, figs. 10 and 14",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   }
+  ],
+  "fails": "Our reasoning: the flat roof would bulge at its front corner.",
+  "made": "Plate and angles, drilled together and hot riveted. Assumed.",
+  "size_from": "Outline scaled on fig. 10, places on fig. 14; angles and rivets assumed."
+ },
+ {
+  "names": [
+   "pump bracket pad",
+   "pump bracket pad rivet"
+  ],
+  "title": "Pump bracket pads",
+  "does": "Four plates riveted to the barrel. The air pump hangs on them, on the left side. The plates are our assumption.",
+  "why": "Our reasoning: so its weight and its shaking go into the shell itself, and not into the thin jacket.",
+  "basis": "assumed",
+  "fails": "Our reasoning: the pump shakes with every stroke, and studs in thin sheet would work loose.",
+  "made": "Small plates, bent to the barrel and riveted. Assumed.",
+  "size_from": "Place taken from the pump, drawn 18 ft 9 1/2 in behind the stack in Engineering, 4 August 1916, p. 98, fig. 2; size of the pads assumed.",
+  "src": [
+   {
+    "t": "Engineering, 4 August 1916",
+    "p": "p. 98, fig. 2",
+    "u": "https://archive.org/details/sim_engineering_1916-08-04_102_2640/page/n5"
+   }
+  ]
+ },
+ {
+  "names": [
+   "blow-off cock pad"
+  ],
+  "title": "Blow-off cock pad",
+  "does": "The throat sheet slopes here. The wedge gives the cock an upright face, and the hole through it reaches the water just above the mud ring. Our assumption.",
+  "basis": "assumed",
+  "fails": "Our reasoning: if the cock breaks off here, the boiler empties on the track.",
+  "made": "A thick piece of plate, riveted or studded to the throat. Assumed.",
+  "size_from": "Assumed."
+ },
+ {
+  "names": [
+   "jacket front closing ring"
+  ],
+  "title": "Closing ring",
+  "does": "It hides the raw end of the lagging where the jacket meets the smokebox. Our assumption.",
+  "basis": "assumed",
+  "fails": "Our reasoning: air blows in behind the jacket.",
+  "made": "A strip of sheet, flanged. Assumed.",
+  "size_from": "Assumed."
+ },
+ {
+  "names": [
+   "hand hole liner",
+   "hand hole liner rivet"
+  ],
+  "title": "Liner round the hand hole",
+  "does": "A round plate inside the barrel. Our reasoning: it gives back the strength that the hole took away.",
+  "fails": "Our reasoning: without it the plate could tear from the edge of the hole outward.",
+  "made": "Cut from plate, rolled to the barrel, riveted from inside and caulked. Assumed.",
+  "basis": "measured",
+  "src": [
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, fig. 10",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   }
+  ],
+  "size_from": "The round plate is drawn on fig. 10 of plate XIV, not named, about 23 in across, scaled there. Thickness and rivets assumed."
+ }
+]

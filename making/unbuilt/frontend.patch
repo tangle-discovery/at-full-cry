@@ -1,0 +1,49 @@
+--- dense/frontend.py	2026-12-24 07:12:24.619299609 +0000
++++ dense/frontend.py	2026-12-24 07:12:24.612299644 +0000
+@@ -99,7 +99,7 @@
+ add('bumper beam','cast',U(b-U(cav),[bx(XB1-.3,XB1+.35,s*20.2-3.,s*20.2+3.,36.6,48.,.12) for s in(1,-1)]),**SC)
+ S.bolts('beam to frame bolt',1.25,[face(XB1+.35,s*y,z,(1,0,0),11*z) for s in(1,-1) for y,z in((19.,39.),(21.3,41.2),(19.,43.4),(21.3,45.6))],10.6,nuts=False)
+ fcw=[bx(239.6,245.2,*sorted((s*15.5,s*19)),37.4,42.6,.3) for s in(1,-1)]                      # windows for the truck's safety chains
+-fc=bx(230,257.98,-17.98,17.98,33,ZBT,.4); fcc=[box(25.0,9.0,ZBT-33-2.6,.8,(244.,s*12.2,(33+ZBT)/2)) for s in(1,-1)]+[bx(231.6,259,-6.25,6.25,32,47.4,0),bx(228,232,-3.2,3.2,32,41.5,0)]+[prZ(oval(245.5,s*12.2,9,4.4),32,36) for s in(1,-1)]+[bx(hx0+.3,hx1-.3,-6.2,6.2,45,52,0)]
++fc=bx(230,257.98,-17.98,17.98,33,ZBT,.4); fcc=[box(25.0,9.0,ZBT-33-2.6,.8,(244.,s*12.2,(33+ZBT)/2)) for s in(1,-1)]+[bx(231.6,259,-6.25,6.25,32,47.4,0),bx(228,232,-3.2,3.2,32,41.5,0)]+[bx(238.6,251.,*sorted((s*9.4,s*16.2)),32,36,1.) for s in(1,-1)]+[bx(hx0+.3,hx1-.3,-6.2,6.2,45,52,0)]
+ add('front frame casting','cast',U(fc-U(fcc,fcw),[bx(230,257.9,s*6.9-.62,s*6.9+.62,30.35,34,.1) for s in(1,-1)],bx(240,253.4,-6.3,6.3,40.1,40.9,0)-bx(243,250.6,-3.4,3.4,39,42,0),[bx(x-.4,x+.4,-6.3,6.3,40.5,43.2,0) for x in(240.6,252.8)],[bx(249.6,251.9,*sorted((s*3.7,s*6.4)),31,40.5,.15) for s in(1,-1)],[bx(231.4,233.3,*sorted((s*3.3,s*6.4)),31,40.5,.15) for s in(1,-1)]))
+ S.bolts('front frame bolt',1.125,[face(236.4,22.0,z,(0,1,0),z*7) for z in(39.2,46.)],5.3,both=True)
+ S.bolts('beam to casting bolt',1.,[face(XB1,s*y,z,(1,0,0),z*5) for s in(1,-1) for y in(9.6,14.8) for z in(35.6,47.6)],11.2)
+@@ -193,7 +193,7 @@
+ # ====================================================================== 8. STEP UP TO THE SMOKEBOX FRONT
+ add('front step tread','cast',U(tread(14.2,14.6,.6,.72).translate((237.5,19.5,ZFS)),[bx(230.6,244.4,y-.3,y+.3,ZFS-1.6,ZFS-.4,.08) for y in(13.8,25.2)],[bx(x-.3,x+.3,13.6,25.4,ZFS-1.3,ZFS-.4,.08) for x in(233,242)]),I_,both=True,**SC)
+ for a in(231.9,239.0):
+-    for y,s in((13.2,1),(25.8,-1)): add('front step leg','forged',sweep([(-.28,-.8),(.28,-.8),(.28,.8),(-.28,.8)],[(a+.4,y,ZFS-.75),(a+1.8,y,ZFS-1.9),(a+13.4,y,ZD+.9),(a+14.0,y,ZD+.62)]),I_,both=True,**SC); y2=y+s*.52; add('front step foot plate','cast',U(bx(a+11.0,a+17.0,y-1.6,y+1.6,ZD,ZD+.55,.1),bx(a+12.2,a+15.2,y2-.22,y2+.22,ZD+.3,ZD+2.6,.08)),I_,both=True)
++    for y,s in((13.2,1),(25.8,-1)): add('front step leg','forged',sweep([(-.28,-.8),(.28,-.8),(.28,.8),(-.28,.8)],[(a+.4,y,ZFS-.75),(a+1.8,y,ZFS-1.9),(a+13.4,y,ZD+.9),(a+14.0,y,ZD+.62)])-bx(a+8,a+20,y-1,y+1,ZD-2,ZD+.555,0)-cyl(.742,4,'y',c=0).translate((a+7.6,y,ZFS-7.7)),I_,both=True,**SC); y2=y+s*.52; add('front step foot plate','cast',U(bx(a+11.0,a+17.0,y-1.6,y+1.6,ZD,ZD+.55,.1),bx(a+12.2,a+15.2,y2-.22,y2+.22,ZD+.3,ZD+2.6,.08)),I_,both=True)
+     S.bolts('front step leg bolt',.625,[face(a+1.6,12.92,ZFS-1.25,(0,-1,0)),face(a+1.6,26.08,ZFS-1.25,(0,1,0))],.9,both=True); S.bolts('foot plate bolt',.625,[face(a+x,y,ZD+.55,spin=40*x) for x in(11.7,16.3) for y in(13.2,25.8)],1.4,both=True); S.bolts('step leg foot bolt',.5,[face(a+13.2,12.92,ZD+1.5,(0,-1,0)),face(a+13.2,26.08,ZD+1.5,(0,1,0))],1.1,both=True)
+ add('front step tie rod','turned',cyl(.75,14.4,'y'),[P(a+7.6,19.5,ZFS-7.7) for a in(231.9,239.)],both=True); add('tie rod nut','steel',nut(.75),[face(a+7.6,y,ZFS-7.7,(0,s,0)) for a in(231.9,239.) for y,s in((12.9,-1),(26.1,1))],both=True)
+ # inside toe step between deck and running board: one leaning strut, like the railroad's own
+@@ -221,8 +221,8 @@
+ add('running board butt strap','paint_black',bx(-1.75,1.75,YI+.2,YO-1.8,ZR-.58,ZR-.32,.03),[P(x) for x in JR[1:-1]],both=True); add('running board butt strap, front','paint_black',bx(-1.75,1.75,YFI+.2,YO-1.8,ZF-.58,ZF-.32,.03),P(JF[1]),both=True)
+ add('butt strap rivet','paint_black',rv(.5,.58,9),[face(x+d,y,ZR) for x in JR[1:-1] for d in(-.95,.95) for y in(48.7,51.6,54.5,57.2)]+[face(JF[1]+d,y,ZF) for d in(-.95,.95) for y in(43.4,46.2,49,51.8,54.6,57.2)],both=True)
+ # step down at x=112
+-add('running board riser plate','paint_black',bx(X_S-.35,X_S,46,YO-.02,ZF-.31,ZR-.33,.03),I_,both=True,**SC); add('riser angle iron, top','paint_black',U(bx(X_S-2.1,X_S-.36,47.6,57.9,ZR-.6,ZR-.33,.04),bx(X_S-.64,X_S-.36,47.6,57.9,ZR-2.1,ZR-.35,.04)),I_,both=True); add('riser angle iron, foot','paint_black',U(bx(X_S+.01,X_S+1.75,46.2,59.6,ZF,ZF+.28,.04),bx(X_S+.01,X_S+.29,46.2,59.6,ZF,ZF+1.75,.04)),I_,both=True)
+-add('riser rivet','paint_black',rv(.5,.63,9),[face(X_S+.02,y,ZR-1.3,(1,0,0)) for y in np.linspace(48.4,57,5)]+[face(X_S+.29,y,ZF+1.15,(1,0,0)) for y in np.linspace(47.2,58.6,5)]+[face(X_S+1.1,y,ZF+.28) for y in np.linspace(47.2,58.6,5)]+[face(X_S-1.3,y,ZR) for y in np.linspace(48.6,57,4)],both=True)
++add('running board riser plate','paint_black',bx(X_S-.35,X_S,46,YO-.02,ZF-.31,ZR-.33,.03),I_,both=True,**SC); add('riser angle iron, top','paint_black',U(bx(X_S-2.1,X_S-.36,47.6,57.9,ZR-.6,ZR-.33,.04),bx(X_S-.64,X_S-.36,47.6,57.9,ZR-2.1,ZR-.35,.04)),I_,both=True); add('riser angle iron, foot','paint_black',U(bx(X_S+.01,X_S+1.75,49.4,59.6,ZF,ZF+.28,.04),bx(X_S+.01,X_S+.29,49.4,59.6,ZF,ZF+1.75,.04)),I_,both=True)
++add('riser rivet','paint_black',rv(.5,.63,9),[face(X_S+.02,y,ZR-1.3,(1,0,0)) for y in np.linspace(48.4,57,5)]+[face(X_S+.29,y,ZF+1.15,(1,0,0)) for y in np.linspace(50.4,58.6,4)]+[face(X_S+1.1,y,ZF+.28) for y in np.linspace(50.4,58.6,4)]+[face(X_S-1.3,y,ZR) for y in np.linspace(48.6,57,4)],both=True)
+ # ---- brackets
+ def RC(x):
+     "radius and axis height of the skin that a bracket stands on"
+@@ -252,8 +252,8 @@
+ S.studs('board bracket',.875,ST,up=1.3,both=True); S.studs('board bracket',.875,STG,mat='paint_green',up=1.3,both=True); S.bolts('board bracket bolt',.5,AR,.95,both=True)
+ add('running board stool on the valve chest','cast',U(bx(-2.4,2.4,-2.6,2.6,0,.5,.1),bx(-2.2,2.2,-2.6,2.6,5.1,5.68,.1),bx(-.35,.35,-2.2,2.2,.3,5.3,0),bx(-2.0,2.0,-.35,.35,.3,5.3,0)),[P(x,50,76.0) for x in(169.5,198.5)],both=True); S.bolts('stool foot tap bolt',.5,[face(x+a,50+c,76.5,spin=x*a) for x in(169.5,198.5) for a in(-1.75,1.75) for c in(-1.95,1.95)],.65,nuts=False,both=True); S.bolts('stool bolt',.625,[face(x+a,50+c,ZF) for x in(169.5,198.5) for a,c in((-1.5,-1.8),(1.5,1.8))],.95,both=True)
+ # ---- stirrup steps at the rear, outside the pipes under the board
+-RS=-203.; add('rear step stirrup','forged',U([U(sweep([(-.75,-.25),(.75,-.25),(.75,.25),(-.75,.25)],path([(a,56.2,ZR-.6),(a,59.2,ZR-.6),(a,59.2,59.6)],.8))) for a in(-6.2,6.2)]),P(RS),both=True)
+-for z in(75.4,60.2): add('rear step tread','cast',U(tread(11.3,2.9,.5,.6,r=.3).translate((0,58.45,z)),bx(-5.9,5.9,59.3,59.9,z-.9,z+.5,.08),[bx(a-.45,a+.45,57.4,59.8,z-1.9,z-.2,.1) for a in(-5.45,5.45)]),P(RS),both=True); S.bolts('rear step bolt',.5,[face(RS+s_*6.45,58.6,z-1.2,(s_,0,0)) for s_ in(1,-1)],1.45,both=True)
++RS=-203.; add('rear step stirrup','forged',U([U(sweep([(-.75,-.25),(.75,-.25),(.75,.25),(-.75,.25)],path([(a,56.2,ZR-.6),(a,59.2,ZR-.6),(a,59.2,58.2)],.8))) for a in(-6.2,6.2)]),P(RS),both=True)
++for z in(75.4,60.2): add('rear step tread','cast',U(tread(10.8,2.9,.5,.6,r=.3).translate((0,58.45,z)),bx(-5.4,5.4,59.3,59.9,z-.9,z+.5,.08),bx(-6.75,6.75,57.4,58.9,z-1.0,z-.25,.06),[bx(a-.65,a+.65,57.4,58.93,z-1.9,z-.2,.1) for a in(-6.1,6.1)]),P(RS),both=True); S.bolts('rear step bolt',.5,[face(RS+s_*6.2,59.45,z-1.15,(0,1,0)) for s_ in(1,-1)],2.05,both=True)
+ S.bolts('rear step hanger bolt',.625,[face(RS+a,57.2,ZR) for a in(-6.2,6.2)],1.0,both=True)
+ # ====================================================================== 12. BOARD FITTINGS
+ # the upright box against the cab front (right side, photograph)
+@@ -273,5 +273,5 @@
+ add('toolbox strap iron','paint_black',U(bx(-.75,.75,ty1+.01,ty1+.16,tz+.6,tz+9.6,.03)),[P(x) for x in(tx0+4.6,tx1-4.6)]); add('toolbox rivet','paint_black',rv(.375,.4,8),[face(x,ty1,z,(0,1,0)) for x in(tx0+.8,tx1-.8) for z in np.arange(tz+1.4,tz+9.6,1.6)]+[face(x,ty1,tz+1.1,(0,1,0)) for x in np.arange(tx0+2.6,tx1-2,2.2)]+[face(x+a,ty1+.16,z,(0,1,0)) for x in(tx0+4.6,tx1-4.6) for a in(-.4,.4) for z in(tz+2.6,tz+5,tz+7.4)])
+ add('toolbox hasp','forged',U(prY([(-.8,0),(.8,0),(.55,-3.2),(-.55,-3.2)],-.09,.09)-bx(-.2,.2,-1,1,-2.6,-1.5,0),cyl(.36,1.7,'x').translate((0,0,.1))),P(-167,ty1+.65,tz+10.1)); add('toolbox staple','forged',pipe([(0,-.6,-.35),(0,.45,-.35),(0,.45,.35),(0,-.6,.35)],.2,.25,8),P(-167,ty1+.62,tz+8.05))
+ add('padlock body','brass',U(prY(outline([(-.85,-1.9),(.85,-1.9),(1.0,-.2),(-1.0,-.2)],.45),-.36,.36,c=.08),cyl(.5,.12,'y').translate((0,.38,-1.0))),P(-167,ty1+1.0,tz+7.5)); add('padlock shackle','steel',pipe([(-.55,0,-.4),(-.55,0,.8),(.55,0,.8),(.55,0,-.4)],.24,.5,8),P(-167,ty1+1.0,tz+7.55)); add('padlock key cover','brass',prY(bar((0,0),(0,-.7),.18,.28),.0,.09),P(-167,ty1+1.42,tz+6.8))
+-add('toolbox lid hinge','forged',U(cyl(.42,2.6,'x'),bx(-1.2,1.2,-.1,.0,-2.2,0,.03),bx(-1.2,1.2,0,2.0,.1,.24,.03)),[P(x,ty0-.22,tz+12.4) for x in(tx0+5,tx1-5)]); add('toolbox end handle','forged',pipe([(0,-2,0),(1.1,-2,0),(1.1,2,0),(0,2,0)],.42,.6,8),[P(tx1,(ty0+ty1)/2,tz+7),P(tx0,(ty0+ty1)/2,tz+7,rz=180)]); S.bolts('toolbox bolt',.5,[face(x,y,tz+.8) for x in(tx0+3,-167,tx1-3) for y in(51,57)],1.2)
++add('toolbox lid hinge','forged',U(cyl(.42,2.6,'x'),bx(-1.2,1.2,.08,.2,-2.2,0,.03),bx(-1.2,1.2,.08,.415,-2.2,-.35,.03),prX([(0,.05),(.22,.01),(2.2,-.343),(2.2,-.2),(.22,.155),(0,.2)],-1.2,1.2)),[P(x,ty0-.42,tz+12.4) for x in(tx0+5,tx1-5)]); add('toolbox end handle','forged',pipe([(0,-2,0),(1.1,-2,0),(1.1,2,0),(0,2,0)],.42,.6,8),[P(tx1,(ty0+ty1)/2,tz+7),P(tx0,(ty0+ty1)/2,tz+7,rz=180)]); S.bolts('toolbox bolt',.5,[face(x,y,tz+.8) for x in(tx0+3,-167,tx1-3) for y in(51,57)],1.2)
+ if __name__=='__main__': S.save()

@@ -1,0 +1,20 @@
+{
+ "compared": {
+  "assembly": 68,
+  "volume": 68,
+  "bodies": 854,
+  "part": 179,
+  "DXF": 6,
+  "print": 10,
+  "print size": 7
+ },
+ "largest_difference_mm": {
+  "assembly": 1.8,
+  "part": 3.1,
+  "DXF": 0.2,
+  "print size": 0.2
+ },
+ "largest_volume_difference_per_cent": 0.417,
+ "tolerance_mm": 8.0,
+ "out_of_place": []
+}

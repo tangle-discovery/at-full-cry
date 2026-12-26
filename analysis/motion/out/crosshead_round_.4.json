@@ -1,0 +1,159 @@
+{
+ "body": "crosshead",
+ "points": 62730,
+ "tets": 280225,
+ "dof": 1303680,
+ "volume": 1331.2,
+ "cases": {
+  "push, guide pressing down": {
+   "zones": {
+    "cheeks and bosses": {
+     "pull": 24903,
+     "at": [
+      3.7,
+      5.1,
+      -0.0
+     ],
+     "pull_beyond": 11760,
+     "squeeze": -19047,
+     "squeeze_at": [
+      4.3,
+      -3.1,
+      -0.8
+     ],
+     "mises": 22278
+    },
+    "web and shoe": {
+     "pull": 29726,
+     "at": [
+      2.8,
+      2.8,
+      6.1
+     ],
+     "pull_beyond": 9193,
+     "squeeze": -13101,
+     "squeeze_at": [
+      2.8,
+      2.5,
+      6.1
+     ],
+     "mises": 22489
+    },
+    "where cheeks meet the neck": {
+     "pull": 27107,
+     "at": [
+      5.3,
+      -3.1,
+      -3.4
+     ],
+     "pull_beyond": 8078,
+     "squeeze": -65784,
+     "squeeze_at": [
+      5.3,
+      -3.2,
+      -3.4
+     ],
+     "mises": 48580
+    },
+    "neck": {
+     "pull": 5662,
+     "at": [
+      9.9,
+      -2.5,
+      -1.2
+     ],
+     "pull_beyond": 3359,
+     "squeeze": -12437,
+     "squeeze_at": [
+      10.1,
+      -3.0,
+      -2.4
+     ],
+     "mises": 11709
+    }
+   },
+   "moves_in": 22.8778,
+   "soft_spring_lb": [
+    23,
+    0,
+    -110
+   ],
+   "rests": {}
+  },
+  "pull, guide pressing down": {
+   "zones": {
+    "cheeks and bosses": {
+     "pull": 83758,
+     "at": [
+      -0.4,
+      3.5,
+      3.5
+     ],
+     "pull_beyond": 23201,
+     "squeeze": -33230,
+     "squeeze_at": [
+      3.2,
+      5.1,
+      -0.0
+     ],
+     "mises": 63012
+    },
+    "web and shoe": {
+     "pull": 17526,
+     "at": [
+      -0.3,
+      3.1,
+      5.9
+     ],
+     "pull_beyond": 10363,
+     "squeeze": -21665,
+     "squeeze_at": [
+      2.8,
+      2.8,
+      6.1
+     ],
+     "mises": 17388
+    },
+    "where cheeks meet the neck": {
+     "pull": 93156,
+     "at": [
+      5.3,
+      -3.3,
+      -3.6
+     ],
+     "pull_beyond": 28156,
+     "squeeze": -37621,
+     "squeeze_at": [
+      5.3,
+      -3.1,
+      -3.4
+     ],
+     "mises": 72831
+    },
+    "neck": {
+     "pull": 32071,
+     "at": [
+      13.0,
+      4.1,
+      1.6
+     ],
+     "pull_beyond": 23509,
+     "squeeze": -13005,
+     "squeeze_at": [
+      13.8,
+      -4.0,
+      -2.0
+     ],
+     "mises": 30219
+    }
+   },
+   "moves_in": 23.2209,
+   "soft_spring_lb": [
+    23,
+    0,
+    -126
+   ],
+   "rests": {}
+  }
+ }
+}

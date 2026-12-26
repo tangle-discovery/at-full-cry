@@ -1,0 +1,1054 @@
+[
+ {
+  "names": [
+   "main rod",
+   "oiled skin of main rod flute"
+  ],
+  "title": "Main rod",
+  "surprise": "It was meant to be the weakest link. Shut water in the cylinder should bend this rod, not burst something worse.",
+  "does": "It takes the push of the piston back to the middle driver, squeezed on one stroke and pulled on the next.",
+  "why": "A bent rod could be straightened when the engine got home, the London paper Engineering wrote. That was better than a broken part.",
+  "made": "Steel, heat treated. An older freight rod of these shops was planed, milled and slotted from a forging three times its weight, then polished.",
+  "fails": "It bent now and then, when a boiler was filled too full and water got into the cylinders.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 245",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n6"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 111",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n6"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 79, p. 17",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n20"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 79, p. 19",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n22"
+   }
+  ],
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 114, figs. 10 and 11. The number and place struck low on its end, 3/8 inch high, are assumed: no picture shows them.",
+  "learned": "The rod carries 114,000 pounds and weighs 930."
+ },
+ {
+  "names": [
+   "main rod stub bolt",
+   "main rod filler block"
+  ],
+  "title": "Open end of the main rod",
+  "surprise": "The back end of this rod is a fork, closed by one block and one bolt.",
+  "does": "The jaws hold the brasses. As we read the print, the bolt keeps the jaws together and the block in.",
+  "why": "It was the Pennsylvania's own standard. The engineer who described it called it strong and light, but doubted it was any lighter than a strap and bolts.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 79, p. 5",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n8"
+   }
+  ],
+  "fails": "Our reasoning: without the bolt the jaws could open and let the brass out.",
+  "made": "Assumed: block and bolt forged and machined to fit the jaws.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 114, figs. 10 and 11."
+ },
+ {
+  "names": [
+   "main rod wedge",
+   "wedge set screw",
+   "wedge set screw washer"
+  ],
+  "title": "Wedge that takes up the big end",
+  "does": "As we read the print, driven along it closes the two halves of the brass on the pin as they wear.",
+  "why": "On the shop's earlier rod of this kind the wedge has a lip hooked into the bolt. Set screw, cotter and both nuts must all go before it can fly out.",
+  "fails": "A nervous engineman will, as one old hand put it, key up the rods till they run hot.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 79, p. 5",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n8"
+   },
+   {
+    "t": "Sinclair, Locomotive Engine Running, 1908",
+    "p": "p. 153",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n203"
+   }
+  ],
+  "made": "Assumed: planed from forged steel to a taper, fitted by hand on the bench.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 114, fig. 11. It shows two set screws; their size and washers are assumed."
+ },
+ {
+  "names": [
+   "stub bolt nut",
+   "stub bolt lock nut",
+   "stub bolt cotter",
+   "stub bolt washer"
+  ],
+  "title": "Nuts on the stub bolt",
+  "does": "As we read the print, two nuts and a split pin hold one bolt, because this bolt keeps the whole big end together.",
+  "fails": "Our reasoning: without the split pin the outer nut could work off, and the inner nut after it.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 79, p. 5",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n8"
+   }
+  ],
+  "made": "Assumed: hexagon bar, drilled and tapped, slotted for the pin.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 114, fig. 11: two nuts of 1 1/4 inch, a 3/8 inch washer, a hole for a split pin. The pin itself is assumed."
+ },
+ {
+  "names": [
+   "main rod back brass",
+   "main rod front brass"
+  ],
+  "title": "Big-end brass",
+  "does": "Two halves close round an 8 inch pin. At full steam every square inch carries 1,780 pounds.",
+  "why": "Our reasoning: a brass is easier to renew than a pin, so the brass is the one meant to wear.",
+  "fails": "A worn one pounds.",
+  "learned": "New York Central men eased the throttle off in a stop and did not shut it until 15 miles an hour. Many broken back ends were put down to shutting it fully at speed.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   },
+   {
+    "t": "Railway Mechanical Engineer, Oct. 1920",
+    "p": "p. 627",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1920-10_94_10/page/n10"
+   },
+   {
+    "t": "Sinclair, Locomotive Engine Running, 1908",
+    "p": "p. 154",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n204"
+   }
+  ],
+  "made": "Assumed: cast in bronze, planed on the sides, bored in the closed rod.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 114, figs. 10 and 11. How it is split is assumed."
+ },
+ {
+  "names": [
+   "main brass liner"
+  ],
+  "title": "White metal in the big end",
+  "does": "Our reasoning: soft metal is let into the brass so that grit sinks in and does not score the pin.",
+  "fails": "By our sum, if the grease ran out at 70 miles an hour, this lining would melt in under nine minutes, about ten miles.",
+  "basis": "computed",
+  "src": [],
+  "made": "Assumed: poured into grooves in the brass and bored with it.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "grease stick in main brass",
+   "grease charge",
+   "grease cup follower",
+   "grease cup spring",
+   "oil film on main brass",
+   "oil thrown on main brass",
+   "oil thrown on main rod stub"
+  ],
+  "title": "Grease for the big end",
+  "surprise": "This bearing runs on hard grease, not oil.",
+  "does": "The warmth of the pin swells the grease and pushes it down the hole. In ours a spring helps it along, which is assumed.",
+  "learned": "Never throw water on a hot pin that runs in grease, says an engineman's book. The grease is made with lye, and water carries it off.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   },
+   {
+    "t": "Sinclair, Locomotive Engine Running, 1908",
+    "p": "p. 374",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n426"
+   }
+  ],
+  "fails": "Our reasoning: without grease the pin would run dry and heat.",
+  "made": "Assumed: a stick of hard grease pressed to shape. Cup parts turned from bar.",
+  "size_from": "Assumed. Ours fills the grease cup, the hole and the four milled grooves that the print draws."
+ },
+ {
+  "names": [
+   "grease cup screw plug",
+   "grease cup lock nut"
+  ],
+  "title": "Screw plug on the grease cup",
+  "does": "As we drew it, a man backs it off, drops in a stick of grease and screws it down.",
+  "fails": "Our reasoning: without its lock nut it would work loose. By our sum the rod end goes round nearly five times a second at 70 miles an hour.",
+  "learned": "From 1916 the federal rule wanted a fastening on every such plug.",
+  "basis": "computed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 72",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n81"
+   }
+  ],
+  "made": "Assumed: turned from bar and threaded.",
+  "size_from": "Assumed. The print gives the cup it screws into: 3 in outside, 2 3/8 high; bore 2, scaled."
+ },
+ {
+  "names": [
+   "liner behind main brass"
+  ],
+  "title": "Liner behind the brass",
+  "does": "As we drew it, a plain plate makes up what has been worn or filed off the brass.",
+  "why": "Our reasoning: each time the brass is closed up the rod grows a little shorter, and a thicker liner brings the length back.",
+  "learned": "The federal rule of 1916 let the brass be 3/32 inch larger than its pin, no more.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 169",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n174"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 72",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n81"
+   }
+  ],
+  "fails": "If the rod comes out too long or too short after such work, the piston can strike a cover.",
+  "made": "Assumed: cut from plate and filed to the thickness wanted.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "wrist pin front brass",
+   "wrist pin back brass",
+   "wrist brass liner"
+  ],
+  "title": "Brasses in the small end",
+  "surprise": "These carry twice the pressure of the big end: 3,700 pounds on each square inch.",
+  "does": "As we drew it, they sit round the wrist pin inside the crosshead and only rock, a few degrees each way.",
+  "why": "Our reasoning: the rod end has to fit between the crosshead walls, so there is no room for a longer pin.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   }
+  ],
+  "fails": "Our reasoning: slack here would knock at both ends of the stroke.",
+  "made": "Assumed: cast in brass, planed on the sides, bored as a pair.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 114, figs. 10 and 11. Pin 5 1/2 inches. Liner assumed."
+ },
+ {
+  "names": [
+   "wrist pin wedge block",
+   "wrist pin key",
+   "wrist pin key dished washer",
+   "wrist pin key nut",
+   "wrist pin key lock nut",
+   "wrist pin key cotter",
+   "wrist pin key set screw"
+  ],
+  "title": "Key for the small end",
+  "does": "As we read the print, the wedge is pulled along by its nut and closes the small-end brasses as they wear.",
+  "fails": "Our reasoning: slack, it would let the brasses pound on the pin. Drawn up too far, it would bind them.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   }
+  ],
+  "made": "Assumed: planed taper from forged steel, fitted on the bench.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 114, figs. 10 and 11. Thickness of nuts and washer scaled; set screw 3/4 scaled, its hole 13/16 for the last 1 1/4 printed."
+ },
+ {
+  "names": [
+   "front side rod",
+   "oiled skin of side rod flute"
+  ],
+  "title": "Front side rod",
+  "surprise": "Our reasoning: it does not turn. Every point on it swings in the same circle, so the whole rod is thrown up and down.",
+  "does": "As we drew it, it takes the middle driver's effort to the front wheels.",
+  "why": "It is made unusually deep, so that this whipping strains it less.",
+  "fails": "When slipping main wheels are suddenly stopped by sand, the other wheels may bend this rod.",
+  "learned": "A paper of 1921 put badly set shoes and wedges, which hold the axles in line, at the head of what breaks side rods.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 115",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n10"
+   },
+   {
+    "t": "Railway Mechanical Engineer, May 1921",
+    "p": "p. 285",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1921-05_95_5/page/n14"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 440",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n447"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 169",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n174"
+   }
+  ],
+  "made": "Steel, heat treated.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 115, fig. 12, read again figure by figure. Cup 3 in outside, its bore 2 scaled. The number and place struck low on its end, 3/8 inch high, are assumed: no picture shows them."
+ },
+ {
+  "names": [
+   "rear side rod"
+  ],
+  "title": "Rear side rod",
+  "does": "As we read the print, it couples the back drivers to the middle ones through a hinge.",
+  "why": "Track is uneven and tyres wear unequally. The hinge lets each axle rise and fall by itself.",
+  "fails": "In the winter of 1917-18 this railroad broke many main and side rods trying to move cars that had frozen to the rails.",
+  "learned": "After a breakdown look along it before you move. If it shows any hurt, the side rods come down on both sides of the engine, not one.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 115",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n10"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 79, p. 19",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n22"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 79, p. 29",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n32"
+   },
+   {
+    "t": "Railway Mechanical Engineer, March 1918: the Pennsylvania in the winter of 1917-18",
+    "p": "p. 145",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1918-03_92_3/page/n20"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 71",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n76"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 440",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n447"
+   }
+  ],
+  "made": "Steel, heat treated. On an older freight engine the shop finished the tongue of the hinge on a slotting machine.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 115, fig. 12, read again figure by figure. Cup 3 in outside, its bore 2 scaled. The number and place struck low on its end, 3/8 inch high, are assumed: no picture shows them."
+ },
+ {
+  "names": [
+   "main bush of side rod"
+  ],
+  "title": "Big bush of the side rod",
+  "surprise": "There is no key here to take up the wear.",
+  "does": "As we read the print, a solid ring pressed into the rod, running on a 9 inch pin.",
+  "why": "On the shop's freight engines the axles were set so true that no adjustment was needed. A worn bush was pressed out and a new one put in.",
+  "made": "Recorded for those engines: it was squeezed in, which shrank its bore, and then bored again to fit the pin.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 115",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n10"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 79, p. 19",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n22"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 79, p. 31",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n34"
+   }
+  ],
+  "fails": "Our reasoning: worn or dry, it would heat.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 115, fig. 12."
+ },
+ {
+  "names": [
+   "end bush of side rod",
+   "oil film on side rod bush",
+   "oil thrown on side rod eye"
+  ],
+  "title": "End bush of the side rod",
+  "does": "It runs on a 6 inch pin and, as we reckon it, carries the share of one wheel.",
+  "fails": "It can run hot when the cranks are not set true. A paper of 1914 worked out how little it takes: with 1/32 inch of play, about 8 minutes of arc.",
+  "learned": "The federal rule of 1916 let the bush wear to 3/16 inch larger than its pin before it had to go.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 115",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n10"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 348",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n9"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 79, p. 31",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n34"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 72",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n81"
+   }
+  ],
+  "made": "As on the shop's freight engines, pressed in and bored again.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 115, fig. 12."
+ },
+ {
+  "names": [
+   "grease stick in side rod bush"
+  ],
+  "title": "Grease in the side rod bushes",
+  "does": "As we drew it, holes through the bush are packed with hard grease, which wipes off on the pin.",
+  "basis": "assumed",
+  "src": [],
+  "fails": "Our reasoning: with the holes empty the pin would run dry and the bush heat.",
+  "made": "Assumed: hard grease packed in by hand.",
+  "size_from": "Assumed. No print gives it."
+ },
+ {
+  "names": [
+   "hollow plug under the grease cup"
+  ],
+  "title": "Hollow plug under the grease cup",
+  "does": "As we read the print, grease goes down its bore to the pin, and its lower end keeps the bush from turning. The sheet does not say so.",
+  "fails": "Our reasoning: if the bush turned, its hole would leave the hole in the rod and the pin would run dry.",
+  "learned": "The federal rule of 1916 asked for this by name: some means to keep bushes from turning in the rod.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 115",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n10"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 72",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n81"
+   }
+  ],
+  "made": "Assumed: turned from bar.",
+  "size_from": "Drawn, not named: Railway Age Gazette, Mech. Ed., March 1915, p. 115, fig. 12. Hole in the eye 1 5/32, worked back from the printed stresses 9,400 and 7,500. Head 1 3/4 by 1/2, end 13/16 and bore 3/8 scaled. How it is held is not on the print. Ours lies loose in its hole under the grease, assumed."
+ },
+ {
+  "names": [
+   "knuckle pin",
+   "knuckle bush"
+  ],
+  "title": "Knuckle pin",
+  "surprise": "It is 7 inches across and only 2 inches long.",
+  "does": "As we read the print, it is the hinge between the two side rods.",
+  "why": "Knuckle pins were often made too small and wore fast. Wide and short, this one gives a little sideways, almost like a ball.",
+  "learned": "The engineer who wrote it up had no doubt that many side rods broke from being twisted.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 115",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n10"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 440",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n447"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 79, p. 29",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n32"
+   }
+  ],
+  "fails": "Our reasoning: a seized knuckle would make the two rods one stiff bar, and rough track would bend them.",
+  "made": "Pin and steel bush case-hardened and ground: the shop records this for a freight engine. Our bush is bronze, which is assumed.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 115, fig. 12. The pin is 7 11/32 at its large end. The bush comes from the same figure: 8 1/2 outside."
+ },
+ {
+  "names": [
+   "knuckle pin key",
+   "knuckle pin washer",
+   "knuckle pin nut",
+   "knuckle pin lock nut",
+   "knuckle taper pin"
+  ],
+  "title": "What keeps the knuckle pin in",
+  "does": "As we read the print, the key stops the pin turning in the outer rod. Nut, lock nut and taper pin stop it leaving.",
+  "fails": "Our reasoning: if this pin worked out, the two rods would come apart while the engine runs.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 115",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n10"
+   }
+  ],
+  "made": "Assumed: turned and threaded, the key planed to fit.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 115, fig. 12: nuts 1 in thick, washer 9 by 1/2, taper pin No. 8, key 1/2 wide. Nuts 5 3/8 across the flats, scaled. The washer's bore is opened at the inner edge to clear the 3/8 in corner of the pin; that is assumed."
+ },
+ {
+  "names": [
+   "knuckle dust cap",
+   "knuckle oil cup"
+  ],
+  "title": "Oil for the knuckle",
+  "does": "Our reasoning: the joint moves very little, only as the wheels ride up and down, so a cup of oil serves it.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 115",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n10"
+   }
+  ],
+  "fails": "Our reasoning: a dry knuckle would wear loose and knock.",
+  "made": "Assumed: cup turned from brass, cap pressed from sheet.",
+  "size_from": "The cup is in the print, March 1915, p. 115. The cap is assumed."
+ },
+ {
+  "names": [
+   "crosshead body"
+  ],
+  "title": "Crosshead",
+  "surprise": "Its bearing is all above the pin.",
+  "does": "As we read the print, it joins the piston rod to the main rod and keeps the piston rod straight.",
+  "why": "It was light for its strength, but weaker running backwards. So the engineer who described it held it unfit for freight engines.",
+  "made": "Steel cast from the electric furnace. The railroad's officers said no other way made sure of sound castings.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 113",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n8"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 111",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n6"
+   }
+  ],
+  "fails": "Our reasoning: a cracked neck would let the piston go, and it would take the front cover with it.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 114, fig. 10. Shoe 24 by 12 inches, neck 8 1/2 across, cheeks 1 5/8 thick. The road gives 480 pounds with its pin. Ours comes to 456. The round corners of the pocket in front of the pin are drawn there without a figure; ours, 1/2 inch, are scaled."
+ },
+ {
+  "names": [
+   "crosshead shoe tin, top face",
+   "crosshead shoe tin, lower face",
+   "crosshead web tin",
+   "tin anchor in shoe"
+  ],
+  "title": "Tinned faces of the crosshead",
+  "surprise": "Running ahead, the crosshead pushes up, not down.",
+  "does": "The tin is the rubbing face, 1/8 inch thick.",
+  "why": "By our sum the leaning rod pushes it up with about 12,500 pounds at half stroke, starting.",
+  "fails": "When the guides wear open the crosshead knocks, and a knocking crosshead can bend the piston rod.",
+  "learned": "The federal rule of 1916 allowed it 1/4 inch of play up and down and 5/16 sideways.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   },
+   {
+    "t": "Engineering, London, 1 Sept. 1916",
+    "p": "p. 196",
+    "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n9"
+   },
+   {
+    "t": "Sinclair, Locomotive Engine Running, 1908",
+    "p": "p. 154",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n204"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 431",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n438"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 72",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n81"
+   }
+  ],
+  "made": "Assumed: tin poured into round pits, which hold it, then planed.",
+  "size_from": "Thickness printed: Railway Age Gazette, Mech. Ed., March 1915, p. 114, fig. 10. So are the four pits, 7/8 inch across."
+ },
+ {
+  "names": [
+   "oil hole plug in crosshead neck",
+   "wrist pin oil passage plug",
+   "wrist pin grease plug"
+  ],
+  "title": "Oil ways in the crosshead",
+  "does": "Oil from the crosshead finds its way through drilled holes to the wrist pin. In ours, plugs close the holes where the drill went in.",
+  "why": "The account of 1915 says the oiling of this pin was carefully worked out. It does not say more.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 113",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n8"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   }
+  ],
+  "fails": "Our reasoning: a lost plug would let the oil run out before it reaches the pin.",
+  "made": "Assumed: turned taper and driven in.",
+  "size_from": "The oil ways follow the print. The plugs are assumed."
+ },
+ {
+  "names": [
+   "wrist pin"
+  ],
+  "title": "Wrist pin",
+  "surprise": "It has a second job. Its outer end sticks out and drives part of the valve gear.",
+  "does": "It joins piston rod and main rod. At full steam the rod's brass presses on it with 3,700 pounds to the square inch.",
+  "made": "Bored hollow to save weight and to help the heat treatment.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 113",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n8"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 344",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., Jan. 1915",
+    "p": "p. 14",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-01_89_1/page/n13"
+   }
+  ],
+  "fails": "Our reasoning: if it broke, the main rod would fall while the piston flies on.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 114, figs. 10 and 11. 5 1/2 inches in the brass."
+ },
+ {
+  "names": [
+   "wrist pin key fast in crosshead",
+   "wrist pin washer",
+   "wrist pin castle nut",
+   "wrist pin split pin",
+   "wrist pin retaining plate",
+   "wrist pin retaining bolt",
+   "locking wire",
+   "wrist pin dust cap"
+  ],
+  "title": "What holds the wrist pin",
+  "does": "As we read the print, the key stops the pin turning, the nut draws it into its taper, and the split pin stops the nut.",
+  "why": "Our reasoning: a plain nut on a part that is thrown to and fro would shake loose. This one is slotted for a split pin.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 431",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n438"
+   }
+  ],
+  "fails": "Our reasoning: if the nut came off, the pin could walk out against the valve gear.",
+  "made": "Assumed: washer and plate cut from steel, nut slotted on a mill, wire twisted by hand.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 114, figs. 10 and 11. Plate, wire and dust cap assumed."
+ },
+ {
+  "names": [
+   "union link sleeve on wrist pin"
+  ],
+  "title": "Sleeve that carries the union link",
+  "does": "The short link that tells the valve gear where the piston is turns here. The sleeve is our assumption.",
+  "why": "The motion is taken straight from the pin, so the connecting piece weighs only 11 pounds.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 113",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n8"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 111",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n6"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   }
+  ],
+  "fails": "Our reasoning: a worn sleeve would let the link rattle, and the valve would feel it.",
+  "made": "Assumed: turned and bored, hard on the outside.",
+  "size_from": "Assumed. Bored for the printed pin end, outside 2.72 for the link."
+ },
+ {
+  "names": [
+   "piston rod key",
+   "piston rod key safety pin"
+  ],
+  "title": "Piston rod key",
+  "surprise": "One flat key holds the piston to the engine.",
+  "does": "It draws the taper of the rod into the crosshead. At full steam it is pressed with 17,800 pounds to the square inch.",
+  "fails": "Our reasoning: a rod loose in the crosshead will make itself heard all over the engine, an old engineman wrote.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 114",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 113",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n8"
+   },
+   {
+    "t": "Sinclair, Locomotive Engine Running, 1908",
+    "p": "p. 154",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n204"
+   }
+  ],
+  "made": "Assumed: planed taper from forged steel and driven home.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., March 1915, p. 114, fig. 10. Key 4 by 1 3/8, held by a small taper pin."
+ },
+ {
+  "names": [
+   "upper guide bar"
+  ],
+  "title": "Upper guide bar",
+  "does": "The crosshead slides under this, 28 inches to a stroke. Running ahead, it presses up against it.",
+  "why": "Our reasoning: the rib along the top stiffens the free end.",
+  "learned": "Worn bars were commonly planed flat again. By 1917 some shops welded metal on first, and so kept the full width.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 1 Sept. 1916",
+    "p": "plate XXII",
+    "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n17"
+   },
+   {
+    "t": "Engineering, London, 1 Sept. 1916",
+    "p": "p. 196",
+    "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n9"
+   },
+   {
+    "t": "Railway Mechanical Engineer, Oct. 1917",
+    "p": "p. 590",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1917-10_91_10/page/n63"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 348",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n9"
+   }
+  ],
+  "fails": "Our reasoning: a bar out of line would heat the shoe and bend the piston rod.",
+  "made": "Forged steel. Assumed: planed, and the face ground.",
+  "size_from": "Printed for the K4s: 12 wide, 2 7/8 thick, rib 1 1/2 high.",
+  "surprise": "Its back end is fixed to nothing. The yoke takes it near the middle and the cylinder at the front."
+ },
+ {
+  "names": [
+   "lower guide bar",
+   "side bar packing"
+  ],
+  "title": "Lower guide bars",
+  "does": "Two strips take the crosshead's push when the engine backs. The gap between them lets the crosshead's neck pass.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 1 Sept. 1916",
+    "p": "plate XXII",
+    "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n17"
+   },
+   {
+    "t": "Engineering, London, 1 Sept. 1916",
+    "p": "p. 196",
+    "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n9"
+   }
+  ],
+  "fails": "Our reasoning: if a bar dropped, the crosshead would lose its hold and bend the rod.",
+  "made": "Forged steel. Assumed: planed, and the wearing face ground; the packing is cut to thickness.",
+  "size_from": "Printed for the K4s: two strips 6 inches apart, 1 3/8 below the upper bar."
+ },
+ {
+  "names": [
+   "guide liner",
+   "yoke liner"
+  ],
+  "title": "Liners of the guide",
+  "does": "Our reasoning: thin sheets set the height of the bar. As the crosshead wears, one comes out and the bar follows.",
+  "fails": "Our reasoning: too many taken out and the crosshead would bind.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Sinclair, Locomotive Engine Running, 1908",
+    "p": "p. 154",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n204"
+   }
+  ],
+  "made": "Assumed: cut from thin sheet.",
+  "size_from": "Assumed. The print shows the joints and not the sheets.",
+  "learned": "Worn guides make the crosshead pound."
+ },
+ {
+  "names": [
+   "guide bolt",
+   "guide bolt castle nut",
+   "guide bolt split pin",
+   "side bar bolt",
+   "side bar bolt castle nut",
+   "side bar bolt split pin"
+  ],
+  "title": "Bolts of the guide",
+  "does": "Two long bolts hang the bar from the yoke. Short ones hold the lower strips.",
+  "fails": "Our reasoning: a loose one would let the bar spring.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 1 Sept. 1916",
+    "p": "plate XXII",
+    "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n17"
+   }
+  ],
+  "made": "Assumed: forged from bar, turned on the shank, thread cut. Checked with a ring gauge.",
+  "size_from": "The two long ones are printed, 1 3/4 inches. The short ones are scaled.",
+  "why": "By our sum the crosshead pushes with about six tons, twice in every turn."
+ },
+ {
+  "names": [
+   "front guide bolt",
+   "front guide bolt castle nut",
+   "front guide bolt split pin"
+  ],
+  "title": "Bolts to the cylinder",
+  "does": "They fix the front of the guide to the back cylinder cover.",
+  "fails": "Our reasoning: a guide out of line would bend the piston rod a little at each stroke.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 1 Sept. 1916",
+    "p": "plate XXII",
+    "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n17"
+   }
+  ],
+  "made": "Assumed: forged from bar, turned on the shank, thread cut. Checked with a ring gauge.",
+  "size_from": "Printed: 24 1/2 inches behind the middle of the cylinder. Thickness 1 1/2 scaled, nut assumed."
+ },
+ {
+  "names": [
+   "main rod safety stirrup",
+   "stirrup bolt",
+   "stirrup bolt castle nut",
+   "stirrup bolt split pin"
+  ],
+  "title": "Stirrup under the main rod",
+  "surprise": "Our reasoning: it is there for the day something breaks.",
+  "does": "It holds the back ends of the guide bars together. As we read it, it would also catch the main rod if its front end came adrift.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 1 Sept. 1916",
+    "p": "plate XXII",
+    "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n17"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 72",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n81"
+   }
+  ],
+  "fails": "How this failed in service is not known to us.",
+  "made": "Assumed: bent hot from flat bar and drilled.",
+  "size_from": "Printed for the K4s: 3 wide, 1 thick, 14 1/2 over the outside. Bolts scaled. Inside it is 12 1/2 and the shoe of the crosshead 12, both printed, so 1/4 inch to a side.",
+  "learned": "From 1916 the rule let a crosshead have 5/16 inch of side play. By our sum, with all of that on one side, ours would touch this stirrup."
+ },
+ {
+  "names": [
+   "guide cup",
+   "guide cup lid",
+   "guide middle cup",
+   "guide middle cup lid"
+  ],
+  "title": "Oil for the guides",
+  "does": "As we drew it, cups on top of the bar drip oil through the holes on to the face the crosshead rubs.",
+  "why": "Our reasoning: nobody can reach the bar when the engine moves, so it takes its oil along.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 1 Sept. 1916",
+    "p": "plate XXII",
+    "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n17"
+   }
+  ],
+  "fails": "Our reasoning: with a dry cup the tin of the shoe would heat and could melt.",
+  "made": "Assumed: turned from brass bar.",
+  "size_from": "Three oil holes in the bar are printed. The cups are assumed."
+ },
+ {
+  "names": [
+   "guide yoke",
+   "yoke splice plate"
+  ],
+  "title": "Guide yoke",
+  "does": "Two steel castings, joined in the middle, reach across the engine and hold both guides by their backs. They also tie the two frames together.",
+  "why": "Our reasoning: it stands over the middle of the guide because the front driver leaves no room behind it.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 1 Sept. 1916",
+    "p": "plate XXII",
+    "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n17"
+   },
+   {
+    "t": "Engineering, London, 1 Sept. 1916",
+    "p": "p. 196",
+    "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n9"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 256, fig. 166",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n17"
+   }
+  ],
+  "fails": "Our reasoning: if the yoke bent, both guides would leave their line.",
+  "made": "Steel castings. Assumed: planed at the joint, the feet and the pads of the guides.",
+  "size_from": "Printed for the K4s. Corners, holes in the web and the joint in the middle are scaled."
+ },
+ {
+  "names": [
+   "yoke foot bolt",
+   "yoke foot bolt nut",
+   "yoke foot bolt split pin",
+   "yoke splice bolt",
+   "yoke splice bolt nut"
+  ],
+  "title": "Bolts of the guide yoke",
+  "does": "As we drew it, six on each side tie the yoke to the frame and twelve hold its two halves together.",
+  "fails": "Our reasoning: loose, they would let the whole guide jump at each stroke.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 1 Sept. 1916",
+    "p": "plate XXII",
+    "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n17"
+   }
+  ],
+  "made": "Assumed: forged from bar, turned on the shank, thread cut. Checked with a ring gauge.",
+  "size_from": "Their places are printed on the yoke and on the frame alike. Thicknesses 1 1/4 and 1 1/8 scaled."
+ },
+ {
+  "names": [
+   "crosshead tread",
+   "strap of crosshead tread",
+   "tread strap bolt",
+   "tread bolt",
+   "tread bolt nut"
+  ],
+  "title": "Step below the crosshead",
+  "does": "The 1914 photograph shows this small step on a strap. What it was for is our reasoning: a man could stand here to reach the oil cups.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ],
+  "fails": "How this failed in service is not known to us.",
+  "made": "Assumed: strap bent from flat bar, tread cast with a rough face.",
+  "size_from": "Scaled from the photograph of 1737, Railway Age Gazette, Mech. Ed., July 1914, p. 343."
+ },
+ {
+  "names": [
+   "oil drop"
+  ],
+  "title": "Drops of oil",
+  "surprise": "We put the oil on as well.",
+  "does": "Our reasoning: a rod that is dry and clean after a run would be the one to worry about.",
+  "basis": "assumed",
+  "src": [],
+  "fails": "Our reasoning: a pin with no fresh oil beside it may be running dry.",
+  "made": "Assumed: not made, but left behind by running.",
+  "size_from": "Assumed, by eye."
+ }
+]

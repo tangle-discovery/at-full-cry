@@ -1,0 +1,282 @@
+{
+ "body": "main_rod",
+ "points": 38334,
+ "tets": 151288,
+ "dof": 755247,
+ "volume": 2335.3,
+ "cases": {
+  "pull, the stub bolt holds all": {
+   "zones": {
+    "front stub, round the brasses": {
+     "pull": 51623,
+     "at": [
+      -0.0,
+      0.1,
+      3.0
+     ],
+     "pull_beyond": 25496,
+     "squeeze": -22465,
+     "squeeze_at": [
+      3.5,
+      -2.1,
+      -0.5
+     ],
+     "mises": 46030
+    },
+    "front stub to the shank": {
+     "pull": 19340,
+     "at": [
+      -11.4,
+      1.7,
+      -3.9
+     ],
+     "pull_beyond": 18156,
+     "squeeze": -4223,
+     "squeeze_at": [
+      -9.8,
+      -0.0,
+      0.5
+     ],
+     "mises": 18548
+    },
+    "shank": {
+     "pull": 11296,
+     "at": [
+      -20.1,
+      1.8,
+      -3.6
+     ],
+     "pull_beyond": 10852,
+     "squeeze": -1505,
+     "squeeze_at": [
+      -113.9,
+      0.0,
+      -4.1
+     ],
+     "mises": 11159
+    },
+    "back stub, solid part": {
+     "pull": 19507,
+     "at": [
+      -125.5,
+      2.3,
+      -6.4
+     ],
+     "pull_beyond": 19072,
+     "squeeze": -16500,
+     "squeeze_at": [
+      -124.0,
+      0.6,
+      -3.8
+     ],
+     "mises": 19479
+    },
+    "jaws of the back stub": {
+     "pull": 42898,
+     "at": [
+      -129.0,
+      -0.2,
+      6.3
+     ],
+     "pull_beyond": 29840,
+     "squeeze": -24585,
+     "squeeze_at": [
+      -137.4,
+      0.0,
+      7.4
+     ],
+     "mises": 38069
+    }
+   },
+   "moves_in": 0.404,
+   "soft_spring_lb": [
+    0,
+    0,
+    0
+   ],
+   "rests": {}
+  },
+  "pull, the wedge holds all": {
+   "zones": {
+    "front stub, round the brasses": {
+     "pull": 51302,
+     "at": [
+      -0.0,
+      0.1,
+      3.0
+     ],
+     "pull_beyond": 25417,
+     "squeeze": -22451,
+     "squeeze_at": [
+      3.5,
+      -2.1,
+      -0.5
+     ],
+     "mises": 45753
+    },
+    "front stub to the shank": {
+     "pull": 19625,
+     "at": [
+      -11.4,
+      1.7,
+      -3.9
+     ],
+     "pull_beyond": 18043,
+     "squeeze": -4137,
+     "squeeze_at": [
+      -9.8,
+      -0.0,
+      0.5
+     ],
+     "mises": 18827
+    },
+    "shank": {
+     "pull": 14795,
+     "at": [
+      -114.4,
+      1.7,
+      -4.1
+     ],
+     "pull_beyond": 13647,
+     "squeeze": -1725,
+     "squeeze_at": [
+      -113.9,
+      0.0,
+      -4.1
+     ],
+     "mises": 15115
+    },
+    "back stub, solid part": {
+     "pull": 21658,
+     "at": [
+      -125.5,
+      2.3,
+      -6.4
+     ],
+     "pull_beyond": 21373,
+     "squeeze": -18645,
+     "squeeze_at": [
+      -124.0,
+      0.6,
+      -3.8
+     ],
+     "mises": 21626
+    },
+    "jaws of the back stub": {
+     "pull": 59811,
+     "at": [
+      -137.1,
+      1.0,
+      5.7
+     ],
+     "pull_beyond": 35184,
+     "squeeze": -40171,
+     "squeeze_at": [
+      -137.6,
+      0.7,
+      4.9
+     ],
+     "mises": 37705
+    }
+   },
+   "moves_in": 4.1437,
+   "soft_spring_lb": [
+    0,
+    0,
+    0
+   ],
+   "rests": {}
+  },
+  "push": {
+   "zones": {
+    "front stub, round the brasses": {
+     "pull": 16589,
+     "at": [
+      -9.1,
+      2.4,
+      1.5
+     ],
+     "pull_beyond": 11086,
+     "squeeze": -11158,
+     "squeeze_at": [
+      -9.5,
+      2.7,
+      -1.5
+     ],
+     "mises": 14562
+    },
+    "front stub to the shank": {
+     "pull": 9629,
+     "at": [
+      -11.9,
+      0.7,
+      2.7
+     ],
+     "pull_beyond": 7706,
+     "squeeze": -36363,
+     "squeeze_at": [
+      -12.2,
+      0.5,
+      2.7
+     ],
+     "mises": 39212
+    },
+    "shank": {
+     "pull": 622,
+     "at": [
+      -19.8,
+      0.2,
+      -0.1
+     ],
+     "pull_beyond": 535,
+     "squeeze": -11373,
+     "squeeze_at": [
+      -20.1,
+      1.8,
+      -3.6
+     ],
+     "mises": 11268
+    },
+    "back stub, solid part": {
+     "pull": 8386,
+     "at": [
+      -120.5,
+      -0.6,
+      2.7
+     ],
+     "pull_beyond": 4486,
+     "squeeze": -18754,
+     "squeeze_at": [
+      -120.3,
+      -0.5,
+      2.7
+     ],
+     "mises": 22414
+    },
+    "jaws of the back stub": {
+     "pull": 346,
+     "at": [
+      -124.9,
+      -1.2,
+      4.4
+     ],
+     "pull_beyond": 323,
+     "squeeze": -180,
+     "squeeze_at": [
+      -124.7,
+      -2.5,
+      -5.5
+     ],
+     "mises": 367
+    }
+   },
+   "moves_in": 0.1139,
+   "soft_spring_lb": [
+    0,
+    0,
+    0
+   ],
+   "rests": {}
+  }
+ }
+}

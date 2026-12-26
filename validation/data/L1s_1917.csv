@@ -1,0 +1,873 @@
+# MEASURED from a published chart. Railway Mechanical Engineer, June 1917, pp 328-332, from PRR Testing Plant Bulletin 28; https://archive.org/details/sim_railway-locomotives-and-cars_1917-06_91_6/page/n47
+# kind: point = plotted test marker, curve = node read on the printed curve. x_err,y_err: one-sigma reading error (marker centring + gridline fit), not the test error.
+engine,figure,kind,series,x_name,x,x_unit,y,y_unit,x_err,y_err
+L1s,fig1,point,firebox_temp,coal_rate,15.46,lb/ft2/h,1449,degF,0.6425,13.03
+L1s,fig1,point,firebox_temp,coal_rate,19.01,lb/ft2/h,1536,degF,0.6425,13.03
+L1s,fig1,point,firebox_temp,coal_rate,19.9,lb/ft2/h,1480,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,22.56,lb/ft2/h,1726,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,23.45,lb/ft2/h,1762,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,28.9,lb/ft2/h,1750,degF,0.3946,8.012
+L1s,fig1,point,firebox_temp,coal_rate,33.72,lb/ft2/h,1788,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,35.36,lb/ft2/h,2112,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,37.39,lb/ft2/h,1917,degF,0.3946,8.012
+L1s,fig1,point,firebox_temp,coal_rate,39.42,lb/ft2/h,1981,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,43.22,lb/ft2/h,1968,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,44.24,lb/ft2/h,2148,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,56.28,lb/ft2/h,2209,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,59.95,lb/ft2/h,2009,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,76.56,lb/ft2/h,2325,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,78.46,lb/ft2/h,2417,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,86.7,lb/ft2/h,2489,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,86.7,lb/ft2/h,2392,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,91.77,lb/ft2/h,2394,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,95.95,lb/ft2/h,2515,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,112.4,lb/ft2/h,2482,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,126.1,lb/ft2/h,2482,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,127.8,lb/ft2/h,2613,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,143.4,lb/ft2/h,2453,degF,0.2174,4.434
+L1s,fig1,point,firebox_temp,coal_rate,148.7,lb/ft2/h,2587,degF,0.3946,8.012
+L1s,fig1,point,firebox_temp,coal_rate,169.5,lb/ft2/h,2556,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,15.46,lb/ft2/h,442.4,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,18.89,lb/ft2/h,462.9,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,19.65,lb/ft2/h,450.1,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,22.31,lb/ft2/h,457.8,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,23.45,lb/ft2/h,475.8,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,29.15,lb/ft2/h,493.7,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,33.84,lb/ft2/h,514.3,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,35.24,lb/ft2/h,450.1,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,37.01,lb/ft2/h,501.4,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,39.55,lb/ft2/h,478.3,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,43.35,lb/ft2/h,491.2,degF,0.3946,8.012
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,44.74,lb/ft2/h,522,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,56.28,lb/ft2/h,516.9,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,59.95,lb/ft2/h,534.8,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,75.92,lb/ft2/h,534.8,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,78.84,lb/ft2/h,563.1,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,78.71,lb/ft2/h,534.8,degF,0.3946,8.012
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,87.2,lb/ft2/h,557.9,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,87.2,lb/ft2/h,557.9,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,91.51,lb/ft2/h,557.9,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,96.08,lb/ft2/h,570.8,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,112.7,lb/ft2/h,596.5,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,126.2,lb/ft2/h,588.8,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,129,lb/ft2/h,611.9,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,143.2,lb/ft2/h,570.8,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,148.9,lb/ft2/h,552.8,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,168.8,lb/ft2/h,563.1,degF,0.2174,4.434
+L1s,fig1,point,branch_pipe_steam_temp,coal_rate,174.4,lb/ft2/h,586.2,degF,0.2174,4.434
+L1s,fig1,point,smokebox_temp,coal_rate,15.59,lb/ft2/h,365.3,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,19.01,lb/ft2/h,365.3,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,20.28,lb/ft2/h,385.9,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,22.56,lb/ft2/h,385.9,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,23.32,lb/ft2/h,401.3,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,28.9,lb/ft2/h,398.7,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,33.97,lb/ft2/h,391,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,37.01,lb/ft2/h,403.9,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,39.04,lb/ft2/h,409,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,43.35,lb/ft2/h,409,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,44.74,lb/ft2/h,411.6,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,56.53,lb/ft2/h,429.5,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,60.21,lb/ft2/h,439.8,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,76.05,lb/ft2/h,506.6,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,78.84,lb/ft2/h,468.1,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,86.7,lb/ft2/h,480.9,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,91.64,lb/ft2/h,519.4,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,96.2,lb/ft2/h,509.1,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,112.8,lb/ft2/h,509.1,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,126.4,lb/ft2/h,524.6,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,128,lb/ft2/h,527.1,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,143.5,lb/ft2/h,552.8,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,148.9,lb/ft2/h,552.8,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,169,lb/ft2/h,552.8,degF,0.6425,13.03
+L1s,fig1,point,smokebox_temp,coal_rate,174.5,lb/ft2/h,540,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,16.22,lb/ft2/h,41.73,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,19.14,lb/ft2/h,72.55,degF,0.3946,8.012
+L1s,fig1,point,superheat,coal_rate,20.28,lb/ft2/h,54.57,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,22.43,lb/ft2/h,64.85,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,24.08,lb/ft2/h,80.26,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,29.03,lb/ft2/h,95.67,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,33.84,lb/ft2/h,111.1,degF,0.2174,4.434
+L1s,fig1,point,superheat,coal_rate,35.87,lb/ft2/h,90.53,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,37.26,lb/ft2/h,103.4,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,39.8,lb/ft2/h,90.53,degF,0.3946,8.012
+L1s,fig1,point,superheat,coal_rate,43.98,lb/ft2/h,131.6,degF,0.2174,4.434
+L1s,fig1,point,superheat,coal_rate,43.98,lb/ft2/h,108.5,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,56.28,lb/ft2/h,116.2,degF,0.2174,4.434
+L1s,fig1,point,superheat,coal_rate,60.08,lb/ft2/h,139.3,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,75.92,lb/ft2/h,147,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,77.7,lb/ft2/h,149.6,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,79.22,lb/ft2/h,165,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,86.7,lb/ft2/h,172.7,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,87.46,lb/ft2/h,159.9,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,91.89,lb/ft2/h,170.1,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,96.96,lb/ft2/h,180.4,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,112.3,lb/ft2/h,203.5,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,126.9,lb/ft2/h,198.4,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,128,lb/ft2/h,185.6,degF,0.3946,8.012
+L1s,fig1,point,superheat,coal_rate,143.7,lb/ft2/h,180.4,degF,0.2174,4.434
+L1s,fig1,point,superheat,coal_rate,149.1,lb/ft2/h,193.3,degF,0.6425,13.03
+L1s,fig1,point,superheat,coal_rate,169,lb/ft2/h,185.6,degF,0.2174,4.434
+L1s,fig1,point,superheat,coal_rate,174.7,lb/ft2/h,195.8,degF,0.6425,13.03
+L1s,fig1,curve,firebox_temp,coal_rate,14.48,lb/ft2/h,1415,degF,0.2174,9.825
+L1s,fig1,curve,firebox_temp,coal_rate,29.64,lb/ft2/h,1768,degF,0.2174,9.222
+L1s,fig1,curve,firebox_temp,coal_rate,40.05,lb/ft2/h,1940,degF,0.2174,8.286
+L1s,fig1,curve,firebox_temp,coal_rate,49.84,lb/ft2/h,2068,degF,0.2174,7.807
+L1s,fig1,curve,firebox_temp,coal_rate,60.05,lb/ft2/h,2185,degF,0.2174,7.614
+L1s,fig1,curve,firebox_temp,coal_rate,70.09,lb/ft2/h,2279,degF,0.2174,7.282
+L1s,fig1,curve,firebox_temp,coal_rate,80.11,lb/ft2/h,2351,degF,0.2174,7.144
+L1s,fig1,curve,firebox_temp,coal_rate,90.03,lb/ft2/h,2426,degF,0.2174,7.072
+L1s,fig1,curve,firebox_temp,coal_rate,100.1,lb/ft2/h,2481,degF,0.2174,6.98
+L1s,fig1,curve,firebox_temp,coal_rate,110,lb/ft2/h,2524,degF,0.2174,6.904
+L1s,fig1,curve,firebox_temp,coal_rate,120,lb/ft2/h,2557,degF,0.2174,6.856
+L1s,fig1,curve,firebox_temp,coal_rate,130,lb/ft2/h,2587,degF,0.2174,6.83
+L1s,fig1,curve,firebox_temp,coal_rate,140.1,lb/ft2/h,2606,degF,0.2174,6.81
+L1s,fig1,curve,firebox_temp,coal_rate,150.1,lb/ft2/h,2623,degF,0.2174,6.801
+L1s,fig1,curve,firebox_temp,coal_rate,160,lb/ft2/h,2634,degF,0.2174,6.793
+L1s,fig1,curve,firebox_temp,coal_rate,171.7,lb/ft2/h,2641,degF,0.2174,6.789
+L1s,fig1,curve,branch_pipe_steam_temp,coal_rate,12.43,lb/ft2/h,430.8,degF,0.2174,6.842
+L1s,fig1,curve,branch_pipe_steam_temp,coal_rate,30.04,lb/ft2/h,480.9,degF,0.2174,6.827
+L1s,fig1,curve,branch_pipe_steam_temp,coal_rate,50.08,lb/ft2/h,515.6,degF,0.2174,6.803
+L1s,fig1,curve,branch_pipe_steam_temp,coal_rate,70.09,lb/ft2/h,543.8,degF,0.2174,6.793
+L1s,fig1,curve,branch_pipe_steam_temp,coal_rate,90.11,lb/ft2/h,563.1,degF,0.2174,6.79
+L1s,fig1,curve,branch_pipe_steam_temp,coal_rate,110,lb/ft2/h,574.6,degF,0.2174,6.788
+L1s,fig1,curve,branch_pipe_steam_temp,coal_rate,130,lb/ft2/h,581.1,degF,0.2174,6.786
+L1s,fig1,curve,branch_pipe_steam_temp,coal_rate,150.1,lb/ft2/h,583.6,degF,0.2174,6.786
+L1s,fig1,curve,branch_pipe_steam_temp,coal_rate,176.8,lb/ft2/h,604.2,degF,0.2174,6.786
+L1s,fig1,curve,smokebox_temp,coal_rate,12.42,lb/ft2/h,347.4,degF,0.2174,6.855
+L1s,fig1,curve,smokebox_temp,coal_rate,30.06,lb/ft2/h,398.7,degF,0.2174,6.838
+L1s,fig1,curve,smokebox_temp,coal_rate,50.07,lb/ft2/h,443.7,degF,0.2174,6.81
+L1s,fig1,curve,smokebox_temp,coal_rate,70.09,lb/ft2/h,474.5,degF,0.2174,6.797
+L1s,fig1,curve,smokebox_temp,coal_rate,90.11,lb/ft2/h,498.9,degF,0.2174,6.792
+L1s,fig1,curve,smokebox_temp,coal_rate,110,lb/ft2/h,513,degF,0.2174,6.79
+L1s,fig1,curve,smokebox_temp,coal_rate,130,lb/ft2/h,527.1,degF,0.2174,6.788
+L1s,fig1,curve,smokebox_temp,coal_rate,150.1,lb/ft2/h,536.1,degF,0.2174,6.787
+L1s,fig1,curve,smokebox_temp,coal_rate,176.8,lb/ft2/h,540,degF,0.2174,6.786
+L1s,fig1,curve,superheat,coal_rate,12.42,lb/ft2/h,36.6,degF,0.2174,6.842
+L1s,fig1,curve,superheat,coal_rate,30.04,lb/ft2/h,85.39,degF,0.2174,6.832
+L1s,fig1,curve,superheat,coal_rate,50.07,lb/ft2/h,127.8,degF,0.2174,6.808
+L1s,fig1,curve,superheat,coal_rate,70.09,lb/ft2/h,154.7,degF,0.2174,6.797
+L1s,fig1,curve,superheat,coal_rate,90.12,lb/ft2/h,176.6,degF,0.2174,6.794
+L1s,fig1,curve,superheat,coal_rate,110,lb/ft2/h,198.4,degF,0.2174,6.788
+L1s,fig1,curve,superheat,coal_rate,130,lb/ft2/h,201,degF,0.2174,6.786
+L1s,fig1,curve,superheat,coal_rate,176.8,lb/ft2/h,203.5,degF,0.2174,6.786
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,16.48,lb/ft2/h,0.6099,in water,0.6406,0.0645
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,19.14,lb/ft2/h,1.017,in water,0.6406,0.0645
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,22.69,lb/ft2/h,1.22,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,28.9,lb/ft2/h,1.804,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,33.59,lb/ft2/h,2.973,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,35.36,lb/ft2/h,2.592,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,37.14,lb/ft2/h,2.973,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,39.42,lb/ft2/h,3.202,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,43.48,lb/ft2/h,3.367,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,44.11,lb/ft2/h,3.583,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,56.15,lb/ft2/h,4.803,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,59.95,lb/ft2/h,5.502,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,76.18,lb/ft2/h,7.903,in water,0.3916,0.0397
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,78.97,lb/ft2/h,8.094,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,79.09,lb/ft2/h,9.288,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,79.6,lb/ft2/h,6.595,in water,0.3916,0.0397
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,86.7,lb/ft2/h,8.92,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,91.77,lb/ft2/h,9.809,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,96.33,lb/ft2/h,10.62,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,112.6,lb/ft2/h,10.8,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,126.4,lb/ft2/h,15.01,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,127.9,lb/ft2/h,15.15,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,143.6,lb/ft2/h,14.75,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,148.7,lb/ft2/h,16.11,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,169.3,lb/ft2/h,16.53,in water,0.2119,0.02206
+L1s,fig2,point,draft_front_of_diaphragm,coal_rate,174.8,lb/ft2/h,16.25,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,20.41,lb/ft2/h,0.9276,in water,0.3916,0.0397
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,23.45,lb/ft2/h,1.029,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,29.28,lb/ft2/h,1.499,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,33.84,lb/ft2/h,1.995,in water,0.3916,0.0397
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,35.74,lb/ft2/h,2.097,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,37.26,lb/ft2/h,2.402,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,39.42,lb/ft2/h,2.605,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,43.35,lb/ft2/h,2.579,in water,0.3916,0.0397
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,44.74,lb/ft2/h,2.592,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,56.4,lb/ft2/h,3.621,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,60.33,lb/ft2/h,4.295,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,76.81,lb/ft2/h,5.794,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,78.84,lb/ft2/h,5.794,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,79.35,lb/ft2/h,6.404,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,79.85,lb/ft2/h,4.6,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,86.7,lb/ft2/h,6.201,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,91.51,lb/ft2/h,6.607,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,96.33,lb/ft2/h,7.484,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,112.7,lb/ft2/h,7.598,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,126.5,lb/ft2/h,10.8,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,128.3,lb/ft2/h,10.5,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,143.6,lb/ft2/h,9.517,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,149.1,lb/ft2/h,10.83,in water,0.2119,0.02206
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,169.8,lb/ft2/h,11.86,in water,0.3916,0.0397
+L1s,fig2,point,draft_back_of_diaphragm,coal_rate,174.9,lb/ft2/h,11.12,in water,0.2119,0.02206
+L1s,fig2,point,draft_firebox,coal_rate,29.15,lb/ft2/h,0.6989,in water,0.3916,0.0397
+L1s,fig2,point,draft_firebox,coal_rate,34.1,lb/ft2/h,0.9911,in water,0.3916,0.0397
+L1s,fig2,point,draft_firebox,coal_rate,36.12,lb/ft2/h,0.7116,in water,0.3916,0.0397
+L1s,fig2,point,draft_firebox,coal_rate,37.9,lb/ft2/h,0.9149,in water,0.6406,0.0645
+L1s,fig2,point,draft_firebox,coal_rate,39.93,lb/ft2/h,1.017,in water,0.6406,0.0645
+L1s,fig2,point,draft_firebox,coal_rate,43.98,lb/ft2/h,0.9403,in water,0.2119,0.02206
+L1s,fig2,point,draft_firebox,coal_rate,45,lb/ft2/h,1.182,in water,0.2119,0.02206
+L1s,fig2,point,draft_firebox,coal_rate,56.4,lb/ft2/h,1.321,in water,0.6406,0.0645
+L1s,fig2,point,draft_firebox,coal_rate,60.08,lb/ft2/h,1.792,in water,0.2119,0.02206
+L1s,fig2,point,draft_firebox,coal_rate,76.94,lb/ft2/h,1.652,in water,0.3916,0.0397
+L1s,fig2,point,draft_firebox,coal_rate,79.22,lb/ft2/h,2.402,in water,0.2119,0.02206
+L1s,fig2,point,draft_firebox,coal_rate,79.09,lb/ft2/h,1.919,in water,0.2119,0.02206
+L1s,fig2,point,draft_firebox,coal_rate,79.98,lb/ft2/h,1.626,in water,0.3916,0.0397
+L1s,fig2,point,draft_firebox,coal_rate,87.08,lb/ft2/h,1.537,in water,0.2119,0.02206
+L1s,fig2,point,draft_firebox,coal_rate,91.89,lb/ft2/h,1.715,in water,0.3916,0.0397
+L1s,fig2,point,draft_firebox,coal_rate,96.58,lb/ft2/h,2.211,in water,0.6406,0.0645
+L1s,fig2,point,draft_firebox,coal_rate,112.8,lb/ft2/h,2.605,in water,0.3916,0.0397
+L1s,fig2,point,draft_firebox,coal_rate,126.1,lb/ft2/h,3.113,in water,0.2119,0.02206
+L1s,fig2,point,draft_firebox,coal_rate,127.8,lb/ft2/h,2.529,in water,0.2119,0.02206
+L1s,fig2,point,draft_firebox,coal_rate,143.7,lb/ft2/h,2.961,in water,0.2119,0.02206
+L1s,fig2,point,draft_firebox,coal_rate,149.1,lb/ft2/h,2.948,in water,0.2119,0.02206
+L1s,fig2,point,draft_firebox,coal_rate,169.7,lb/ft2/h,3.583,in water,0.2119,0.02206
+L1s,fig2,point,draft_firebox,coal_rate,174.9,lb/ft2/h,3.088,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,16.35,lb/ft2/h,0.1906,in water,0.3916,0.0397
+L1s,fig2,point,draft_ashpan,coal_rate,19.27,lb/ft2/h,0.2414,in water,0.3916,0.0397
+L1s,fig2,point,draft_ashpan,coal_rate,22.31,lb/ft2/h,0.1017,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,24.21,lb/ft2/h,0.216,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,29.28,lb/ft2/h,0.2795,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,33.84,lb/ft2/h,0.2922,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,35.36,lb/ft2/h,0.2033,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,37.52,lb/ft2/h,0.4066,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,39.67,lb/ft2/h,0.2922,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,43.1,lb/ft2/h,0.3685,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,44.62,lb/ft2/h,0.4828,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,55.9,lb/ft2/h,0.7116,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,59.83,lb/ft2/h,0.737,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,78.46,lb/ft2/h,1.029,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,79.22,lb/ft2/h,0.8386,in water,0.3916,0.0397
+L1s,fig2,point,draft_ashpan,coal_rate,79.6,lb/ft2/h,0.6353,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,86.57,lb/ft2/h,0.5337,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,91.77,lb/ft2/h,0.6226,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,96.58,lb/ft2/h,0.9022,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,112.2,lb/ft2/h,0.9403,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,126,lb/ft2/h,0.8259,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,127.8,lb/ft2/h,0.9911,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,143.2,lb/ft2/h,0.9657,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,148.2,lb/ft2/h,0.9784,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,169.1,lb/ft2/h,0.9657,in water,0.2119,0.02206
+L1s,fig2,point,draft_ashpan,coal_rate,175.2,lb/ft2/h,0.7497,in water,0.2119,0.02206
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,14.24,lb/ft2/h,0.3065,in water,0.2119,0.05191
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,30.09,lb/ft2/h,2.334,in water,0.2119,0.05092
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,39.91,lb/ft2/h,3.532,in water,0.2119,0.05091
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,50.07,lb/ft2/h,4.752,in water,0.2119,0.05091
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,59.98,lb/ft2/h,5.942,in water,0.2119,0.05061
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,70,lb/ft2/h,7.149,in water,0.2119,0.05046
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,80.01,lb/ft2/h,8.318,in water,0.2119,0.04986
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,90.07,lb/ft2/h,9.471,in water,0.2119,0.04912
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,100.1,lb/ft2/h,10.58,in water,0.2119,0.0487
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,110.1,lb/ft2/h,11.67,in water,0.2119,0.04813
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,120,lb/ft2/h,12.73,in water,0.2119,0.04725
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,130.1,lb/ft2/h,13.76,in water,0.2119,0.04628
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,140.1,lb/ft2/h,14.74,in water,0.2119,0.04492
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,150,lb/ft2/h,15.66,in water,0.2119,0.04372
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,160,lb/ft2/h,16.49,in water,0.2119,0.04234
+L1s,fig2,curve,draft_front_of_diaphragm,coal_rate,173.1,lb/ft2/h,17.51,in water,0.2119,0.04141
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,13.94,lb/ft2/h,0.3304,in water,0.2119,0.04193
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,30.04,lb/ft2/h,1.601,in water,0.2119,0.04161
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,39.78,lb/ft2/h,2.398,in water,0.2119,0.04212
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,49.95,lb/ft2/h,3.217,in water,0.2119,0.04261
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,59.96,lb/ft2/h,4.03,in water,0.2119,0.04249
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,70.09,lb/ft2/h,4.841,in water,0.2119,0.04224
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,80.11,lb/ft2/h,5.629,in water,0.2119,0.04152
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,90.12,lb/ft2/h,6.379,in water,0.2119,0.04106
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,100.1,lb/ft2/h,7.121,in water,0.2119,0.04091
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,109.9,lb/ft2/h,7.85,in water,0.2119,0.04114
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,120.1,lb/ft2/h,8.592,in water,0.2119,0.04083
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,130,lb/ft2/h,9.301,in water,0.2119,0.04016
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,140,lb/ft2/h,9.993,in water,0.2119,0.03994
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,150.1,lb/ft2/h,10.66,in water,0.2119,0.03915
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,160,lb/ft2/h,11.25,in water,0.2119,0.03846
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,170,lb/ft2/h,11.82,in water,0.2119,0.03783
+L1s,fig2,curve,draft_back_of_diaphragm,coal_rate,180,lb/ft2/h,12.34,in water,0.2119,0.0373
+L1s,fig2,curve,draft_firebox,coal_rate,13.94,lb/ft2/h,0.1525,in water,0.2119,0.03525
+L1s,fig2,curve,draft_firebox,coal_rate,30.09,lb/ft2/h,0.6678,in water,0.2119,0.03483
+L1s,fig2,curve,draft_firebox,coal_rate,40.04,lb/ft2/h,0.9464,in water,0.2119,0.03458
+L1s,fig2,curve,draft_firebox,coal_rate,60.07,lb/ft2/h,1.442,in water,0.2119,0.03451
+L1s,fig2,curve,draft_firebox,coal_rate,80.15,lb/ft2/h,1.887,in water,0.2119,0.03436
+L1s,fig2,curve,draft_firebox,coal_rate,100.2,lb/ft2/h,2.3,in water,0.2119,0.03421
+L1s,fig2,curve,draft_firebox,coal_rate,120,lb/ft2/h,2.675,in water,0.2119,0.03414
+L1s,fig2,curve,draft_firebox,coal_rate,140.1,lb/ft2/h,3.031,in water,0.2119,0.03406
+L1s,fig2,curve,draft_firebox,coal_rate,160,lb/ft2/h,3.342,in water,0.2119,0.03398
+L1s,fig2,curve,draft_firebox,coal_rate,179.4,lb/ft2/h,3.621,in water,0.2119,0.03396
+L1s,fig2,curve,draft_ashpan,coal_rate,13.98,lb/ft2/h,0.0002295,in water,0.2119,0.03383
+L1s,fig2,curve,draft_ashpan,coal_rate,30.03,lb/ft2/h,0.2223,in water,0.2119,0.03384
+L1s,fig2,curve,draft_ashpan,coal_rate,40.05,lb/ft2/h,0.3304,in water,0.2119,0.03383
+L1s,fig2,curve,draft_ashpan,coal_rate,60.08,lb/ft2/h,0.5337,in water,0.2119,0.03378
+L1s,fig2,curve,draft_ashpan,coal_rate,80.11,lb/ft2/h,0.6989,in water,0.2119,0.03373
+L1s,fig2,curve,draft_ashpan,coal_rate,100.1,lb/ft2/h,0.8259,in water,0.2119,0.0337
+L1s,fig2,curve,draft_ashpan,coal_rate,120,lb/ft2/h,0.9276,in water,0.2119,0.03367
+L1s,fig2,curve,draft_ashpan,coal_rate,140.1,lb/ft2/h,0.9784,in water,0.2119,0.03366
+L1s,fig2,curve,draft_ashpan,coal_rate,160,lb/ft2/h,0.9784,in water,0.2119,0.03365
+L1s,fig2,curve,draft_ashpan,coal_rate,178.8,lb/ft2/h,1.029,in water,0.2119,0.03365
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,3.308,lb/ft2 heating surface/h,0.9741,in water,0.06426,0.06509
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,3.79,lb/ft2 heating surface/h,1.063,in water,0.06426,0.06509
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,4.576,lb/ft2 heating surface/h,1.796,in water,0.06426,0.06509
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,5.488,lb/ft2 heating surface/h,2.998,in water,0.02179,0.02443
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,5.602,lb/ft2 heating surface/h,2.593,in water,0.03949,0.04095
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,5.894,lb/ft2 heating surface/h,2.985,in water,0.03949,0.04095
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,5.97,lb/ft2 heating surface/h,3.213,in water,0.06426,0.06509
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,6.287,lb/ft2 heating surface/h,3.567,in water,0.03949,0.04095
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,6.3,lb/ft2 heating surface/h,3.378,in water,0.03949,0.04095
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,8.023,lb/ft2 heating surface/h,4.807,in water,0.03949,0.04095
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,8.404,lb/ft2 heating surface/h,5.49,in water,0.02179,0.02443
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,10.01,lb/ft2 heating surface/h,6.578,in water,0.03949,0.04095
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,10.18,lb/ft2 heating surface/h,7.919,in water,0.03949,0.04095
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,10.7,lb/ft2 heating surface/h,8.071,in water,0.02179,0.02443
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,11.08,lb/ft2 heating surface/h,9.285,in water,0.06426,0.06509
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,11.41,lb/ft2 heating surface/h,8.88,in water,0.02179,0.02443
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,11.8,lb/ft2 heating surface/h,10.89,in water,0.02179,0.02443
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,11.89,lb/ft2 heating surface/h,9.779,in water,0.02179,0.02443
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,12.22,lb/ft2 heating surface/h,10.6,in water,0.02179,0.02443
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,12.89,lb/ft2 heating surface/h,10.79,in water,0.02179,0.02443
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,14.97,lb/ft2 heating surface/h,14.99,in water,0.06426,0.06509
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,15.11,lb/ft2 heating surface/h,15.1,in water,0.03949,0.04095
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,15.4,lb/ft2 heating surface/h,14.7,in water,0.02179,0.02443
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,15.7,lb/ft2 heating surface/h,16.52,in water,0.02179,0.02443
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,15.79,lb/ft2 heating surface/h,16.08,in water,0.03949,0.04095
+L1s,fig3,point,draft_front_of_diaphragm,equiv_evap_rate,15.89,lb/ft2 heating surface/h,16.24,in water,0.06426,0.06509
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,2.674,lb/ft2 heating surface/h,0.5946,in water,0.03949,0.04095
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,3.815,lb/ft2 heating surface/h,0.9994,in water,0.06426,0.06509
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,4.601,lb/ft2 heating surface/h,1.455,in water,0.03949,0.04095
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,5.45,lb/ft2 heating surface/h,1.986,in water,0.03949,0.04095
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,5.615,lb/ft2 heating surface/h,2.1,in water,0.03949,0.04095
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,5.894,lb/ft2 heating surface/h,2.353,in water,0.03949,0.04095
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,6.008,lb/ft2 heating surface/h,2.568,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,6.35,lb/ft2 heating surface/h,2.593,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,7.998,lb/ft2 heating surface/h,3.58,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,8.404,lb/ft2 heating surface/h,4.288,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,10,lb/ft2 heating surface/h,4.605,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,10.2,lb/ft2 heating surface/h,5.794,in water,0.03949,0.04095
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,10.71,lb/ft2 heating surface/h,5.794,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,11.1,lb/ft2 heating surface/h,6.414,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,11.43,lb/ft2 heating surface/h,6.186,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,11.8,lb/ft2 heating surface/h,7.274,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,11.91,lb/ft2 heating surface/h,6.591,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,12.22,lb/ft2 heating surface/h,7.489,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,12.89,lb/ft2 heating surface/h,7.565,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,15.02,lb/ft2 heating surface/h,10.79,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,15.11,lb/ft2 heating surface/h,10.47,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,15.43,lb/ft2 heating surface/h,9.488,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,15.72,lb/ft2 heating surface/h,11.82,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,15.83,lb/ft2 heating surface/h,10.82,in water,0.02179,0.02443
+L1s,fig3,point,draft_back_of_diaphragm,equiv_evap_rate,15.98,lb/ft2 heating surface/h,11.09,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,2.687,lb/ft2 heating surface/h,0.2024,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,3.308,lb/ft2 heating surface/h,0.4048,in water,0.06426,0.06509
+L1s,fig3,point,draft_firebox,equiv_evap_rate,3.79,lb/ft2 heating surface/h,0.4301,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,4.614,lb/ft2 heating surface/h,0.7211,in water,0.06426,0.06509
+L1s,fig3,point,draft_firebox,equiv_evap_rate,5.488,lb/ft2 heating surface/h,0.9741,in water,0.03949,0.04095
+L1s,fig3,point,draft_firebox,equiv_evap_rate,5.602,lb/ft2 heating surface/h,0.7211,in water,0.03949,0.04095
+L1s,fig3,point,draft_firebox,equiv_evap_rate,5.907,lb/ft2 heating surface/h,0.9108,in water,0.03949,0.04095
+L1s,fig3,point,draft_firebox,equiv_evap_rate,6.008,lb/ft2 heating surface/h,1.037,in water,0.06426,0.06509
+L1s,fig3,point,draft_firebox,equiv_evap_rate,6.312,lb/ft2 heating surface/h,1.164,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,6.312,lb/ft2 heating surface/h,0.9361,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,7.998,lb/ft2 heating surface/h,1.328,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,8.391,lb/ft2 heating surface/h,1.784,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,9.988,lb/ft2 heating surface/h,1.607,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,10.18,lb/ft2 heating surface/h,1.594,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,10.69,lb/ft2 heating surface/h,1.91,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,11.09,lb/ft2 heating surface/h,2.404,in water,0.03949,0.04095
+L1s,fig3,point,draft_firebox,equiv_evap_rate,11.38,lb/ft2 heating surface/h,1.505,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,11.8,lb/ft2 heating surface/h,2.479,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,11.89,lb/ft2 heating surface/h,1.695,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,12.18,lb/ft2 heating surface/h,2.214,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,12.89,lb/ft2 heating surface/h,2.568,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,15.01,lb/ft2 heating surface/h,3.074,in water,0.03949,0.04095
+L1s,fig3,point,draft_firebox,equiv_evap_rate,15.11,lb/ft2 heating surface/h,2.505,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,15.4,lb/ft2 heating surface/h,2.922,in water,0.03949,0.04095
+L1s,fig3,point,draft_firebox,equiv_evap_rate,15.7,lb/ft2 heating surface/h,3.504,in water,0.02179,0.02443
+L1s,fig3,point,draft_firebox,equiv_evap_rate,15.81,lb/ft2 heating surface/h,2.91,in water,0.06426,0.06509
+L1s,fig3,point,draft_firebox,equiv_evap_rate,15.93,lb/ft2 heating surface/h,3.011,in water,0.06426,0.06509
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,3.334,lb/ft2 heating surface/h,0.1265,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,3.79,lb/ft2 heating surface/h,0.1645,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,4.588,lb/ft2 heating surface/h,0.2657,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,5.45,lb/ft2 heating surface/h,0.3036,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,5.577,lb/ft2 heating surface/h,0.2404,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,5.894,lb/ft2 heating surface/h,0.4428,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,6.021,lb/ft2 heating surface/h,0.3163,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,6.3,lb/ft2 heating surface/h,0.4554,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,6.287,lb/ft2 heating surface/h,0.544,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,7.947,lb/ft2 heating surface/h,0.4301,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,7.973,lb/ft2 heating surface/h,0.7084,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,8.378,lb/ft2 heating surface/h,0.6705,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,10,lb/ft2 heating surface/h,0.5946,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,10.18,lb/ft2 heating surface/h,0.4048,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,10.67,lb/ft2 heating surface/h,0.9994,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,11.07,lb/ft2 heating surface/h,0.8096,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,11.39,lb/ft2 heating surface/h,0.4681,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,11.74,lb/ft2 heating surface/h,0.8476,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,11.89,lb/ft2 heating surface/h,0.5946,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,12.16,lb/ft2 heating surface/h,0.8349,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,12.89,lb/ft2 heating surface/h,1.872,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,14.97,lb/ft2 heating surface/h,0.797,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,14.99,lb/ft2 heating surface/h,0.8096,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,15.36,lb/ft2 heating surface/h,0.8602,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,15.65,lb/ft2 heating surface/h,0.9235,in water,0.02179,0.02443
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,15.79,lb/ft2 heating surface/h,0.9488,in water,0.03949,0.04095
+L1s,fig3,point,draft_ashpan,equiv_evap_rate,15.88,lb/ft2 heating surface/h,0.6958,in water,0.02179,0.02443
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,2.243,lb/ft2 heating surface/h,0.4301,in water,0.02179,0.03814
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,3.004,lb/ft2 heating surface/h,0.7843,in water,0.02179,0.03892
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,4.005,lb/ft2 heating surface/h,1.392,in water,0.02179,0.04192
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,5.015,lb/ft2 heating surface/h,2.217,in water,0.02179,0.0446
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,5.99,lb/ft2 heating surface/h,3.143,in water,0.02179,0.0469
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,6.995,lb/ft2 heating surface/h,4.2,in water,0.02179,0.04964
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,8.001,lb/ft2 heating surface/h,5.347,in water,0.02179,0.05107
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,8.997,lb/ft2 heating surface/h,6.539,in water,0.02179,0.05284
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,10.01,lb/ft2 heating surface/h,7.834,in water,0.02179,0.05486
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,11,lb/ft2 heating surface/h,9.171,in water,0.02179,0.05517
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,12,lb/ft2 heating surface/h,10.5,in water,0.02179,0.05558
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,13,lb/ft2 heating surface/h,11.89,in water,0.02179,0.05698
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,14,lb/ft2 heating surface/h,13.34,in water,0.02179,0.05793
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,15,lb/ft2 heating surface/h,14.8,in water,0.02179,0.058
+L1s,fig3,curve,draft_front_of_diaphragm,equiv_evap_rate,16.19,lb/ft2 heating surface/h,16.53,in water,0.02179,0.05771
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,2.243,lb/ft2 heating surface/h,0.4048,in water,0.02179,0.03657
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,3.009,lb/ft2 heating surface/h,0.6334,in water,0.02179,0.03724
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,4.02,lb/ft2 heating surface/h,1.098,in water,0.02179,0.03898
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,5.016,lb/ft2 heating surface/h,1.692,in water,0.02179,0.03998
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,5.993,lb/ft2 heating surface/h,2.348,in water,0.02179,0.0416
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,7.017,lb/ft2 heating surface/h,3.102,in water,0.02179,0.04304
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,8.011,lb/ft2 heating surface/h,3.896,in water,0.02179,0.04339
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,9.012,lb/ft2 heating surface/h,4.719,in water,0.02179,0.04423
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,10.01,lb/ft2 heating surface/h,5.591,in water,0.02179,0.04396
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,10.98,lb/ft2 heating surface/h,6.4,in water,0.02179,0.04456
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,12,lb/ft2 heating surface/h,7.316,in water,0.02179,0.04624
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,13,lb/ft2 heating surface/h,8.273,in water,0.02179,0.0465
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,14,lb/ft2 heating surface/h,9.239,in water,0.02179,0.0469
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,15.01,lb/ft2 heating surface/h,10.23,in water,0.02179,0.0468
+L1s,fig3,curve,draft_back_of_diaphragm,equiv_evap_rate,16.51,lb/ft2 heating surface/h,11.66,in water,0.02179,0.04607
+L1s,fig3,curve,draft_firebox,equiv_evap_rate,2.243,lb/ft2 heating surface/h,0.2151,in water,0.02179,0.03591
+L1s,fig3,curve,draft_firebox,equiv_evap_rate,4.015,lb/ft2 heating surface/h,0.5766,in water,0.02179,0.03583
+L1s,fig3,curve,draft_firebox,equiv_evap_rate,6.012,lb/ft2 heating surface/h,1.006,in water,0.02179,0.03575
+L1s,fig3,curve,draft_firebox,equiv_evap_rate,8.011,lb/ft2 heating surface/h,1.429,in water,0.02179,0.03575
+L1s,fig3,curve,draft_firebox,equiv_evap_rate,10.01,lb/ft2 heating surface/h,1.853,in water,0.02179,0.03577
+L1s,fig3,curve,draft_firebox,equiv_evap_rate,12,lb/ft2 heating surface/h,2.27,in water,0.02179,0.03586
+L1s,fig3,curve,draft_firebox,equiv_evap_rate,14.01,lb/ft2 heating surface/h,2.707,in water,0.02179,0.03576
+L1s,fig3,curve,draft_firebox,equiv_evap_rate,15.01,lb/ft2 heating surface/h,2.916,in water,0.02179,0.03572
+L1s,fig3,curve,draft_firebox,equiv_evap_rate,16.79,lb/ft2 heating surface/h,3.295,in water,0.02179,0.03581
+L1s,fig3,curve,draft_ashpan,equiv_evap_rate,2.245,lb/ft2 heating surface/h,0.05697,in water,0.02179,0.03524
+L1s,fig3,curve,draft_ashpan,equiv_evap_rate,4.005,lb/ft2 heating surface/h,0.2024,in water,0.02179,0.03524
+L1s,fig3,curve,draft_ashpan,equiv_evap_rate,6.007,lb/ft2 heating surface/h,0.3605,in water,0.02179,0.03523
+L1s,fig3,curve,draft_ashpan,equiv_evap_rate,8.009,lb/ft2 heating surface/h,0.4996,in water,0.02179,0.03523
+L1s,fig3,curve,draft_ashpan,equiv_evap_rate,10.01,lb/ft2 heating surface/h,0.6324,in water,0.02179,0.03524
+L1s,fig3,curve,draft_ashpan,equiv_evap_rate,12,lb/ft2 heating surface/h,0.7779,in water,0.02179,0.03526
+L1s,fig3,curve,draft_ashpan,equiv_evap_rate,14.01,lb/ft2 heating surface/h,0.9109,in water,0.02179,0.03525
+L1s,fig3,curve,draft_ashpan,equiv_evap_rate,16.79,lb/ft2 heating surface/h,1.107,in water,0.02179,0.03523
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,15.97,lb/ft2/h,11.86,lb/lb,0.391,0.04095
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,19.14,lb/ft2/h,11.99,lb/lb,0.391,0.04095
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,22.69,lb/ft2/h,11.66,lb/lb,0.391,0.04095
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,20.03,lb/ft2/h,11.31,lb/lb,0.391,0.04095
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,23.7,lb/ft2/h,11.02,lb/lb,0.391,0.04095
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,29.28,lb/ft2/h,10.98,lb/lb,0.391,0.04095
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,33.46,lb/ft2/h,11.21,lb/lb,0.391,0.04095
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,35.62,lb/ft2/h,10.94,lb/lb,0.6403,0.06542
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,37.9,lb/ft2/h,10.97,lb/lb,0.6403,0.06542
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,39.67,lb/ft2/h,10.45,lb/lb,0.2108,0.02405
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,43.6,lb/ft2/h,10,lb/lb,0.2108,0.02405
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,44.49,lb/ft2/h,9.809,lb/lb,0.2108,0.02405
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,56.4,lb/ft2/h,9.936,lb/lb,0.391,0.04095
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,60.33,lb/ft2/h,9.668,lb/lb,0.6403,0.06542
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,76.56,lb/ft2/h,9.26,lb/lb,0.2108,0.02405
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,79.09,lb/ft2/h,9.643,lb/lb,0.2108,0.02405
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,78.71,lb/ft2/h,9.349,lb/lb,0.391,0.04095
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,79.47,lb/ft2/h,8.699,lb/lb,0.6403,0.06542
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,86.57,lb/ft2/h,9.439,lb/lb,0.391,0.04095
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,86.7,lb/ft2/h,9.12,lb/lb,0.2108,0.02405
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,92.02,lb/ft2/h,8.903,lb/lb,0.2108,0.02405
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,96.33,lb/ft2/h,8.788,lb/lb,0.391,0.04095
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,112.4,lb/ft2/h,7.985,lb/lb,0.2108,0.02405
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,126.5,lb/ft2/h,8.214,lb/lb,0.2108,0.02405
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,128,lb/ft2/h,8.151,lb/lb,0.391,0.04095
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,144.1,lb/ft2/h,7.462,lb/lb,0.391,0.04095
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,148.9,lb/ft2/h,7.411,lb/lb,0.391,0.04095
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,169.3,lb/ft2/h,6.48,lb/lb,0.2108,0.02405
+L1s,fig5,point,equiv_evap_per_lb_dry_coal,coal_rate,174.3,lb/ft2/h,6.339,lb/lb,0.391,0.04095
+L1s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,12.68,lb/ft2/h,11.75,lb/lb,0.2108,0.03668
+L1s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,40.03,lb/ft2/h,10.81,lb/lb,0.2108,0.0366
+L1s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,60.06,lb/ft2/h,10.16,lb/lb,0.2108,0.03657
+L1s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,80.11,lb/ft2/h,9.503,lb/lb,0.2108,0.03657
+L1s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,100.1,lb/ft2/h,8.84,lb/lb,0.2108,0.03655
+L1s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,120,lb/ft2/h,8.189,lb/lb,0.2108,0.03661
+L1s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,140.1,lb/ft2/h,7.532,lb/lb,0.2108,0.03658
+L1s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,160,lb/ft2/h,6.888,lb/lb,0.2108,0.03657
+L1s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,179,lb/ft2/h,6.25,lb/lb,0.2108,0.03664
+H9s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,16.41,lb/ft2/h,12.04,lb/lb,0.2108,0.03949
+H9s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,30.1,lb/ft2/h,11.29,lb/lb,0.2108,0.03897
+H9s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,40.08,lb/ft2/h,10.77,lb/lb,0.2108,0.03877
+H9s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,50.04,lb/ft2/h,10.22,lb/lb,0.2108,0.03894
+H9s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,60.05,lb/ft2/h,9.688,lb/lb,0.2108,0.03897
+H9s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,80.14,lb/ft2/h,8.615,lb/lb,0.2108,0.03899
+H9s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,100.1,lb/ft2/h,7.538,lb/lb,0.2108,0.03892
+H9s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,120.1,lb/ft2/h,6.485,lb/lb,0.2108,0.03892
+H9s,fig5,curve,equiv_evap_per_lb_dry_coal,coal_rate,144.9,lb/ft2/h,5.153,lb/lb,0.2108,0.03893
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,2.702,lb/ft2 heating surface/h,11.85,lb/lb,0.03685,0.03661
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,4.599,lb/ft2 heating surface/h,11.01,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,7.961,lb/ft2 heating surface/h,9.912,lb/lb,0.03685,0.03661
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,3.302,lb/ft2 heating surface/h,11.31,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,3.314,lb/ft2 heating surface/h,11.97,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,3.807,lb/ft2 heating surface/h,11.09,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,3.819,lb/ft2 heating surface/h,11.65,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,5.488,lb/ft2 heating surface/h,11.22,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,5.596,lb/ft2 heating surface/h,10.91,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,5.896,lb/ft2 heating surface/h,10.98,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,5.98,lb/ft2 heating surface/h,10.46,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,6.256,lb/ft2 heating surface/h,9.816,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,6.268,lb/ft2 heating surface/h,10.01,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,8.37,lb/ft2 heating surface/h,9.649,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,9.991,lb/ft2 heating surface/h,8.643,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,10.18,lb/ft2 heating surface/h,9.29,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,10.69,lb/ft2 heating surface/h,9.385,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,11.08,lb/ft2 heating surface/h,9.697,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,11.4,lb/ft2 heating surface/h,9.11,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,11.78,lb/ft2 heating surface/h,8.871,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,11.89,lb/ft2 heating surface/h,9.469,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,12.18,lb/ft2 heating surface/h,8.787,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,12.9,lb/ft2 heating surface/h,7.961,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,15,lb/ft2 heating surface/h,8.224,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,15.41,lb/ft2 heating surface/h,7.506,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,15.73,lb/ft2 heating surface/h,6.453,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,15.81,lb/ft2 heating surface/h,7.386,lb/lb,0.01962,0.0193
+L1s,fig6,point,equiv_evap_per_lb_dry_coal,equiv_evap_rate,15.9,lb/ft2 heating surface/h,6.321,lb/lb,0.01962,0.0193
+L1s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,2.219,lb/ft2 heating surface/h,12.04,lb/lb,0.01962,0.03264
+L1s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,3.997,lb/ft2 heating surface/h,11.39,lb/lb,0.01962,0.03261
+L1s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,6,lb/ft2 heating surface/h,10.67,lb/lb,0.01962,0.03255
+L1s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,8.007,lb/ft2 heating surface/h,9.966,lb/lb,0.01962,0.03259
+L1s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,10.01,lb/ft2 heating surface/h,9.253,lb/lb,0.01962,0.03262
+L1s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,12.01,lb/ft2 heating surface/h,8.535,lb/lb,0.01962,0.03258
+L1s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,14.02,lb/ft2 heating surface/h,7.811,lb/lb,0.01962,0.03256
+L1s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,16,lb/ft2 heating surface/h,7.093,lb/lb,0.01962,0.03264
+L1s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,16.69,lb/ft2 heating surface/h,6.848,lb/lb,0.01962,0.03267
+H9s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,3.086,lb/ft2 heating surface/h,9.888,lb/lb,0.01962,0.03412
+H9s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,5.007,lb/ft2 heating surface/h,8.943,lb/lb,0.01962,0.03412
+H9s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,7.003,lb/ft2 heating surface/h,7.966,lb/lb,0.01962,0.03407
+H9s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,9.009,lb/ft2 heating surface/h,6.997,lb/lb,0.01962,0.03405
+H9s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,11.01,lb/ft2 heating surface/h,6.015,lb/lb,0.01962,0.03397
+H9s,fig6,curve,equiv_evap_per_lb_dry_coal,equiv_evap_rate,13.17,lb/ft2 heating surface/h,4.992,lb/lb,0.01962,0.03385
+L1s,fig7,point,boiler_efficiency,water_evaporated,10787,lb/h,80.27,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,12842,lb/h,76.88,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,12889,lb/h,83.19,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,14476,lb/h,78.11,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,14710,lb/h,78.87,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,20874,lb/h,78.05,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,21621,lb/h,77.41,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,22648,lb/h,77.81,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,23022,lb/h,71.45,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,23956,lb/h,68.42,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,24143,lb/h,69.23,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,30540,lb/h,68.65,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,31614,lb/h,67.19,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,37498,lb/h,60.36,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,38712,lb/h,65.73,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,40160,lb/h,64.8,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,41328,lb/h,66.26,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,42635,lb/h,62.99,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,44690,lb/h,65.5,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,45437,lb/h,60.77,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,47632,lb/h,55.45,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,55430,lb/h,56.8,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,58979,lb/h,45.53,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,59166,lb/h,44.71,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,17698,lb/h,77.93,percent,153.1,0.1947
+L1s,fig7,point,boiler_efficiency,water_evaporated,30447,lb/h,69.35,percent,241.5,0.3041
+L1s,fig7,point,boiler_efficiency,water_evaporated,43709,lb/h,61,percent,153.1,0.1947
+L1s,fig7,point,boiler_efficiency,water_evaporated,55897,lb/h,56.39,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,57345,lb/h,51.02,percent,93.31,0.1221
+L1s,fig7,point,boiler_efficiency,water_evaporated,58746,lb/h,50.84,percent,241.5,0.3041
+L1s,fig7,curve,boiler_efficiency,water_evaporated,8546,lb/h,84.18,percent,93.31,0.1859
+L1s,fig7,curve,boiler_efficiency,water_evaporated,19987,lb/h,76.59,percent,93.31,0.186
+L1s,fig7,curve,boiler_efficiency,water_evaporated,30027,lb/h,69.87,percent,93.31,0.1861
+L1s,fig7,curve,boiler_efficiency,water_evaporated,40020,lb/h,63.22,percent,93.31,0.1862
+L1s,fig7,curve,boiler_efficiency,water_evaporated,50024,lb/h,56.53,percent,93.31,0.1864
+L1s,fig7,curve,boiler_efficiency,water_evaporated,60064,lb/h,49.76,percent,93.31,0.1851
+L1s,fig7,curve,boiler_efficiency,water_evaporated,61781,lb/h,48.62,percent,93.31,0.1849
+H9s,fig7,curve,boiler_efficiency,water_evaporated,8546,lb/h,81.14,percent,93.31,0.1982
+H9s,fig7,curve,boiler_efficiency,water_evaporated,9993,lb/h,79.86,percent,93.31,0.1988
+H9s,fig7,curve,boiler_efficiency,water_evaporated,20033,lb/h,70.29,percent,93.31,0.2113
+H9s,fig7,curve,boiler_efficiency,water_evaporated,23365,lb/h,66.45,percent,93.31,0.2227
+H9s,fig7,curve,boiler_efficiency,water_evaporated,26701,lb/h,61.97,percent,93.31,0.2457
+H9s,fig7,curve,boiler_efficiency,water_evaporated,30126,lb/h,56.29,percent,93.31,0.292
+H9s,fig7,curve,boiler_efficiency,water_evaporated,32243,lb/h,51.26,percent,93.31,0.3963
+H9s,fig7,curve,boiler_efficiency,water_evaporated,33389,lb/h,47.16,percent,93.31,0.7428
+H9s,fig7,curve,boiler_efficiency,water_evaporated,33996,lb/h,42.55,percent,93.31,0.9029
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,357.2,hp,3.099,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,539.4,hp,2.38,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,541.7,hp,2.596,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,658.4,hp,2.386,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,775.2,hp,2.076,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,903.6,hp,2.193,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,1058,hp,2.988,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,1153,hp,2.193,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,1289,hp,2.392,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,1317,hp,2.006,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,1632,hp,2.392,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,1896,hp,2.895,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,1992,hp,2.69,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,2127,hp,2.585,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,2162,hp,2.591,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,2305,hp,2.801,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,2333,hp,2.591,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,2403,hp,4.211,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,2426,hp,2.515,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,2489,hp,3.684,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,2515,hp,2.69,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,2606,hp,4.52,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,2755,hp,4.415,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,2790,hp,3.199,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,2811,hp,3.69,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,2839,hp,3.216,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,950.3,hp,2.503,lb/hp-h,4.028,0.009516
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,1109,hp,2.48,lb/hp-h,7.282,0.01793
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,1672,hp,2.474,lb/hp-h,7.282,0.01793
+L1s,fig8,point,dry_coal_per_ihp_hour,indicated_horsepower,2498,hp,3.205,lb/hp-h,7.282,0.01793
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,186,hp,3.053,lb/hp-h,4.028,0.01589
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,499.3,hp,2.787,lb/hp-h,4.028,0.01571
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,801.5,hp,2.599,lb/hp-h,4.028,0.01535
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,999.3,hp,2.515,lb/hp-h,4.028,0.01519
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,1200,hp,2.474,lb/hp-h,4.028,0.0151
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,1401,hp,2.459,lb/hp-h,4.028,0.01508
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,1602,hp,2.482,lb/hp-h,4.028,0.01513
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,1800,hp,2.544,lb/hp-h,4.028,0.01528
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,2001,hp,2.652,lb/hp-h,4.028,0.01556
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,2200,hp,2.821,lb/hp-h,4.028,0.01618
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,2399,hp,3.068,lb/hp-h,4.028,0.01762
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,2499,hp,3.227,lb/hp-h,4.028,0.01866
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,2601,hp,3.427,lb/hp-h,4.028,0.01972
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,2756,hp,3.793,lb/hp-h,4.028,0.02163
+L1s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,2910,hp,4.244,lb/hp-h,4.028,0.02277
+H9s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,343.1,hp,2.512,lb/hp-h,4.028,0.01518
+H9s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,499.5,hp,2.462,lb/hp-h,4.028,0.01513
+H9s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,700.5,hp,2.444,lb/hp-h,4.028,0.01508
+H9s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,999.3,hp,2.491,lb/hp-h,4.028,0.01516
+H9s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,1200,hp,2.561,lb/hp-h,4.028,0.0154
+H9s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,1401,hp,2.708,lb/hp-h,4.028,0.01618
+H9s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,1601,hp,2.967,lb/hp-h,4.028,0.0183
+H9s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,1728,hp,3.228,lb/hp-h,4.028,0.02103
+H9s,fig8,curve,dry_coal_per_ihp_hour,indicated_horsepower,1852,hp,3.591,lb/hp-h,4.028,0.0228
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,357.2,hp,24.91,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,553.4,hp,23.14,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,663.1,hp,21.99,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,777.5,hp,18.43,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,910.6,hp,19.52,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,955,hp,21.66,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,1048,hp,22.13,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,1149,hp,18.29,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,1289,hp,18.62,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,1303,hp,17.14,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,1634,hp,18.65,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,1896,hp,19.49,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,2127,hp,19.33,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,2160,hp,18.62,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,2337,hp,18.15,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,2440,hp,18.32,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,2519,hp,17.75,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,2613,hp,22.51,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,2746,hp,21.47,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,2793,hp,19.8,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,2814,hp,20.65,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,2839,hp,19.56,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,541.7,hp,23.52,lb/hp-h,7.174,0.07483
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,1116,hp,20.44,lb/hp-h,11.78,0.1203
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,1669,hp,18.86,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,1992,hp,19.19,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,2307,hp,18.95,lb/hp-h,7.174,0.07483
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,2491,hp,19.12,lb/hp-h,3.831,0.04306
+L1s,fig9,point,superheated_steam_per_ihp_hour,indicated_horsepower,2403,hp,23.92,lb/hp-h,7.174,0.07483
+L1s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,203.1,hp,24.65,lb/hp-h,3.831,0.07203
+L1s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,500.7,hp,22.98,lb/hp-h,3.831,0.0706
+L1s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,800.9,hp,21.57,lb/hp-h,3.831,0.06851
+L1s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,1000,hp,20.79,lb/hp-h,3.831,0.06728
+L1s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,1301,hp,19.85,lb/hp-h,3.831,0.06574
+L1s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,1502,hp,19.38,lb/hp-h,3.831,0.06482
+L1s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,1700,hp,19.06,lb/hp-h,3.831,0.06415
+L1s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,2001,hp,18.87,lb/hp-h,3.831,0.06384
+L1s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,2202,hp,18.88,lb/hp-h,3.831,0.06389
+L1s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,2500,hp,19.3,lb/hp-h,3.831,0.06553
+L1s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,2701,hp,19.96,lb/hp-h,3.831,0.06794
+L1s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,2902,hp,20.86,lb/hp-h,3.831,0.07025
+L1s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,3031,hp,21.54,lb/hp-h,3.831,0.07098
+H9s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,345.6,hp,22.67,lb/hp-h,3.831,0.07708
+H9s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,600.1,hp,20.79,lb/hp-h,3.831,0.07478
+H9s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,799.7,hp,19.54,lb/hp-h,3.831,0.07187
+H9s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,1001,hp,18.56,lb/hp-h,3.831,0.06825
+H9s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,1200,hp,17.93,lb/hp-h,3.831,0.06507
+H9s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,1401,hp,17.67,lb/hp-h,3.831,0.06386
+H9s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,1600,hp,17.85,lb/hp-h,3.831,0.06517
+H9s,fig9,curve,superheated_steam_per_ihp_hour,indicated_horsepower,1819,hp,18.71,lb/hp-h,3.831,0.06812
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,1165,lb/h,362.6,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,1717,lb/h,809.7,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,2077,lb/h,925.8,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,2486,lb/h,1160,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,2642,lb/h,1315,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,3158,lb/h,1061,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,4191,lb/h,1673,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,5404,lb/h,2001,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,5572,lb/h,2137,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,5608,lb/h,1902,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,6076,lb/h,2337,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,6112,lb/h,2436,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,6436,lb/h,2311,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,6773,lb/h,2511,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,7913,lb/h,2490,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,8838,lb/h,2792,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,8982,lb/h,2838,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,10087,lb/h,2407,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,11888,lb/h,2618,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,12248,lb/h,2746,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,1261,lb/h,502.8,hp,61.38,12.16
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,1429,lb/h,543.9,hp,38.21,7.379
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,1357,lb/h,580.1,hp,22.06,3.875
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,1573,lb/h,681.6,hp,61.38,12.16
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,2390,lb/h,971.7,hp,38.21,7.379
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,2786,lb/h,1126,hp,38.21,7.379
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,3086,lb/h,1305,hp,38.21,7.379
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,3927,lb/h,1639,hp,61.38,12.16
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,5548,lb/h,2171,hp,38.21,7.379
+L1s,fig10,point,indicated_horsepower,dry_coal_fired,10471,lb/h,2809,hp,38.21,7.379
+L1s,fig10,curve,indicated_horsepower,dry_coal_fired,1009,lb/h,333.6,hp,22.06,17.36
+L1s,fig10,curve,indicated_horsepower,dry_coal_fired,2027,lb/h,862.5,hp,22.06,15.76
+L1s,fig10,curve,indicated_horsepower,dry_coal_fired,3002,lb/h,1293,hp,22.06,13.54
+L1s,fig10,curve,indicated_horsepower,dry_coal_fired,3983,lb/h,1672,hp,22.06,12.38
+L1s,fig10,curve,indicated_horsepower,dry_coal_fired,5002,lb/h,2009,hp,22.06,10.98
+L1s,fig10,curve,indicated_horsepower,dry_coal_fired,6009,lb/h,2276,hp,22.06,9.395
+L1s,fig10,curve,indicated_horsepower,dry_coal_fired,6989,lb/h,2480,hp,22.06,8.195
+L1s,fig10,curve,indicated_horsepower,dry_coal_fired,8006,lb/h,2636,hp,22.06,7.32
+L1s,fig10,curve,indicated_horsepower,dry_coal_fired,9002,lb/h,2741,hp,22.06,6.645
+L1s,fig10,curve,indicated_horsepower,dry_coal_fired,10003,lb/h,2794,hp,22.06,6.242
+L1s,fig10,curve,indicated_horsepower,dry_coal_fired,10519,lb/h,2798,hp,22.06,6.208
+L1s,fig10,curve,indicated_horsepower,dry_coal_fired,11011,lb/h,2782,hp,22.06,6.407
+L1s,fig10,curve,indicated_horsepower,dry_coal_fired,12011,lb/h,2689,hp,22.06,7.31
+L1s,fig10,curve,indicated_horsepower,dry_coal_fired,12152,lb/h,2669,hp,22.06,7.39
+H9s,fig10,curve,indicated_horsepower,dry_coal_fired,876.6,lb/h,406.1,hp,22.06,13.81
+H9s,fig10,curve,indicated_horsepower,dry_coal_fired,2035,lb/h,860.7,hp,22.06,12.66
+H9s,fig10,curve,indicated_horsepower,dry_coal_fired,3061,lb/h,1188,hp,22.06,10.51
+H9s,fig10,curve,indicated_horsepower,dry_coal_fired,3994,lb/h,1434,hp,22.06,8.892
+H9s,fig10,curve,indicated_horsepower,dry_coal_fired,4981,lb/h,1628,hp,22.06,7.945
+H9s,fig10,curve,indicated_horsepower,dry_coal_fired,6236,lb/h,1802,hp,22.06,7.476
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,266.2,hp,31.88,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,361.9,hp,34.59,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,420.3,hp,34.02,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,448.3,hp,28.3,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,530,hp,27.19,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,747.2,hp,23.61,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,910.6,hp,25.01,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,931.6,hp,22.64,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,936.3,hp,23.66,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,950.3,hp,24.79,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,1130,hp,21.4,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,1786,hp,21.5,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,1915,hp,21.52,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,2048,hp,21.4,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,2113,hp,20.17,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,2127,hp,20.95,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,2218,hp,20.24,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,2265,hp,20.98,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,2272,hp,25.32,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,2459,hp,23.99,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,2524,hp,23.44,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,847.6,hp,24.49,lb/hp-h,4.051,0.04797
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,1441,hp,21.19,lb/hp-h,7.294,0.07807
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,1511,hp,20.81,lb/hp-h,7.294,0.07807
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,1789,hp,20.74,lb/hp-h,7.294,0.07807
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,1936,hp,20.72,lb/hp-h,7.294,0.07807
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,2484,hp,22.28,lb/hp-h,7.294,0.07807
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,2512,hp,22.26,lb/hp-h,7.294,0.07807
+L1s,fig11,point,superheated_steam_per_dhp_hour,dynamometer_horsepower,2561,hp,22.73,lb/hp-h,7.294,0.07807
+L1s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,238.3,hp,34.7,lb/hp-h,4.051,0.1691
+L1s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,353.4,hp,31.8,lb/hp-h,4.051,0.1508
+L1s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,498.7,hp,29.03,lb/hp-h,4.051,0.118
+L1s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,697.8,hp,26.17,lb/hp-h,4.051,0.09824
+L1s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,998.6,hp,23.39,lb/hp-h,4.051,0.08088
+L1s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,1202,hp,22.12,lb/hp-h,4.051,0.0741
+L1s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,1401,hp,21.29,lb/hp-h,4.051,0.06988
+L1s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,1602,hp,20.83,lb/hp-h,4.051,0.06795
+L1s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,1800,hp,20.72,lb/hp-h,4.051,0.06746
+L1s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,2001,hp,20.92,lb/hp-h,4.051,0.068
+L1s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,2201,hp,21.34,lb/hp-h,4.051,0.06945
+L1s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,2402,hp,22.07,lb/hp-h,4.051,0.07232
+L1s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,2657,hp,23.44,lb/hp-h,4.051,0.07469
+H9s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,231.6,hp,29.59,lb/hp-h,4.051,0.1035
+H9s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,497.9,hp,26.01,lb/hp-h,4.051,0.09546
+H9s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,795.9,hp,23.12,lb/hp-h,4.051,0.08133
+H9s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,999.3,hp,21.85,lb/hp-h,4.051,0.07421
+H9s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,1200,hp,21.05,lb/hp-h,4.051,0.06913
+H9s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,1401,hp,20.81,lb/hp-h,4.051,0.0675
+H9s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,1507,hp,20.92,lb/hp-h,4.051,0.06854
+H9s,fig11,curve,superheated_steam_per_dhp_hour,dynamometer_horsepower,1628,hp,21.3,lb/hp-h,4.051,0.06958
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,268.5,hp,3.986,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,366.6,hp,3.781,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,424.9,hp,3.687,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,439,hp,2.885,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,518.3,hp,3.096,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,744.8,hp,2.692,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,845.2,hp,2.792,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,929.3,hp,2.686,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,936.3,hp,2.804,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,943.3,hp,3.295,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,1130,hp,2.692,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,1438,hp,2.704,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,1791,hp,3.102,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,1943,hp,2.798,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,2050,hp,3.114,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,2106,hp,2.921,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,2132,hp,2.903,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,2223,hp,3.003,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,2272,hp,4.413,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,2468,hp,4.805,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,2512,hp,3.611,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,2531,hp,4.811,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,924.6,hp,2.973,lb/hp-h,7.515,0.01914
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,1511,hp,2.786,lb/hp-h,7.515,0.01914
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,1789,hp,2.985,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,1912,hp,2.903,lb/hp-h,4.435,0.01163
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,2270,hp,3.5,lb/hp-h,7.515,0.01914
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,2561,hp,4.097,lb/hp-h,7.515,0.01914
+L1s,fig12,point,dry_coal_per_dhp_hour,dynamometer_horsepower,2494,hp,3.5,lb/hp-h,4.435,0.01163
+L1s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,186.2,hp,3.872,lb/hp-h,4.435,0.01893
+L1s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,499.1,hp,3.375,lb/hp-h,4.435,0.01832
+L1s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,800.1,hp,3.026,lb/hp-h,4.435,0.01735
+L1s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,999.3,hp,2.88,lb/hp-h,4.435,0.01687
+L1s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,1200,hp,2.792,lb/hp-h,4.435,0.01659
+L1s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,1401,hp,2.763,lb/hp-h,4.435,0.0165
+L1s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,1601,hp,2.798,lb/hp-h,4.435,0.01663
+L1s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,1800,hp,2.903,lb/hp-h,4.435,0.01709
+L1s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,2001,hp,3.096,lb/hp-h,4.435,0.01791
+L1s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,2203,hp,3.378,lb/hp-h,4.435,0.01918
+L1s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,2407,hp,3.756,lb/hp-h,4.435,0.02055
+L1s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,2673,hp,4.401,lb/hp-h,4.435,0.0214
+H9s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,221.5,hp,3.199,lb/hp-h,4.435,0.01685
+H9s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,500.2,hp,3.046,lb/hp-h,4.435,0.01665
+H9s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,800.7,hp,3,lb/hp-h,4.435,0.01651
+H9s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,998.6,hp,3.058,lb/hp-h,4.435,0.0168
+H9s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,1196,hp,3.231,lb/hp-h,4.435,0.01795
+H9s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,1392,hp,3.558,lb/hp-h,4.435,0.02168
+H9s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,1500,hp,3.82,lb/hp-h,4.435,0.0238
+H9s,fig12,curve,dry_coal_per_dhp_hour,dynamometer_horsepower,1634,hp,4.232,lb/hp-h,4.435,0.02458
+L1s,fig13,curve,drawbar_pull,speed,0,mph,59036,lb,0.07879,122.1
+L1s,fig13,curve,drawbar_pull,speed,4.997,mph,59036,lb,0.07879,122.1
+L1s,fig13,curve,drawbar_pull,speed,7.003,mph,58943,lb,0.07879,122.5
+L1s,fig13,curve,drawbar_pull,speed,8.005,mph,58709,lb,0.07879,123.9
+L1s,fig13,curve,drawbar_pull,speed,9.993,mph,57584,lb,0.07879,129.2
+L1s,fig13,curve,drawbar_pull,speed,12.52,mph,55356,lb,0.07879,135.1
+L1s,fig13,curve,drawbar_pull,speed,15.01,mph,52617,lb,0.07879,140.5
+L1s,fig13,curve,drawbar_pull,speed,17.49,mph,49307,lb,0.07879,146.6
+L1s,fig13,curve,drawbar_pull,speed,20,mph,45645,lb,0.07879,151.3
+L1s,fig13,curve,drawbar_pull,speed,22.49,mph,41691,lb,0.07879,150.6
+L1s,fig13,curve,drawbar_pull,speed,25.01,mph,38139,lb,0.07879,145.7
+L1s,fig13,curve,drawbar_pull,speed,27.51,mph,34973,lb,0.07879,139.6
+L1s,fig13,curve,drawbar_pull,speed,30.03,mph,32329,lb,0.07879,133
+L1s,fig13,curve,drawbar_pull,speed,31.71,mph,30971,lb,0.07879,130.9
+H9s,fig13,curve,drawbar_pull,speed,0,mph,51305,lb,0.07879,122.1
+H9s,fig13,curve,drawbar_pull,speed,4.994,mph,51235,lb,0.07879,124.7
+H9s,fig13,curve,drawbar_pull,speed,7.522,mph,49770,lb,0.07879,136.2
+H9s,fig13,curve,drawbar_pull,speed,10,mph,46123,lb,0.07879,152.3
+H9s,fig13,curve,drawbar_pull,speed,12.54,mph,41895,lb,0.07879,154.3
+H9s,fig13,curve,drawbar_pull,speed,15.01,mph,37999,lb,0.07879,150.6
+H9s,fig13,curve,drawbar_pull,speed,17.5,mph,34278,lb,0.07879,148.4
+H9s,fig13,curve,drawbar_pull,speed,20.01,mph,30783,lb,0.07879,145.4
+H9s,fig13,curve,drawbar_pull,speed,22.51,mph,27550,lb,0.07879,141.4
+H9s,fig13,curve,drawbar_pull,speed,25.01,mph,24692,lb,0.07879,136.9
+H9s,fig13,curve,drawbar_pull,speed,27.49,mph,22192,lb,0.07879,133.3
+H9s,fig13,curve,drawbar_pull,speed,30.03,mph,20100,lb,0.07879,129
+H9s,fig13,curve,drawbar_pull,speed,31.71,mph,19070,lb,0.07879,127.3

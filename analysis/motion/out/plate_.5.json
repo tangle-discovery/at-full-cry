@@ -1,0 +1,52 @@
+{
+ "body": "plate",
+ "points": 7085,
+ "tets": 28541,
+ "dof": 140637,
+ "volume": 380.4,
+ "cases": {
+  "pull": {
+   "zones": {
+    "round the hole": {
+     "pull": 23076,
+     "at": [
+      0.2,
+      0.0,
+      2.5
+     ],
+     "pull_beyond": 21507,
+     "squeeze": -8437,
+     "squeeze_at": [
+      -2.5,
+      -0.1,
+      -0.0
+     ],
+     "mises": 22444
+    },
+    "full section": {
+     "pull": 6254,
+     "at": [
+      -7.7,
+      -0.5,
+      -5.0
+     ],
+     "pull_beyond": 6073,
+     "squeeze": -69,
+     "squeeze_at": [
+      16.5,
+      -0.5,
+      -5.0
+     ],
+     "mises": 6257
+    }
+   },
+   "moves_in": 0.1124,
+   "soft_spring_lb": [
+    0,
+    0,
+    0
+   ],
+   "rests": {}
+  }
+ }
+}

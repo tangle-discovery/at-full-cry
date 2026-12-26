@@ -1,0 +1,44 @@
+{
+ "shot": "front",
+ "commit": "4fbe4dbf8fbef991303460dfd99da6d55bdc09c7",
+ "machine": {
+  "pieces": 39335,
+  "shapes": 12627,
+  "triangles": 14502868,
+  "sha256": "0e5ce52e529c4d56ac7885a4f1843770579872dfda2cae2446207668466b047b"
+ },
+ "cut_from": null,
+ "painted": "steam and smoke are painted: their shape, thickness and drift are chosen by eye. Their places are read from the solids",
+ "water": null,
+ "pieces_in_scene": 35006,
+ "camera": {
+  "sky": "autumn_field_puresky",
+  "turn": 26.0,
+  "ev": 0.5,
+  "curve": 0.5,
+  "fill": 0.5,
+  "steam": true,
+  "sun": 4.0,
+  "az": -62.0,
+  "el": 28.0,
+  "eye": [
+   10.9,
+   -3.1,
+   1.75
+  ],
+  "aim": [
+   5.9,
+   -0.25,
+   2.7
+  ],
+  "mm": 42,
+  "asp": 1.7777777777777777,
+  "stop": 8.0
+ },
+ "curve": 0.5,
+ "fill": 0.5,
+ "width": 3840,
+ "height": 2160,
+ "samples": 512,
+ "seconds": 177.1
+}

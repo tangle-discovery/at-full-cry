@@ -1,0 +1,4 @@
+// @ / ~ : = are kept out too: with them chance text reads like a mail address or a key, and Disco refuses the page.
+// bytes as text for an HTML file: 7 bits to a byte, an eighth over instead of the quarter of text91. Three characters may not stand in a page's data (0 and 13 are changed by the reader, 60 could close the element):
+// each of them goes together with the 7 bits after it into one character of two bytes, so nothing is lost by it. Read by src/bytes.js
+export function text7(b){ const n=Math.ceil(b.length*8/7), at=i=>{ const p=i*7, q=p>>>3; return ((b[q]|(b[q+1]||0)<<8)>>>(p&7))&127; }, bad={0:0,13:1,60:2,64:3,47:4,126:5,58:6,61:7}, o=[]; let s=[]; for(let i=0;i<n;i++){ const v=at(i); s.push(v in bad?128+bad[v]*128+(++i<n?at(i):0):v); if(s.length>8000){ o.push(String.fromCharCode(...s)); s=[]; } } o.push(String.fromCharCode(...s)); return o.join(''); }

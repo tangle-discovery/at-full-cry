@@ -1,0 +1,283 @@
+{
+ "frame": {
+  "file": "frame.stpz",
+  "bytes": 1591299,
+  "plain": 6741431,
+  "pieces": 1122,
+  "bodies": 413,
+  "triangles": 231888,
+  "volume_in3": 143997.83,
+  "box_in": [
+   -297.45,
+   -58.5,
+   14.8,
+   257.5,
+   58.5,
+   93.8335
+  ]
+ },
+ "cab": {
+  "file": "cab.stpz",
+  "bytes": 5247693,
+  "plain": 22400532,
+  "pieces": 3672,
+  "bodies": 812,
+  "triangles": 727230,
+  "volume_in3": 44208.74,
+  "box_in": [
+   -339.48,
+   -65.8221,
+   16.4,
+   -222.18,
+   65.8221,
+   176.2996
+  ]
+ },
+ "frontend": {
+  "file": "frontend.stpz",
+  "bytes": 1978154,
+  "plain": 8169817,
+  "pieces": 1782,
+  "bodies": 485,
+  "triangles": 273152,
+  "volume_in3": 34902.85,
+  "box_in": [
+   -224.775,
+   -60.0,
+   5.8062,
+   291.3922,
+   60.14,
+   116.1
+  ]
+ },
+ "trucks": {
+  "file": "trucks.stpz",
+  "bytes": 2232137,
+  "plain": 9003308,
+  "pieces": 814,
+  "bodies": 460,
+  "triangles": 322896,
+  "volume_in3": 91102.22,
+  "box_in": [
+   -250.75,
+   -49.5583,
+   -1.06,
+   246.4725,
+   49.5583,
+   52.0
+  ]
+ },
+ "rods": {
+  "file": "rods.stpz",
+  "bytes": 1829015,
+  "plain": 7070345,
+  "pieces": 454,
+  "bodies": 310,
+  "triangles": 257650,
+  "volume_in3": 26318.64,
+  "box_in": [
+   -101.4806,
+   -54.4375,
+   14.8789,
+   161.125,
+   54.4375,
+   67.075
+  ]
+ },
+ "valvegear": {
+  "file": "valvegear.stpz",
+  "bytes": 2029688,
+  "plain": 7934027,
+  "pieces": 924,
+  "bodies": 499,
+  "triangles": 287406,
+  "volume_in3": 11782.63,
+  "box_in": [
+   -229.64,
+   -60.1725,
+   22.0196,
+   153.7058,
+   60.1725,
+   112.0004
+  ]
+ },
+ "firebox": {
+  "file": "firebox.stpz",
+  "bytes": 13728531,
+  "plain": 68454689,
+  "pieces": 10031,
+  "bodies": 6539,
+  "triangles": 2155500,
+  "volume_in3": 259149.59,
+  "box_in": [
+   -273.2034,
+   -51.9247,
+   12.5314,
+   166.5,
+   54.775,
+   166.8675
+  ]
+ },
+ "mountings": {
+  "file": "mountings.stpz",
+  "bytes": 2812307,
+  "plain": 11018967,
+  "pieces": 1307,
+  "bodies": 932,
+  "triangles": 401982,
+  "volume_in3": 6805.85,
+  "box_in": [
+   -303.8,
+   -49.7516,
+   4.285,
+   247.99,
+   53.775,
+   179.9375
+  ]
+ },
+ "cylinders": {
+  "file": "cylinders.stpz",
+  "bytes": 4025631,
+  "plain": 15177165,
+  "pieces": 1330,
+  "bodies": 571,
+  "triangles": 526984,
+  "volume_in3": 106919.99,
+  "box_in": [
+   123.2432,
+   -63.1,
+   18.5367,
+   260.29,
+   63.1,
+   89.7443
+  ]
+ },
+ "smokebox": {
+  "file": "smokebox.stpz",
+  "bytes": 3322255,
+  "plain": 12497275,
+  "pieces": 1839,
+  "bodies": 410,
+  "triangles": 405260,
+  "volume_in3": 46968.14,
+  "box_in": [
+   146.348,
+   -59.21,
+   68.0275,
+   239.85,
+   59.21,
+   182.7396
+  ]
+ },
+ "tendertrucks": {
+  "file": "tendertrucks.stpz",
+  "bytes": 5116214,
+  "plain": 21448492,
+  "pieces": 3255,
+  "bodies": 1219,
+  "triangles": 758230,
+  "volume_in3": 182710.63,
+  "box_in": [
+   -674.3849,
+   -59.7,
+   -1.08,
+   -282.675,
+   59.3,
+   124.3
+  ]
+ },
+ "brakes": {
+  "file": "brakes.stpz",
+  "bytes": 3709871,
+  "plain": 14609656,
+  "pieces": 2039,
+  "bodies": 996,
+  "triangles": 519904,
+  "volume_in3": 35895.23,
+  "box_in": [
+   -286.89,
+   -63.8134,
+   7.1,
+   293.5318,
+   64.0712,
+   108.96
+  ]
+ },
+ "tender": {
+  "file": "tender.stpz",
+  "bytes": 6025990,
+  "plain": 26298394,
+  "pieces": 5317,
+  "bodies": 1510,
+  "triangles": 847602,
+  "volume_in3": 553098.65,
+  "box_in": [
+   -653.9,
+   -61.9989,
+   34.3,
+   -307.1922,
+   61.9989,
+   130.65
+  ]
+ },
+ "drivers": {
+  "file": "drivers.stpz",
+  "bytes": 7726186,
+  "plain": 28369842,
+  "pieces": 1189,
+  "bodies": 381,
+  "triangles": 925682,
+  "volume_in3": 132538.63,
+  "box_in": [
+   -124.0984,
+   -50.85,
+   -1.0984,
+   124.0984,
+   50.85,
+   81.0984
+  ]
+ },
+ "boiler": {
+  "file": "boiler.stpz",
+  "bytes": 6845825,
+  "plain": 25930259,
+  "pieces": 2864,
+  "bodies": 1256,
+  "triangles": 848222,
+  "volume_in3": 237416.65,
+  "box_in": [
+   -235.7298,
+   -50.4341,
+   44.3689,
+   165.85,
+   48.482,
+   179.6596
+  ]
+ },
+ "backhead": {
+  "file": "backhead.stpz",
+  "bytes": 3555291,
+  "plain": 13347072,
+  "pieces": 1396,
+  "bodies": 927,
+  "triangles": 483196,
+  "volume_in3": 8948.8,
+  "box_in": [
+   -292.6,
+   -56.9402,
+   49.2075,
+   -210.375,
+   55.8404,
+   173.6675
+  ]
+ },
+ "k4s_1737": {
+  "file": "k4s_1737.stpz",
+  "bytes": 71809752,
+  "plain": 299712334,
+  "pieces": 39335,
+  "bodies": 17720,
+  "triangles": 9972784,
+  "volume_in3": 1922765.08
+ }
+}

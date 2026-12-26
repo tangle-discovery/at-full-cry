@@ -1,0 +1,1 @@
+export PYTHONPATH=$PWD/flow/lib/gpu WARP_CACHE_PATH=$PWD/flowrun/warpcache; cd flow; python crack_grid.py 2>&1 | grep --line-buffered -v "Warp\|layer"; python gas3d_test.py crack shut mixed 2>&1 | grep --line-buffered -v "Warp\|layer"

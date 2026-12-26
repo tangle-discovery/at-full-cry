@@ -1,0 +1,75 @@
+{
+ "shot": "cutaway",
+ "commit": "4fbe4dbf8fbef991303460dfd99da6d55bdc09c7",
+ "machine": {
+  "pieces": 26669,
+  "shapes": 10085,
+  "triangles": 9980334,
+  "sha256": "76a5062615b917948f4e0e2d8d685065e283c19b91a6378cf041c230f175809c"
+ },
+ "cut_from": {
+  "pieces": 39335,
+  "shapes": 12627,
+  "triangles": 14502868,
+  "sha256": "0e5ce52e529c4d56ac7885a4f1843770579872dfda2cae2446207668466b047b"
+ },
+ "painted": null,
+ "water": {
+  "level_in": 149.8,
+  "corners": [
+   9,
+   128
+  ],
+  "taken_from": "the sheets of dense/out"
+ },
+ "pieces_in_scene": 26669,
+ "camera": {
+  "sky": "autumn_field_puresky",
+  "turn": 26.0,
+  "ev": 0.5,
+  "curve": 0.4,
+  "fill": 0.5,
+  "steam": false,
+  "sun": 4.0,
+  "az": -62.0,
+  "el": 28.0,
+  "eye": [
+   7.6,
+   -17.5,
+   3.6
+  ],
+  "aim": [
+   -1.35,
+   0.0,
+   2.15
+  ],
+  "mm": 36,
+  "asp": 2.0,
+  "stop": 11.0,
+  "folder": "dense/out_cut",
+  "closed": false,
+  "cut": true,
+  "water": true,
+  "board": [
+   [
+    2.5,
+    -13.0,
+    5.5
+   ],
+   [
+    -1.0,
+    0,
+    2.6
+   ],
+   16,
+   5,
+   1050
+  ]
+ },
+ "curve": 0.4,
+ "fill": 0.5,
+ "width": 3840,
+ "height": 1920,
+ "samples": 512,
+ "seconds": 214.1
+}

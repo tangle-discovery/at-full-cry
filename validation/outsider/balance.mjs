@@ -1,0 +1,9 @@
+// Mass and energy over whole turns, cylinder model. node validation/outsider/balance.mjs
+// First law on the steam: H in = H out + card work + heat to walls + change stored. Walls: does the metal give back what it took?
+import {Engine} from '../../physics/engine.mjs'; import {K4S,CAL} from '../../physics/params.mjs'; import * as S from '../../physics/steam.mjs';
+export function balance(cut,rpm,N=1440,warm=8,turns=2,sh=119){ const e=new Engine(K4S,CAL); e.setCutoff(cut); const p=(201.3+14.4)*S.psi, T=S.Tsat(p)+sh, sup={p,T,K:CAL.kPipe,open:1}, om=rpm*2*Math.PI/60, dt=2*Math.PI/om/N;
+  for(let i=0;i<warm*N;i++) e.step(dt,om,sup); const st=()=>[...e.c,e.s,e.e].reduce((a,q)=>[a[0]+q.m,a[1]+q.U],[0,0]); const a=st(), tw=[...e.Tw]; e.zero();
+  let Hin=0,Hout=0,wet=0,minX=1e9,Qnet=0; const hin=S.hOf(p,T);
+  for(let i=0;i<turns*N;i++){ const x=[e.e.U,e.e.m,e.e.p,e.e.v], m0=e.mEx, tw0=e.Tw.reduce((s,v)=>s+v,0); const mi=e.step(dt,om,sup); Hin+=mi*dt*hin; Hout+=(e.mEx-m0)*(x[0]/x[1]+x[2]*x[3]); Qnet+=(e.Tw.reduce((s,v)=>s+v,0)-tw0)*9000; for(const q of e.c){ const d=q.T-S.Tsat(q.p); if(d<0) wet++; minX=Math.min(minX,d); } }
+  const b=st(); return {cut,rpm,ihp:e.W/(turns*N*dt)/745.7,mIn:e.mBoil,mOut:e.mEx,dm:b[0]-a[0],Hin,Hout,W:e.W,Q:Qnet,dU:b[1]-a[1],err:(Hin-Hout-e.W-Qnet-(b[1]-a[1])),wetShare:wet/(4*turns*N),minX,dTw:e.Tw.map((v,i)=>v-tw[i]),Tw:e.Tw}; }
+if(process.argv[1].endsWith('balance.mjs')) for(const [c,r] of [[60.3,199],[25,240],[15,120],[45,199]]) for(const N of [720,1440,5760]){ const o=balance(c,r,N); console.log(`cut ${c}% ${r} rpm N${N}: ihp ${o.ihp.toFixed(0)} mass in-out-stored ${(100*(o.mIn-o.mOut-o.dm)/o.mIn).toFixed(3)}%  energy residual ${(100*o.err/o.W).toFixed(2)}% of card work, wall heat ${(100*o.Q/o.W).toFixed(2)}% of work, below saturation ${(100*o.wetShare).toFixed(0)}% of the time by up to ${(-o.minX).toFixed(0)} K, wall drift ${o.dTw.map(x=>x.toFixed(2))} K in 2 turns, walls ${o.Tw.map(x=>x.toFixed(0))}`); }

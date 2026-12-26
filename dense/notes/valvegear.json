@@ -1,0 +1,1043 @@
+[
+ {
+  "names": [
+   "return crank",
+   "return crank milled flute"
+  ],
+  "title": "Return crank",
+  "surprise": "It is a crank set on the end of a crank.",
+  "does": "Clamped to the main pin, it goes round a quarter turn from it and gives the valve gear its motion.",
+  "fails": "By our sum a slip of 3 degrees changes the lead by about .15 inch, more in one gear and less in the other. The beats on that side then come up to 3 degrees off.",
+  "basis": "computed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 402",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n409"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVII",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n17"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "p. 295",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n4"
+   }
+  ],
+  "made": "A drop forging, heat treated. Assumed: bored and slotted, its arm fluted on both sides on a mill.",
+  "size_from": "Its pin runs in a 15 inch circle: Engineering, 29 Sept. 1916, plate XXVI. Form from plate XXVII, figs. 181 to 183, drawn there with the pin of the L1s: head 10 inches across and 2 3/4 thick, arm 2 thick with a web of 1/2."
+ },
+ {
+  "names": [
+   "return crank key",
+   "return crank clamp bolt",
+   "return crank clamp bolt washer",
+   "return crank clamp bolt nut",
+   "return crank clamp bolt cotter"
+  ],
+  "title": "What keeps the return crank from turning",
+  "does": "The bolt squeezes the split head on to the pin and lies half in a groove cut across it. The key keeps its angle.",
+  "fails": "Our reasoning: if this bolt loosens, the crank can shift and the engine goes lame.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVII",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n17"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "p. 295",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n4"
+   }
+  ],
+  "made": "Assumed: forged from bar, turned on the shank, thread cut. Checked with a ring gauge.",
+  "size_from": "Bolt 1 3/8 inches, scaled from Engineering, 29 Sept. 1916, plate XXVII, figs. 181 to 183. Place of the key and its washer assumed."
+ },
+ {
+  "names": [
+   "eccentric rod",
+   "eccentric rod fluted web"
+  ],
+  "title": "Eccentric rod",
+  "surprise": "It has kept the name of a thing this engine does not have. There is no eccentric; a small crank drives it.",
+  "does": "It rocks the link, once to and fro for each turn of the wheel.",
+  "why": "The parts were made as light as possible, and this rod was fluted. An engineer of another builder, Baldwin, called the parts startlingly light.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., Feb. 1914 (sister class E6s)",
+    "p": "p. 67",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n10"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 163",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n8"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "p. 295",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n4"
+   }
+  ],
+  "fails": "Our reasoning: bent or of the wrong length, it makes the lead change with the reverse.",
+  "made": "Assumed: drop forged, fluted, bored to a jig 53 inches between the holes.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 16."
+ },
+ {
+  "names": [
+   "eccentric pin",
+   "eccentric pin collar",
+   "eccentric pin castle nut",
+   "eccentric pin cotter",
+   "eccentric pin oil plug",
+   "eccentric pin dowel"
+  ],
+  "title": "Pin at the return crank",
+  "does": "It carries the back end of the eccentric rod round a small circle.",
+  "fails": "Our reasoning: a little slack in each joint of the gear, and the valve opens late.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVII",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n17"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   }
+  ],
+  "made": "Assumed: turned from steel, hardened on the skin, ground to size.",
+  "size_from": "Pin 2 inches thick and 3 long in a loose bush of 2 3/8, with a loose collar: Engineering, 29 Sept. 1916, plate XXVII, figs. 182 to 185. Nut and dowel assumed."
+ },
+ {
+  "names": [
+   "eccentric rod big end bushing",
+   "big end oil cup",
+   "big end oil cup lid",
+   "big end bushing set screw",
+   "oil cup wick tube"
+  ],
+  "title": "Bush and oil cup at the back of the eccentric rod",
+  "does": "This joint of the gear turns full circle; the others only swing. It has the biggest oil cup of the gear.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   }
+  ],
+  "fails": "Our reasoning: dry, it heats, wears and spoils the valve timing.",
+  "made": "Assumed: cast in bronze, bored and turned, bored again after pressing in.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 16. Oil cup and screw assumed."
+ },
+ {
+  "names": [
+   "link foot pin",
+   "link foot pin washer",
+   "link foot pin castle nut",
+   "link foot pin cotter",
+   "link foot pin oil plug",
+   "link foot pin key",
+   "link foot bushing",
+   "link foot oil plug"
+  ],
+  "title": "Joint at the foot of the link",
+  "does": "The eccentric rod takes hold of the link here, below its pivot.",
+  "why": "The hole was bored from a templet laid in the slot of the link. Our reasoning: the lower the hole, the shorter the swing.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 82, p. 18",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n147"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   }
+  ],
+  "fails": "Our reasoning: slack here goes through the link to the valve.",
+  "made": "Assumed: turned from steel, hardened on the skin, ground to size.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 16. Nut, washer and key assumed."
+ },
+ {
+  "names": [
+   "link body"
+  ],
+  "title": "Link",
+  "surprise": "Forward or back, hard or easy: it all lies in where a block stands in this slot.",
+  "does": "It rocks about its middle. A block below the middle and one above it move opposite ways.",
+  "made": "The slot was planed to a curve and ground to a templet. The holes were then placed from it.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 82, p. 18",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n147"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 82, p. 5",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n134"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   }
+  ],
+  "fails": "Our reasoning: a worn slot makes the block knock and the valve hesitate.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 16. How far its foot stands behind the slot is worked out: 4.86 inches. The print gives 6 1/2 to the curve of the slot, and that can be read two ways.",
+  "learned": "With valves well set, the beats at a quarter cut-off still come 97 and 83 degrees apart on our solids, where 90 is even. By our sum the slant of the main rod makes most of that."
+ },
+ {
+  "names": [
+   "link outer side plate with trunnion",
+   "link inner side plate with trunnion",
+   "inner trunnion oil plug",
+   "link outer spacer block",
+   "link outer spacer ferrule",
+   "link inner spacer block",
+   "link inner spacer ferrule",
+   "link through bolt",
+   "link through bolt castle nut",
+   "link through bolt cotter"
+  ],
+  "title": "Side plates and trunnions of the link",
+  "does": "The two trunnions are the pivots the link rocks on. They stand on side plates, because the slot takes up the middle.",
+  "made": "Assumed: each plate forged in one with its trunnion, then turned. On the Atlantic engines a jig set in the slot placed both, so that they stood in one line.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 82, p. 20",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n149"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 82, p. 5",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n134"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   }
+  ],
+  "fails": "Our reasoning: trunnions out of line bind the link.",
+  "size_from": "Trunnions printed for this engine: 55 inches ahead of the main axle, 18 1/4 above it (Engineering, 29 Sept. 1916, plate XXVI). Plates and bolts assumed."
+ },
+ {
+  "names": [
+   "link block",
+   "link block bushing",
+   "die pin",
+   "die pin keeper taper pin",
+   "die pin oil plug"
+  ],
+  "title": "Link block",
+  "surprise": "Our reasoning: with the block in the middle of the link the engine will not go either way.",
+  "does": "It slides in the curved slot and hands on as much of the link's swing as the engineman asks for.",
+  "fails": "Our reasoning: it creeps a little in the slot at each turn, so it wears and must be hard.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 402",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n409"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 82, p. 5",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n134"
+   }
+  ],
+  "made": "Assumed: forged, ground to the curve of the slot, its hole bushed.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 16. Its length, 4.6 inches, is assumed."
+ },
+ {
+  "names": [
+   "link block front wear plate",
+   "front wear plate countersunk screw",
+   "link block back wear plate",
+   "back wear plate countersunk screw",
+   "link block oil way wick"
+  ],
+  "title": "Hard faces of the link block",
+  "does": "As we drew it: plates that can be changed when the block grows slack in its slot.",
+  "basis": "assumed",
+  "src": [],
+  "fails": "Our reasoning: a loose plate jams the block in the slot.",
+  "made": "Assumed: cut from tool steel, hardened, ground to the curve.",
+  "size_from": "Assumed; we found no print of them."
+ },
+ {
+  "names": [
+   "radius bar",
+   "radius bar front bushing",
+   "front eye oil cup",
+   "front eye oil cup lid"
+  ],
+  "title": "Radius bar",
+  "surprise": "Its length is the curve of the link.",
+  "does": "It carries the link's motion forward to the valve.",
+  "why": "Our reasoning: because the two match, raising or lowering the bar hardly shifts the valve.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 402",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n409"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   }
+  ],
+  "fails": "Our reasoning: bent, it shifts one valve and the beats go uneven.",
+  "made": "Assumed: drop forged and milled, holes bored to a jig 88 7/8 apart.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 16."
+ },
+ {
+  "names": [
+   "radius bar fork distance bolt",
+   "radius bar fork distance bolt washer",
+   "radius bar fork distance bolt nut",
+   "radius bar fork distance bolt cotter",
+   "radius bar fork distance tube"
+  ],
+  "title": "Fork of the radius bar",
+  "does": "The back of the bar straddles the link. Our reasoning: bolt and tube keep the two sides from closing on it.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   }
+  ],
+  "fails": "Our reasoning: without the tube the bolt squeezes the fork and the link sticks.",
+  "made": "Assumed: forged from bar, turned on the shank, thread cut. Checked with a ring gauge.",
+  "size_from": "Bolt 5/8 inch and its place: April 1915, p. 164, fig. 16. Tube and nut assumed."
+ },
+ {
+  "names": [
+   "lifting link",
+   "lifting link lower bushing",
+   "lifting pin",
+   "lifting pin washer",
+   "lifting pin castle nut",
+   "lifting pin cotter",
+   "lifting pin oil plug",
+   "lifting pin key",
+   "lifting arm pin",
+   "lifting arm pin washer",
+   "lifting arm pin castle nut",
+   "lifting arm pin cotter",
+   "lifting arm pin oil plug",
+   "lifting arm pin key"
+  ],
+  "title": "Lifting link",
+  "does": "It hangs the radius bar from the reversing shaft, so that turning one screw in the cab moves the blocks in both links.",
+  "fails": "Our reasoning: if one hanger breaks, the two sides no longer agree on which way to go.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 402",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n409"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "p. 295",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n4"
+   }
+  ],
+  "made": "Assumed: drop forged, bored to a jig 13 inches apart, bushed.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 16. Nuts and keys assumed."
+ },
+ {
+  "names": [
+   "combination lever",
+   "combination lever foot bushing",
+   "lever foot oil plug"
+  ],
+  "title": "Combination lever",
+  "surprise": "The valve takes orders from two places, and this lever adds them up.",
+  "does": "The crosshead moves its foot, the link moves it near the top, and the valve gets the sum.",
+  "why": "The crosshead's part gives the lap and lead. The lap is 1 5/16 inches here. Our reasoning: without it the valve would open late at every stroke.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 348",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n9"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 402",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n409"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "p. 295",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n4"
+   }
+  ],
+  "fails": "Our reasoning: if it breaks, that side stops working.",
+  "made": "Assumed: drop forged, fluted, three holes bored in one jig.",
+  "size_from": "Printed for the Pacific: Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 16. 3 1/2 and 27 inches between the pins, 3 thick at the valve's pin, 3 1/2 over the fork."
+ },
+ {
+  "names": [
+   "radius bar front pin",
+   "radius bar front pin washer",
+   "radius bar front pin castle nut",
+   "radius bar front pin cotter",
+   "radius bar front pin key",
+   "valve crosshead pin",
+   "valve crosshead pin set taper pin"
+  ],
+  "title": "Pins at the top of the combination lever",
+  "surprise": "These two pins stand only 3 1/2 inches apart.",
+  "does": "One takes the motion in from the link, the other gives it out to the valve.",
+  "made": "Assumed: turned from bar, hardened and ground. The print asks for the taper pins of the radius bar to be driven from the top. We take it that a loose one then stays in its hole.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   }
+  ],
+  "fails": "Our reasoning: a loose pin adds its slack straight to the valve.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 16. Nuts, washers and keys assumed."
+ },
+ {
+  "names": [
+   "union link",
+   "union link eye bushing",
+   "union link pin",
+   "union link pin washer",
+   "union link pin castle nut",
+   "union link pin cotter",
+   "union link pin key",
+   "union link oil plug"
+  ],
+  "title": "Union link",
+  "does": "It ties the crosshead to the foot of the combination lever.",
+  "why": "It weighs 11 pounds. The parts thrown to and fro with the piston had to be light.",
+  "learned": "On the sister engine this plain connection was singled out as one of two things to notice in the gear.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., March 1915",
+    "p": "p. 111",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n6"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., Feb. 1914 (sister class E6s)",
+    "p": "p. 67",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n10"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 164",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   }
+  ],
+  "fails": "Our reasoning: if it breaks, the lever swings free and may strike the rods.",
+  "made": "Assumed: drop forged, bored to a jig 14 1/32 apart.",
+  "size_from": "Printed: Railway Age Gazette, Mech. Ed., April 1915, p. 164, fig. 16."
+ },
+ {
+  "names": [
+   "valve crosshead",
+   "valve crosshead bushing"
+  ],
+  "title": "Valve crosshead",
+  "does": "It carries the end of the valve rod in a straight line, so the swinging lever does not bend it.",
+  "made": "A drop forging. One pattern served the Atlantic and the Pacific engines.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 163",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n8"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 430",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n437"
+   },
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "plate XXIV",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n20"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., Feb. 1914 (sister class E6s)",
+    "p": "p. 67",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n10"
+   }
+  ],
+  "fails": "Our reasoning: worn sides let the valve rod bend at every stroke.",
+  "size_from": "Ours was drawn from figs. 143 to 146 of Engineering, which are marked for the freight engine L1s: 12 3/4 inches long. The print of April 1915 gives the Pacific 12 1/4, with arms 9 long and 2 high where ours have 10 and 2 5/16. This is not yet corrected."
+ },
+ {
+  "names": [
+   "valve spindle cotter key",
+   "valve spindle cotter key split pin"
+  ],
+  "title": "Where the valve is set",
+  "does": "The key holds the valve rod in its crosshead. Our reasoning: the length of the rod puts the valve in the middle of its ports.",
+  "fails": "By our sum, at a quarter cut-off, a valve an eighth out lets about 40 per cent more steam go in the strongest beat than in the weakest. The engine goes lame.",
+  "learned": "We had drawn this rod 1/8 inch wrong ourselves, and saw it only when we measured at the edges of the ports on our solids.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., April 1915",
+    "p": "p. 163",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n8"
+   }
+  ],
+  "made": "Assumed: key planed to its taper.",
+  "size_from": "Key 1 5/8 inches wide, 3/8 thick and 5 1/4 long: April 1915, p. 163, fig. 14. Its split pin is assumed."
+ },
+ {
+  "names": [
+   "link bracket casting",
+   "bracket foot cap screw",
+   "bracket machined boss ring"
+  ],
+  "title": "Link bracket",
+  "surprise": "It carries the link right out over the wheels.",
+  "does": "A beam on the frame that holds up both bearings of the link and the outer bearing of the reversing shaft.",
+  "why": "With the gear outside the wheels there was room to make its parts strong, and the engineer always had them in view.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   },
+   {
+    "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+    "p": "No. 82, p. 3",
+    "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n132"
+   }
+  ],
+  "fails": "Our reasoning: if its bolts work loose the link moves, and the lead moves with it.",
+  "made": "Assumed: cast hollow with ribs, planed on the foot, bored to a jig.",
+  "size_from": "Printed for the K4s in outline, plate XXVI. Walls and ribs assumed."
+ },
+ {
+  "names": [
+   "link bearing arm, outer",
+   "link bearing cap, outer",
+   "link bearing top brass, outer",
+   "link bearing bottom brass, outer",
+   "link bearing cap stud",
+   "link bearing cap nut",
+   "link bearing cap nut cotter",
+   "link bearing foot bolt",
+   "link bearing foot bolt washer",
+   "link bearing foot bolt nut",
+   "link bearing foot bolt cotter",
+   "link bearing arm, inner",
+   "link bearing cap, inner",
+   "link bearing top brass, inner",
+   "link bearing bottom brass, inner",
+   "trunnion end washer",
+   "trunnion end washer cap screw"
+  ],
+  "title": "Bearings of the link",
+  "does": "The link rocks in these, by our sum about 24 degrees each way. As we drew it, the two halves can be closed on the trunnion as they wear.",
+  "fails": "Our reasoning: slack here is slack at the valve.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ],
+  "made": "Assumed: cast, planed where it bears, drilled to a jig. Brasses scraped to the trunnion.",
+  "size_from": "Shape scaled from the 1914 photograph. Sizes assumed."
+ },
+ {
+  "names": [
+   "rod guard strap",
+   "guard strap bolt",
+   "guard strap bolt nut",
+   "guard strap arm bolt",
+   "guard strap arm bolt washer",
+   "guard strap arm bolt nut",
+   "guard strap arm bolt cotter",
+   "rod guard foot",
+   "guard foot bolt",
+   "guard foot bolt nut"
+  ],
+  "title": "Strap outside the rods",
+  "surprise": "Our reasoning: it is there for the day a side rod breaks.",
+  "does": "It hangs down outside the rods between the drivers. The July 1914 photograph of 1737 shows it.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ],
+  "fails": "Our reasoning: without it a broken rod can fly out sideways.",
+  "made": "Assumed: bent hot from flat bar.",
+  "size_from": "Scaled from the photograph of 1737, Railway Age Gazette, Mech. Ed., July 1914, p. 343."
+ },
+ {
+  "names": [
+   "reverse shaft",
+   "shaft journal",
+   "shaft collar",
+   "shaft collar set screw",
+   "reverse shaft end washer",
+   "reverse shaft end nut",
+   "reverse shaft end cotter"
+  ],
+  "title": "Reversing shaft",
+  "does": "It lies across the engine and moves both sides' valve gear together.",
+  "why": "One shaft, two arms: the left and right cylinders get the same orders.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 102",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n111"
+   }
+  ],
+  "fails": "Our reasoning: twisted, it gives the two sides different cut-offs.",
+  "made": "Assumed: forged, turned at the bearings, keyways milled.",
+  "size_from": "Printed for the K4s: 50 inches ahead of the main axle, 73 above the rail, and its outline. Collars and end nuts assumed."
+ },
+ {
+  "names": [
+   "lifting arm",
+   "hub of the lifting arm",
+   "lifting arm bolt",
+   "lifting arm bolt nut",
+   "lifting arm key",
+   "lifting arm end bushing",
+   "lifting arm oil plug"
+  ],
+  "title": "Lifting arm",
+  "does": "It swings up or down with the shaft and takes the radius bar with it.",
+  "made": "Assumed: forged. A hub is keyed to the shaft and the arm bolted to the hub, as the photograph of 1916 shows.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 15 Sept. 1916",
+    "p": "p. 256, fig. 166",
+    "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n17"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 401",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n408"
+   },
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   }
+  ],
+  "fails": "Our reasoning: a sheared key drops one link and that valve runs wrong.",
+  "size_from": "Length 18 7/16 printed for this engine (Engineering, 29 Sept. 1916, plate XXVI). Hub and three bolts after the photograph. Section assumed."
+ },
+ {
+  "names": [
+   "reverse shaft arm, lifting and reach arm in one",
+   "reach arm bushing",
+   "reach arm pin",
+   "reach arm pin sleeve",
+   "reach arm pin washer",
+   "reach arm pin castle nut",
+   "reach arm pin cotter"
+  ],
+  "title": "Reach arm",
+  "does": "The long rod from the cab pulls on this arm and so turns the shaft.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 102",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n111"
+   }
+  ],
+  "fails": "Our reasoning: if it slips, the pointer in the cab no longer tells the truth.",
+  "made": "Assumed: drop forged, milled where it fits, drilled to a jig.",
+  "size_from": "Length 22 inches printed for the K4s, plate XXVI. Thickness scaled. Pin and bush assumed.",
+  "surprise": "As we read the plate, one forging does two jobs on the right side: one end lifts, the other is pulled from the cab."
+ },
+ {
+  "names": [
+   "counterbalance spring",
+   "spring follower",
+   "spring seat under the deck"
+  ],
+  "title": "Balance spring",
+  "surprise": "The engineman does not lift the valve gear alone. This spring helps him.",
+  "does": "It balances part of the weight of the links and rods. How much the spring takes is not worked out.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 102",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n111"
+   }
+  ],
+  "fails": "Our reasoning: with a broken spring the engineman must lift the whole gear himself.",
+  "made": "Assumed: wound hot from steel bar, hardened and tempered. On the plate it hangs upright on the middle line of the engine and is pressed together from below.",
+  "size_from": "Place and outside, 5 1/2 inches, scaled from the K4s plate XXVI. Thickness of its bar assumed."
+ },
+ {
+  "names": [
+   "spring rod",
+   "spring rod jaw",
+   "spring rod jaw jam nut",
+   "spring rod adjusting nut",
+   "spring rod adjusting jam nut",
+   "spring arm pin",
+   "spring arm pin washer",
+   "spring arm pin cotter"
+  ],
+  "title": "Rod of the balance spring",
+  "does": "It hangs from a short arm on the shaft and goes down through the spring. Our reasoning: the nuts at the bottom set how hard the spring pulls.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   }
+  ],
+  "fails": "Our reasoning: if the pin drops out, the spring no longer helps, and the links sink into full forward gear.",
+  "made": "Assumed: drop forged, milled where it fits, drilled to a jig.",
+  "size_from": "Place and length scaled from the K4s plate XXVI. Nuts and pin assumed."
+ },
+ {
+  "names": [
+   "reverse shaft bearing, inner",
+   "reverse shaft bearing, outer",
+   "reverse shaft bearing cap, inner",
+   "reverse shaft bearing cap, outer",
+   "reverse shaft bearing liner",
+   "reverse shaft bearing bolt",
+   "reverse shaft bearing bolt washer",
+   "reverse shaft bearing bolt nut",
+   "reverse shaft bearing bolt cotter",
+   "shaft bearing cap screw",
+   "shaft bearing oil cup",
+   "shaft bearing oil cup lid"
+  ],
+  "title": "Bearings of the reversing shaft",
+  "does": "They hold the shaft up off the frame, two on each side.",
+  "fails": "Our reasoning: when they wear, the reach rod chatters and the cut-off wanders.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 29 Sept. 1916",
+    "p": "plate XXVI",
+    "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+   }
+  ],
+  "made": "Assumed: cast, planed where it bears, drilled to a jig. Bronze shells scraped to the shaft.",
+  "size_from": "Printed for the K4s in outline, two of one form on each side. Bolts, shells and cups assumed."
+ },
+ {
+  "names": [
+   "reach rod pipe socket",
+   "reach rod pipe, front length",
+   "reach rod pipe, middle length",
+   "reach rod pipe, cab length",
+   "reach rod pipe coupling",
+   "reach rod front jaw, forged with its offset"
+  ],
+  "title": "Reach rod",
+  "surprise": "It reaches from the cab to the middle of the engine, along the outside of the boiler.",
+  "does": "It carries the engineman's choice of cut-off to the valve gear.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 4 Aug. 1916",
+    "p": "p. 98",
+    "u": "https://archive.org/details/sim_engineering_1916-08-04_102_2640/page/n5"
+   },
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 102",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n111"
+   }
+  ],
+  "fails": "Our reasoning: if it bows, the cut-off changes with no hand on the screw.",
+  "made": "Assumed: steel pipe, ends forged and screwed in.",
+  "size_from": "One straight rod, drawn in fig. 2 for the K4s. That it is a pipe of 2 inches with couplings is assumed."
+ },
+ {
+  "names": [
+   "reach rod turnbuckle",
+   "turnbuckle jam nut"
+  ],
+  "title": "Turnbuckle in the reach rod",
+  "does": "As we drew it: it sets the length of the rod, so that the pointer in the cab says what the gear is really doing.",
+  "basis": "assumed",
+  "src": [],
+  "fails": "Our reasoning: a loose lock nut lets the length creep.",
+  "made": "Assumed: forged, one end tapped left-handed.",
+  "size_from": "Assumed; we found no print of it."
+ },
+ {
+  "names": [
+   "reach rod casing side sheet, outer",
+   "reach rod casing side sheet, inner",
+   "reach rod casing lid",
+   "casing lid rivet",
+   "low casing side sheet",
+   "low casing lid",
+   "casing step plate",
+   "casing end plate",
+   "casing end frame",
+   "casing end frame rivet",
+   "casing foot angle",
+   "casing foot angle, inner",
+   "casing foot rivet",
+   "casing foot screw",
+   "casing foot screw nut",
+   "casing band",
+   "casing band bolt"
+  ],
+  "title": "Cover over the reach rod",
+  "does": "As we read the photograph, it covers the rod where men walk on the running board.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ],
+  "fails": "Our reasoning: a bent sheet can jam the rod.",
+  "made": "Assumed: sheared and bent from sheet, holes punched. Lids riveted.",
+  "size_from": "Scaled from the photograph of 1737, Railway Age Gazette, Mech. Ed., July 1914, p. 343. Thickness assumed."
+ },
+ {
+  "names": [
+   "oil box",
+   "oil box lid",
+   "oil box hinge pin",
+   "oil box partition",
+   "oil box screw",
+   "outer link bearing oil feed pipe",
+   "inner link bearing oil feed pipe",
+   "oil feed union ring",
+   "oil feed union tail",
+   "oil feed union spud"
+  ],
+  "title": "Oil box for the link",
+  "does": "As we drew it, pipes run from here to the link bearings, so that all can be oiled from one place.",
+  "basis": "assumed",
+  "src": [],
+  "fails": "Our reasoning: an empty box means dry trunnions and a stiff link.",
+  "made": "Assumed: folded from sheet and soldered. Copper pipes bent in place.",
+  "size_from": "Assumed; we found no print of it."
+ },
+ {
+  "names": [
+   "reach rod rear end, bent up to the screw",
+   "reach rod rear bushing",
+   "reach rod rear oil plug"
+  ],
+  "title": "Rear end of the reach rod",
+  "does": "It bends up behind the front sheet of the box at the cab and takes the nut of the reversing screw.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 4 Aug. 1916",
+    "p": "p. 98",
+    "u": "https://archive.org/details/sim_engineering_1916-08-04_102_2640/page/n5"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 102",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n111"
+   }
+  ],
+  "fails": "Our reasoning: slack here is felt as a kick in the screw.",
+  "made": "Assumed: drop forged, milled where it fits, drilled to a jig.",
+  "size_from": "The bend is printed in fig. 2 of the K4s. Eye and bush assumed."
+ },
+ {
+  "names": [
+   "reach rod rest",
+   "reach rod rest screw",
+   "reach rod rest screw nut",
+   "reach rod rest pad"
+  ],
+  "title": "Rests under the reach rod",
+  "does": "As we drew it, bronze pads catch the rod if it sags.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, London, 4 Aug. 1916",
+    "p": "p. 98",
+    "u": "https://archive.org/details/sim_engineering_1916-08-04_102_2640/page/n5"
+   }
+  ],
+  "fails": "Our reasoning: without them the rod sags and shakes.",
+  "made": "Assumed: cast, planed where it bears, drilled to a jig.",
+  "size_from": "Fig. 2 of the K4s shows one over the board. Three of them and their pads are assumed."
+ },
+ {
+  "names": [
+   "rear cover side sheet",
+   "rear cover lid",
+   "rear cover foot angle",
+   "rear cover foot rivet",
+   "rear cover foot screw",
+   "rear cover foot screw nut",
+   "rear cover lid screw",
+   "rear cover hood plate",
+   "rear cover brace",
+   "rear cover stay screw",
+   "rear cover stay screw nut",
+   "rear cover stay rivet",
+   "rear cover joint band",
+   "rear cover band bolt"
+  ],
+  "title": "Cover on the running board",
+  "does": "As we read the photograph, it boxes in the reach rod where the men walk. The screws of the lid are assumed.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mech. Ed., July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   }
+  ],
+  "fails": "Our reasoning: dented, it scrapes on the rod.",
+  "made": "Assumed: sheared and bent from sheet, holes punched.",
+  "size_from": "Scaled from the photograph of 1737, Railway Age Gazette, Mech. Ed., July 1914, p. 343. Thickness assumed."
+ }
+]

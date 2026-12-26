@@ -1,0 +1,203 @@
+{
+ "results": [
+  {
+   "id": "main_rod.fe_axial_ngsolve",
+   "value": 10388.463490769826,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand at the same section 10386",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "main_rod.fe_axial_ccx",
+   "value": 10390.436811774156,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "main_rod.fe_whip70_ngsolve",
+   "value": 4177.231433003616,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand 4358; peak at 70 in",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "main_rod.fe_whip70_ccx",
+   "value": 4183.8173608282195,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand 4358",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "main_rod.fe_weight_solid",
+   "value": 911.2529067011387,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "",
+   "note": "plain block eyes, so not comparable with the published total",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.fe_axial_ngsolve",
+   "value": 10625.663464627598,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand at the same section 10602",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.fe_axial_ccx",
+   "value": 10645.89575771405,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.fe_whip70_ngsolve",
+   "value": 3726.9821188559426,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand 3802; peak at 42 in",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.fe_whip70_ccx",
+   "value": 3728.464347826087,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand 3802",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.fe_weight_solid",
+   "value": 347.9420283081676,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "",
+   "note": "plain block eyes, so not comparable with the published total",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.eye_bushed_inner_hoop",
+   "value": 9039.465551767258,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "80,000 lb",
+   "note": "bore, at 88 deg from the shank. Published figure: May 1915 letter, bush tight",
+   "published": 8500,
+   "script": "analysis/rods_fe.py",
+   "error_pct": 6.35
+  },
+  {
+   "id": "side_rod.eye_bushed_outer_hoop_side",
+   "value": -4804.7724619075,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "80,000 lb",
+   "note": "outside, square to the pull. The May 1915 letter gives +5,000 for a tight bush, from a bursting formula; the eye really bends and this fibre is squeezed",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.eye_bushed_outer_max",
+   "value": 10586.67230700208,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "80,000 lb",
+   "note": "outside, over the crown of the eye",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.eye_loose_inner_hoop",
+   "value": 33593.725052026086,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "80,000 lb",
+   "note": "bore, at 90 deg from the shank. PRR print says 31,700 by curved-bar formula",
+   "published": 31700,
+   "script": "analysis/rods_fe.py",
+   "error_pct": 5.97
+  },
+  {
+   "id": "side_rod.eye_loose_outer_hoop_side",
+   "value": -15041.158389155169,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "80,000 lb",
+   "note": "outside, square to the pull. The May 1915 letter gives +5,000 for a tight bush, from a bursting formula; the eye really bends and this fibre is squeezed",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.eye_loose_outer_max",
+   "value": 22405.59113086573,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "80,000 lb",
+   "note": "outside, over the crown of the eye: the letter says nearly 10,500 for a loose bush, and this says it is wrong",
+   "published": 10500,
+   "script": "analysis/rods_fe.py",
+   "error_pct": 113.39
+  }
+ ],
+ "data": {
+  "main_ngs_2.4": [
+   27360,
+   10388.463490769826,
+   4177.231433003616
+  ],
+  "main_ccx_2.2": [
+   35853,
+   10390.436811774156,
+   4183.8173608282195
+  ],
+  "side_ngs_2.4": [
+   19233,
+   10625.663464627598,
+   3726.9821188559426
+  ],
+  "side_ccx_2.2": [
+   21450,
+   10645.89575771405,
+   3728.464347826087
+  ],
+  "eye_bushed_0.6": [
+   9039.465551767258,
+   87.5,
+   10586.67230700208,
+   -4804.7724619075,
+   10104
+  ],
+  "eye_loose_0.6": [
+   33593.725052026086,
+   90.0,
+   22405.59113086573,
+   -15041.158389155169,
+   8760
+  ]
+ }
+}

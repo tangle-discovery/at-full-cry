@@ -1,0 +1,9 @@
+// Hardy 1919: oil +9 to +18 % with valves out of square. How much more steam does the same work take, and does the boiler lose air? node analysis/even_beat/hardy.mjs
+import {solve,fire,CASES,cutoffs,lbh} from './cases.mjs'; import * as S from '../../physics/steam.mjs'; import {stat} from '../breath.mjs'; import {EngineN} from './engine_n.mjs'; import {K4S,CAL} from '../../physics/params.mjs';
+// displacement of one valve that gives two cut-offs in a printed ratio at their printed mean
+const find=(f,b,side)=>{ const e=new EngineN(K4S,CAL); e.setCutoff(Math.min(80,(f+b)/48*100)); let lo=-.6,hi=.6; for(let k=0;k<30;k++){ const d=(lo+hi)/2; e.valveOff=[0,0]; e.valveOff[side]=d; const [x,y]=cutoffs(e,side); if(x/y<f/b) lo=d; else hi=d; } return (lo+hi)/2; };
+const T={1:[[5+1/16,10+3/16],[7.25,7.75],18.33],2:[[7+1/16,5+1/16],[7+1/16,5+3/16],14.63],4:[[8.5,3.5],[6.5,6+13/16],9.12],6:[[3+11/16,8+7/16],[4.125,7+13/16],17.70]};
+import {trace} from '../breath.mjs'; import {rpmOf} from '../../physics/engine.mjs'; import {sup} from './cases.mjs';
+const run=(off,cut,mph)=>{ const e=new EngineN(K4S,CAL); e.valveOff=off; e.setCutoff(cut); return trace(e,rpmOf(mph,80),sup,{revs:18,N:720}); };
+for(const [mph,cut] of [[30,32],[45,25]]){ const sq=run([0,0],cut,mph); for(const [n,[r,l,fuel]] of Object.entries(T)){ const off=[find(...r,0),find(...l,1)]; let a=cut,b=cut-1,ta=run(off,a,mph),tb=run(off,b,mph); for(let i=0;i<3;i++){ const s=(tb.ihp-ta.ihp)/(b-a); a=b; ta=tb; b+=(sq.ihp-tb.ihp)/s; tb=run(off,b,mph); }
+  console.log(`${mph} mph, square cut-off ${cut} %, test ${n}: valves off ${off.map(x=>x.toFixed(2))} in; same ${tb.ihp.toFixed(0)} ihp (${sq.ihp.toFixed(0)}) takes ${(100*(tb.Ms/sq.Ms-1)).toFixed(1)} % more steam, jet pull ${(100*(tb.Jm/sq.Jm-1)).toFixed(0)} % more; Hardy's oil +${fuel} %`); } }

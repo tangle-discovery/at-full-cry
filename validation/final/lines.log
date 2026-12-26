@@ -1,0 +1,153 @@
+Cocks as they stand in service, engine and tender alone, nothing coupled at either end:
+  brakes/reservoir drain cock at x -85             shut: opened by hand to let the water out, then shut again; open it would empty the reservoir or pipe
+  brakes/reservoir drain cock at x -85             shut: opened by hand to let the water out, then shut again; open it would empty the reservoir or pipe
+  brakes/brake pipe angle cock at x 279            shut: front end, nothing coupled there; shut on the leading engine, as the maker's plan draws it (E-T Pocket Book, 1909, fig. 1)
+  brakes/signal pipe angle cock at x 279           shut: front end, nothing coupled there; it stays shut on the leading engine (our conclusion from the brake pipe)
+  brakes/signal cut-out cock at x -269             open: lets the reducing valve feed the signal pipe
+  brakes/dead engine cut-out cock at x -266        shut: opened only when the engine is hauled without steam (E-T Pocket Book, 1909, p. 170)
+  brakes/reservoir cut-out cock at x -113          open: feeds the distributing valve; shut only for work on it
+  brakes/pipe drain cock at x -121                 shut: opened by hand to let the water out, then shut again; open it would empty the reservoir or pipe
+  brakes/pipe drain cock at x -50                  shut: opened by hand to let the water out, then shut again; open it would empty the reservoir or pipe
+  brakes/driver brake cut-out cock at x 42         open: shut only to put the drivers' brake out of use
+  brakes/dirt collector drain cock at x -49        shut: opened by hand to let the water out, then shut again; open it would empty the reservoir or pipe
+  brakes/brake branch cut-out cock at x -49        open: brings the brake pipe to the distributing valve; shut only for work on it
+  brakes/truck brake cut-out cock at x -32         open: shut only to put the truck's brake out of use
+  brakes/tender brake cut-out cock at x -32        open: shut only to put the tender's brake out of use
+  brakes/steam cylinder drain cock at x -35        shut: opened by hand to let the water out, then shut again; open it would empty the reservoir or pipe
+  brakes/steam cylinder drain cock at x -48        shut: opened by hand to let the water out, then shut again; open it would empty the reservoir or pipe
+  tendertrucks/reservoir drain cock at x -474      shut: opened by hand to let the water out, then shut again; open it would empty the reservoir or pipe
+  tendertrucks/angle cock at x -662                shut: rear end, nothing coupled there; opened after the hoses of a train are joined (Air Brakes, 1918, p. 168: all open but the one at the rear end of the last car)
+  tendertrucks/angle cock at x -661                shut: rear end, nothing coupled there; opened after the hoses of a train are joined (Air Brakes, 1918, p. 168: all open but the one at the rear end of the last car)
+  tendertrucks/cut-out cock at x -308              open: in the through pipes at the front of the tender, the coupled end: the air must go on to the tender and to a train behind it
+  tendertrucks/cut-out cock at x -302              open: in the through pipes at the front of the tender, the coupled end: the air must go on to the tender and to a train behind it
+  tendertrucks/cut-out cock at x -308              open: in the through pipes at the front of the tender, the coupled end: the air must go on to the tender and to a train behind it
+  tendertrucks/third pipe drain cock at x -468     shut: opened by hand to let the water out, then shut again; open it would empty the reservoir or pipe
+  backhead/double-heading cock at x -266           open: joins the brake valve to the brake pipe; shut on the second engine of two, where the first one works the brakes
+  backhead/equalizing reservoir drain cock at x -262 shut: opened by hand to let the water out, then shut again; open it would empty the reservoir or pipe
+  backhead/cross piece drain cock at x -253        shut: opened by hand to let the water out, then shut again; open it would empty the reservoir or pipe
+  backhead/cross piece drain cock at x -253        shut: opened by hand to let the water out, then shut again; open it would empty the reservoir or pipe
+good  cock brakes/reservoir drain cock at x -85: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/reservoir drain cock at x -85: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/brake pipe angle cock at x 279: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/signal pipe angle cock at x 279: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/signal cut-out cock at x -269: opens, shuts, handle right, open as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/dead engine cut-out cock at x -266: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/reservoir cut-out cock at x -113: opens, shuts, handle right, open as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/pipe drain cock at x -121: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/pipe drain cock at x -50: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/driver brake cut-out cock at x 42: opens, shuts, handle right, open as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/dirt collector drain cock at x -49: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/brake branch cut-out cock at x -49: opens, shuts, handle right, open as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/truck brake cut-out cock at x -32: opens, shuts, handle right, open as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/tender brake cut-out cock at x -32: opens, shuts, handle right, open as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/steam cylinder drain cock at x -35: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock brakes/steam cylinder drain cock at x -48: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock tendertrucks/reservoir drain cock at x -474: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock tendertrucks/angle cock at x -662: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock tendertrucks/angle cock at x -661: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock tendertrucks/cut-out cock at x -308: opens, shuts, handle right, open as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock tendertrucks/cut-out cock at x -302: opens, shuts, handle right, open as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock tendertrucks/cut-out cock at x -308: opens, shuts, handle right, open as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock tendertrucks/third pipe drain cock at x -468: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock backhead/double-heading cock at x -266: opens, shuts, handle right, open as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock backhead/equalizing reservoir drain cock at x -262: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock backhead/cross piece drain cock at x -253: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  cock backhead/cross piece drain cock at x -253: opens, shuts, handle right, shut as it should stand   (0 s)
+      planted short key: seen; planted wrong handle: seen; left in the other position: seen
+good  pump to left reservoir: left reservoir, pump   (60 blocks, 1 s)
+      planted plug: seen; planted hole: seen, gets out near [10.0, 55.9, 83.3]
+good  left to right reservoir: left reservoir, right reservoir   (41 blocks, 1 s)
+      planted plug: seen; planted hole: seen, gets out near [-46.0, 20.0, 64.0]
+good  right reservoir to the brake valve: cab, dead engine fixture, right reservoir   (60 blocks, 2 s)
+      planted plug: seen; planted hole: seen, gets out near [-180.0, -50.6, 70.8]
+good  left reservoir to the distributing valve: distributing valve, left reservoir   (10 blocks, 0 s)
+      planted plug: seen; planted hole: seen, gets out near [-113.0, 50.6, 75.8]
+good  dead engine fixture, brake pipe to its check valve, cock opened: brake pipe, strainer   (7 blocks, 0 s)
+      planted plug: seen; planted hole: seen, gets out near [-266.5, -46.0, 61.0]
+good  distributing valve to brake cylinders: distributing valve, level cylinder, tender brake choke, truck brake choke, upright cylinder left   (161 blocks, 5 s)
+      planted plug: seen; planted hole: seen, gets out near [-80.0, 36.5, 70.5]
+good  choke of the truck brake: cock side, truck side   (3 blocks, 0 s)
+      planted plug: seen; planted hole: seen, gets out near [-31.9, 15.8, 45.1]
+good  choke of the tender brake: cock side, tender side   (1 blocks, 0 s)
+      planted plug: seen; planted hole: seen, gets out near [-31.9, 12.3, 37.6]
+good  truck brake pipe to the hose: choke, hose   (91 blocks, 3 s)
+      planted plug: seen; planted hole: seen, gets out near [-180.0, 14.4, 37.5]
+good  truck brake hose to the cylinder: cylinder, pipe   (12 blocks, 1 s)
+      planted plug: seen; planted hole: seen, gets out near [-255.6, 10.5, 18.0]
+good  third pipe of the engine: choke, rear union   (101 blocks, 3 s)
+      planted plug: seen; planted hole: seen, gets out near [-180.0, 14.1, 35.0]
+good  distributing valve release pipe: cab, distributing valve   (109 blocks, 4 s)
+      planted plug: seen; planted hole: seen, gets out near [-180.0, 55.2, 87.3]
+good  distributing valve application pipe: cab, distributing valve   (94 blocks, 4 s)
+      planted plug: seen; planted hole: seen, gets out near [-180.0, 53.6, 87.3]
+good  brake pipe of the engine, free end: front angle cock holds the air
+      planted, free end left open: seen
+good  brake pipe of the engine, cock opened: brake valve, dead engine fixture, distributing valve, front angle cock, rear union   (229 blocks, 10 s)
+      planted plug: seen; planted hole: seen, gets out near [0.0, -14.0, 26.0]
+good  signal pipe of the engine, free end: front angle cock holds the air
+      planted, free end left open: seen
+good  signal pipe of the engine, cock opened: check valve, front angle cock, rear union, signal valve   (268 blocks, 8 s)
+      planted plug: seen; planted hole: seen, gets out near [0.0, -17.0, 26.0]
+good  signal supply down to its check valve: cab, strainer   (27 blocks, 1 s)
+      planted plug: seen; planted hole: seen, gets out near [-269.4, -41.0, 70.0]
+good  steam heat pipe of the engine: cab, rear union   (22 blocks, 1 s)
+      planted plug: seen; planted hole: seen, gets out near [-275.0, 14.0, 25.0]
+good  pump governor air pipe: governor, reservoir   (25 blocks, 1 s)
+      planted plug: seen; planted hole: seen, gets out near [-56.9, 47.0, 90.0]
+good  governor pipe from the feed valve: cab, governor   (236 blocks, 7 s)
+      planted plug: seen; planted hole: seen, gets out near [-180.0, -48.8, 63.7]
+good  governor pipe from the brake valve: cab, governor   (261 blocks, 7 s)
+      planted plug: seen; planted hole: seen, gets out near [-180.0, -48.8, 65.4]
+good  second governor head to the governor piston: piston, second head   (6 blocks, 0 s)
+      planted plug: seen; planted hole: seen, gets out near [-61.5, 52.2, 98.9]
+good  sander air pipe: cab, riser   (180 blocks, 5 s)
+      planted plug: seen; planted hole: seen, gets out near [-150.0, -49.2, 68.8]
+good  cylinder cock air pipe: cab, riser   (236 blocks, 5 s)
+      planted plug: seen; planted hole: seen, gets out near [-150.0, -49.2, 66.6]
+good  brake pipe of the tender, free end: rear hose holds the air
+      planted, free end left open: seen
+good  brake pipe of the tender, cock opened: engine union, rear hose, triple valve   (110 blocks, 5 s)
+      planted plug: seen; planted hole: seen, gets out near [-460.0, -14.0, 35.3]
+good  signal pipe of the tender, free end: rear hose holds the air
+      planted, free end left open: seen
+good  signal pipe of the tender, cock opened: engine union, rear hose   (149 blocks, 6 s)
+      planted plug: seen; planted hole: seen, gets out near [-460.0, -17.0, 36.6]
+good  steam heat pipe of the tender: engine union, rear hose   (96 blocks, 4 s)
+      planted plug: seen; planted hole: seen, gets out near [-460.0, 14.0, 35.6]
+good  third pipe of the tender: double check valve, engine union   (121 blocks, 4 s)
+      planted plug: seen; planted hole: seen, gets out near [-440.0, -14.6, 33.4]
+good  triple valve to the double check valve: double check valve, triple valve   (15 blocks, 0 s)
+      planted plug: seen; planted hole: seen, gets out near [-486.5, 46.5, 16.7]
+good  double check valve to the tender brake cylinder: brake cylinder, double check valve   (10 blocks, 0 s)
+      planted plug: seen; planted hole: seen, gets out near [-482.5, 42.7, 16.7]
+good  tender brake cylinder to the reducing valve: brake cylinder, reducing valve   (9 blocks, 0 s)
+      planted plug: seen; planted hole: seen, gets out near [-494.5, 49.1, 30.4]
+good  triple valve to the auxiliary reservoir: reservoir, triple valve   (10 blocks, 0 s)
+      planted plug: seen; planted hole: seen, gets out near [-499.9, 32.0, 22.4]
+0 faults

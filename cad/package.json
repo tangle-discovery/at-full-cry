@@ -1,0 +1,1 @@
+{"name":"k4s-cad","private":true,"type":"module","dependencies":{"meshoptimizer":"1.0.1"},"devDependencies":{"three":"^0.170.0"}}

@@ -1,0 +1,11 @@
+import {ENGINE,CAL} from './m/physics/params.mjs'; import {Engine,rpmOf} from './m/physics/engine.mjs'; import * as S from './m/physics/steam.mjs';
+const one=(o={})=>{ const P={...ENGINE,gear:{...ENGINE.gear,...o.gear},...(o.P||{})}, C={...CAL,...o.C}, e=new Engine(P,C); if(o.arm) e.setArm(o.arm); else e.setCutoff(o.cut||50); if(o.off) e.valveOff=o.off; const p=205*S.psi+S.ATM, T=S.Tsat(p)+(o.sh??100), r=e.cycle(rpmOf(o.mph||47.3,80),{p,T,K:C.kPipe+C.kChest,open:1},S.ATM-2000,o.revs||12,720);
+  const c=r.card, a=e.c; return {ihp:Math.round(r.ihp),lbh:Math.round(r.steamLbh),rate:+(r.steamLbh/r.ihp).toFixed(2),mean:r.mean.map(x=>+x.toFixed(1)),pe:+r.pe.toFixed(1),arm:e.arm,card:c}; };
+const p=(n,r)=>{ const {card,...q}=r; console.log(n,JSON.stringify(q)); return r; };
+const b=p('50 % ',one()), q=p('25 % ',one({cut:25}));
+p('50 % valve .375 off right',one({off:[.375,0]}));
+p('50 % no wall heat',one({C:{hCyl:0}})); p('25 % no wall heat',one({cut:25,C:{hCyl:0}}));
+p('50 % big nozzle',one({P:{nozzle:120}})); p('25 % big nozzle',one({cut:25,P:{nozzle:120}}));
+p('50 % both out',one({C:{hCyl:0},P:{nozzle:120}})); p('25 % both out',one({cut:25,C:{hCyl:0},P:{nozzle:120}}));
+const G=ENGINE.gear, lead=la=>G.crank*la/(la+G.valveArm)-G.lap; console.log('gear',JSON.stringify(G),'lead',lead(G.lapArm));
+const la0=G.lap*G.valveArm/(G.crank-G.lap); for(const m of [10,47.3,70]) for(const [n,la] of [['own lead',G.lapArm],['no lead',la0]]) p(`${m} mph ${n} ${lead(la).toFixed(3)}`,one({mph:m,gear:{lapArm:la}}));

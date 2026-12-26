@@ -1,0 +1,6 @@
+// Collects what the page says about measured against computed: node page/evidence.mjs -> page/assets/page.base.json. Every number is read from a run, none is typed here.
+import {readFileSync as r,writeFileSync as w,existsSync as x} from 'fs'; const D=new URL('..',import.meta.url).pathname, J=f=>JSON.parse(r(D+f,'utf8'));
+const {table}=await import('../validation/fit_jet.mjs'); const lg=console.log; console.log=()=>{}; table(); console.log=lg; const T=globalThis.TAB, pc=(c,m)=>{const e=100*(c/m-1);return (e>=0?'+':'−')+Math.abs(e).toFixed(0)+'%';}, f=(v,d=0)=>(+v).toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:d});
+const names={K4p:'K4s, lugged nozzle, 47.3 mph, 60% cut-off',K4c:'K4s, round nozzle, 37.8 mph, 46% cut-off',L1p:'L1s, lugged nozzle, 28.3 mph',L1c:'L1s, round nozzle, 29.3 mph'};
+const runs={cols:['Indicated hp','Steam, lb/h','Draft, in','Coal, lb/sq ft h','Superheat, °F','Pull in the ash pan, in'],rows:['K4p','K4c','L1p','L1c'].map(n=>{const t=T.find(q=>q.n==n); return [names[n],...['ihp','w','draft','g','sh','ash'].map(k=>{const d=k=='ash'?2:k=='draft'?1:0; return {m:f(t.m[k],d),c:f(t.v[k],d),e:pc(t.v[k],t.m[k])};})];})};
+w(D+'page/assets/page.base.json',JSON.stringify({runs})); console.log(runs.rows.map(r=>r[0]+': '+r.slice(1).map(c=>c.m+'→'+c.c+' '+c.e).join(', ')).join('\n'));

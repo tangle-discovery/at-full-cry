@@ -1,0 +1,5 @@
+import {ENGINE,CAL} from './m/physics/params.mjs'; import {Engine,rpmOf} from './m/physics/engine.mjs'; import * as S from './m/physics/steam.mjs';
+const G=ENGINE.gear; console.log('gear',JSON.stringify(G));
+let mx=0,e=new Engine(ENGINE,CAL); for(let c=60;c<=95;c+=1){ e.setCutoff(c); mx=Math.max(mx,e.gear.cutoff?e.gear.cutoff(e.arm):0); } console.log('methods',Object.getOwnPropertyNames(Object.getPrototypeOf(e.gear)));
+for(const [mph,cut,sh] of [[43,45,170/1.8],[47.3,60.3,183/1.8],[37.8,46.4,169/1.8],[3,80,60/1.8]]){ e=new Engine(ENGINE,CAL); e.setCutoff(cut); const p=202*S.psi+S.ATM; const r=e.cycle(rpmOf(mph,80),{p,T:S.Tsat(p)+sh,K:CAL.kPipe,open:1},S.ATM-2500,14,720); console.log(mph,cut,'ihp',r.ihp.toFixed(0),'steam',r.steamLbh.toFixed(0),'a turn',(r.steamLbh/60/rpmOf(mph,80)).toFixed(2),'pull',(r.ihp*375/mph).toFixed(0)); }
+{ const g=new Engine(ENGINE,CAL).gear; const q=['f','b'].map(k=>g.events(g.armFor(G.fullFwd),k,720)); console.log('full gear',q.map(v=>[v.cutoff,v.lead,v.travel])); for(const c of [25,45,60]) console.log(c,['f','b'].map(k=>g.events(g.armForCutoff(c),k,720).lead)); }

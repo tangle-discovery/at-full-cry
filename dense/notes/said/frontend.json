@@ -1,0 +1,193 @@
+{
+ "Coupler head": {
+  "surprise": {
+   "at": "May 1915 p. 227, leaf n18: height from track to centre of coupler is determined by law",
+   "is": "yes",
+   "of": "a5a977824de2"
+  }
+ },
+ "Coupler knuckle": {
+  "fails": {
+   "at": "Aug. 1914 p. 399, leaf n6: the case as the writer puts it, 30 minutes or more",
+   "is": "yes",
+   "of": "dfcf2a857cbb"
+  },
+  "learned": {
+   "at": "Aug. 1914 p. 409, leaf n16: head inspector gauges couplers for height, wear of knuckles and heads",
+   "is": "yes",
+   "of": "c38f82a692be"
+  },
+  "surprise": {
+   "at": "Aug. 1914 p. 399, leaf n6: a broken knuckle that only costs a couple of dollars, against the delay",
+   "is": "yes",
+   "of": "cbb0f85b77a4"
+  }
+ },
+ "Coupler knuckle pin": {
+  "fails": {
+   "at": "April 1919 p. 196, leaf n25: 20 miles per hour, short knuckle pin and top coupler lug broken off",
+   "is": "yes",
+   "of": "bf06569dfd31"
+  },
+  "learned": {
+   "at": "Dec. 1915 p. 631, leaf n28: heated cherry red, examined for cracks, straightened, returned to service",
+   "is": "yes",
+   "of": "d50d68fb04f6"
+  }
+ },
+ "Coupler lock and lift pin": {
+  "learned": {
+   "at": "Aug. 1914 p. 409, leaf n16: examines the knuckle-lock pins; the note says the insides are a guess",
+   "is": "yes",
+   "of": "47cf35b056fe"
+  }
+ },
+ "Coupler striking plate and carry iron": {
+  "fails": {
+   "at": "Dec. 1919 p. 722, leaf n31: the bolts holding the carrier iron are very essential to maintain proper coupler height",
+   "is": "yes",
+   "of": "aae6f6cc0be5"
+  }
+ },
+ "Draft springs": {
+  "fails": {
+   "at": "March 1915 p. 130, leaf n25: springs with a permanent set may be heated, stretched to length and retempered",
+   "is": "yes",
+   "of": "d0821fbfbb7b"
+  }
+ },
+ "Frame of the pilot": {
+  "learned": {
+   "at": "Feb. 1917 p. 66, leaf n13: plow carried by two hinge joints bolted to the pilot, one over each rail",
+   "is": "yes",
+   "of": "ff70d48f21e4"
+  }
+ },
+ "Front deck": {
+  "does": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "7e0b2096231e"
+  },
+  "fails": {
+   "at": "the sentence itself says: How this failed in service is not known to us",
+   "is": "ours",
+   "of": "d63179172747"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "3d9356068442"
+  }
+ },
+ "Padlock": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "420176e9516a"
+  },
+  "fails": {
+   "at": "the sentence itself says: How this failed in service is not known to us",
+   "is": "ours",
+   "of": "d63179172747"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "4cdd94331f98"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Pilot": {
+  "fails": {
+   "at": "Dec. 1914 p. 633, leaf n24: watch for low pilots before they catch on a crossing plank and are torn off",
+   "is": "yes",
+   "of": "44844b96f697"
+  }
+ },
+ "Push pole pocket": {
+  "does": {
+   "at": "Dictionary p. 99, leaf n108: pole spans diagonally between engine and car on parallel tracks",
+   "is": "yes",
+   "of": "6342b92f5dd4"
+  }
+ },
+ "Running board": {
+  "learned": {
+   "at": "June 1914 p. 281, leaf n4: projection of the cab floor a half inch or so",
+   "is": "yes",
+   "of": "0ea4558e305b"
+  },
+  "surprise": {
+   "at": "June 1914 p. 281, leaf n4: front doors of the cab too narrow for a man in many cases",
+   "is": "yes",
+   "of": "fdee5a7588c8"
+  }
+ },
+ "Running board bracket": {
+  "fails": {
+   "at": "Aug. 1914 p. 397, leaf n4: side-swiped 12:30 a.m., studs torn out, loss of water, flues still red hot at noon",
+   "is": "yes",
+   "of": "8389c0fe86bf"
+  }
+ },
+ "Side step": {
+  "learned": {
+   "at": "Aug. 1914 p. 409, leaf n16: grab irons, footboards, pilot steps on the head inspector's round",
+   "is": "yes",
+   "of": "82c1d1f6d000"
+  }
+ },
+ "Sockets for lamps and flags": {
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "745f40cf1b63"
+  },
+  "learned": {
+   "at": "July 1914 p. 352, leaf n13: white, green and red flags on the list",
+   "is": "yes",
+   "of": "687239dd255a"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "b2c3578841fd"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "767da1c79131"
+  }
+ },
+ "Toolbox": {
+  "does": {
+   "at": "July 1914 p. 352, leaf n13: the list; the note says the box is ours",
+   "is": "yes",
+   "of": "20c84096c290"
+  },
+  "surprise": {
+   "at": "July 1914 p. 352, leaf n13: tools and supplies as high as 300,000 dollars a year on one trunk line",
+   "is": "yes",
+   "of": "821b9dad7bf8"
+  }
+ },
+ "Uncoupling chain": {
+  "fails": {
+   "at": "Feb. 1917 p. 80, leaf n27: disconnected and kinked uncoupling chains, easily and inexpensively repaired",
+   "is": "yes",
+   "of": "6cf19b29e60a"
+  }
+ },
+ "Uncoupling lever": {
+  "learned": {
+   "at": "Feb. 1917 p. 80, leaf n27: up to 30 June 1916, 3,038 of 6,544 violations prosecuted",
+   "is": "yes",
+   "of": "9c006010faa0"
+  }
+ }
+}

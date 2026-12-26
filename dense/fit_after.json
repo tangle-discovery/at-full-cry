@@ -1,0 +1,1796 @@
+{
+ "_": "written by fitcheck.py; the pose of the photograph; inches",
+ "files": {
+  "backhead": "07:12:20",
+  "boiler": "07:32:01",
+  "brakes": "07:11:43",
+  "cab": "07:12:22",
+  "cylinders": "06:20:33",
+  "drivers": "06:24:26",
+  "firebox": "07:07:54",
+  "frame": "06:23:09",
+  "frontend": "07:12:24",
+  "mountings": "07:12:27",
+  "rods": "06:20:37",
+  "smokebox": "07:35:23",
+  "tender": "06:20:11",
+  "tendertrucks": "07:12:42",
+  "trucks": "07:31:46",
+  "valvegear": "07:12:50"
+ },
+ "pieces": {
+  "backhead": 1590,
+  "boiler": 2712,
+  "brakes": 1885,
+  "cab": 4766,
+  "cylinders": 1478,
+  "drivers": 1311,
+  "firebox": 10191,
+  "frame": 1503,
+  "frontend": 2097,
+  "mountings": 1344,
+  "rods": 657,
+  "smokebox": 1853,
+  "tender": 7536,
+  "tendertrucks": 3263,
+  "trucks": 957,
+  "valvegear": 1252
+ },
+ "kinds": {
+  "backhead": 672,
+  "boiler": 198,
+  "brakes": 387,
+  "cab": 333,
+  "cylinders": 177,
+  "drivers": 88,
+  "firebox": 177,
+  "frame": 133,
+  "frontend": 220,
+  "mountings": 306,
+  "rods": 152,
+  "smokebox": 277,
+  "tender": 324,
+  "tendertrucks": 384,
+  "trucks": 226,
+  "valvegear": 322
+ },
+ "floats": [
+  {
+   "sub": "tender",
+   "name": "scoop grip fork",
+   "n": 2,
+   "times": 1,
+   "gap": 0.38,
+   "nearest": "tender/scoop handle",
+   "at": [
+    -311.6,
+    15.3,
+    85.1
+   ],
+   "size": [
+    3.3,
+    5.7,
+    2.4
+   ]
+  },
+  {
+   "sub": "backhead",
+   "name": "oil drop",
+   "n": 1,
+   "times": 1,
+   "gap": 0.17,
+   "nearest": "backhead/lubricator body",
+   "at": [
+    -253.0,
+    34.8,
+    148.9
+   ],
+   "size": [
+    0.2,
+    0.2,
+    0.2
+   ]
+  },
+  {
+   "sub": "boiler",
+   "name": "washout sleeve",
+   "n": 2,
+   "times": 2,
+   "gap": 0.58,
+   "nearest": "brakes/distributing valve release pipe",
+   "at": [
+    -138.0,
+    -46.2,
+    66.0
+   ],
+   "size": [
+    3.5,
+    0.4,
+    3.5
+   ]
+  }
+ ],
+ "openends": [
+  {
+   "sub": "backhead",
+   "name": "turret steam pipe",
+   "at": [
+    -204.1,
+    0.5,
+    158.1
+   ],
+   "gap": 1.97,
+   "nearest": "firebox/crown stay"
+  },
+  {
+   "sub": "backhead",
+   "name": "squirt hose",
+   "at": [
+    -262.7,
+    43.2,
+    103.9
+   ],
+   "gap": 2.0,
+   "nearest": "firebox/back head sheet"
+  },
+  {
+   "sub": "tender",
+   "name": "sprinkling hose",
+   "at": [
+    -323.1,
+    -53.6,
+    80.2
+   ],
+   "gap": null,
+   "nearest": null
+  },
+  {
+   "sub": "boiler",
+   "name": "inside feed pipe, front length",
+   "at": [
+    62.1,
+    9.9,
+    142.8
+   ],
+   "gap": 2.0,
+   "nearest": "mountings/oil pipe to the right cylinder"
+  },
+  {
+   "sub": "mountings",
+   "name": "blow-off pipe",
+   "at": [
+    -121.1,
+    44.5,
+    9.0
+   ],
+   "gap": 2.0,
+   "nearest": "trucks/trailing truck frame, one steel casting"
+  },
+  {
+   "sub": "mountings",
+   "name": "blow-off pipe",
+   "at": [
+    -121.6,
+    -44.5,
+    8.9
+   ],
+   "gap": 2.0,
+   "nearest": "trucks/trailing truck frame, one steel casting"
+  }
+ ],
+ "passes": [
+  {
+   "a": "tender/coal, spilled on the deck",
+   "b": "tender/tool box bearer",
+   "n": 2,
+   "score": 0.675,
+   "depth": 0.49,
+   "volume": 1.925,
+   "percent": 57.1,
+   "at": [
+    -588.5,
+    49.9,
+    96.9
+   ],
+   "moves": false
+  },
+  {
+   "a": "drivers/driving box, cast steel",
+   "b": "drivers/oil cup, box flange",
+   "n": 18,
+   "score": 0.438,
+   "depth": 0.9,
+   "volume": 0.237,
+   "percent": 13.1,
+   "at": [
+    90.2,
+    16.5,
+    48.6
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/ash pan bottom plate",
+   "b": "firebox/ash pan saddle plate",
+   "n": 2,
+   "score": 0.416,
+   "depth": 0.22,
+   "volume": 3.448,
+   "percent": 7.0,
+   "at": [
+    -140.0,
+    -17.0,
+    56.0
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/glowing coal",
+   "b": "firebox/rocking grate bar with lever",
+   "n": 8,
+   "score": 0.412,
+   "depth": 0.71,
+   "volume": 0.341,
+   "percent": 5.5,
+   "at": [
+    -185.1,
+    11.8,
+    66.5
+   ],
+   "moves": false
+  },
+  {
+   "a": "brakes/head boss",
+   "b": "brakes/reservoir union spud",
+   "n": 1,
+   "score": 0.378,
+   "depth": 0.31,
+   "volume": 1.478,
+   "percent": 37.4,
+   "at": [
+    -107.7,
+    48.4,
+    77.3
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/roof lining board",
+   "b": "cab/side top angle",
+   "n": 2,
+   "score": 0.374,
+   "depth": 0.17,
+   "volume": 5.033,
+   "percent": 6.2,
+   "at": [
+    -246.2,
+    59.8,
+    144.4
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/crown and side sheet",
+   "b": "firebox/grate bearer bracket",
+   "n": 10,
+   "score": 0.36,
+   "depth": 0.15,
+   "volume": 5.438,
+   "percent": 34.2,
+   "at": [
+    -247.4,
+    39.9,
+    70.7
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/clinker",
+   "b": "firebox/rocking grate bar with lever",
+   "n": 17,
+   "score": 0.36,
+   "depth": 0.61,
+   "volume": 0.35,
+   "percent": 5.6,
+   "at": [
+    -208.8,
+    -5.8,
+    68.6
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/brace crowfoot",
+   "b": "firebox/brace crowfoot",
+   "n": 2,
+   "score": 0.348,
+   "depth": 0.3,
+   "volume": 1.364,
+   "percent": 9.0,
+   "at": [
+    -240.0,
+    28.1,
+    151.3
+   ],
+   "moves": false
+  },
+  {
+   "a": "tender/coal, spilled on the deck",
+   "b": "tender/fireman's scoop",
+   "n": 1,
+   "score": 0.326,
+   "depth": 0.52,
+   "volume": 0.396,
+   "percent": 11.8,
+   "at": [
+    -332.9,
+    29.4,
+    70.4
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/coal, dull red",
+   "b": "firebox/rocking grate bar with lever",
+   "n": 6,
+   "score": 0.317,
+   "depth": 0.62,
+   "volume": 0.261,
+   "percent": 4.2,
+   "at": [
+    -214.8,
+    -32.6,
+    69.1
+   ],
+   "moves": false
+  },
+  {
+   "a": "boiler/blow-off cock lever",
+   "b": "firebox/throat sheet",
+   "n": 2,
+   "score": 0.296,
+   "depth": 0.25,
+   "volume": 1.418,
+   "percent": 16.9,
+   "at": [
+    -121.6,
+    -44.4,
+    68.4
+   ],
+   "moves": false
+  },
+  {
+   "a": "frontend/front frame casting",
+   "b": "trucks/safety chain link",
+   "n": 4,
+   "score": 0.293,
+   "depth": 0.65,
+   "volume": 0.204,
+   "percent": 55.8,
+   "at": [
+    240.7,
+    14.5,
+    33.6
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/auxiliary release rod",
+   "b": "tendertrucks/release valve",
+   "n": 1,
+   "score": 0.238,
+   "depth": 0.57,
+   "volume": 0.177,
+   "percent": 4.6,
+   "at": [
+    -463.5,
+    16.7,
+    24.4
+   ],
+   "moves": false
+  },
+  {
+   "a": "tender/back brace angle",
+   "b": "tender/back stiffening angle",
+   "n": 2,
+   "score": 0.232,
+   "depth": 0.15,
+   "volume": 2.448,
+   "percent": 8.0,
+   "at": [
+    -649.4,
+    -22.4,
+    55.1
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/back head sheet",
+   "b": "firebox/brace crowfoot",
+   "n": 8,
+   "score": 0.229,
+   "depth": 0.2,
+   "volume": 1.374,
+   "percent": 9.1,
+   "at": [
+    -239.3,
+    19.5,
+    155.1
+   ],
+   "moves": false
+  },
+  {
+   "a": "frontend/rear step stirrup",
+   "b": "frontend/rear step tread",
+   "n": 2,
+   "score": 0.198,
+   "depth": 0.21,
+   "volume": 0.868,
+   "percent": 3.0,
+   "at": [
+    -208.7,
+    59.2,
+    73.5
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/air hose",
+   "b": "tendertrucks/hose nipple",
+   "n": 2,
+   "score": 0.175,
+   "depth": 0.33,
+   "volume": 0.286,
+   "percent": 3.2,
+   "at": [
+    -289.5,
+    -17.1,
+    26.1
+   ],
+   "moves": false
+  },
+  {
+   "a": "trucks/front cover of the journal box",
+   "b": "trucks/lid spring",
+   "n": 2,
+   "score": 0.172,
+   "depth": 0.5,
+   "volume": 0.118,
+   "percent": 4.9,
+   "at": [
+    -207.8,
+    46.5,
+    33.7
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/clinker",
+   "b": "firebox/drop grate with its arm",
+   "n": 1,
+   "score": 0.17,
+   "depth": 0.41,
+   "volume": 0.173,
+   "percent": 2.7,
+   "at": [
+    -141.3,
+    -28.7,
+    62.8
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/coal, dark",
+   "b": "firebox/rocking grate bar with lever",
+   "n": 1,
+   "score": 0.161,
+   "depth": 0.42,
+   "volume": 0.15,
+   "percent": 2.3,
+   "at": [
+    -163.0,
+    -33.9,
+    64.8
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/hose nipple",
+   "b": "tendertrucks/steam heat hose",
+   "n": 1,
+   "score": 0.158,
+   "depth": 0.21,
+   "volume": 0.585,
+   "percent": 2.2,
+   "at": [
+    -290.1,
+    14.2,
+    26.8
+   ],
+   "moves": false
+  },
+  {
+   "a": "tender/scoop pipe band",
+   "b": "tender/scoop pipe inside the tank",
+   "n": 2,
+   "score": 0.154,
+   "depth": 0.14,
+   "volume": 1.21,
+   "percent": 3.0,
+   "at": [
+    -500.4,
+    -6.3,
+    48.7
+   ],
+   "moves": false
+  },
+  {
+   "a": "tender/ladder foot",
+   "b": "tender/ladder side rail",
+   "n": 2,
+   "score": 0.153,
+   "depth": 0.23,
+   "volume": 0.43,
+   "percent": 6.5,
+   "at": [
+    -656.0,
+    41.8,
+    50.5
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/throat sheet",
+   "b": "mountings/blow-off rod eye",
+   "n": 2,
+   "score": 0.153,
+   "depth": 0.24,
+   "volume": 0.394,
+   "percent": 29.4,
+   "at": [
+    -121.8,
+    -44.4,
+    68.2
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/eaves angle, overhang",
+   "b": "cab/side curtain, rolled canvas",
+   "n": 2,
+   "score": 0.151,
+   "depth": 0.12,
+   "volume": 1.465,
+   "percent": 6.5,
+   "at": [
+    -311.0,
+    -59.1,
+    141.4
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/air inlet head bar",
+   "b": "firebox/front hopper plate",
+   "n": 2,
+   "score": 0.151,
+   "depth": 0.12,
+   "volume": 1.455,
+   "percent": 9.0,
+   "at": [
+    -166.9,
+    -12.0,
+    37.3
+   ],
+   "moves": false
+  },
+  {
+   "a": "brakes/lagging band",
+   "b": "brakes/steam heat lagging",
+   "n": 1,
+   "score": 0.147,
+   "depth": 0.29,
+   "volume": 0.254,
+   "percent": 37.7,
+   "at": [
+    -270.1,
+    15.6,
+    26.0
+   ],
+   "moves": false
+  },
+  {
+   "a": "boiler/step bracket",
+   "b": "boiler/step tread",
+   "n": 6,
+   "score": 0.14,
+   "depth": 0.18,
+   "volume": 0.617,
+   "percent": 11.7,
+   "at": [
+    20.4,
+    -36.1,
+    152.0
+   ],
+   "moves": false
+  },
+  {
+   "a": "brakes/pump discharge pipe",
+   "b": "brakes/pump discharge pipe union spud",
+   "n": 1,
+   "score": 0.136,
+   "depth": 0.26,
+   "volume": 0.282,
+   "percent": 9.2,
+   "at": [
+    24.3,
+    62.4,
+    76.5
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/back damper arm",
+   "b": "firebox/back damper link",
+   "n": 1,
+   "score": 0.133,
+   "depth": 0.25,
+   "volume": 0.278,
+   "percent": 32.1,
+   "at": [
+    -260.0,
+    -14.6,
+    59.1
+   ],
+   "moves": false
+  },
+  {
+   "a": "frontend/front step leg",
+   "b": "frontend/front step tie rod",
+   "n": 8,
+   "score": 0.131,
+   "depth": 0.27,
+   "volume": 0.231,
+   "percent": 3.9,
+   "at": [
+    239.3,
+    13.2,
+    57.8
+   ],
+   "moves": false
+  },
+  {
+   "a": "tender/ladder rung",
+   "b": "tender/ladder side rail",
+   "n": 8,
+   "score": 0.13,
+   "depth": 0.25,
+   "volume": 0.271,
+   "percent": 3.6,
+   "at": [
+    -656.0,
+    28.3,
+    85.0
+   ],
+   "moves": false
+  },
+  {
+   "a": "trucks/foundry mark on the pedestal",
+   "b": "trucks/outer pedestal",
+   "n": 4,
+   "score": 0.13,
+   "depth": 0.37,
+   "volume": 0.124,
+   "percent": 54.8,
+   "at": [
+    232.7,
+    23.6,
+    18.0
+   ],
+   "moves": false
+  },
+  {
+   "a": "trucks/foundry mark on the pedestal",
+   "b": "trucks/inner pedestal",
+   "n": 4,
+   "score": 0.13,
+   "depth": 0.37,
+   "volume": 0.124,
+   "percent": 54.8,
+   "at": [
+    146.7,
+    -23.6,
+    18.0
+   ],
+   "moves": false
+  },
+  {
+   "a": "brakes/distributing valve application pipe union ring",
+   "b": "mountings/blow-off cock rod",
+   "n": 1,
+   "score": 0.13,
+   "depth": 0.31,
+   "volume": 0.176,
+   "percent": 8.1,
+   "at": [
+    -130.7,
+    -47.3,
+    69.7
+   ],
+   "moves": false
+  },
+  {
+   "a": "boiler/bell crank",
+   "b": "boiler/throttle stem jaw",
+   "n": 1,
+   "score": 0.129,
+   "depth": 0.24,
+   "volume": 0.294,
+   "percent": 4.1,
+   "at": [
+    -41.3,
+    0.2,
+    152.8
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/ash pan front plate",
+   "b": "firebox/ash pan saddle plate",
+   "n": 1,
+   "score": 0.128,
+   "depth": 0.12,
+   "volume": 1.062,
+   "percent": 5.0,
+   "at": [
+    -134.3,
+    1.1,
+    55.9
+   ],
+   "moves": false
+  },
+  {
+   "a": "frontend/front step foot plate",
+   "b": "frontend/front step leg",
+   "n": 8,
+   "score": 0.127,
+   "depth": 0.24,
+   "volume": 0.268,
+   "percent": 2.1,
+   "at": [
+    244.8,
+    13.5,
+    51.6
+   ],
+   "moves": false
+  },
+  {
+   "a": "tender/ladder rung collar",
+   "b": "tender/ladder side rail",
+   "n": 8,
+   "score": 0.12,
+   "depth": 0.25,
+   "volume": 0.23,
+   "percent": 21.7,
+   "at": [
+    -656.0,
+    27.6,
+    54.2
+   ],
+   "moves": false
+  },
+  {
+   "a": "drivers/driving box, cast steel",
+   "b": "drivers/oil pipe to the hub liner",
+   "n": 6,
+   "score": 0.12,
+   "depth": 0.49,
+   "volume": 0.061,
+   "percent": 9.0,
+   "at": [
+    74.2,
+    -25.1,
+    48.8
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/ash pan bottom plate",
+   "b": "firebox/ash pan front plate",
+   "n": 2,
+   "score": 0.119,
+   "depth": 0.12,
+   "volume": 0.904,
+   "percent": 4.2,
+   "at": [
+    -134.3,
+    40.7,
+    56.2
+   ],
+   "moves": false
+  },
+  {
+   "a": "tender/clinker hook",
+   "b": "tender/poker bracket",
+   "n": 3,
+   "score": 0.113,
+   "depth": 0.25,
+   "volume": 0.204,
+   "percent": 3.3,
+   "at": [
+    -369.0,
+    57.4,
+    112.8
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/hand brake chain link",
+   "b": "tendertrucks/hand brake sheave",
+   "n": 7,
+   "score": 0.112,
+   "depth": 0.27,
+   "volume": 0.172,
+   "percent": 64.4,
+   "at": [
+    -336.4,
+    50.5,
+    31.4
+   ],
+   "moves": false
+  },
+  {
+   "a": "brakes/driver brake head",
+   "b": "brakes/head balance spring",
+   "n": 6,
+   "score": 0.112,
+   "depth": 0.3,
+   "volume": 0.134,
+   "percent": 36.3,
+   "at": [
+    -121.8,
+    31.5,
+    18.2
+   ],
+   "moves": false
+  },
+  {
+   "a": "brakes/reservoir hanger casting",
+   "b": "brakes/strap distance piece",
+   "n": 3,
+   "score": 0.111,
+   "depth": 0.32,
+   "volume": 0.119,
+   "percent": 7.0,
+   "at": [
+    -31.2,
+    -39.4,
+    80.0
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/knuckle lock",
+   "b": "tendertrucks/lock lifter eye",
+   "n": 1,
+   "score": 0.106,
+   "depth": 0.3,
+   "volume": 0.124,
+   "percent": 7.7,
+   "at": [
+    -669.3,
+    1.5,
+    42.0
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/front step post",
+   "b": "tendertrucks/hand brake shaft step",
+   "n": 1,
+   "score": 0.102,
+   "depth": 0.12,
+   "volume": 0.671,
+   "percent": 2.6,
+   "at": [
+    -321.5,
+    43.9,
+    28.7
+   ],
+   "moves": false
+  },
+  {
+   "a": "backhead/shaker connecting link",
+   "b": "firebox/shaker post tail",
+   "n": 4,
+   "score": 0.102,
+   "depth": 0.25,
+   "volume": 0.162,
+   "percent": 16.1,
+   "at": [
+    -274.9,
+    -17.0,
+    70.7
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/front hopper corner angle",
+   "b": "firebox/hopper top angle",
+   "n": 2,
+   "score": 0.102,
+   "depth": 0.14,
+   "volume": 0.548,
+   "percent": 2.4,
+   "at": [
+    -142.1,
+    -14.6,
+    53.7
+   ],
+   "moves": false
+  },
+  {
+   "a": "brakes/release spring bracket",
+   "b": "brakes/release spring eye",
+   "n": 4,
+   "score": 0.099,
+   "depth": 0.24,
+   "volume": 0.169,
+   "percent": 33.1,
+   "at": [
+    -51.2,
+    22.5,
+    27.5
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/back hopper corner angle",
+   "b": "firebox/hopper door latch lever",
+   "n": 1,
+   "score": 0.094,
+   "depth": 0.11,
+   "volume": 0.688,
+   "percent": 5.6,
+   "at": [
+    -231.7,
+    14.7,
+    33.5
+   ],
+   "moves": false
+  },
+  {
+   "a": "boiler/throttle stem",
+   "b": "boiler/throttle valve, balanced, two discs",
+   "n": 1,
+   "score": 0.094,
+   "depth": 0.18,
+   "volume": 0.288,
+   "percent": 2.8,
+   "at": [
+    -41.0,
+    0.5,
+    163.5
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/bearing cap grease cup",
+   "b": "tendertrucks/scoop shaft support",
+   "n": 1,
+   "score": 0.093,
+   "depth": 0.29,
+   "volume": 0.106,
+   "percent": 21.9,
+   "at": [
+    -465.7,
+    -37.1,
+    23.5
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/hand brake chain link",
+   "b": "tendertrucks/hand brake lever clevis",
+   "n": 1,
+   "score": 0.093,
+   "depth": 0.36,
+   "volume": 0.068,
+   "percent": 25.5,
+   "at": [
+    -456.7,
+    52.0,
+    24.3
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/hatch cover stiffener, angle iron",
+   "b": "cab/hatch handle",
+   "n": 1,
+   "score": 0.091,
+   "depth": 0.21,
+   "volume": 0.189,
+   "percent": 5.8,
+   "at": [
+    -259.0,
+    5.0,
+    175.6
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/ash pan hanger",
+   "b": "firebox/ash pan top angle",
+   "n": 18,
+   "score": 0.091,
+   "depth": 0.14,
+   "volume": 0.422,
+   "percent": 6.3,
+   "at": [
+    -210.6,
+    -43.3,
+    63.9
+   ],
+   "moves": false
+  },
+  {
+   "a": "brakes/brake pipe angle cock body",
+   "b": "brakes/brake pipe angle cock bottom cap",
+   "n": 1,
+   "score": 0.09,
+   "depth": 0.2,
+   "volume": 0.201,
+   "percent": 13.2,
+   "at": [
+    279.9,
+    -14.5,
+    25.2
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/shelf bracket",
+   "b": "cab/wainscot belt rail",
+   "n": 2,
+   "score": 0.087,
+   "depth": 0.21,
+   "volume": 0.178,
+   "percent": 4.0,
+   "at": [
+    -270.9,
+    57.2,
+    84.1
+   ],
+   "moves": false
+  },
+  {
+   "a": "tender/scoop grip",
+   "b": "tender/scoop grip fork",
+   "n": 1,
+   "score": 0.085,
+   "depth": 0.25,
+   "volume": 0.12,
+   "percent": 5.7,
+   "at": [
+    -312.3,
+    12.9,
+    85.7
+   ],
+   "moves": false
+  },
+  {
+   "a": "cylinders/chest drain elbow",
+   "b": "cylinders/chest end casing",
+   "n": 4,
+   "score": 0.084,
+   "depth": 0.31,
+   "volume": 0.075,
+   "percent": 4.2,
+   "at": [
+    204.4,
+    -42.6,
+    61.6
+   ],
+   "moves": false
+  },
+  {
+   "a": "frame/front frame extension",
+   "b": "trucks/safety chain staple in the frame",
+   "n": 4,
+   "score": 0.082,
+   "depth": 0.25,
+   "volume": 0.107,
+   "percent": 11.0,
+   "at": [
+    134.1,
+    -18.4,
+    40.4
+   ],
+   "moves": false
+  },
+  {
+   "a": "tender/strainer hanger",
+   "b": "tender/strainer rim",
+   "n": 6,
+   "score": 0.08,
+   "depth": 0.2,
+   "volume": 0.167,
+   "percent": 11.5,
+   "at": [
+    -609.9,
+    -0.5,
+    95.1
+   ],
+   "moves": false
+  },
+  {
+   "a": "tender/tool box body",
+   "b": "tender/tool box handle",
+   "n": 2,
+   "score": 0.08,
+   "depth": 0.2,
+   "volume": 0.163,
+   "percent": 13.1,
+   "at": [
+    -597.5,
+    -52.8,
+    103.1
+   ],
+   "moves": false
+  },
+  {
+   "a": "backhead/ash pan damper rod",
+   "b": "firebox/damper link",
+   "n": 2,
+   "score": 0.08,
+   "depth": 0.23,
+   "volume": 0.12,
+   "percent": 3.4,
+   "at": [
+    -263.7,
+    -25.9,
+    72.5
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/back top corner bracket",
+   "b": "cab/eaves angle, overhang",
+   "n": 2,
+   "score": 0.079,
+   "depth": 0.11,
+   "volume": 0.491,
+   "percent": 4.2,
+   "at": [
+    -301.1,
+    -60.1,
+    141.8
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/water bottle",
+   "b": "cab/water bottle stopper",
+   "n": 1,
+   "score": 0.079,
+   "depth": 0.2,
+   "volume": 0.155,
+   "percent": 10.4,
+   "at": [
+    -247.1,
+    54.5,
+    130.6
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/hand brake chain link",
+   "b": "tendertrucks/hand brake rod",
+   "n": 1,
+   "score": 0.078,
+   "depth": 0.3,
+   "volume": 0.067,
+   "percent": 25.0,
+   "at": [
+    -442.0,
+    52.2,
+    25.2
+   ],
+   "moves": false
+  },
+  {
+   "a": "backhead/level glass fitting",
+   "b": "backhead/lubricator level glass",
+   "n": 1,
+   "score": 0.078,
+   "depth": 0.3,
+   "volume": 0.067,
+   "percent": 6.5,
+   "at": [
+    -251.5,
+    37.9,
+    146.4
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/ash pan bottom plate",
+   "b": "firebox/ash pan side plate",
+   "n": 6,
+   "score": 0.077,
+   "depth": 0.12,
+   "volume": 0.399,
+   "percent": 6.9,
+   "at": [
+    -150.4,
+    42.7,
+    57.6
+   ],
+   "moves": false
+  },
+  {
+   "a": "boiler/sand box lid hasp",
+   "b": "boiler/sand box top",
+   "n": 1,
+   "score": 0.077,
+   "depth": 0.17,
+   "volume": 0.217,
+   "percent": 7.7,
+   "at": [
+    52.7,
+    -0.2,
+    176.6
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/front window hinge",
+   "b": "cab/wainscot board ahead of the window",
+   "n": 2,
+   "score": 0.076,
+   "depth": 0.19,
+   "volume": 0.168,
+   "percent": 28.8,
+   "at": [
+    -227.4,
+    -57.7,
+    125.8
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/end valve handle",
+   "b": "tendertrucks/end valve stem",
+   "n": 1,
+   "score": 0.075,
+   "depth": 0.19,
+   "volume": 0.15,
+   "percent": 15.4,
+   "at": [
+    -665.7,
+    14.2,
+    39.0
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/seat box foot",
+   "b": "cab/seat platform nosing",
+   "n": 4,
+   "score": 0.075,
+   "depth": 0.15,
+   "volume": 0.253,
+   "percent": 2.4,
+   "at": [
+    -291.5,
+    54.3,
+    82.2
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/front door handle",
+   "b": "cab/front door latch case",
+   "n": 1,
+   "score": 0.075,
+   "depth": 0.24,
+   "volume": 0.094,
+   "percent": 7.9,
+   "at": [
+    -227.6,
+    52.2,
+    113.6
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/wind wing frame",
+   "b": "cab/wind wing hinge",
+   "n": 4,
+   "score": 0.071,
+   "depth": 0.17,
+   "volume": 0.175,
+   "percent": 34.7,
+   "at": [
+    -268.1,
+    -62.1,
+    113.5
+   ],
+   "moves": false
+  },
+  {
+   "a": "frame/spring hanger",
+   "b": "frame/spring hanger gib",
+   "n": 12,
+   "score": 0.071,
+   "depth": 0.17,
+   "volume": 0.183,
+   "percent": 2.0,
+   "at": [
+    106.5,
+    -20.8,
+    69.4
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/seat box foot",
+   "b": "cab/seat platform nosing, front",
+   "n": 4,
+   "score": 0.07,
+   "depth": 0.15,
+   "volume": 0.22,
+   "percent": 2.1,
+   "at": [
+    -277.9,
+    -54.1,
+    82.2
+   ],
+   "moves": false
+  },
+  {
+   "a": "boiler/hand rail post socket",
+   "b": "firebox/left side sheet",
+   "n": 2,
+   "score": 0.07,
+   "depth": 0.19,
+   "volume": 0.142,
+   "percent": 2.3,
+   "at": [
+    -128.6,
+    43.6,
+    133.1
+   ],
+   "moves": false
+  },
+  {
+   "a": "boiler/hand rail post socket",
+   "b": "firebox/right side sheet",
+   "n": 2,
+   "score": 0.07,
+   "depth": 0.19,
+   "volume": 0.141,
+   "percent": 2.3,
+   "at": [
+    -128.6,
+    -43.6,
+    133.1
+   ],
+   "moves": false
+  },
+  {
+   "a": "brakes/distributing valve application pipe union tail",
+   "b": "mountings/blow-off cock rod",
+   "n": 1,
+   "score": 0.07,
+   "depth": 0.31,
+   "volume": 0.053,
+   "percent": 12.2,
+   "at": [
+    -131.4,
+    -47.6,
+    69.8
+   ],
+   "moves": false
+  },
+  {
+   "a": "brakes/air strainer",
+   "b": "brakes/valve chamber cap",
+   "n": 1,
+   "score": 0.069,
+   "depth": 0.14,
+   "volume": 0.235,
+   "percent": 2.1,
+   "at": [
+    -4.1,
+    56.6,
+    93.8
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/frog hook",
+   "b": "tendertrucks/side sill, 10 in channel",
+   "n": 4,
+   "score": 0.067,
+   "depth": 0.16,
+   "volume": 0.182,
+   "percent": 2.8,
+   "at": [
+    -545.3,
+    56.0,
+    27.8
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/engine safety chain link",
+   "b": "tendertrucks/engine safety chain link",
+   "n": 8,
+   "score": 0.067,
+   "depth": 0.23,
+   "volume": 0.085,
+   "percent": 7.3,
+   "at": [
+    -307.9,
+    -23.7,
+    38.9
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/arch tube",
+   "b": "firebox/arch tube bead",
+   "n": 8,
+   "score": 0.067,
+   "depth": 0.13,
+   "volume": 0.254,
+   "percent": 25.9,
+   "at": [
+    -124.8,
+    10.0,
+    72.4
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/truck safety chain eye",
+   "b": "tendertrucks/truck safety chain link",
+   "n": 8,
+   "score": 0.066,
+   "depth": 0.26,
+   "volume": 0.064,
+   "percent": 11.5,
+   "at": [
+    -336.5,
+    38.8,
+    31.6
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/ash pan seam strap",
+   "b": "firebox/ash pan top angle",
+   "n": 8,
+   "score": 0.063,
+   "depth": 0.14,
+   "volume": 0.205,
+   "percent": 48.7,
+   "at": [
+    -185.5,
+    -43.1,
+    61.3
+   ],
+   "moves": false
+  },
+  {
+   "a": "trucks/air hose to the truck brake",
+   "b": "trucks/hose nipple",
+   "n": 1,
+   "score": 0.061,
+   "depth": 0.22,
+   "volume": 0.074,
+   "percent": 2.1,
+   "at": [
+    -258.0,
+    -0.6,
+    11.7
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/monkey wrench",
+   "b": "cab/open-end wrench",
+   "n": 1,
+   "score": 0.058,
+   "depth": 0.16,
+   "volume": 0.133,
+   "percent": 3.7,
+   "at": [
+    -255.7,
+    55.7,
+    72.9
+   ],
+   "moves": false
+  },
+  {
+   "a": "tender/curved closet door",
+   "b": "tender/door latch stem",
+   "n": 1,
+   "score": 0.057,
+   "depth": 0.13,
+   "volume": 0.191,
+   "percent": 8.5,
+   "at": [
+    -326.8,
+    46.9,
+    86.2
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/carline foot",
+   "b": "cab/carline foot plate",
+   "n": 10,
+   "score": 0.057,
+   "depth": 0.12,
+   "volume": 0.216,
+   "percent": 8.7,
+   "at": [
+    -240.1,
+    -56.8,
+    143.9
+   ],
+   "moves": false
+  },
+  {
+   "a": "tender/poker bracket",
+   "b": "tender/top beading, side",
+   "n": 3,
+   "score": 0.056,
+   "depth": 0.16,
+   "volume": 0.122,
+   "percent": 2.0,
+   "at": [
+    -463.9,
+    59.3,
+    111.7
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/drop seat board",
+   "b": "cab/drop seat hinge",
+   "n": 2,
+   "score": 0.05,
+   "depth": 0.15,
+   "volume": 0.112,
+   "percent": 2.9,
+   "at": [
+    -234.5,
+    57.0,
+    98.3
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/auxiliary reservoir",
+   "b": "tendertrucks/reservoir drain cock",
+   "n": 1,
+   "score": 0.048,
+   "depth": 0.15,
+   "volume": 0.106,
+   "percent": 8.7,
+   "at": [
+    -477.0,
+    24.0,
+    15.6
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/cut-out cock handle",
+   "b": "tendertrucks/hose nipple",
+   "n": 1,
+   "score": 0.048,
+   "depth": 0.15,
+   "volume": 0.107,
+   "percent": 16.7,
+   "at": [
+    -306.8,
+    -16.7,
+    24.9
+   ],
+   "moves": false
+  },
+  {
+   "a": "tender/tool box hinge",
+   "b": "tender/tool box lid",
+   "n": 4,
+   "score": 0.042,
+   "depth": 0.15,
+   "volume": 0.081,
+   "percent": 3.8,
+   "at": [
+    -587.6,
+    -31.8,
+    108.6
+   ],
+   "moves": false
+  },
+  {
+   "a": "frontend/toolbox lid",
+   "b": "frontend/toolbox lid hinge",
+   "n": 2,
+   "score": 0.042,
+   "depth": 0.16,
+   "volume": 0.065,
+   "percent": 4.5,
+   "at": [
+    -154.9,
+    49.0,
+    102.4
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/carline foot",
+   "b": "cab/fire iron hook",
+   "n": 3,
+   "score": 0.041,
+   "depth": 0.15,
+   "volume": 0.077,
+   "percent": 4.2,
+   "at": [
+    -255.2,
+    54.5,
+    148.2
+   ],
+   "moves": false
+  },
+  {
+   "a": "backhead/tallow",
+   "b": "backhead/tallow brush",
+   "n": 1,
+   "score": 0.038,
+   "depth": 0.13,
+   "volume": 0.086,
+   "percent": 5.9,
+   "at": [
+    -254.4,
+    -0.3,
+    116.7
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/curtain strap",
+   "b": "cab/eaves angle, overhang",
+   "n": 8,
+   "score": 0.036,
+   "depth": 0.12,
+   "volume": 0.089,
+   "percent": 7.4,
+   "at": [
+    -306.1,
+    -59.8,
+    141.7
+   ],
+   "moves": false
+  },
+  {
+   "a": "firebox/ash pan back plate",
+   "b": "firebox/back damper arm",
+   "n": 1,
+   "score": 0.036,
+   "depth": 0.12,
+   "volume": 0.087,
+   "percent": 3.8,
+   "at": [
+    -259.6,
+    -14.9,
+    61.0
+   ],
+   "moves": false
+  },
+  {
+   "a": "frontend/riser angle iron, foot",
+   "b": "mountings/running board thimble",
+   "n": 1,
+   "score": 0.032,
+   "depth": 0.1,
+   "volume": 0.105,
+   "percent": 2.1,
+   "at": [
+    113.5,
+    -47.1,
+    82.1
+   ],
+   "moves": false
+  },
+  {
+   "a": "tendertrucks/hand brake chain link",
+   "b": "tendertrucks/hand brake chain link",
+   "n": 1,
+   "score": 0.029,
+   "depth": 0.13,
+   "volume": 0.051,
+   "percent": 19.1,
+   "at": [
+    -336.4,
+    56.4,
+    31.0
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/bell cord knot",
+   "b": "cab/bell cord, cab length",
+   "n": 1,
+   "score": 0.029,
+   "depth": 0.1,
+   "volume": 0.081,
+   "percent": 18.1,
+   "at": [
+    -301.1,
+    -24.1,
+    158.7
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/seat lid",
+   "b": "cab/seat lid hinge",
+   "n": 4,
+   "score": 0.029,
+   "depth": 0.11,
+   "volume": 0.066,
+   "percent": 9.4,
+   "at": [
+    -292.2,
+    53.1,
+    98.6
+   ],
+   "moves": false
+  },
+  {
+   "a": "cab/front door",
+   "b": "cab/front door hinge",
+   "n": 3,
+   "score": 0.029,
+   "depth": 0.1,
+   "volume": 0.082,
+   "percent": 6.2,
+   "at": [
+    -226.9,
+    57.3,
+    95.3
+   ],
+   "moves": false
+  },
+  {
+   "a": "trucks/centring rocker",
+   "b": "trucks/rack of the centring rockers",
+   "n": 4,
+   "score": 0.027,
+   "depth": 0.12,
+   "volume": 0.054,
+   "percent": 2.8,
+   "at": [
+    -165.5,
+    -42.7,
+    25.5
+   ],
+   "moves": false
+  }
+ ],
+ "bad": [],
+ "notes": [
+  "Known and not counted above, because bolts are left out: two bolts a side of the third rear brake pipe hanger (x = -259.2) pass through undrilled metal of the rear frame, and the old holes at x = -258 stand open beside them (the frame's builder).",
+  "The cast number 1737 on the main frame is still partly covered by two brake nuts (the frame's builder).",
+  "This set was judged standing still, in the photograph's pose; only the frozen set was turned over.",
+  "Boiler, smokebox and trucks were built once more after the first count of this set (07:31 UTC). They, and the mountings on them, were measured again against the whole machine; pairs of files that did not change were not. Whether a piece of any other subsystem lost or gained its hold through these three builds was not asked again.",
+  "Before those three builds the tender's builder rebuilt this set from the committed scripts in a clean clone (commit d4a2105) and reports the same pieces and weights (44,395 pieces then too)."
+ ]
+}

@@ -1,0 +1,5 @@
+// What the unprinted wall of the K4s's tubes and flues is worth: one gauge thinner, one thicker; nothing fitted again.   node flow/tubewalls.mjs
+import {K4S,S} from './running.mjs'; import {turn} from './beats.mjs'; import {facts} from './running.mjs';
+const F=facts({handbook:1,clear:[.0803,.0787]}), f=(x,n=2)=>x.toFixed(n); let o0={};
+for(const [tw,fw] of [[.125,.148],[.109,.134],[.134,.165],[.150,.165],[.121,.148]]){ K4S.tubeW=tw; K4S.flueW=fw; const area=(K4S.tubes*Math.PI/4*(K4S.tubeOD-2*tw)**2+K4S.flues*Math.PI/4*(K4S.flueOD-2*fw)**2)/144;
+  for(const [g,rpm] of [['cut-off 38 %',60],['cut-off 38 %',240],['full forward',120]]){ const x=turn('right',g,rpm,F), b=x.b, q={hp:x.t.ihp,steam:x.t.Ms/S.lb*3600, draught_box:b.draft, tubes:b.back-b.fire, fire:b.fire, coal:b.g, superheat:b.superF, eff:b.eff}; const k=g+rpm; o0[k]??=q; console.log(`tubes ${tw}, flues ${fw}, bore of all ${f(area)} sq ft (flues still with their units in); ${g} ${rpm} rpm: ${Object.entries(q).filter(([,v])=>v!=null&&isFinite(v)).map(([n,v])=>`${n} ${f(v)} (${f((v/o0[k][n]-1)*100,1)} %)`).join(', ')}`); } }

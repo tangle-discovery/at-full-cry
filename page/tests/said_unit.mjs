@@ -1,0 +1,7 @@
+// A sentence is called published only by a mark whose fingerprint fits its words. Run by hand and by run.py's units: node page/tests/said_unit.mjs
+import {state,print,said,wrong} from '../pack/truth.mjs'; import {mkdtempSync,mkdirSync,writeFileSync} from 'fs'; import {tmpdir} from 'os'; import {execFileSync} from 'child_process';
+const n={title:'A',does:'It turns. ¼ in',why:'So it can.',src:[{t:'x'}]}, T=(t,q)=>{ if(!q){ console.log('WRONG '+t); process.exitCode=1; } }, M=(is,of)=>({A:{does:{is,at:'p. 1',of}}}), p=print(n.does);
+T('same as python',execFileSync('python3',['-c','import hashlib,sys;print(hashlib.sha256(sys.argv[1].encode()).hexdigest()[:12])',n.does],{encoding:'utf8'}).trim()==p);
+T('yes',state(n,M('yes',p),'does')=='yes'); T('changed words',state(n,M('yes','0'.repeat(12)),'does')=='void'); T('no fingerprint',state(n,M('yes'),'does')=='void'); T('nothing',state(n,{},'does')=='unread'); T('odd word',state(n,M('sure',p),'does')=='unread');
+const d=mkdtempSync(tmpdir()+'/said-'); mkdirSync(d+'/said'); writeFileSync(d+'/said/s.json',JSON.stringify(M('yes',p))); const N={s:[{...n}],t:[{title:'A',does:n.does}]}, C=said(d,N); T('counted',C.yes==1&&C.unread==1&&C.cut==1&&!('why' in N.s[0])&&N.s[0].k.does[0]=='yes'&&!N.t[0].k); T('without a source no yes',(()=>{ const q={s:[{title:'A',does:n.does}]}; said(d,q); return !q.s[0].k; })());
+console.log(wrong(new URL('../..',import.meta.url).pathname).replace(/<[^>]+>/g,' ')); console.log(process.exitCode?'':'said: ok');

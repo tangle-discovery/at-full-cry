@@ -1,0 +1,1151 @@
+{
+ "Adjustable apron": {
+  "does": {
+   "at": "p. 149, n8: to ensure the proper velocity, so that cinders may be blown out at the front end, the opening is reduced by an angle plate",
+   "is": "yes",
+   "of": "576fc07634e6"
+  },
+  "fails": {
+   "at": "Fowler p. 130, n135",
+   "is": "yes",
+   "of": "35792b34d4fb"
+  },
+  "learned": {
+   "at": "Fowler p. 130, n135: impossible to give any general directions without trial",
+   "is": "yes",
+   "of": "582aaa3f6472"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b16ae88539f0"
+  },
+  "size_from": {
+   "at": "p. 149, n8 and fig. 369, n309: 3 1/2 in; Fowler p. 130: bolted with limited motion",
+   "is": "yes",
+   "of": "7115b5b7d92f"
+  }
+ },
+ "Air pump exhaust": {
+  "does": {
+   "at": "the sentence says so itself: \"We guess\"",
+   "is": "ours",
+   "of": "819170fae6dc"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "a93365181e7f"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "9f1b83e6df19"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0066debaf5d5"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "da2f97314532"
+  }
+ },
+ "Blower jets": {
+  "does": {
+   "at": "figs. 397 and 401, n316 and n317: 16 counted; Dictionary p. 14, n23: blower pipe",
+   "is": "yes",
+   "of": "f2429d554e45"
+  },
+  "fails": {
+   "at": "Engineering p. 150, n9: openings liable to become blocked by an accumulation of grease and carbon; pattern discarded",
+   "is": "yes",
+   "of": "ce06685f2222"
+  },
+  "learned": {
+   "at": "Cyclopedia p. 15, n14: as soon as the throttle is closed, put on the blower lightly; report rule 30, p. 273, n319",
+   "is": "yes",
+   "of": "f69e098c7afe"
+  },
+  "made": {
+   "at": "fig. 397, n316, section: hollow ring in the casting; drilling says assumed",
+   "is": "yes",
+   "of": "7a626ca685d3"
+  },
+  "size_from": {
+   "at": "p. 309, n316; p. 310, n317",
+   "is": "yes",
+   "of": "add0734e2fc7"
+  },
+  "why": {
+   "at": "p. 14, n23: to create a draft when the engine is standing; to diminish black smoke when steam is shut off",
+   "is": "yes",
+   "of": "65137edb3170"
+  }
+ },
+ "Blower pipe": {
+  "does": {
+   "at": "p. 14, n23: from a valve on the boiler head to the exhaust nozzle tip",
+   "is": "yes",
+   "of": "e6f735ac00ee"
+  },
+  "fails": {
+   "at": "p. 336, n388: to draw the fire gases away so that they do not pass into the cab",
+   "is": "yes",
+   "of": "860f3934e082"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "8388a4e44326"
+  },
+  "size_from": {
+   "at": "plate XVII fig. 55, n19: Blower Pipe Hole",
+   "is": "yes",
+   "of": "f49f2941e042"
+  }
+ },
+ "Bolts round the front": {
+  "does": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "29fedec87ee3"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "4a35be61d6e8"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "87edb910b8b7"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "09ad1f04038a"
+  }
+ },
+ "Builder's plate": {
+  "does": {
+   "at": "photograph p. 343, n4; p. 345, n6: built in the Juniata shops; the words say our guess",
+   "is": "yes",
+   "of": "56fab9e09470"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"we reason\"",
+   "is": "ours",
+   "of": "8cbafef7713e"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "68b92d869c31"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "035a93ade6ce"
+  },
+  "surprise": {
+   "at": "July 1914 p. 345, n6: designed at Altoona and built in the Juniata shops",
+   "is": "yes",
+   "of": "b889fcdb8ae4"
+  }
+ },
+ "Cinders in the smokebox": {
+  "does": {
+   "at": "firing course p. 105: ease off so that the pull on the fire is less, thereby eliminating the possibility of plugging the netting while the fire is being built up",
+   "is": "yes",
+   "of": "476995d6b8f7"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "9c433072e56f"
+  },
+  "learned": {
+   "at": "firing course p. 105",
+   "is": "yes",
+   "of": "1422610f6e37"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"our guess\"",
+   "is": "ours",
+   "of": "b60a8b85870f"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d5a82b18bb5b"
+  },
+  "surprise": {
+   "at": "July 1914 p. 343, n4: tubes 19 ft long; Dictionary p. 113, n122: sparks or cinders gather in the front end",
+   "is": "yes",
+   "of": "d21e765467b6"
+  }
+ },
+ "Cleaning hole": {
+  "does": {
+   "at": "p. 32, n41: Cinder Cleaning Hole, for the insertion of a rod or poker",
+   "is": "yes",
+   "of": "0a4a03fb0124"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "5a08e991eaac"
+  },
+  "made": {
+   "at": "fig. 382, p. 305, n312: cast sections; p. 32, n41: cast iron lid; chain says assumed",
+   "is": "yes",
+   "of": "43590b3aa177"
+  },
+  "size_from": {
+   "at": "fig. 382, p. 305, n312: 9 1/8, 12 holes counted, 25b cover, 25e chain; fig. 369, p. 302, n309: circle only",
+   "is": "yes",
+   "of": "4c7500e98c4f"
+  }
+ },
+ "Collars round the steam pipes": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "eff180ff4b3b"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "7bc9cc1fee01"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ec23c8d2f4f7"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"measured\"",
+   "is": "ours",
+   "of": "8f53d2f01ea6"
+  }
+ },
+ "Damper bearings": {
+  "does": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "0ed7665fb65c"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "c1ebcc0026bd"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "6ec26f5d8af4"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1925f202669b"
+  }
+ },
+ "Damper box": {
+  "does": {
+   "at": "p. 120, n129: horizontal plate with the damper in it and a vertical deflecting plate complete the enclosure",
+   "is": "yes",
+   "of": "cc3d73cd38ac"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "6dc5a664cb76"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "2fead4b088ea"
+  },
+  "size_from": {
+   "at": "fig. 369, n309; plate XVII fig. 56, n19: 2 ft 6 1/2 in from the middle",
+   "is": "yes",
+   "of": "62de2a35bcbd"
+  }
+ },
+ "Damper cylinder": {
+  "does": {
+   "at": "p. 120, n129",
+   "is": "yes",
+   "of": "4750b294e9b4"
+  },
+  "fails": {
+   "at": "p. 282, n328, rule 57",
+   "is": "yes",
+   "of": "c2532852a5e7"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b93894cd27f5"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "9d947348cd6f"
+  },
+  "why": {
+   "at": "p. 120, n129: simultaneous with the opening and closing of the throttle",
+   "is": "yes",
+   "of": "f97d32e3313a"
+  }
+ },
+ "Damper weight": {
+  "does": {
+   "at": "p. 120, n129: the counterweight falls and closes the damper",
+   "is": "yes",
+   "of": "6c1ce239ad6b"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "03218cd4c171"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "5e24f0dea49d"
+  },
+  "size_from": {
+   "at": "p. 149, n8: counter-weights on each side; p. 282, n328: right-hand side; the rest says scaled",
+   "is": "yes",
+   "of": "9c81b9ae25da"
+  },
+  "surprise": {
+   "at": "p. 282, n328: when up the damper is open, when down closed",
+   "is": "yes",
+   "of": "f965bfeeb74b"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e789662653fc"
+  }
+ },
+ "Diaphragm": {
+  "does": {
+   "at": "p. 42, n51: deflect sparks to the bottom and equalize the draft through the tubes",
+   "is": "yes",
+   "of": "b90601a0a8cb"
+  },
+  "fails": {
+   "at": "p. 210, n256: 37 per cent from back to front of diaphragm",
+   "is": "yes",
+   "of": "0bd41b3e48bc"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "575580f5556a"
+  },
+  "size_from": {
+   "at": "fig. 369, n309",
+   "is": "yes",
+   "of": "2e2c96e89a36"
+  },
+  "surprise": {
+   "at": "p. 42, n51: placed just ahead of the tube sheet to deflect sparks; fig. 369, n309",
+   "is": "yes",
+   "of": "5c50cf69cca9"
+  },
+  "why": {
+   "at": "Fowler p. 130, n135: cinders in tubes with an insufficient current of gases",
+   "is": "yes",
+   "of": "ad09a48f2195"
+  }
+ },
+ "Door clamps, 20 of them": {
+  "does": {
+   "at": "p. 113, n122: Smokebox Door Clamp",
+   "is": "yes",
+   "of": "d16af182ecdb"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "91c00b1b0840"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "7dd06cbbec34"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "6970b4537104"
+  },
+  "why": {
+   "at": "p. 113, n122: by loosening the nut and turning the clamp the door can be opened without entirely removing the bolts",
+   "is": "yes",
+   "of": "fa1c5d26f741"
+  }
+ },
+ "Door hinges": {
+  "does": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "45ee59a87cf4"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "980996349654"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "5e9bb2200971"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "fcfb212beeb7"
+  }
+ },
+ "Door in the diaphragm": {
+  "does": {
+   "at": "the sentence says so itself: \"We assume\"",
+   "is": "ours",
+   "of": "8e00468074ac"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "53c68b70ec8a"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a9f9a373226a"
+  },
+  "size_from": {
+   "at": "fig. 369, n309 and plate XVII figs. 55 and 56, n19: handles on the vertical plate",
+   "is": "yes",
+   "of": "aab6e5d5f4fe"
+  }
+ },
+ "Door joint": {
+  "does": {
+   "at": "p. 113, n122: front door washer, a gasket of heat resisting material to make an air-tight joint",
+   "is": "yes",
+   "of": "2d71f2445c86"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "7eea1c9ffcdf"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0ec3c4a37915"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Door shield": {
+  "does": {
+   "at": "p. 113, n122: Smokebox Door Liner",
+   "is": "yes",
+   "of": "2580c8c886d5"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "50569a27fb18"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "e25a3a8339f4"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "8e06c25f8bd3"
+  },
+  "why": {
+   "at": "p. 113, n122: to avoid overheating it by the accumulation of sparks",
+   "is": "yes",
+   "of": "0e10198bd3e6"
+  }
+ },
+ "Exhaust nozzle": {
+  "does": {
+   "at": "p. 199, n44, table: 38.19; the second sentence says ours",
+   "is": "yes",
+   "of": "72656b7ea1d3"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "80eaab807d7a"
+  },
+  "learned": {
+   "at": "October 1919 p. 584, n19: the well-known remedy, choking the exhaust nozzle; why cripple the locomotive by choking the exhaust",
+   "is": "yes",
+   "of": "31ffce254e7a"
+  },
+  "made": {
+   "at": "fig. 401, p. 310, n317: hollow ring in the casting; bored: p. 198, n43, says it is bored too",
+   "is": "yes",
+   "of": "7eeea2caef45"
+  },
+  "size_from": {
+   "at": "p. 199, n44: 38.19; fig. 401, n317",
+   "is": "yes",
+   "of": "9785634c0430"
+  },
+  "surprise": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "5b8af46ccfd4"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "1222ba3813dc"
+  }
+ },
+ "Exhaust pipe": {
+  "does": {
+   "at": "p. 51, n60: conducts the steam exhausted from the steam chests to the stack; the beats say our sum",
+   "is": "yes",
+   "of": "ecd4f01371c4"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "94479db355b8"
+  },
+  "made": {
+   "at": "p. 51, n60: a vertical cast-iron pipe; the rest assumed",
+   "is": "yes",
+   "of": "7d5db74f924c"
+  },
+  "size_from": {
+   "at": "fig. 369, n309: 20 in above the bottom line; fig. 398, n316: 7 3/4 D., 17 3/4 high, foot with 12 in radii",
+   "is": "yes",
+   "of": "abc69ca921fb"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d6802fc010db"
+  }
+ },
+ "Front stays": {
+  "does": {
+   "at": "p. 113, n122: Smokebox Brace; photograph July 1914 p. 343, n4",
+   "is": "yes",
+   "of": "9b79346cfdfe"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "98337cf3c717"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b35d1e6debe1"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"measured\"",
+   "is": "ours",
+   "of": "ef124227d47f"
+  }
+ },
+ "Front steps": {
+  "does": {
+   "at": "the sentence says so itself: \"We take\"",
+   "is": "ours",
+   "of": "8c8ce4986bd3"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "7ffdd5c07ae2"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "e8ae408890d9"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Scaled\"",
+   "is": "ours",
+   "of": "b6cf12e343e9"
+  }
+ },
+ "Grab rail on the front": {
+  "does": {
+   "at": "the sentence says so itself: \"We take\"",
+   "is": "ours",
+   "of": "631a1a599f02"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "20c010b36824"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "8647e34d58db"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "0900219a439b"
+  }
+ },
+ "Lifting eye": {
+  "does": {
+   "at": "the sentence says so itself: \"We take\"",
+   "is": "ours",
+   "of": "72644ab48755"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d9e586d9d1c4"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "9055b6c4bc09"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"measured\"",
+   "is": "ours",
+   "of": "b4c407074bcf"
+  }
+ },
+ "Netting": {
+  "does": {
+   "at": "p. 113, n122: to prevent the sparks from entering the smokestack; Fowler p. 132, n137",
+   "is": "yes",
+   "of": "88f3beb72757"
+  },
+  "fails": {
+   "at": "Fowler pp. 130-131, n135 and n136",
+   "is": "yes",
+   "of": "cf6083d032ac"
+  },
+  "learned": {
+   "at": "Fowler p. 131, n136: building a light fire on the top of the same",
+   "is": "yes",
+   "of": "fa4d263ec413"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ff37f77a9444"
+  },
+  "size_from": {
+   "at": "fig. 378, p. 305, n312; fig. 369, n309",
+   "is": "yes",
+   "of": "6c9b7759f598"
+  },
+  "surprise": {
+   "at": "Fowler p. 132, n137: setting fire to the neighboring property",
+   "is": "yes",
+   "of": "4d4238e17c91"
+  }
+ },
+ "Number plate": {
+  "does": {
+   "at": "p. 305, n312: Standard Front End Number Plate, 16 3/4; p. 92, n101: raised figures; the rest says we know of none",
+   "is": "yes",
+   "of": "66ee24a88eba"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "f2c1f82d40ee"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "cfb4e75e6e9d"
+  },
+  "size_from": {
+   "at": "fig. 379, p. 305, n312",
+   "is": "yes",
+   "of": "471cd8763e80"
+  },
+  "surprise": {
+   "at": "p. 305, n312, fig. 379",
+   "is": "yes",
+   "of": "2a179b255f02"
+  },
+  "why": {
+   "at": "fig. 379, p. 305, n312: three posts 4 1/8 long",
+   "is": "yes",
+   "of": "72e7d1055b56"
+  }
+ },
+ "Outside steam pipe": {
+  "does": {
+   "at": "p. 149, n8: pass through the sides of the smoke-box and connect to the steam chests at the top",
+   "is": "yes",
+   "of": "117459e64226"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "5857e2c737b5"
+  },
+  "learned": {
+   "at": "June 1917 p. 329, n48: 590.6 deg. in the branch pipe",
+   "is": "yes",
+   "of": "32575641ff9e"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ecda891d7084"
+  },
+  "size_from": {
+   "at": "plate XVII fig. 56, n19",
+   "is": "yes",
+   "of": "56b668b4c9b1"
+  },
+  "why": {
+   "at": "p. 116, n125: thus giving more room inside the smokebox",
+   "is": "yes",
+   "of": "76cbb82d011e"
+  }
+ },
+ "Petticoat": {
+  "does": {
+   "at": "p. 149, n8: lift-pipe; June 1917 p. 328, n47: 13 1/2 in above the exhaust nozzle",
+   "is": "yes",
+   "of": "12fdd611a5c8"
+  },
+  "fails": {
+   "at": "Fowler 1903 p. 129, n134",
+   "is": "yes",
+   "of": "377e38fee682"
+  },
+  "learned": {
+   "at": "Fowler p. 129, n134: displacement readily detected by the action of the fire",
+   "is": "yes",
+   "of": "961a7823cddc"
+  },
+  "made": {
+   "at": "p. 149, n8 and fig. 57, n19",
+   "is": "yes",
+   "of": "c7c8ae57756a"
+  },
+  "size_from": {
+   "at": "plate XVII figs. 57 to 62, n19: .135, 4 ft 0 3/8, 1 ft 5 in, 2 ft 0 in, 6 in radius",
+   "is": "yes",
+   "of": "e5af1c198406"
+  }
+ },
+ "Pipe behind the stack": {
+  "does": {
+   "at": "p. 149, n8: twenty 1/4-in. holes; coupled to a quick-acting valve within easy reach of the engine driver; carried up 8 or 10 ft.",
+   "is": "yes",
+   "of": "440810dd89cc"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "123375106bec"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0c37e20d6bfa"
+  },
+  "size_from": {
+   "at": "p. 149, n8; plate XVII fig. 59, n19: 1 in pipe; photograph p. 343, n4; the rest says assumed",
+   "is": "yes",
+   "of": "8cd4b909cb49"
+  },
+  "surprise": {
+   "at": "p. 149, n8: a clear view of the signals is obtained",
+   "is": "yes",
+   "of": "9c8309833955"
+  },
+  "why": {
+   "at": "p. 149, n8: often settled over the top of the boiler in front of the cab",
+   "is": "yes",
+   "of": "ae72e7f81b0b"
+  }
+ },
+ "Side step": {
+  "does": {
+   "at": "the sentence says so itself: \"We take\"",
+   "is": "ours",
+   "of": "a4e9295e1d10"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d23364d670cf"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "053e27fa543e"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"measured\"",
+   "is": "ours",
+   "of": "7aa99651a9e8"
+  }
+ },
+ "Smokebox": {
+  "does": {
+   "at": "July 1914 p. 343, n4: 237 tubes and 40 flues; fig. 369 and plate XVII: stands on the cylinder saddle",
+   "is": "yes",
+   "of": "9b264f742369"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "424be31c454d"
+  },
+  "learned": {
+   "at": "June 1917 p. 329, n48: as a rule below 550 deg., indicating the efficiency of the heating surfaces",
+   "is": "yes",
+   "of": "05b8ffc2182b"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "8f469094663c"
+  },
+  "size_from": {
+   "at": "plate XVII fig. 55, n19: 6 ft 10 in; July 1914 p. 344, n5: 3/4",
+   "is": "yes",
+   "of": "d3c43fbe134e"
+  },
+  "surprise": {
+   "at": "p. 112 to 113, n121 and n122: products of combustion pass into it from the tubes; plate XVII fig. 55, n19",
+   "is": "yes",
+   "of": "258931a73a9f"
+  },
+  "why": {
+   "at": "July 1914 p. 344, n5: 3/4; plate XVII fig. 55, n19: rings",
+   "is": "yes",
+   "of": "2d3a5ac25df5"
+  }
+ },
+ "Smokebox door": {
+  "does": {
+   "at": "p. 199, n44, table: draft 18.8 in for the Pacific with four projections; the 700 lb says our sum",
+   "is": "yes",
+   "of": "715e2c2cd89e"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "c3338ca5a9be"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "79a658ae3bdc"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Scaled\"",
+   "is": "ours",
+   "of": "5fc93c2ccbf9"
+  },
+  "surprise": {
+   "at": "the sentence says so itself: \"our sum\"",
+   "is": "ours",
+   "of": "941dd5faa2ef"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"we reason\"",
+   "is": "ours",
+   "of": "150d3c925ce6"
+  }
+ },
+ "Smokebox drain": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "82b855535cdd"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "2abe052629e7"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "2f60269a98c6"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Smokebox front": {
+  "does": {
+   "at": "p. 113, n122: Smokebox Front, usually somewhat convex, large circular opening closed by a hinged door",
+   "is": "yes",
+   "of": "f0aeb3300c9d"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "422352494961"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "2587609f257c"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "8e576dd573ad"
+  },
+  "why": {
+   "at": "p. 113, n122: access to steam and exhaust pipes, draft appliances and tubes",
+   "is": "yes",
+   "of": "f86abef2d67f"
+  }
+ },
+ "Smokebox liner": {
+  "does": {
+   "at": "p. 112, n121: Smokebox Bottom Liner, to prevent wear on the shell by the abrasive action of cinders",
+   "is": "yes",
+   "of": "59064b8d08ae"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "8078b65b7076"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "37a94ee75a81"
+  },
+  "size_from": {
+   "at": "p. 302, n309, fig. 369: hatched plate on the floor, no figure; scaled is said",
+   "is": "yes",
+   "of": "cccf906f6660"
+  }
+ },
+ "Stack": {
+  "does": {
+   "at": "Dictionary p. 113, n122: conveys the products of combustion and exhaust steam to the outer air; April 1915 p. 199: gas entraining capacity of the jet",
+   "is": "yes",
+   "of": "4655058e6856"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ca08561b4d0b"
+  },
+  "learned": {
+   "at": "July 1914 p. 343, n4: the result of much study",
+   "is": "yes",
+   "of": "e9151e90e191"
+  },
+  "made": {
+   "at": "p. 149, n8: upper part cast-iron, lower or lift-pipe wrought iron; bored says assumed",
+   "is": "yes",
+   "of": "440735f88060"
+  },
+  "size_from": {
+   "at": "July 1914 p. 347, n8: 15 ft; plate XVII figs. 57 to 63, n19: 2 ft 9 in, hollow rim, 20 holes; June 1917 p. 328, n47: 24 in tapering to 17 in",
+   "is": "yes",
+   "of": "61203be7dda0"
+  },
+  "surprise": {
+   "at": "July 1914 p. 343, n4: inside extension extending below the center line of the smoke box; plate XVII fig. 55, n19",
+   "is": "yes",
+   "of": "ae454099ce85"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"we reason\"",
+   "is": "ours",
+   "of": "711e8c12925d"
+  }
+ },
+ "Steam pipe casing": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e8ea8551f6e4"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "1e88ee5207d4"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "f421e410f21d"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "ce42fc7eed1f"
+  }
+ },
+ "Steam pipes": {
+  "does": {
+   "at": "p. 149, n8: from the superheater through the sides of the smoke-box to the steam chests; plate XVII fig. 56, n19",
+   "is": "yes",
+   "of": "cfc7be62b95f"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "1b1d634b36bf"
+  },
+  "learned": {
+   "at": "Fowler p. 128, n133",
+   "is": "yes",
+   "of": "4c32f50a31e4"
+  },
+  "made": {
+   "at": "p. 116, n125: usually made of cast iron; rest assumed",
+   "is": "yes",
+   "of": "efcdab3a9c16"
+  },
+  "size_from": {
+   "at": "plate XVII figs. 55 and 56, n19",
+   "is": "yes",
+   "of": "7e787a0fb555"
+  },
+  "why": {
+   "at": "p. 116, n125: ball joints to allow for contraction and expansion",
+   "is": "yes",
+   "of": "33e2f763a4c3"
+  }
+ },
+ "Superheater damper": {
+  "does": {
+   "at": "p. 120, n129: controls the flow of gases through the superheater flues",
+   "is": "yes",
+   "of": "dc01976f8c82"
+  },
+  "fails": {
+   "at": "p. 282, n328: tubes are apt to be burned out; the second half says we reason",
+   "is": "yes",
+   "of": "887d9d59f2df"
+  },
+  "learned": {
+   "at": "p. 282, n328, rule 57",
+   "is": "yes",
+   "of": "b82cb2f2c068"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "5c039530a281"
+  },
+  "size_from": {
+   "at": "fig. 369, n309: 29 1/2 by scale of its 3 ft 0 in; plate XVII fig. 56, n19: 5 ft 0 in damper; the rest says measured, assumed",
+   "is": "yes",
+   "of": "bd50237f83aa"
+  },
+  "surprise": {
+   "at": "p. 120, n129: closed when not working steam",
+   "is": "yes",
+   "of": "0017f88af1bb"
+  },
+  "why": {
+   "at": "p. 120, n129: protects the units from overheating when no steam passes",
+   "is": "yes",
+   "of": "dae78492fb06"
+  }
+ },
+ "Table plate": {
+  "does": {
+   "at": "p. 122, n131: Table Plate, level with the exhaust nozzle, to throw the sparks downward and toward the front",
+   "is": "yes",
+   "of": "7138e82fec84"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "81e0783895a5"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "933aa64efbe0"
+  },
+  "size_from": {
+   "at": "p. 149, n8: extends to about 20 1/2 in from the front; figs. 55 and 369",
+   "is": "yes",
+   "of": "d31f31514e09"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "0848a3c14bbe"
+  }
+ },
+ "The four teeth in the nozzle": {
+  "does": {
+   "at": "p. 199, n44: change it to a Maltese cross form",
+   "is": "yes",
+   "of": "9d15696a9372"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "5e3cf955d63e"
+  },
+  "learned": {
+   "at": "p. 199, n44, table: 47.3 and 37.8 miles an hour; p. 198, n43: electric welding, eliminates unauthorized changes",
+   "is": "yes",
+   "of": "a1d03a844945"
+  },
+  "made": {
+   "at": "p. 198, n43: machined and studded, but will be drop forged in the future, fastened by electric welding",
+   "is": "yes",
+   "of": "f97223301976"
+  },
+  "size_from": {
+   "at": "p. 198, n43",
+   "is": "yes",
+   "of": "33d956757514"
+  },
+  "surprise": {
+   "at": "p. 199, n44: 2241.5 and 3,183.9 horsepower",
+   "is": "yes",
+   "of": "2686832f682f"
+  },
+  "why": {
+   "at": "p. 199, n44: increasing the gas entraining capacity and creating a greater vacuum",
+   "is": "yes",
+   "of": "b16473fdb346"
+  }
+ }
+}

@@ -1,0 +1,3 @@
+// steam's true temperature against pressure and T* = p v / 288, and the wall figures of physics/params.mjs, for engine3d.py.   node flow/steam_table.mjs
+import * as S from '../physics/steam.mjs'; import {CAL,K4S} from '../physics/params.mjs'; import {writeFileSync} from 'fs';
+const p=Array.from({length:60},(_,i)=>4e4*Math.pow(18e5/4e4,i/59)), T=Array.from({length:120},(_,i)=>330+i*4); writeFileSync(new URL('geom/state/steam_T.json',import.meta.url),JSON.stringify({p,T,Tstar:p.map(q=>T.map(t=>q*S.vOf(q,t)/288)),hCyl:CAL.hCyl,Apass:K4S.Apass||.25})); console.log('Apass',K4S.Apass||.25,'hCyl',CAL.hCyl);

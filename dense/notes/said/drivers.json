@@ -1,0 +1,859 @@
+{
+ "Axle key": {
+  "does": {
+   "at": "Machinery No. 80 p. 23, leaf n60: the quartering of the keyways in the axle",
+   "is": "yes",
+   "of": "3a1947b4d468"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "4edb0c35afca"
+  },
+  "made": {
+   "at": "Machinery No. 80 p. 20, leaf n57",
+   "is": "yes",
+   "of": "ac28e759d13a"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "a570ac16fc88"
+  },
+  "surprise": {
+   "at": "from the pressures: Machinery No. 80 p. 20, leaf n57",
+   "is": "ours",
+   "of": "04f4b88a47f0"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "2179cd0e4656"
+  }
+ },
+ "Brass faces on the box": {
+  "does": {
+   "at": "Dictionary p. 45, leaf n54, Driving Box Gib",
+   "is": "yes",
+   "of": "dfe28f1b5b47"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "eced3e9a7af3"
+  },
+  "learned": {
+   "at": "March 1915 p. 119, leaf n14",
+   "is": "yes",
+   "of": "a5478850d58e"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "973d27b11fd7"
+  },
+  "size_from": {
+   "at": "it says assumed; Dictionary p. 447, leaf n454, fig. 914",
+   "is": "ours",
+   "of": "283e67a57083"
+  }
+ },
+ "Bronze face on the box": {
+  "does": {
+   "at": "Dictionary p. 45, leaf n54, Driving Box Hub Liner",
+   "is": "yes",
+   "of": "7c181024be5e"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "50aa485961d0"
+  },
+  "learned": {
+   "at": "March 1915 p. 119, leaf n14",
+   "is": "yes",
+   "of": "2daa1f1be9ae"
+  },
+  "made": {
+   "at": "Dictionary p. 447, leaf n454, fig. 914: yellow brass stud riveted over",
+   "is": "yes",
+   "of": "a3ac0fce415c"
+  },
+  "size_from": {
+   "at": "Dictionary p. 447, leaf n454, fig. 914 seen as a picture",
+   "is": "ours",
+   "of": "4688062df671"
+  },
+  "why": {
+   "at": "Machinery No. 80 p. 30, leaf n67",
+   "is": "yes",
+   "of": "61b211ef68ee"
+  }
+ },
+ "Cellar": {
+  "does": {
+   "at": "Dictionary p. 45, leaf n54, Driving Box Cellar",
+   "is": "yes",
+   "of": "b632583252cd"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "5126364bd8f3"
+  },
+  "learned": {
+   "at": "Fowler p. 79, leaf n84",
+   "is": "yes",
+   "of": "ad7ee9121826"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "78d1cfe08732"
+  },
+  "size_from": {
+   "at": "Dictionary pp. 447 and 448, leaves n454 and n455, seen as pictures",
+   "is": "ours",
+   "of": "9b7d0b4717a0"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "17cfc08890b1"
+  }
+ },
+ "Class letters on the counterweight": {
+  "does": {
+   "at": "it says we take it",
+   "is": "ours",
+   "of": "10593c432527"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "6d21530048e5"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "7b6e67cc4318"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Clips that hold a loose tyre": {
+  "does": {
+   "at": "Machinery No. 80 p. 14, leaf n51",
+   "is": "yes",
+   "of": "50c233e26cee"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "120c3027b090"
+  },
+  "learned": {
+   "at": "Aug. 1914 p. 409, leaf n16: retaining rings",
+   "is": "yes",
+   "of": "307b61e4f071"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "f9adad76df85"
+  },
+  "size_from": {
+   "at": "Dictionary p. 728, leaf n735, fig. 2018; Engineering plate XXVII, leaf n17, fig. 180: Four per Wheel",
+   "is": "ours",
+   "of": "04717cacaa73"
+  },
+  "why": {
+   "at": "Machinery No. 80 p. 14, leaf n51: the gage of the engine has been widened",
+   "is": "yes",
+   "of": "5f058865797e"
+  }
+ },
+ "Collar that keeps the side rod on": {
+  "does": {
+   "at": "as drawn",
+   "is": "ours",
+   "of": "9f1affb08848"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "ab56fad128d6"
+  },
+  "learned": {
+   "at": "Aug. 1915 p. 421, leaf n38",
+   "is": "yes",
+   "of": "a1202283d857"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "ca5d53d28603"
+  },
+  "size_from": {
+   "at": "scaled by us",
+   "is": "ours",
+   "of": "25f3e5a012e5"
+  }
+ },
+ "Crown brass": {
+  "does": {
+   "at": "our sum",
+   "is": "ours",
+   "of": "845690396fda"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "151c834061cb"
+  },
+  "learned": {
+   "at": "May 1916 p. 234, leaf n17",
+   "is": "yes",
+   "of": "f0ed8da70b57"
+  },
+  "made": {
+   "at": "Machinery No. 80 pp. 30 and 37, leaves n67 and n74",
+   "is": "yes",
+   "of": "bac4687158b5"
+  },
+  "size_from": {
+   "at": "it says assumed; Dictionary p. 447, leaf n454",
+   "is": "ours",
+   "of": "cc79c34e4c3a"
+  },
+  "surprise": {
+   "at": "it says our reasoning; Fowler p. 87, leaf n92",
+   "is": "ours",
+   "of": "c81e87ba62eb"
+  }
+ },
+ "Driving axle": {
+  "does": {
+   "at": "the sentence itself says: By our sum",
+   "is": "ours",
+   "of": "e67422bb6e39"
+  },
+  "fails": {
+   "at": "Dec. 1916 p. 650, leaf n41",
+   "is": "yes",
+   "of": "3daaad1d79e5"
+  },
+  "learned": {
+   "at": "Dictionary p. 72, leaf n81, rule 33",
+   "is": "yes",
+   "of": "d10b26047641"
+  },
+  "made": {
+   "at": "July 1914 p. 343, leaf n4: heat treated driving axles; Machinery No. 80 pp. 3 and 9, leaves n40 and n46",
+   "is": "yes",
+   "of": "9687138393cb"
+  },
+  "size_from": {
+   "at": "July 1914 p. 344, leaf n5",
+   "is": "yes",
+   "of": "a84a1f22600d"
+  },
+  "surprise": {
+   "at": "July 1914 p. 344, leaf n5",
+   "is": "yes",
+   "of": "2e3ced29a005"
+  },
+  "why": {
+   "at": "Jan. 1915 p. 14, leaf n13; Machinery No. 80 p. 4, leaf n41",
+   "is": "yes",
+   "of": "0ec6db685c45"
+  }
+ },
+ "Driving box": {
+  "does": {
+   "at": "our sum; the push: Fowler p. 87, leaf n92",
+   "is": "ours",
+   "of": "c8e3e47a2b69"
+  },
+  "fails": {
+   "at": "Fowler p. 87, leaf n92; Machinery No. 80 p. 23, leaf n60: left side leading as standard practice",
+   "is": "yes",
+   "of": "5db5788a2622"
+  },
+  "made": {
+   "at": "Machinery No. 80 p. 37, leaf n74: tapered 3/16 inch to allow the frames to rock on the springs without cramping",
+   "is": "yes",
+   "of": "b2da4ce7912c"
+  },
+  "size_from": {
+   "at": "Dictionary p. 447, leaf n454, seen as a picture; journal: July 1914 p. 344, leaf n5",
+   "is": "ours",
+   "of": "65b63e8e538d"
+  },
+  "surprise": {
+   "at": "as drawn; Fowler p. 89, leaf n94: boxes to play freely up and down",
+   "is": "ours",
+   "of": "1148a7254e49"
+  }
+ },
+ "Driving wheel": {
+  "does": {
+   "at": "July 1914 p. 348, leaf n9: 80 in.; the 21 feet follow",
+   "is": "yes",
+   "of": "6a106b4c1d9e"
+  },
+  "fails": {
+   "at": "Dictionary p. 75, leaf n84, rule 49",
+   "is": "yes",
+   "of": "83c015d1136f"
+  },
+  "made": {
+   "at": "Machinery No. 80 pp. 3 and 20, leaves n40 and n57: steel castings; 120 to 145 tons",
+   "is": "yes",
+   "of": "5da467579f65"
+  },
+  "size_from": {
+   "at": "80 in.: July 1914 p. 348, leaf n9; spokes counted on p. 343, leaf n4",
+   "is": "ours",
+   "of": "80ca77fe4503"
+  },
+  "surprise": {
+   "at": "our sum from 80 inches",
+   "is": "ours",
+   "of": "0415d00308fa"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "fd068f2aa763"
+  }
+ },
+ "Dust guard": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "558b1b5fc342"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "8cff9516bdd7"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "09f6939ee5f1"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "End of the main pin": {
+  "does": {
+   "at": "Engineering 29 Sept. 1916 p. 295, leaf n4: to reduce the weight and to provide better opportunity for heat treatment; the cap is said to be ours",
+   "is": "yes",
+   "of": "4931d9a26488"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "7f424f696fc9"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "2443387baaed"
+  },
+  "size_from": {
+   "at": "Engineering 29 Sept. 1916 p. 295, leaf n4; the rest is said to be assumed",
+   "is": "ours",
+   "of": "4a7d17335068"
+  }
+ },
+ "Grease under the axle": {
+  "does": {
+   "at": "Dictionary p. 447, leaf n454, fig. 913: lubricating spring and pad; May 1916 p. 234, leaf n17",
+   "is": "yes",
+   "of": "ba1a95249332"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "f652a64ae03d"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "036caae99424"
+  },
+  "size_from": {
+   "at": "Dictionary p. 447, leaf n454, fig. 913 seen as a picture",
+   "is": "ours",
+   "of": "e94c6ee049fc"
+  },
+  "surprise": {
+   "at": "as drawn: Dictionary p. 447, leaf n454, fig. 913",
+   "is": "ours",
+   "of": "ef58d7dfdc3b"
+  },
+  "why": {
+   "at": "May 1916 p. 234, leaf n17",
+   "is": "yes",
+   "of": "bbf1657f3b20"
+  }
+ },
+ "Hub face": {
+  "does": {
+   "at": "Machinery No. 80 p. 30, leaf n67: wheel thrust",
+   "is": "yes",
+   "of": "d3f707a16eeb"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "12b605e88334"
+  },
+  "learned": {
+   "at": "Dictionary p. 73, leaf n82, rule 40 seen as a picture",
+   "is": "yes",
+   "of": "cdf8fab7d0aa"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "e202b6dc4007"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "06849a5f0bf1"
+  }
+ },
+ "Lead in the counterweight": {
+  "does": {
+   "at": "March 1915 p. 111, leaf n6: only 60 per cent of the reciprocating parts could be balanced",
+   "is": "yes",
+   "of": "c08ff7933dd2"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "ab0016a72f2e"
+  },
+  "made": {
+   "at": "Machinery No. 80 pp. 14 and 16, leaves n51 and n53; Engineering 29 Sept. 1916 p. 295, leaf n4",
+   "is": "yes",
+   "of": "2d550ed28976"
+  },
+  "size_from": {
+   "at": "our own sum, dense/balancecheck.py, run again",
+   "is": "ours",
+   "of": "c2ee72c601a8"
+  },
+  "surprise": {
+   "at": "as drawn; the practice: Machinery No. 80 p. 14, leaf n51",
+   "is": "ours",
+   "of": "9fafae00448c"
+  },
+  "why": {
+   "at": "March 1915 p. 110, leaf n5",
+   "is": "yes",
+   "of": "17edffab172a"
+  }
+ },
+ "Main crank pin": {
+  "does": {
+   "at": "March 1915 p. 111, leaf n6: side rods take 70 per cent on the Pacific",
+   "is": "yes",
+   "of": "3970a51bcf61"
+  },
+  "fails": {
+   "at": "Engineering 29 Sept. 1916 p. 295, leaf n4, and plate XXVII, leaf n17, fig. 189: E6s",
+   "is": "yes",
+   "of": "312872364027"
+  },
+  "learned": {
+   "at": "Aug. 1915 p. 421, leaf n38",
+   "is": "yes",
+   "of": "5efcd3cd4111"
+  },
+  "made": {
+   "at": "July 1914 p. 344, leaf n5; Engineering 29 Sept. 1916 p. 295, leaf n4; Machinery No. 80 p. 26, leaf n63",
+   "is": "yes",
+   "of": "629c06b9a12d"
+  },
+  "size_from": {
+   "at": "Engineering plate XXVII, leaf n17, figs. 181 to 186 seen as a picture",
+   "is": "ours",
+   "of": "aa839bd91e5c"
+  },
+  "surprise": {
+   "at": "it follows from the drawing: two main rods, two pins",
+   "is": "ours",
+   "of": "00ddd60b600c"
+  },
+  "why": {
+   "at": "main rod outside: plate XXVI, leaf n16, fig. 169; the sum is ours",
+   "is": "ours",
+   "of": "a0887e912e26"
+  }
+ },
+ "Oil for the box": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "af7cc110a9e0"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "9f96a4ae3910"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "212f787626c9"
+  },
+  "size_from": {
+   "at": "it says assumed; Dictionary p. 447, leaf n454, fig. 914: copper tube driven in",
+   "is": "ours",
+   "of": "a41a09a774a8"
+  }
+ },
+ "Pins that hold the crown brass": {
+  "does": {
+   "at": "Machinery No. 80 p. 30, leaf n67: these effectually prevent its loosening",
+   "is": "yes",
+   "of": "65d13eb47acc"
+  },
+  "fails": {
+   "at": "Sinclair p. 155, leaf n205",
+   "is": "yes",
+   "of": "2d860979cac2"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "a9303e65f575"
+  },
+  "size_from": {
+   "at": "Dictionary p. 447, leaf n454, fig. 914 seen as a picture",
+   "is": "ours",
+   "of": "4688062df671"
+  }
+ },
+ "Plate behind the crank pin": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "df196a32b9b0"
+  },
+  "fails": {
+   "at": "the sentence itself says: How this failed in service is not known to us",
+   "is": "ours",
+   "of": "d63179172747"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "027d94bbcf06"
+  },
+  "size_from": {
+   "at": "Engineering plate XXVII, leaf n17, figs. 175 and 186; p. 295, leaf n4",
+   "is": "ours",
+   "of": "6c5738a5d7c9"
+  }
+ },
+ "Plug in the axle bore": {
+  "does": {
+   "at": "Machinery No. 80 p. 7, leaf n44: promptly plugged up again to provide centers",
+   "is": "yes",
+   "of": "16cc469cf254"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "562ac7740f87"
+  },
+  "made": {
+   "at": "Machinery No. 80 p. 8, leaf n45",
+   "is": "yes",
+   "of": "727b83244139"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Shoe": {
+  "does": {
+   "at": "Dictionary p. 45, leaf n54, Driving Box Wedge: to protect them from wear",
+   "is": "yes",
+   "of": "f00fe64f1511"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "ce8d3274c759"
+  },
+  "made": {
+   "at": "Machinery No. 84 p. 17, leaf n218",
+   "is": "yes",
+   "of": "8d0d41c596c1"
+  },
+  "size_from": {
+   "at": "ours; the line: Machinery No. 84 p. 17, leaf n218",
+   "is": "ours",
+   "of": "cd1556ed97db"
+  },
+  "surprise": {
+   "at": "Machinery No. 81 p. 11, leaf n96",
+   "is": "yes",
+   "of": "c14310bb695b"
+  }
+ },
+ "Side rod pins": {
+  "does": {
+   "at": "March 1915 p. 111, leaf n6: load on the side rods",
+   "is": "yes",
+   "of": "b0e53a0219b5"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "a79f80b0335a"
+  },
+  "learned": {
+   "at": "Aug. 1915 p. 421, leaf n38",
+   "is": "yes",
+   "of": "b5efe48bbab6"
+  },
+  "made": {
+   "at": "Machinery No. 80 pp. 23 and 26, leaves n60 and n63",
+   "is": "yes",
+   "of": "415d264517d4"
+  },
+  "size_from": {
+   "at": "throw: stroke 28 in., July 1914 p. 348, leaf n9; journal from the side rod print",
+   "is": "ours",
+   "of": "1cef822cfebd"
+  },
+  "surprise": {
+   "at": "July 1914 p. 348, leaf n9: play of 1/32 in., total error not more than 7.7 minutes",
+   "is": "yes",
+   "of": "69cb89a29182"
+  }
+ },
+ "Tell-tale for the grease": {
+  "does": {
+   "at": "it says we take it",
+   "is": "ours",
+   "of": "50c9559001bf"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "8db8c3d4ff19"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1691255bbf2c"
+  },
+  "size_from": {
+   "at": "Dictionary p. 447, leaf n454, fig. 913 seen as a picture",
+   "is": "ours",
+   "of": "0e58a4d5520d"
+  }
+ },
+ "Tread": {
+  "does": {
+   "at": "Engineering, 4 August 1916 p. 99, leaf n6: 67,550, 67,630 and 66,650 on the three pairs",
+   "is": "yes",
+   "of": "819c5a5a84ea"
+  },
+  "fails": {
+   "at": "Aug. 1914 p. 409, leaf n16; Dictionary p. 75, leaf n84, rule 50 seen as a picture",
+   "is": "yes",
+   "of": "36b0933fa2df"
+  },
+  "learned": {
+   "at": "Aug. 1914 p. 409, leaf n16",
+   "is": "yes",
+   "of": "43311a7674c7"
+  },
+  "made": {
+   "at": "Machinery No. 80 p. 25, leaf n62",
+   "is": "yes",
+   "of": "4fe8ced4be5e"
+  },
+  "size_from": {
+   "at": "outline: Machinery No. 80 p. 22, leaf n59, fig. 27; the band is said to be assumed",
+   "is": "ours",
+   "of": "129be91077d6"
+  },
+  "surprise": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "41d4b494b973"
+  }
+ },
+ "Tyre": {
+  "does": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "3bff4056c59e"
+  },
+  "fails": {
+   "at": "Machinery No. 80 p. 14, leaf n51: so heated by the slipping of the wheels that it will loosen; the sum is said to be ours",
+   "is": "yes",
+   "of": "e1b80ab43f09"
+  },
+  "learned": {
+   "at": "Dictionary p. 75, leaf n84, rule 51 seen as a picture: over 55,000 pounds, over 68 to 74 inches, 1 15/16",
+   "is": "yes",
+   "of": "90ea908c218f"
+  },
+  "made": {
+   "at": "Machinery No. 80 pp. 20 and 21, leaves n57 and n58; p. 3, leaf n40: circular rolling process",
+   "is": "yes",
+   "of": "09a70952dfdb"
+  },
+  "size_from": {
+   "at": "July 1914 p. 348, leaf n9: 80 in., 4 in.; Dictionary p. 127, leaf n136, Tire Shrinkage: 66 inches and over 1/60 inch per foot, so 0.1 in. for 72 in.",
+   "is": "yes",
+   "of": "a7f76ec277f0"
+  },
+  "surprise": {
+   "at": "Machinery No. 80 p. 21, leaf n58: until the tires shrink on",
+   "is": "yes",
+   "of": "cb1322e256f5"
+  }
+ },
+ "Tyre stamps": {
+  "does": {
+   "at": "it says we take it",
+   "is": "ours",
+   "of": "36865685b997"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "5f50095d85f1"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "ab14b9fad2ae"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "dfe439ee00c0"
+  }
+ },
+ "Wedge": {
+  "does": {
+   "at": "Dictionary p. 45, leaf n54, Driving Box Wedge",
+   "is": "yes",
+   "of": "2b7ac694099c"
+  },
+  "fails": {
+   "at": "Fowler p. 91, leaf n96",
+   "is": "yes",
+   "of": "d8efe60b9730"
+  },
+  "learned": {
+   "at": "Fowler p. 89, leaf n94 seen as a picture; March 1915 p. 146, leaf n35",
+   "is": "yes",
+   "of": "abee3b0db7b9"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "ebc71fcfcf2c"
+  },
+  "size_from": {
+   "at": "Engineering, 1 Sept. 1916, plate XXII, leaf n17, fig. 97 seen as a picture: Taper 1 1/2 in 18 1/2; the rest assumed",
+   "is": "ours",
+   "of": "c920dfd40cd6"
+  }
+ },
+ "Wedge bolt": {
+  "does": {
+   "at": "Dictionary p. 45, leaf n54, Driving Box Wedge Bolt; the nuts are said to be ours",
+   "is": "yes",
+   "of": "9fe7fe05843b"
+  },
+  "fails": {
+   "at": "Fowler p. 89, leaf n94",
+   "is": "yes",
+   "of": "9a9b6bde4ffb"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "6e4662110431"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "White line at the tyre joint": {
+  "does": {
+   "at": "it says we take it",
+   "is": "ours",
+   "of": "303c85a1dc9a"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "23400e20c56c"
+  },
+  "learned": {
+   "at": "Fowler p. 85, leaf n90",
+   "is": "yes",
+   "of": "e18ff824b7eb"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "9981e18d93cf"
+  },
+  "size_from": {
+   "at": "July 1914 p. 343, photograph, leaf n4",
+   "is": "ours",
+   "of": "f98f39046291"
+  }
+ },
+ "White metal strips in the crown brass": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "027606a8a412"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "37de303431d5"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "6360742c191f"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "4b014851d025"
+  }
+ }
+}

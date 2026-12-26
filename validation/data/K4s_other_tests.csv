@@ -1,0 +1,5 @@
+# PUBLISHED K4s test results found outside nozzle_1915.csv. No speed, cut-off or drawing of the test is given for these.
+quantity,value,unit,source,url
+best low-rate test: coal per ihp hour,1.52,lb,Railway Mechanical Engineer Jan 1922 p20 (PRR engineer in a printed discussion),https://archive.org/details/sim_railway-locomotives-and-cars_1922-01_96_1/page/n19
+best low-rate test: steam per ihp hour,14.96,lb,same,same
+maximum indicated horsepower,3184,hp,same; equals the 3183.9 of April 1915,same

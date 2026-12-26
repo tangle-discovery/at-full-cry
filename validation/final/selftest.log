@@ -1,0 +1,185 @@
+ok   two drilled plates and a bolt: high 
+ok   two drilled plates and a bolt: bolt 
+ok   a plate that was never drilled 
+ok   a bolt trapped under a 1/16 in cover 
+ok   the same bolt before the cover 
+ok   a flanged pipe through its closed clamp 
+ok   the closed clamp over the flanged pipe 
+ok   the plain pipe through the clamp 
+ok   then its flange 
+ok   a pipe from above when the clamp is shut 
+ok   a pipe laid in the open clamp 
+ok   and the clamp shut 
+ok   a way of two legs, down and across 
+ok   the same with the second leg too short 
+ok   a peg across the second leg 
+ok   a peg beside both legs 
+ok   a sheet 0.03 thick, edge on, in the way 
+ok   a sheet 0.0625 thick, edge on, in the way 
+ok   the same at a slant 
+ok   a leaf .008 thick, flat, in the way 
+ok   the same leaf on a finite leg 
+ok   a ring on a post whose cap is on 
+ok   the bench as one body 
+ok   a bench lowered through a roof 
+ok   a nut on its stud, bored .002 clear 
+ok   a 1 in nut on a 1.4 in stud 
+ok   a hot rivet that is only a head is not judged 
+ok   a strap hidden in a step of rivets is judged 
+ok   a bent piece that cannot go in as drawn is listed 
+ok   one that can is judged 
+ok   a bench does not bend 
+ok   a split pin in its hole goes in with straight legs 
+ok   a split pin for a hole of .16 in one of 0.08 
+ok   a split pin for a hole of .16 in one of 0.11 
+ok   a split pin with two full round legs in a hole of its size 
+ok   the same in a hole that takes it is not judged 
+ok   a split pin through a pin never drilled 
+ok   a split pin longer than the free way 
+ok   a wall .26 beyond the straight legs: the pin goes in 
+ok   a wall far off does no harm 
+ok   a split pin whose eye lies inside the stud 
+ok   a split pin in a closed box is blocked 
+ok   a plate .1 above another floats 
+ok   one .01 below touches 
+ok   open plate: room for the spanner 
+ok   a bolt down a well 1.8 square: only a socket 
+ok   a well 1.5 square, too tight for a socket 
+ok   a square head 1.63 wide turned in 0.95 from a step 
+ok   a square head 1.63 wide turned in 1.25 from a step 
+ok   nut under open plates 
+ok   a rivet 1.1 from a web: head and 3/8 in just fit 
+ok   a rivet .9 from a web: no room for the snap 
+ok   backwards on solids: bolt and plates come apart 
+ok   backwards: a lid that no step brings is found 
+ok   backwards by two legs 
+ok   the solids see a wrong way too 
+ok   last leg left to the piece itself 
+ok   two pieces in one place 
+ok   hanging: the right order 
+ok   hanging: a hat on a cap that itself hangs: both 
+ok   hanging: held to the step that joins them 
+ok   hanging: held with no end 
+ok   hanging: never joined 
+ok   and prove.py alone would let the hat pass, for it touches the cap 
+ok   join: sorts by after, and a bench before its use 
+ok   join: runs of ids and back 
+ok   join: a selector that takes nothing 
+ok   join: a piece that comes twice 
+ok   join: a piece that never comes 
+ok   join: a bench never used 
+ok   join: a bench used twice 
+ok   join: a bench nobody builds 
+ok   join: a circle 
+ok   join: a circle through a bench 
+ok   join: after a step that is none 
+ok   join: an end made in place, no word how it comes off 
+ok   join: held until a step that is none 
+ok   join: held until a step that came before 
+ok   join: an end of holding, but nothing holds 
+ok   join: a thick film with no reason 
+ok   join: a thick film allowed up to a quarter inch 
+ok   join: two steps with one id 
+ok   join: recorded without a source 
+ok   join: bent without a reason 
+ok   join: a way that is no way 
+ok   join: a field nobody knows 
+ok   join: held until a later step is right 
+ok   join: a thick film with its reason is right 
+ok   PROOF.md counts what was not judged, and names it 
+ok   PROOF.md says in its first lines how many films are thick at one place 
+ok   PROOF.md says no, and names the ball under the lid 
+ok   proof.json has the hashes, ways and tolerances 
+ok   a block sunk 0.005 in its bed and lifted at a slant: proven, though the rays stop both 
+ok   a block sunk 0.02 in its bed and lifted at a slant: blocked, though the rays stop both 
+ok   a block sunk 0.05 in its bed and lifted at a slant: blocked, though the rays stop both 
+ok   no room inside a ring that could come later: try another order 
+ok   no room in its own counterbore: no other order helps 
+ok   a screwdriver over a sunk head, hole 1.004 for a head 1.0: room 
+ok   a screwdriver over a sunk head, hole 0.88 for a head 1.0: no room 
+ok   film? a shaft .002 too thick all round: proven 
+ok   film? a shaft .02 too thick all round: blocked 
+ok   film? a shaft that fits, .02 off the middle: blocked 
+ok   film? slid along a film .002 deep with a lug .3 wide sunk .02 in the middle: blocked 
+ok   film? one corner .3 wide sunk .02, all the rest .002: blocked 
+ok   thickest place of a plate .02 thick 
+ok   thickest place of a wedge .02 thick at its edge 
+ok   thickest place of a pipe wall .016 thick 
+ok   a wedge 0.02 thick at its edge and 0.24 wide: proven, and listed by name 
+ok   and with both numbers, the place, and how far it is from its seat 
+ok   the wedge with a reason up to .03: 0 without a reason 
+ok   the wedge with a reason up to .013 only: 1 without a reason 
+ok   the wedge with no reason: 1 without a reason 
+ok   a wedge 0.01 thick at its edge and 0.24 wide: proven, not listed 
+ok   a wedge 0.02 thick at its edge and 3 wide: blocked 
+ok   a screwdriver 1.0 wide in a tube 1.010 wide: room 
+ok   a screwdriver 1.0 wide in a tube 0.999 wide: room, by the solids alone 
+ok   a screwdriver 1.0 wide in a tube 0.950 wide: no room 
+ok   a screwdriver 1.0 wide in a tube 0.900 wide: no room 
+ok   a snap whose room a thin web cuts by 0.0: room 
+ok   a snap whose room a thin web cuts by 0.05: no room 
+ok   spanner on solids: a round pit just wide enough: room 
+ok   spanner on solids: a round pit .05 too narrow: no room 
+ok   spanner on solids: two walls that clear the hand by .01, no swing asked: room 
+ok   spanner on solids: two walls .05 nearer: no room 
+ok   spanner on solids: the same walls, a swing asked: no room 
+ok   spanner on solids: a floor .005 up in the slab, a film: room 
+ok   spanner on solids: a floor .05 up in the slab: no room 
+ok   spanner on solids: a gap of 65 degrees in a wall 8 in off, 59 wanted: room 
+ok   spanner on solids: a gap of 56 degrees in a wall 8 in off, 59 wanted: no room 
+ok   a rivet with two heads goes in with one, and there is room for the other 
+ok   the same with walls at (-22.0,): snap on the open side 
+ok   the same with walls at (-20.8,): no room to make the head 
+ok   the same with walls at (-12.0,): no room to make the head 
+ok   the same with walls at (-3.0,): no room to make the head 
+ok   a rivet through a plate that was never drilled 
+ok   the hammer for a shank of 0.5 through 0.4 in is 15.75 in long 
+ok   the hammer for a shank of 0.5 through 6.0 in is 15.75 in long 
+ok   the hammer for a shank of 0.5625 through 0.4 in is 15.75 in long 
+ok   the hammer for a shank of 0.5625 through 6.0 in is 15.75 in long 
+ok   the hammer for a shank of 0.625 through 0.4 in is 18.25 in long 
+ok   the hammer for a shank of 0.625 through 6.0 in is 18.25 in long 
+ok   the hammer for a shank of 0.75 through 0.4 in is 18.25 in long 
+ok   the hammer for a shank of 0.75 through 6.0 in is 18.25 in long 
+ok   the hammer for a shank of 0.8125 through 0.4 in is 18.25 in long 
+ok   the hammer for a shank of 0.8125 through 6.0 in is 18.25 in long 
+ok   the hammer for a shank of 1 through 0.4 in is 20.25 in long 
+ok   the hammer for a shank of 1 through 6.0 in is 20.25 in long 
+ok   the hammer for a shank of 1.25 through 0.4 in is 21.25 in long 
+ok   the hammer for a shank of 1.25 through 6.0 in is 21.25 in long 
+ok   the hammer for a shank of 1.375 through 0.4 in is 22.25 in long 
+ok   the hammer for a shank of 1.375 through 6.0 in is 22.25 in long 
+ok   the hammer for a shank of 1.6 through 0.4 in is 22.25 in long 
+ok   the hammer for a shank of 1.6 through 6.0 in is 22.25 in long 
+ok   a rivet stretched 1.25 times as it is placed is judged like one drawn so long 
+ok   a rivet stretched 0.8 times as it is placed is judged like one drawn so long 
+ok   staybolt, headed at both ends, made: both: proven 
+ok   staybolt, headed at both ends, made: one: proven 
+ok   staybolt, headed at both ends, made: None: blocked 
+ok   tie bolt, headed at both ends, made: both: blocked 
+ok   metal beside a stay head, lower than its end: the hammer clears it 
+ok   metal beside a stay head, higher than its end: no room 
+ok   a stay stretched 1.35 times as it is placed is judged like one drawn so long 
+ok   a stay stretched 0.75 times as it is placed is judged like one drawn so long 
+ok   a stay with two hexagon heads is no riveted stay 
+ok   a collar in the middle stays on, and stops it 
+ok   before: the honest shape is accepted 
+ok   before refused: a collar left out besides the made end 
+ok   before refused: the other head left out as well 
+ok   before refused: the bar turned thinner lower down 
+ok   before refused: no metal for the end 
+ok   before refused: a bar too long 
+ok   before refused: a bar thicker than the shank 
+ok   before refused: a flange called a made end 
+ok   only a head? dome 
+ok   only a head? countersunk 
+ok   only a head? whole 
+ok   only a head? one head and shank 
+ok   only a head? two heads, thin plates 
+ok   finish 0.03 thick on its host: arrives, and the peg over it is proven 
+ok   finish 0.05 thick on its host: arrives, and the peg over it is proven 
+ok   finish 0.06 thick on its host: arrives, and the peg over it is blocked 
+ok   finish 0.2 thick on its host: arrives, and the peg over it is blocked 
+ok   join: finish that lies on nothing 
+ok   random pairs, rays against exact cuts every .02 in: 224 clear, 160 stopped, 0 disagree 
+213 of 213 pass

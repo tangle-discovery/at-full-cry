@@ -1,0 +1,475 @@
+{
+ "results": [
+  {
+   "id": "crank_pin.stress_main_journal",
+   "value": 9676.620539987238,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "8 in dia, 4 in bore (bore from the E6s pin print), load at mid length",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.stress_at_wheel",
+   "value": 13674.65329282891,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "side rods take two thirds of the load back at mid length",
+   "note": "wide open at starting, wheels coupled",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.stress_at_wheel_side_rods_off",
+   "value": 16989.72075775713,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "engine moved under steam with side rods down",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.safety_on_elastic_limit",
+   "value": 3.656399831812948,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "elastic limit 50,000 psi, published p111",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "axle.bending_stress",
+   "value": 10911.209790907438,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "11 in, 3 in bore; frame, cylinder and rod planes from machine.json",
+   "note": "rail load and piston thrust together, at the box centre",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "axle.torsion_stress",
+   "value": 1023.4887109601885,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "half of one side main wheel share crossing the axle",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "axle.equivalent_stress",
+   "value": 11054.279104744151,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "axle.bending_rolling_only",
+   "value": 2265.0298961962158,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "coasting: the reversed stress seen every turn",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "axle.safety_on_elastic_limit",
+   "value": 4.523135296859074,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "journal.pressure_static",
+   "value": 170.53535353535355,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "11 x 15 in, 5,500 lb unsprung a wheel assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "journal.pressure_piston_thrust",
+   "value": 430.4473304473306,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "main box, fore and aft, starting; side rods carry two thirds away",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.mean_load_70mph",
+   "value": 31643.269874980677,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "70 mph, 30 % cutoff card",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.peak_load_70mph",
+   "value": 49432.43284358908,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.pv_70mph",
+   "value": 5076.107875778151,
+   "unit": "psi ft/s",
+   "tag": "computed",
+   "inputs": "10.3 ft/s",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "journal.pv_70mph",
+   "value": 2407.390740740741,
+   "unit": "psi ft/s",
+   "tag": "computed",
+   "inputs": "14.1 ft/s",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.friction_heat_mu02_70mph",
+   "value": 8.809329382576042,
+   "unit": "kW",
+   "tag": "computed",
+   "inputs": "friction 0.02, assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.rise_mu01_70mph",
+   "value": 88.98312507652565,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "cooling 50 W/K, assumed, +/-50 %",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.friction_limit_70mph",
+   "value": 0.01966665026087808,
+   "unit": "mu",
+   "tag": "computed",
+   "inputs": "",
+   "note": "mean friction above which it settles hotter than 200 C: hard grease runs, then the babbitt (240 C) goes",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.minutes_to_200C_dry",
+   "value": 6.825570074839466,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "grease gone, friction 0.08, assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "journal.friction_heat_mu02_70mph",
+   "value": 10.771162096566668,
+   "unit": "kW",
+   "tag": "computed",
+   "inputs": "friction 0.02, assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "journal.rise_mu01_70mph",
+   "value": 79.78638590049384,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "cooling 68 W/K, assumed, +/-50 %",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "journal.friction_limit_70mph",
+   "value": 0.021933566488179138,
+   "unit": "mu",
+   "tag": "computed",
+   "inputs": "",
+   "note": "mean friction above which it settles hotter than 200 C: hard grease runs, then the babbitt (240 C) goes",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "journal.minutes_to_200C_dry",
+   "value": 15.504114490623465,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "grease gone, friction 0.08, assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.minutes_to_babbitt_melt_dry",
+   "value": 8.698715671582494,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "friction 0.08, 330 lb of pin and stub: assumed",
+   "note": "about 10 miles",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "spring.rate_per_wheel",
+   "value": 12505.925925925927,
+   "unit": "lb/in",
+   "tag": "assumed",
+   "inputs": "2.25 in static deflection, assumed; no K4s spring is printed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "spring.bounce_frequency",
+   "value": 2.0848420082019055,
+   "unit": "Hz",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "spring.resonance_speed",
+   "value": 29.771474258465897,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "driver turns in step with the springs: the lope an engineer feels",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "equaliser.load_loss_half_inch_low_joint_no_equaliser",
+   "value": 18.588801356477124,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "published: K4s trailer equalised with the two rear drivers",
+   "note": "share of the wheel load lost over a 1/2 in low joint",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "equaliser.load_loss_half_inch_low_joint_drivers_2_3_trailer",
+   "value": 6.196267118825708,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "published: K4s trailer equalised with the two rear drivers",
+   "note": "share of the wheel load lost over a 1/2 in low joint",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "equaliser.broken_spring_driver_load",
+   "value": 16.350393895852946,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "",
+   "note": "a driver whose hanger breaks carries only itself; its share goes to its two mates",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "equaliser.mates_after_broken_hanger",
+   "value": 141.82480305207352,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.shrink_allowance",
+   "value": 0.075,
+   "unit": "in",
+   "tag": "assumed",
+   "inputs": "1/80 in a foot of diameter, common practice; 4 in tyre is published, July 1914",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.hoop_stress",
+   "value": 17393.867924528302,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "rim and spokes worth 30 in2: assumed",
+   "note": "rigid centre gives 30729",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.contact_pressure",
+   "value": 1932.6519916142558,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.grip_over_wheel_slip_torque",
+   "value": 32.16449678183649,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "friction 0.15 steel on steel, 0.30 at the rail",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.loosen_temperature_difference",
+   "value": 86.37368711995576,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "",
+   "note": "tyre hotter than its centre by this and it is free; 155 F",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.heat_hill",
+   "value": 42.1423109504271,
+   "unit": "kW a wheel",
+   "tag": "computed",
+   "inputs": "",
+   "note": "holding its own weight down 1.8 % at 35 mph",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.difference_hill_max",
+   "value": 91.77421805100556,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "contact 3,000 W/m2K, assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.time_to_loosen_hill",
+   "value": 33.28265466621621,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "",
+   "note": "tread 283 C then",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.hill_contact_1000",
+   "value": 13.887014484119954,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "",
+   "note": "time to loosen",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.hill_contact_8000",
+   "value": 57.16436128499045,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "",
+   "note": "time to loosen",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.heat_dragging",
+   "value": 361.21980814651795,
+   "unit": "kW a wheel",
+   "tag": "computed",
+   "inputs": "",
+   "note": "brake stuck on at 60 mph under steam, 60 % brake ratio, shoe friction 0.15: one stuck wheel only, 480 hp; six would stall the engine",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.difference_dragging_max",
+   "value": 625.5630120066241,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "contact 3,000 W/m2K, assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.time_to_loosen_dragging",
+   "value": 0.7916587829427082,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "",
+   "note": "tread 370 C then",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.dragging_contact_1000",
+   "value": 0.7916587829427082,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "",
+   "note": "time to loosen",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.dragging_contact_8000",
+   "value": 0.7916587829427082,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "",
+   "note": "time to loosen",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.stop_from_80mph_rise",
+   "value": 28.19014808156625,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "",
+   "note": "every wheel stopping its own load; tyre alone takes the heat",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  }
+ ],
+ "data": null
+}

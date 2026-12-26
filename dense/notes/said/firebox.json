@@ -1,0 +1,1405 @@
+{
+ "Angles under the roof": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "fa10850a206d"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "fc863025bdf3"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "c699a078f4e0"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "c93046f06fc7"
+  }
+ },
+ "Arch tube plug": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reading\"",
+   "is": "ours",
+   "of": "c17aac5d55cf"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "688768626a6b"
+  },
+  "learned": {
+   "at": "rule 46, p. 15, n19: all washout, arch, and water-bar plugs must be removed",
+   "is": "yes",
+   "of": "820ac6a5db1d"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "61910cf3a06a"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Arch tubes": {
+  "does": {
+   "at": "p. 147, n6: four water tubes for supporting the firebrick arch",
+   "is": "yes",
+   "of": "cd9f5e7163fd"
+  },
+  "fails": {
+   "at": "Jan. 1914 p. 13, n12: 20 failures, three killed, 27 injured, 15 improper application or neglect",
+   "is": "yes",
+   "of": "7059a35c3aaa"
+  },
+  "learned": {
+   "at": "rule 47, p. 15, n19: free from scale; Jan. 1914 p. 15, n14: the Lake Shore cleans them with a turbine cleaner at every boiler washing",
+   "is": "yes",
+   "of": "6679b0f84561"
+  },
+  "made": {
+   "at": "fig. 39, p. 149, n8: seamless drawn steel; figs. 34 to 37, p. 148, n7: ferrule, rolling, flaring on the water side",
+   "is": "yes",
+   "of": "cc7d541c14c4"
+  },
+  "size_from": {
+   "at": "p. 149, figs. 38 to 40, n8: figures seen; the rest says scaled, read, assumed",
+   "is": "yes",
+   "of": "e1b42fe66bc7"
+  },
+  "surprise": {
+   "at": "Engineering p. 147, n6: fire-box traversed by four water tubes",
+   "is": "yes",
+   "of": "89b0b620727d"
+  }
+ },
+ "Ash": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "4530e08fde7c"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "1d30b3efa665"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "ee8cebdc4e06"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d5a82b18bb5b"
+  }
+ },
+ "Ash pan": {
+  "does": {
+   "at": "June 1917 p. 329, n48: ashpan air openings; Engineering p. 149, n8",
+   "is": "yes",
+   "of": "cf74c50c9732"
+  },
+  "fails": {
+   "at": "June 1917 p. 329, n48: 7.8 sq. ft., 11 per cent, should not be less than 15",
+   "is": "yes",
+   "of": "486c035ec357"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0d1f017cefe4"
+  },
+  "size_from": {
+   "at": "p. 149, n8: 6 in; plate XVI, n18; the rest says scaled, assumed",
+   "is": "yes",
+   "of": "6d699d01d096"
+  },
+  "why": {
+   "at": "p. 149, n8: great width of the fire-box, extending far beyond the engine frames; air inlet 6 in. wide at the top of each side",
+   "is": "yes",
+   "of": "3e863ceffa72"
+  }
+ },
+ "Ash pan doors": {
+  "does": {
+   "at": "p. 149, n8: dampers at the deep portion extending down between the frames; the use says ours",
+   "is": "yes",
+   "of": "a0a14c10bb08"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d2e5daee2145"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "23e0edc1a34a"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "ad6f5021a377"
+  },
+  "surprise": {
+   "at": "p. 149, n8: dampers fitted to the deep portion of the ash-pan; plate XVI figs. 51 to 53, n18: two doors",
+   "is": "yes",
+   "of": "bbffce913fbd"
+  },
+  "why": {
+   "at": "the print, plate XVI fig. 52, n18, shows open slots; the reason says it is ours",
+   "is": "ours",
+   "of": "f6ab38a4c8ed"
+  }
+ },
+ "Back head": {
+  "does": {
+   "at": "July 1914 p. 344, n5 and plate XIV fig. 10, n16: back head, water, door sheet; 5 in at the ring",
+   "is": "yes",
+   "of": "4bea1a6dafc6"
+  },
+  "fails": {
+   "at": "Sinclair p. 31, n81: rivet-heads leaking, water-glass broke, two braces broken, bent out two inches",
+   "is": "yes",
+   "of": "780684c98526"
+  },
+  "made": {
+   "at": "Flanders p. 14, n15: flanged around the edges, door opening flanged in as well, dies shown",
+   "is": "yes",
+   "of": "5a12d69c716d"
+  },
+  "size_from": {
+   "at": "p. 147, n6: 3/8 in; plate XIV, n16: outline; rivets say assumed",
+   "is": "yes",
+   "of": "314da230775d"
+  }
+ },
+ "Back head braces": {
+  "does": {
+   "at": "says our reasoning; such braces are on Dictionary fig. 218, n268",
+   "is": "ours",
+   "of": "12aab6ed41f2"
+  },
+  "fails": {
+   "at": "Sinclair p. 31, n81: two longitudinal braces broken, head-sheet bent out two inches",
+   "is": "yes",
+   "of": "7b6de304f475"
+  },
+  "learned": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "7b72e4c6896b"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "dea76dce5f75"
+  },
+  "size_from": {
+   "at": "Dictionary fig. 218, p. 261, n268: 1 1/2 in at the rods; the rest says assumed",
+   "is": "yes",
+   "of": "ed35c194525f"
+  }
+ },
+ "Back tube sheet": {
+  "does": {
+   "at": "July 1914 p. 344, n5: 1/2 in",
+   "is": "yes",
+   "of": "32f8c7a60c51"
+  },
+  "fails": {
+   "at": "Fowler p. 122, n127: repeated rolling makes the metal so thin that it will not remain tight; ample warning by leaking",
+   "is": "yes",
+   "of": "f6c57de773af"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "8140926ca857"
+  },
+  "size_from": {
+   "at": "July 1914 pp. 344-345, n5 and n6",
+   "is": "yes",
+   "of": "8c1bd5af863a"
+  },
+  "surprise": {
+   "at": "July 1914 p. 345, n6: 237 tubes and 40 flues drawn in the sheet",
+   "is": "yes",
+   "of": "223234ae16b1"
+  }
+ },
+ "Bare side of the firebox": {
+  "does": {
+   "at": "Flanders 84 p. 16, n17: entire surface with the exception of the smoke box and lower portion of the fire box",
+   "is": "yes",
+   "of": "6f80364780ab"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "1c8d6925fe06"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "900258d7f88f"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "5be7765b9a0e"
+  },
+  "surprise": {
+   "at": "Flanders 84 p. 16, n17: lower portion of the fire box left uncovered",
+   "is": "yes",
+   "of": "97eaa6f1076f"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ea5212406b50"
+  }
+ },
+ "Brick arch": {
+  "does": {
+   "at": "July 1914 p. 345, n6: Security brick arches; Engineering p. 147: four water tubes; Dictionary p. 934, n941: flame travel is greatly increased, picture",
+   "is": "yes",
+   "of": "81ef853f400e"
+  },
+  "fails": {
+   "at": "Master Mechanics 1915 p. 279, n325, item 46: condition of the brick arch, saving of fuel and reduction of smoke",
+   "is": "yes",
+   "of": "c18424de7b87"
+  },
+  "learned": {
+   "at": "p. 279, n325, item 43: hot arch brick protect the flues",
+   "is": "yes",
+   "of": "ddf8f6a21ff8"
+  },
+  "made": {
+   "at": "Dictionary p. 934, n941: made in sections convenient for one man to handle, supported by the tubes",
+   "is": "yes",
+   "of": "fa097f661c3b"
+  },
+  "size_from": {
+   "at": "Dictionary p. 278, n285 and p. 934, n941: from tube to tube, side brick at about 60 degrees; lengths say assumed",
+   "is": "yes",
+   "of": "edd03fab39cf"
+  },
+  "surprise": {
+   "at": "Dictionary p. 26, n35: a baffle of fire brick",
+   "is": "yes",
+   "of": "d24b51cb1993"
+  },
+  "why": {
+   "at": "Dictionary p. 934, n941: better mixing of gases and air, more complete combustion; p. 26, n35: baffle sparks, protect flues",
+   "is": "yes",
+   "of": "f7a84d1c4dec"
+  }
+ },
+ "Clinker": {
+  "does": {
+   "at": "melting: June 1914 p. 284, n7; the rest says ours",
+   "is": "ours",
+   "of": "c1ef451116de"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "46b1f0398c95"
+  },
+  "learned": {
+   "at": "Course in Locomotive Firing pp. 106-107: size by the area of the fire which moves when the grates are rocked",
+   "is": "yes",
+   "of": "af6730de2676"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "102d5ca0212a"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a3ec8ddf7513"
+  },
+  "why": {
+   "at": "June 1914 p. 284, n7: lack of sufficient air, many cases eliminated by giving the ash pan more opening",
+   "is": "yes",
+   "of": "38facfdd2fb6"
+  }
+ },
+ "Combustion chamber": {
+  "does": {
+   "at": "Dictionary p. 33, n42: to promote combustion before the gases enter the tubes",
+   "is": "yes",
+   "of": "46e2fe914ee6"
+  },
+  "fails": {
+   "at": "June 1914 p. 317, n40: 605 locomotives, little trouble due to seams leaking, broken braces from the bottom of the chamber",
+   "is": "yes",
+   "of": "befe9171bae4"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "3cde8409f04d"
+  },
+  "size_from": {
+   "at": "July 1914 p. 344, n5: 2 ft 5 in, 1/2 in; the rest says scaled, assumed",
+   "is": "yes",
+   "of": "02b8b6ad6070"
+  },
+  "surprise": {
+   "at": "July 1914 p. 344, n5: the tube sheet stands about 3 ft ahead of the foot of the throat, 2 ft 5 in and 15 1/2 in printed",
+   "is": "yes",
+   "of": "59c87ce518f1"
+  },
+  "why": {
+   "at": "Dictionary p. 33, n42: with wide, shallow fireboxes the tubes give trouble by leaking unless kept away from the direct heat",
+   "is": "yes",
+   "of": "dbc4f17e77b2"
+  }
+ },
+ "Copper ferrules": {
+  "does": {
+   "at": "Dictionary p. 52, n61: copper sleeve to secure a water-tight joint between flue and hole",
+   "is": "yes",
+   "of": "b8cbf9802520"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "9567fb636b2b"
+  },
+  "made": {
+   "at": "p. 147, n6: placed in the holes and rolled tight, next the tubes are placed",
+   "is": "yes",
+   "of": "aed685e3185c"
+  },
+  "size_from": {
+   "at": "p. 147, n6: 0.075 in, outside diameter equal to the holes, longer than the plate",
+   "is": "yes",
+   "of": "7413a9fbf53d"
+  },
+  "surprise": {
+   "at": "p. 148, figs. 21 to 33, n7: the ferrule lies between tube and plate, the bead over it",
+   "is": "yes",
+   "of": "cb396db4b461"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d0dc77e5024e"
+  }
+ },
+ "Cross stays": {
+  "does": {
+   "at": "Engineering p. 147, n6: upper part of the casing stayed transversely by two rows of stays; the purpose says ours",
+   "is": "yes",
+   "of": "2e802acd9506"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "a040cba62704"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "3cabdd68486e"
+  },
+  "size_from": {
+   "at": "p. 147, n6: two rows, screwed ends, 1 1/8 in between; the rest says scaled, assumed",
+   "is": "yes",
+   "of": "f5fce8980639"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "6b56a8f1780c"
+  }
+ },
+ "Crown sheet and sides": {
+  "does": {
+   "at": "July 1914 p. 344, n5: 3/8 at the crown; p. 345, n6: 5/16 at the side",
+   "is": "yes",
+   "of": "b2b77c193a30"
+  },
+  "fails": {
+   "at": "Fowler p. 121, n126 and p. 123, n128: bright red, one-fourth of the strength; bulges, stripped from the staybolts, explosion",
+   "is": "yes",
+   "of": "e68bb1130f51"
+  },
+  "learned": {
+   "at": "April 1915 p. 190, n35: 92 to 48; the 80 seconds says our sum",
+   "is": "yes",
+   "of": "318ed3e68645"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d99b229d5f75"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "a299a80a22fc"
+  },
+  "surprise": {
+   "at": "3/8 in: July 1914 p. 344, n5; Fowler p. 123, n128: a bare crownsheet is rapidly heated and weakened",
+   "is": "yes",
+   "of": "4040b789a859"
+  }
+ },
+ "Crown stays": {
+  "does": {
+   "at": "the sentence says so itself: \"our model\"",
+   "is": "ours",
+   "of": "534b1b83587f"
+  },
+  "fails": {
+   "at": "Fowler p. 123, n128: the sheet is stripped from the staybolts",
+   "is": "yes",
+   "of": "afd0eb009854"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "257e072ca564"
+  },
+  "size_from": {
+   "at": "plate XIV figs. 9 and 11, n16: rows and heads seen; ASME par. 199, n63: C 135 with nuts, 150 with formed heads; the rest says counted, assumed, our sum",
+   "is": "yes",
+   "of": "3764ec40a3ca"
+  },
+  "surprise": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "542f8cfbc6cb"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d15349642608"
+  }
+ },
+ "Door sheet": {
+  "does": {
+   "at": "July 1914 p. 344, n5: door hole through both sheets",
+   "is": "yes",
+   "of": "812cdfde9248"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "805c345adbfc"
+  },
+  "made": {
+   "at": "Flanders pp. 13-14, n14 and n15: all flanged work annealed at an even light red; door sheet and its dies, fig. 11",
+   "is": "yes",
+   "of": "cabd397df9f4"
+  },
+  "size_from": {
+   "at": "July 1914 p. 344, n5: 3/8 in beside the door sheet; rivets say assumed",
+   "is": "yes",
+   "of": "837b99cb1b60"
+  }
+ },
+ "Drop grate": {
+  "does": {
+   "at": "p. 149, n8: on each side of the centre bearer a drop-grate section 13 1/4 in wide about 4 ft from the front end; the use says ours",
+   "is": "yes",
+   "of": "c317d035c1b4"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d5bc61cb51c0"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d94d8f36cb73"
+  },
+  "size_from": {
+   "at": "p. 149, n8: 13 1/4 in wide, about 4 ft from the front end; our quarter inch more is said",
+   "is": "yes",
+   "of": "3f4c66f8c87e"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "bfdb14dd054d"
+  }
+ },
+ "Dull coal": {
+  "does": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "91f2b0eb3254"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "b92642b716d7"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "ef4004422af1"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "why": {
+   "at": "Course in Locomotive Firing pp. 106-107: clinker indicated by dark area, fig. 7",
+   "is": "yes",
+   "of": "9e3b2a5640c8"
+  }
+ },
+ "Element clamps": {
+  "does": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "68c69740fc5d"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "1c96c3206cd5"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "dd3a00a4fe38"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "9f84f3e70352"
+  }
+ },
+ "Element supports": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "079717904851"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "68da6b9a2016"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "f0700771a1ca"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Expansion stays": {
+  "does": {
+   "at": "the sentence says so itself: \"our reading\"",
+   "is": "ours",
+   "of": "d5227c7ddda9"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e0fbbc65eed2"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1b855eda3a23"
+  },
+  "size_from": {
+   "at": "Dictionary fig. 228, p. 264, n271: 1 3/4, 2 3/4, 2 15/16 in; plate XIV figs. 9 and 11, n16; the rest says ours",
+   "is": "yes",
+   "of": "94816eb6def2"
+  },
+  "surprise": {
+   "at": "the sentence says so itself: \"we read\"",
+   "is": "ours",
+   "of": "1deb41ea043a"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "7f1a413ca9cf"
+  }
+ },
+ "Feed pipe through the steam space": {
+  "does": {
+   "at": "plate XIV figs. 10 and 11, n16: pipe through the back head over the firebox, roof 13 ft 0 15/16 in long; not named, as the note says",
+   "is": "yes",
+   "of": "13b29f787ec4"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "bf16aac9d5a1"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "68eef8eee6e9"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Scaled\"",
+   "is": "ours",
+   "of": "ce43f496fc59"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "657ed57793ba"
+  }
+ },
+ "Fire door ring": {
+  "does": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "51b22d447b08"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "30f80c163e88"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0e3ee6a20248"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "3981ac3c3455"
+  }
+ },
+ "Fire tubes": {
+  "does": {
+   "at": "Engineering p. 147, n6: tubes between the plates; Fowler p. 110-111, n115 and n116: water comes through a defective tube into the firebox",
+   "is": "yes",
+   "of": "a877adab6b13"
+  },
+  "fails": {
+   "at": "Fowler pp. 110-111, n115 and n116: pole cut to a plug, driven home, broken off",
+   "is": "yes",
+   "of": "efea91e8c8fd"
+  },
+  "learned": {
+   "at": "rule 10, p. 9, n13: flues removed at least once every three years, inside examined, scale removed",
+   "is": "yes",
+   "of": "c595b5346109"
+  },
+  "made": {
+   "at": "Engineering p. 147, n6 and figs. 21 to 28, n7: steel, ends swaged for the ferrules, rolled, expanded, beaded",
+   "is": "yes",
+   "of": "0fab4e832f36"
+  },
+  "size_from": {
+   "at": "July 1914 p. 343, n4 and p. 347, n8: .125 in; Engineering p. 147, n6: 236",
+   "is": "yes",
+   "of": "8fcd5b3296a1"
+  },
+  "surprise": {
+   "at": "the sentence says so itself: \"our sum\"",
+   "is": "ours",
+   "of": "8fac2c3ec5a6"
+  },
+  "why": {
+   "at": "Feb. 1914 p. 65, n8: longer tube, more efficiency, less possibility of forcing the boiler rapidly",
+   "is": "yes",
+   "of": "4c05a5b3cca6"
+  }
+ },
+ "Flexible staybolt": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "746b42d33fff"
+  },
+  "fails": {
+   "at": "Fowler p. 121, n126: continual bending that will eventually cause fracture",
+   "is": "yes",
+   "of": "543bc5a211b3"
+  },
+  "learned": {
+   "at": "rule 23, p. 11, n15: caps removed at least once every 18 months",
+   "is": "yes",
+   "of": "f79b6702dcc0"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "5e8c0ccc5161"
+  },
+  "size_from": {
+   "at": "Dictionary fig. 229, n271: 1 in and 7/8 in; the rest says scaled, assumed, our sum",
+   "is": "yes",
+   "of": "2f1a4272386f"
+  },
+  "surprise": {
+   "at": "Dictionary fig. 229, p. 264, n271: rounded head in a sleeve under a cap",
+   "is": "yes",
+   "of": "36f7f6daf032"
+  },
+  "why": {
+   "at": "Fowler p. 121, n126: upper rows at the front end, widest variations of expansion; the placing says ours",
+   "is": "yes",
+   "of": "ca1accd322a5"
+  }
+ },
+ "Fresh coal": {
+  "does": {
+   "at": "Master Mechanics 1915 p. 273, n319, item 26: temporary reduction in temperature",
+   "is": "yes",
+   "of": "1ff2b501ec8e"
+  },
+  "fails": {
+   "at": "p. 273, n319, item 23: insufficient air, smoke liable to result, gases unconsumed",
+   "is": "yes",
+   "of": "2230f04e76f5"
+  },
+  "made": {
+   "at": "Sinclair p. 50, n100: broken up moderately fine",
+   "is": "yes",
+   "of": "a38d0adb3915"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a3ec8ddf7513"
+  },
+  "why": {
+   "at": "Sinclair pp. 50-51, n100 and n101: scattered, clinkers under heaps, cold air rushes straight for the tubes",
+   "is": "yes",
+   "of": "b994a4051e8f"
+  }
+ },
+ "Front tube sheet": {
+  "does": {
+   "at": "July 1914 p. 344, n5: 19 ft between the sheets",
+   "is": "yes",
+   "of": "b4ca90c32e7f"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "f40013d1e667"
+  },
+  "made": {
+   "at": "Flanders p. 32, n33: flanged edge trimmed and beveled for calking on the boring mill",
+   "is": "yes",
+   "of": "a948e69b24e1"
+  },
+  "size_from": {
+   "at": "July 1914 pp. 344-345, n5 and n6",
+   "is": "yes",
+   "of": "8c1bd5af863a"
+  }
+ },
+ "Fusible plug": {
+  "does": {
+   "at": "p. 57, n66: melting of the plug will allow the steam to escape",
+   "is": "yes",
+   "of": "a1d53e35998f"
+  },
+  "fails": {
+   "at": "p. 57, n66: melting point often rises with long exposure to heat, scale forming over",
+   "is": "yes",
+   "of": "fb1a720b41be"
+  },
+  "learned": {
+   "at": "rule 14, p. 10, n14: removed and cleaned at least once every month; the guess says so",
+   "is": "yes",
+   "of": "9747d2b5f125"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "82f768a9315b"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "7ca51d613213"
+  },
+  "surprise": {
+   "at": "Dictionary p. 57, n66: in practice they are unreliable",
+   "is": "yes",
+   "of": "4868ded2053c"
+  }
+ },
+ "Grate bearers": {
+  "does": {
+   "at": "plate XVI figs. 47 to 50, n18: frame at the mud ring, centre bearer, cross bars",
+   "is": "yes",
+   "of": "43c97e54f701"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "95c052931d7c"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0070e908c83c"
+  },
+  "size_from": {
+   "at": "p. 149, n8: centre bearer 5 in. wide; the rest says scaled, assumed",
+   "is": "yes",
+   "of": "24bb8c582e8d"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "a22dbc179567"
+  }
+ },
+ "Liner plates": {
+  "does": {
+   "at": "p. 147, n6: liner at the upper part where the attachments for the longitudinal stays are fixed; plate XIV fig. 11, n16: outlines under the two safety valves and round the opening at the back",
+   "is": "yes",
+   "of": "73c5fb632d1d"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "86bca3cd2fe4"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "46362c05f30c"
+  },
+  "size_from": {
+   "at": "p. 147, n6: liner also 3/8 in thick; fig. 11, n16; the rest says scaled, assumed",
+   "is": "yes",
+   "of": "fdc10ee7947e"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "84f50054f99e"
+  }
+ },
+ "Long stays": {
+  "does": {
+   "at": "p. 147, n6: connected to gusset brackets riveted to the first ring",
+   "is": "yes",
+   "of": "d37bd989e348"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "8674dd06eee7"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "690a616fc285"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "79a32254d10e"
+  },
+  "surprise": {
+   "at": "p. 147, n6: carried forward over the full length of the fire-box; plate XIV fig. 10, n16: 13 ft 0 15/16 in; the number says ours",
+   "is": "yes",
+   "of": "aa8bb1e25ad4"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "170291e19ede"
+  }
+ },
+ "Mud on the ring": {
+  "does": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "5897554d9178"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e49cbd91fd74"
+  },
+  "learned": {
+   "at": "Jan. 1914 p. 15, n14: more boiler failures due to poor washing than to any other one cause",
+   "is": "yes",
+   "of": "6e6cba3bc2ea"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "dfd80b0af393"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Mud ring": {
+  "does": {
+   "at": "Engineering p. 147, n6: a solid ring giving 5-in. water spaces at the sides",
+   "is": "yes",
+   "of": "b48fed7838c1"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "a70796ba193b"
+  },
+  "learned": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "5ce71a1d2d25"
+  },
+  "made": {
+   "at": "Flanders p. 32, n33: wrought-iron forging, inner and outer peripheries machined all around, to make a good fit",
+   "is": "yes",
+   "of": "6ef743d2c04d"
+  },
+  "size_from": {
+   "at": "July 1914 p. 345, n6: 5 in and the outline; the rest says scaled, assumed",
+   "is": "yes",
+   "of": "cd18febf8cb0"
+  },
+  "surprise": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "8165037e4f91"
+  }
+ },
+ "Outer firebox sheets": {
+  "does": {
+   "at": "July 1914 p. 344, n5: roof 3/8; p. 345, n6: outer side sheet 3/8; Engineering p. 147, n6",
+   "is": "yes",
+   "of": "b755a4c8eddd"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "12cb0d035e24"
+  },
+  "made": {
+   "at": "plate XIV figs. 12 and 13, n16: welts at the seam between roof and side; riveting says assumed",
+   "is": "yes",
+   "of": "e212c6fe42b7"
+  },
+  "size_from": {
+   "at": "July 1914 pp. 344-345, n5 and n6; p. 147, n6; plate XIV fig. 12, n16: 3/8 welts",
+   "is": "yes",
+   "of": "759d8816ad52"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "919c3aed7f7e"
+  }
+ },
+ "Return bends": {
+  "does": {
+   "at": "plate XVII fig. 55, n19: rounded ends drawn in the flues; Dictionary p. 120, n129: lengths connected so as to form a double loop",
+   "is": "yes",
+   "of": "a779a82d7f1b"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e2a5611ec5e0"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1801b9dd1eb1"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Scaled\"",
+   "is": "ours",
+   "of": "7660759874e2"
+  },
+  "why": {
+   "at": "Dictionary p. 120, n129: units extend to within 24 inches of the back flue sheet",
+   "is": "yes",
+   "of": "3109cf43187c"
+  }
+ },
+ "Rivets of the hip": {
+  "does": {
+   "at": "plate XIV fig. 13, n16: two rows of rivets where the side sheet meets the ring; ring 1 in, p. 147",
+   "is": "yes",
+   "of": "4793953d16c2"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "6f043ea68fee"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "21e4051db41e"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "afb80b440116"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"our sum\"",
+   "is": "ours",
+   "of": "9bc434e2f51b"
+  }
+ },
+ "Rocking grates": {
+  "does": {
+   "at": "July 1914 p. 343, n4: 70 sq. ft.; Engineering p. 149, n8: rocking-finger type with interlocking bars; plate XVI fig. 47, n18",
+   "is": "yes",
+   "of": "739b66ced0f0"
+  },
+  "fails": {
+   "at": "pp. 277-278, n323 and n324: grates level, to avoid burning the fingers",
+   "is": "yes",
+   "of": "784dec2d553b"
+  },
+  "learned": {
+   "at": "April 1915 p. 199, n44: dry coal per sq. ft. 170.6",
+   "is": "yes",
+   "of": "dfe491ab13e6"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "e32544f4a11e"
+  },
+  "size_from": {
+   "at": "July 1914 p. 343, n4; plate XVI fig. 48, n18: 10 ft 6 in, 7 in; the rest says scaled, assumed",
+   "is": "yes",
+   "of": "5acde32b0394"
+  },
+  "why": {
+   "at": "Master Mechanics 1915 p. 277, n323: shaken to clear the fire of ash and clinker to admit sufficient air",
+   "is": "yes",
+   "of": "9175d1f9b4db"
+  }
+ },
+ "Shaker rods": {
+  "does": {
+   "at": "p. 149, n8: shaken in four sections; plate XVI figs. 47 and 48, n18: two rods a side, front and back, to levers behind the boiler",
+   "is": "yes",
+   "of": "9ac05b8416c0"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "bc7e720515e6"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d95b70771f75"
+  },
+  "size_from": {
+   "at": "p. 149, n8; plate XVI, n18; the rest says scaled, assumed",
+   "is": "yes",
+   "of": "ace4599132f2"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "f0daae3893b3"
+  }
+ },
+ "Side braces": {
+  "does": {
+   "at": "p. 147, n6: longitudinal stays from the back plate to the sides, dotted in fig. 13; five counted there, plate XIV, n16",
+   "is": "yes",
+   "of": "93e05f1d20b3"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "94107962468a"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0538dd92afe9"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "1d59fa3a8775"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "8739716ed46e"
+  }
+ },
+ "Staybolt": {
+  "does": {
+   "at": "says our sum; stays between the sheets: p. 147, n6",
+   "is": "ours",
+   "of": "11ad012ba1eb"
+  },
+  "fails": {
+   "at": "Fowler p. 121, n126: inside sheet hotter, expands more, continual bending at the inner face of the outside sheet; the spitting says ours",
+   "is": "yes",
+   "of": "a24629619f34"
+  },
+  "learned": {
+   "at": "Fowler pp. 121-122, n126 and n127: solid or hollow sound; rule 25, p. 12, n16: two adjacent broken",
+   "is": "yes",
+   "of": "ca0c5a2fd11e"
+  },
+  "made": {
+   "at": "Kleinhans p. 198, n199: cut off, riveted over by hand, safety holes drilled after; p. 162, n163: riveting up adds little, the full thread alone to be depended upon",
+   "is": "yes",
+   "of": "6a966e7a78f1"
+  },
+  "size_from": {
+   "at": "p. 147, n6: 7/8 in, 4 in, 3/16 by 1 1/4; Dictionary fig. 230, n271: 57/64, 12 threads; p. 149, n8: 48,000 lb; rules 2 and 3, n11 and n12; everything else says ours",
+   "is": "yes",
+   "of": "3db4458e7f84"
+  },
+  "surprise": {
+   "at": "rule 26, p. 12, n16: telltale holes 3/16 in; Engineering p. 147, n6: 3/16 in and 1 1/4 deep",
+   "is": "yes",
+   "of": "eb92b005a599"
+  }
+ },
+ "Superheater flues": {
+  "does": {
+   "at": "July 1914 p. 343, n4: 40 flues; plate XVII fig. 55, n19: a loop in each",
+   "is": "yes",
+   "of": "9e602f0c0410"
+  },
+  "fails": {
+   "at": "Jan. 1914 p. 14, n13: collapse of one of these amounts to about the same as a crown sheet failure",
+   "is": "yes",
+   "of": "6156fdd74648"
+  },
+  "learned": {
+   "at": "June 1917 p. 302, n21: item 14, bored and blown out every trip, special attention to the superheater flues",
+   "is": "yes",
+   "of": "9c8362a18d54"
+  },
+  "made": {
+   "at": "Engineering p. 147, n6 and figs. 29 to 33, n7: all tubes of steel, firebox ends swaged down, beading tool at both ends",
+   "is": "yes",
+   "of": "5ff6e82b8e14"
+  },
+  "size_from": {
+   "at": "July 1914 p. 343, n4, and p. 347, n8",
+   "is": "yes",
+   "of": "56cd98746e7e"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "c9c22fb7c8b3"
+  }
+ },
+ "Superheater header": {
+  "does": {
+   "at": "p. 149, n8: 40 elements; plate XVII figs. 55 and 56, n19: dry pipe, elements, steam pipe on each side; Dictionary p. 120, n129",
+   "is": "yes",
+   "of": "1685f2a6fe59"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "01947259e1de"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "89c392b5e7f9"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "1cc7e3395a43"
+  },
+  "surprise": {
+   "at": "Dictionary p. 120, n129: partition walls, saturated and superheated passages",
+   "is": "yes",
+   "of": "e5c4afbdf057"
+  }
+ },
+ "Superheater pipes": {
+  "does": {
+   "at": "Dictionary p. 120, n129; April 1915 p. 199, n44: superheat 215.2 deg.; the length says our sum",
+   "is": "yes",
+   "of": "486f0b04af27"
+  },
+  "fails": {
+   "at": "Master Mechanics 1915 p. 282, n328: damper open with the blower on, tubes apt to be burned out, no steam circulating",
+   "is": "yes",
+   "of": "3868e90ffa30"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b7398ec94918"
+  },
+  "size_from": {
+   "at": "p. 149, n8: 40 elements, each of four tubes; plate XVII fig. 55, n19: 17 ft 4 1/2 in; the rest says scaled or assumed",
+   "is": "yes",
+   "of": "66fc69f3787d"
+  },
+  "surprise": {
+   "at": "Dictionary p. 120, n129: four lengths forming a double loop, nearly four times the length of the flues",
+   "is": "yes",
+   "of": "f3c14f1aab3a"
+  },
+  "why": {
+   "at": "Dictionary p. 120, n129: without suffering any loss from condensation",
+   "is": "yes",
+   "of": "93993b5ee7ad"
+  }
+ },
+ "The fire": {
+  "does": {
+   "at": "June 1917 p. 329, n48: L1s firebox temperatures above 2,400 deg. for rates above 85 lb per sq ft",
+   "is": "yes",
+   "of": "4cdf0c5c9cbb"
+  },
+  "fails": {
+   "at": "p. 273, n319, item 28: cold air through holes, serious chilling effect",
+   "is": "yes",
+   "of": "81c1e0e9fa77"
+  },
+  "learned": {
+   "at": "p. 273, n319, items 21 and 22",
+   "is": "yes",
+   "of": "884a5522dae1"
+  },
+  "made": {
+   "at": "p. 273, n319, item 22: thin spots are kept covered",
+   "is": "yes",
+   "of": "1d81e89dce6c"
+  },
+  "size_from": {
+   "at": "says assumed; the coal is on p. 199, n44",
+   "is": "ours",
+   "of": "5c14b9387def"
+  },
+  "surprise": {
+   "at": "April 1915 p. 199, n44: 11,813 lb per hour; the minute says our sum",
+   "is": "yes",
+   "of": "b312fddf3f39"
+  },
+  "why": {
+   "at": "Master Mechanics 1915 p. 273, n319, item 24",
+   "is": "yes",
+   "of": "21e433f43a5c"
+  }
+ },
+ "Throat rivets": {
+  "does": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "658f3426b604"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "05e4205080c9"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "d4e84f48f34e"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Throat sheet and lower half of the dome course": {
+  "does": {
+   "at": "Engineering p. 147, n6: lower plate prolonged and flanged to form the throat plate",
+   "is": "yes",
+   "of": "745f38e197c7"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "76774d0131df"
+  },
+  "made": {
+   "at": "Flanders pp. 19-21, n20 to n22: hard wood dies, regular squares, distorted where the metal is drawn",
+   "is": "yes",
+   "of": "d12614d131d4"
+  },
+  "size_from": {
+   "at": "July 1914 p. 343, n4; Engineering p. 147, n6",
+   "is": "yes",
+   "of": "6e5b6615cbfb"
+  },
+  "surprise": {
+   "at": "Flanders pp. 19-20, n20 and n21: model dies on a sheet of lead",
+   "is": "yes",
+   "of": "7a0e6bac2656"
+  },
+  "why": {
+   "at": "July 1914 p. 343, n4: permitted lowering the boiler, sufficient clearance for the rear driving wheels",
+   "is": "yes",
+   "of": "06705ef6ce46"
+  }
+ },
+ "Washout plugs": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "6b2934742c67"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ad1dfe65c5e4"
+  },
+  "learned": {
+   "at": "rule 46, p. 15, n19: all washout plugs must be removed",
+   "is": "yes",
+   "of": "48deb454229f"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0787845f5112"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "0f8927ab1f97"
+  }
+ }
+}

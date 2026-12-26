@@ -1,0 +1,3814 @@
+{
+ "_": "The order in which Juniata and Altoona would have built this engine. The skeleton is Machinery's account of the Juniata shops in 1911-12, two years before the K4s and written round other classes; the rest is from journals of 1914-1921 and our own reasoning. Each step names the parts it starts, makes and uses by their id in parts.csv. 'hours' is work, 'wait_hours' is furnace, water, cooling or drying. 'time_is' and 'operation_is' say what is printed and what is guessed; 'settle' says what would replace the guess. 'who' points into 'sources'. Times assume every man, machine and floor is free when wanted, so the end-to-end time is the least the graph allows. It is not a claim about how long No. 1737 took. On 24 December 2026 seven parts were added to steps already here (bolts of the outer link arm, cylinder cocks, grab irons and a pipe on the smokebox, cab rivets, lining of cab and tender) and the piston was changed from pressed to shrunk, as its print says. The hours were not estimated again for these.",
+ "sources": {
+  "rodforge": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n8",
+   "page": "p. 5",
+   "title": "Machinery's Reference Series No. 79, Locomotive Building: Main and side rods (Juniata shops, 1911-12)",
+   "quote": "1,985 pounds"
+  },
+  "rodfit": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n22",
+   "page": "p. 19",
+   "title": "Machinery's Reference Series No. 79, Locomotive Building: Main and side rods (Juniata shops, 1911-12)",
+   "quote": "the thickness of a piece of paper"
+  },
+  "trepan": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n29",
+   "page": "p. 26",
+   "title": "Machinery's Reference Series No. 79, Locomotive Building: Main and side rods (Juniata shops, 1911-12)",
+   "quote": "approximately 22 minutes"
+  },
+  "axlesteel": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n40",
+   "page": "p. 3",
+   "title": "Machinery's Reference Series No. 80, Locomotive Building: Wheels, axles, driving boxes (Juniata shops, 1911-12)",
+   "quote": "The axles and pins are forged from nickel steel"
+  },
+  "tyreroll": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n40",
+   "page": "p. 3",
+   "title": "Machinery's Reference Series No. 80, Locomotive Building: Wheels, axles, driving boxes (Juniata shops, 1911-12)",
+   "quote": "The tires are made by the circular rolling process"
+  },
+  "axlelight": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n41",
+   "page": "p. 4",
+   "title": "Machinery's Reference Series No. 80, Locomotive Building: Wheels, axles, driving boxes (Juniata shops, 1911-12)",
+   "quote": "examining the interior surface with an electric light mounted on a long rod"
+  },
+  "thumbnail": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n46",
+   "page": "p. 9",
+   "title": "Machinery's Reference Series No. 80, Locomotive Building: Wheels, axles, driving boxes (Juniata shops, 1911-12)",
+   "quote": "running the edge of the thumb-nail over the surface"
+  },
+  "retcrank": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n49",
+   "page": "p. 12",
+   "title": "Machinery's Reference Series No. 80, Locomotive Building: Wheels, axles, driving boxes (Juniata shops, 1911-12)",
+   "quote": "keyed and bolted with a split hub"
+  },
+  "cweight": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n56",
+   "page": "p. 19",
+   "title": "Machinery's Reference Series No. 80, Locomotive Building: Wheels, axles, driving boxes (Juniata shops, 1911-12)",
+   "quote": "After this operation, and the pouring of the counterweights, the center is ready to be forced on the axle"
+  },
+  "wheelpress": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n57",
+   "page": "p. 20",
+   "title": "Machinery's Reference Series No. 80, Locomotive Building: Wheels, axles, driving boxes (Juniata shops, 1911-12)",
+   "quote": "approximately 0.010 inch larger"
+  },
+  "presstons": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n57",
+   "page": "p. 20",
+   "title": "Machinery's Reference Series No. 80, Locomotive Building: Wheels, axles, driving boxes (Juniata shops, 1911-12)",
+   "quote": "anywhere from 120 to 145 tons"
+  },
+  "hot": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n58",
+   "page": "p. 21",
+   "title": "Machinery's Reference Series No. 80, Locomotive Building: Wheels, axles, driving boxes (Juniata shops, 1911-12)",
+   "quote": "The chalk mark \"H\" on the lower tire means that the tire is hot."
+  },
+  "leftlead": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n60",
+   "page": "p. 23",
+   "title": "Machinery's Reference Series No. 80, Locomotive Building: Wheels, axles, driving boxes (Juniata shops, 1911-12)",
+   "quote": "Engines are now made with the left side leading as standard practice"
+  },
+  "pinpress": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n63",
+   "page": "p. 26",
+   "title": "Machinery's Reference Series No. 80, Locomotive Building: Wheels, axles, driving boxes (Juniata shops, 1911-12)",
+   "quote": "put on permanent record"
+  },
+  "quarter": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n64",
+   "page": "p. 27",
+   "title": "Machinery's Reference Series No. 80, Locomotive Building: Wheels, axles, driving boxes (Juniata shops, 1911-12)",
+   "quote": "a precision spirit level, the best obtainable"
+  },
+  "crown": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n67",
+   "page": "p. 30",
+   "title": "Machinery's Reference Series No. 80, Locomotive Building: Wheels, axles, driving boxes (Juniata shops, 1911-12)",
+   "quote": "the crown brasses or bearings, which are made of phosphor-bronze"
+  },
+  "boxtime": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n79",
+   "page": "p. 42",
+   "title": "Machinery's Reference Series No. 80, Locomotive Building: Wheels, axles, driving boxes (Juniata shops, 1911-12)",
+   "quote": "at the rate of fifty-five minutes per box"
+  },
+  "framehammer": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n90",
+   "page": "p. 5",
+   "title": "Machinery's Reference Series No. 81, Locomotive Building: Cylinders and frames (Juniata shops, 1911-12)",
+   "quote": "This straightening is done under a large steam hammer"
+  },
+  "framemill": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n100",
+   "page": "p. 15",
+   "title": "Machinery's Reference Series No. 81, Locomotive Building: Cylinders and frames (Juniata shops, 1911-12)",
+   "quote": "is milled in 56 minutes"
+  },
+  "frameround": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n104",
+   "page": "p. 19",
+   "title": "Machinery's Reference Series No. 81, Locomotive Building: Cylinders and frames (Juniata shops, 1911-12)",
+   "quote": "all corners are rounded by pneumatic hammers"
+  },
+  "framebolt": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n106",
+   "page": "p. 21",
+   "title": "Machinery's Reference Series No. 81, Locomotive Building: Cylinders and frames (Juniata shops, 1911-12)",
+   "quote": "a matter of seconds rather than minutes"
+  },
+  "framebolt2": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n106",
+   "page": "p. 21",
+   "title": "Machinery's Reference Series No. 81, Locomotive Building: Cylinders and frames (Juniata shops, 1911-12)",
+   "quote": "the reamer only has a taper of 3/32 inch per foot"
+  },
+  "vbush": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n121",
+   "page": "p. 36",
+   "title": "Machinery's Reference Series No. 81, Locomotive Building: Cylinders and frames (Juniata shops, 1911-12)",
+   "quote": "it is turned from 0.002 to 0.004 inch larger than the bore of the valve chamber"
+  },
+  "vbush2": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n122",
+   "page": "p. 37",
+   "title": "Machinery's Reference Series No. 81, Locomotive Building: Cylinders and frames (Juniata shops, 1911-12)",
+   "quote": "The finished bushings are drawn into the valve chamber by a screw and air motor"
+  },
+  "cylboiler": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n123",
+   "page": "p. 38",
+   "title": "Machinery's Reference Series No. 81, Locomotive Building: Cylinders and frames (Juniata shops, 1911-12)",
+   "quote": "is permanently bolted to the cylinders"
+  },
+  "caseh": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n140",
+   "page": "p. 11",
+   "title": "Machinery's Reference Series No. 82, Locomotive Building: Valve motion (Juniata shops, 1911-12)",
+   "quote": "After soaking for, say, fourteen hours, more or less"
+  },
+  "halfkept": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n142",
+   "page": "p. 13",
+   "title": "Machinery's Reference Series No. 82, Locomotive Building: Valve motion (Juniata shops, 1911-12)",
+   "quote": "These are kept two years, until it is proved that the work is giving good service"
+  },
+  "linkjig": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n147",
+   "page": "p. 18",
+   "title": "Machinery's Reference Series No. 82, Locomotive Building: Valve motion (Juniata shops, 1911-12)",
+   "quote": "the radius grinder to a good bearing for the templet"
+  },
+  "belpaire": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n170",
+   "page": "p. 5",
+   "title": "Machinery's Reference Series No. 83, Locomotive Building: Boiler shop practice (Juniata shops, 1911-12)",
+   "quote": "breathe"
+  },
+  "testpiece": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n173",
+   "page": "p. 8",
+   "title": "Machinery's Reference Series No. 83, Locomotive Building: Boiler shop practice (Juniata shops, 1911-12)",
+   "quote": "Do not use; no test piece found"
+  },
+  "drift": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n175",
+   "page": "p. 10",
+   "title": "Machinery's Reference Series No. 83, Locomotive Building: Boiler shop practice (Juniata shops, 1911-12)",
+   "quote": "The drift pin is, of course, tabooed"
+  },
+  "press700": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n178",
+   "page": "p. 13",
+   "title": "Machinery's Reference Series No. 83, Locomotive Building: Boiler shop practice (Juniata shops, 1911-12)",
+   "quote": "The main platen ram gives 700 tons pressure"
+  },
+  "anneal": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n178",
+   "page": "p. 13",
+   "title": "Machinery's Reference Series No. 83, Locomotive Building: Boiler shop practice (Juniata shops, 1911-12)",
+   "quote": "All flanged work is annealed the last thing"
+  },
+  "bendroll": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n195",
+   "page": "p. 30",
+   "title": "Machinery's Reference Series No. 83, Locomotive Building: Boiler shop practice (Juniata shops, 1911-12)",
+   "quote": "the job is one that the amateur had better beware of"
+  },
+  "domedraw": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n192",
+   "page": "p. 27",
+   "title": "Machinery's Reference Series No. 83, Locomotive Building: Boiler shop practice (Juniata shops, 1911-12)",
+   "quote": "three heatings and press operations"
+  },
+  "dome31": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n193",
+   "page": "p. 28",
+   "title": "Machinery's Reference Series No. 83, Locomotive Building: Boiler shop practice (Juniata shops, 1911-12)",
+   "quote": "31 inches in diameter"
+  },
+  "mudring": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n197",
+   "page": "p. 32",
+   "title": "Machinery's Reference Series No. 83, Locomotive Building: Boiler shop practice (Juniata shops, 1911-12)",
+   "quote": "This is a wrought-iron forging"
+  },
+  "capacity": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n88",
+   "page": "p. 3",
+   "title": "Machinery's Reference Series No. 81, Locomotive Building: Cylinders and frames (Juniata shops, 1911-12)",
+   "quote": "a capacity for building a complete locomotive every day"
+  },
+  "framegang": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n208",
+   "page": "p. 7",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "It is the business of the frame gang to set up the frames"
+  },
+  "simul": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n210",
+   "page": "p. 9",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "all pursue their own work simultaneously"
+  },
+  "level": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n212",
+   "page": "p. 11",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "until the level shows that the castings are horizontal"
+  },
+  "hydro": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n214",
+   "page": "p. 13",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "a hydraulic test to a pressure of 256 pounds per square inch"
+  },
+  "hydrotime": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n214",
+   "page": "p. 13",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "the two tests together lasting from 10 to 12 hours"
+  },
+  "lagging": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n214",
+   "page": "p. 13",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "The magnesia lagging comes in sections which are applied and held on by wires"
+  },
+  "paper": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n218",
+   "page": "p. 17",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "the distance of one or two \"pieces of paper\" at the most"
+  },
+  "saddle": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n219",
+   "page": "p. 18",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "on the expansion pads at the rear end of the frame"
+  },
+  "chip": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n221",
+   "page": "p. 20",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "Many hands make light work on this job"
+  },
+  "tram": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n222",
+   "page": "p. 21",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "is to locate the dead center points"
+  },
+  "valveS": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n226",
+   "page": "p. 25",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "It is thought best to take the matter of valve gear adjustment out of the hands of the engine men entirely"
+  },
+  "vsrecord": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n229",
+   "page": "p. 28",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "kept for reference in case of complaint as to the running of the locomotive in service"
+  },
+  "swarm": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n229",
+   "page": "p. 28",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "swarming all over the locomotive together"
+  },
+  "pipes": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n229",
+   "page": "p. 28",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "cut to length and bent to shape before being brought to the locomotive"
+  },
+  "gagecocks": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n229",
+   "page": "p. 28",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "actually take the measurements from the crown sheet itself"
+  },
+  "t_frame": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n230",
+   "page": "p. 29",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "it spends about 27 working hours on the frame of a heavy locomotive"
+  },
+  "t_boiler": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n232",
+   "page": "p. 31",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "the boiler stays in their hands for about 29 hours"
+  },
+  "t_erect": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n232",
+   "page": "p. 31",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "is in their hands for about 33 hours"
+  },
+  "evening": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n232",
+   "page": "p. 31",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "That same evening"
+  },
+  "pieces": {
+   "url": "https://archive.org/details/locomotivebuildi00flanrich/page/n232",
+   "page": "p. 31",
+   "title": "Machinery's Reference Series No. 84, Locomotive Building: Erecting (Juniata shops, 1911-12)",
+   "quote": "23,734 separate pieces"
+  },
+  "k4frame": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4",
+   "page": "p. 343",
+   "title": "Railway Age Gazette, Mechanical Edition, July 1914",
+   "quote": "The frames are of cast steel, 6 in. wide and reinforced to 8 in. over the driving boxes"
+  },
+  "k4heat": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4",
+   "page": "p. 343",
+   "title": "Railway Age Gazette, Mechanical Edition, July 1914",
+   "quote": "Heat treated steel has been used wherever possible"
+  },
+  "k4dome": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4",
+   "page": "p. 343",
+   "title": "Railway Age Gazette, Mechanical Edition, July 1914",
+   "quote": "The dome is flanged in one piece"
+  },
+  "k4throat": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4",
+   "page": "p. 343",
+   "title": "Railway Age Gazette, Mechanical Edition, July 1914",
+   "quote": "in an integral piece with the lower half of the rear barrel sheet"
+  },
+  "k4axle": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5",
+   "page": "p. 344",
+   "title": "Railway Age Gazette, Mechanical Edition, July 1914",
+   "quote": "the journals are 11 in. by 15 in"
+  },
+  "k4trail": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5",
+   "page": "p. 344",
+   "title": "Railway Age Gazette, Mechanical Edition, July 1914",
+   "quote": "constitutes the trailing equalizer"
+  },
+  "k4trail2": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5",
+   "page": "p. 344",
+   "title": "Railway Age Gazette, Mechanical Edition, July 1914",
+   "quote": "the trailing spring gear being equalized with that"
+  },
+  "k4super": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n6",
+   "page": "p. 345",
+   "title": "Railway Age Gazette, Mechanical Edition, July 1914",
+   "quote": "Schmidt superheaters and Security brick arches"
+  },
+  "k4brake": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n6",
+   "page": "p. 345",
+   "title": "Railway Age Gazette, Mechanical Edition, July 1914",
+   "quote": "because of space limitations the arrangement shown was employed"
+  },
+  "k4table": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n9",
+   "page": "p. 348",
+   "title": "Railway Age Gazette, Mechanical Edition, July 1914",
+   "quote": "Driving, thickness of tires"
+  },
+  "k4plate": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5",
+   "page": "p. 344",
+   "title": "Railway Age Gazette, Mechanical Edition, July 1914",
+   "quote": "",
+   "read_by_eye": "dimensioned boiler section read on the page picture"
+  },
+  "k4cyl": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n7",
+   "page": "p. 346",
+   "title": "Railway Age Gazette, Mechanical Edition, July 1914",
+   "quote": "24 Holes"
+  },
+  "steel": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n6",
+   "page": "p. 111",
+   "title": "Railway Age Gazette, Mechanical Edition, Mar 1915",
+   "quote": "silico-manganese carbon steel, heat treated"
+  },
+  "pistonmat": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n6",
+   "page": "p. 111",
+   "title": "Railway Age Gazette, Mechanical Edition, Mar 1915",
+   "quote": "rolled open hearth"
+  },
+  "ringturn": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n6",
+   "page": "p. 111",
+   "title": "Railway Age Gazette, Mechanical Edition, Mar 1915",
+   "quote": "The Piston Rings should be turned"
+  },
+  "rodsteel": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n6",
+   "page": "p. 111",
+   "title": "Railway Age Gazette, Mechanical Edition, Mar 1915",
+   "quote": "These rods are made of carbon steel, heat treated"
+  },
+  "xhdsteel": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n8",
+   "page": "p. 113",
+   "title": "Railway Age Gazette, Mechanical Edition, Mar 1915",
+   "quote": "These crossheads are made of 0.4 carbon steel by the electric furnace process"
+  },
+  "k4valve": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9",
+   "page": "p. 164",
+   "title": "Railway Age Gazette, Mechanical Edition, Apr 1915",
+   "quote": "Seamless Steel Tube"
+  },
+  "k4gear": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9",
+   "page": "p. 164",
+   "title": "Railway Age Gazette, Mechanical Edition, Apr 1915",
+   "quote": "",
+   "read_by_eye": "Fig. 16 read on the page picture: radius bar No. 1, eccentric rod No. 3, lift link No. 4, combination lever No. 7 and union link No. 8 are each lettered W.I."
+  },
+  "taperpin": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9",
+   "page": "p. 164",
+   "title": "Railway Age Gazette, Mechanical Edition, Apr 1915",
+   "quote": "",
+   "read_by_eye": "Fig. 16 read on the page picture: \"No.6 Taper Pin, 4 1/2 Long. Pin holes to be so that Pin is driven from the top.\""
+  },
+  "vrings": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9",
+   "page": "p. 164",
+   "title": "Railway Age Gazette, Mechanical Edition, Apr 1915",
+   "quote": "",
+   "read_by_eye": "Fig. 15 read on the page picture: rings \"Close Grained C.I.\"; table of new, first and second boring at 12, 12 1/8 and 12 1/4 in"
+  },
+  "e6arch": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n8",
+   "page": "p. 65",
+   "title": "Railway Age Gazette, Mechanical Edition, Feb 1914",
+   "quote": "The boiler is fitted with a brick arch carried on three water tubes"
+  },
+  "e6truck": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n6",
+   "page": "p. 63",
+   "title": "Railway Age Gazette, Mechanical Edition, Feb 1914",
+   "quote": "the front truck is equalized with the front drivers"
+  },
+  "e6valve": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n10",
+   "page": "p. 67",
+   "title": "Railway Age Gazette, Mechanical Edition, Feb 1914",
+   "quote": "drop forged steel"
+  },
+  "quarterturn": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n12",
+   "page": "p. 69",
+   "title": "Railway Age Gazette, Mechanical Edition, Feb 1914",
+   "quote": "one-quarter of a revolution"
+  },
+  "tnd_truck": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n12",
+   "page": "p. 69",
+   "title": "Railway Age Gazette, Mechanical Edition, Feb 1914",
+   "quote": "two yoke spring hangers supporting coiled springs"
+  },
+  "ht1913": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-09_88_9/page/n36",
+   "page": "p. 485",
+   "title": "Railway Age Gazette, Mechanical Edition, Sept 1914",
+   "quote": "it was not until January 1, 1913, that they decided to apply heat treatment to their locomotives"
+  },
+  "htaxle": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-09_88_9/page/n37",
+   "page": "p. 486",
+   "title": "Railway Age Gazette, Mechanical Edition, Sept 1914",
+   "quote": "quench in water about 70 deg. F. for eight minutes"
+  },
+  "grind": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1917-06_91_6/page/n28",
+   "page": "p. 309",
+   "title": "Railway Mechanical Engineer, June 1917",
+   "quote": "vary from .002 in. to .005 in"
+  },
+  "blocks": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1917-06_91_6/page/n30",
+   "page": "p. 311",
+   "title": "Railway Mechanical Engineer, June 1917",
+   "quote": "The link blocks are made from wrought iron forged bars made of selected scrap"
+  },
+  "bushfit": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1917-06_91_6/page/n30",
+   "page": "p. 311",
+   "title": "Railway Mechanical Engineer, June 1917",
+   "quote": "held to an accuracy of .002 in"
+  },
+  "rodfinish": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1917-06_91_6/page/n31",
+   "page": "p. 312",
+   "title": "Railway Mechanical Engineer, June 1917",
+   "quote": "Weight of rod with fittings"
+  },
+  "vbushlife": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-08_89_8/page/n35",
+   "page": "p. 418",
+   "title": "Railway Age Gazette, Mechanical Edition, Aug 1915",
+   "quote": "200,000 miles without reboring"
+  },
+  "tyrewear": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-08_89_8/page/n37",
+   "page": "p. 420",
+   "title": "Railway Age Gazette, Mechanical Edition, Aug 1915",
+   "quote": "in. a month"
+  },
+  "tyreshrink": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-08_89_8/page/n37",
+   "page": "p. 420",
+   "title": "Railway Age Gazette, Mechanical Edition, Aug 1915",
+   "quote": "eight new tires were applied in 42 minutes"
+  },
+  "pinlife": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-08_89_8/page/n38",
+   "page": "p. 421",
+   "title": "Railway Age Gazette, Mechanical Edition, Aug 1915",
+   "quote": "are changed every ten years on the Soo line"
+  },
+  "axleroad": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-08_89_8/page/n38",
+   "page": "p. 421",
+   "title": "Railway Age Gazette, Mechanical Edition, Aug 1915",
+   "quote": "another road will remove the axles when they are"
+  },
+  "valvemonth": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-08_88_8/page/n18",
+   "page": "p. 411",
+   "title": "Railway Age Gazette, Mechanical Edition, Aug 1914",
+   "quote": "should be examined once every thirty days"
+  },
+  "rebore": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-08_88_8/page/n18",
+   "page": "p. 411",
+   "title": "Railway Age Gazette, Mechanical Edition, Aug 1914",
+   "quote": "The cylinder should be rebored when worn 1/16 in. out of round"
+  },
+  "flues3": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-01_88_1/page/n13",
+   "page": "p. 14",
+   "title": "Railway Age Gazette, Mechanical Edition, Jan 1914",
+   "quote": "shall be removed at least once every three years"
+  },
+  "safety": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1916-07_90_7/page/n42",
+   "page": "p. 371",
+   "title": "Railway Mechanical Engineer, July 1916",
+   "quote": "25 per cent above working steam pressure"
+  },
+  "caps18": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1916-07_90_7/page/n42",
+   "page": "p. 371",
+   "title": "Railway Mechanical Engineer, July 1916",
+   "quote": "Removal of Caps from Flexible Staybolts"
+  },
+  "pumprings": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1918-08_92_8/page/n41",
+   "page": "p. 472",
+   "title": "Railway Mechanical Engineer, Aug 1918",
+   "quote": "increases the wear of packing rings and cylinder walls"
+  },
+  "setvalves": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1921-02_95_2/page/n3",
+   "page": "p. 70",
+   "title": "Railway Mechanical Engineer, Feb 1921",
+   "quote": "about eight hours to set the valves on a heavy locomotive"
+  },
+  "paint": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-12_88_12/page/n32",
+   "page": "p. 641",
+   "title": "Railway Age Gazette, Mechanical Edition, Dec 1914",
+   "quote": "the painters get what is left"
+  },
+  "paintday": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-12_88_12/page/n32",
+   "page": "p. 641",
+   "title": "Railway Age Gazette, Mechanical Edition, Dec 1914",
+   "quote": "Speed is demanded in locomotive painting"
+  },
+  "staycents": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-05_89_5/page/n32",
+   "page": "p. 241",
+   "title": "Railway Age Gazette, Mechanical Edition, May 1915",
+   "quote": "Staybolts in new fireboxes are applied for about eight cents each complete"
+  },
+  "prosser": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1916-05_90_5/page/n41",
+   "page": "p. 258",
+   "title": "Railway Mechanical Engineer, May 1916",
+   "quote": "after they have been prossered they should be given a light rolling"
+  },
+  "ferrule": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1918-10_92_10/page/n35",
+   "page": "p. 572",
+   "title": "Railway Mechanical Engineer, Oct 1918",
+   "quote": "copper ferrules set back 1/32 in"
+  },
+  "shrink": {
+   "url": "https://archive.org/details/reportproceedin04unkngoog/page/n366",
+   "page": "p. 359",
+   "title": "American Railway Master Mechanics Association, Proceedings, 40th convention, 1907",
+   "quote": "1-60 inch per foot in diameter"
+  },
+  "mmplate": {
+   "url": "https://archive.org/details/reportproceedin04unkngoog/page/n368",
+   "page": "p. 361",
+   "title": "American Railway Master Mechanics Association, Proceedings, 40th convention, 1907",
+   "quote": "The desired tensile strength is 60,000 pounds per square inch"
+  },
+  "mmtube": {
+   "url": "https://archive.org/details/reportproceedin04unkngoog/page/n389",
+   "page": "p. 382",
+   "title": "American Railway Master Mechanics Association, Proceedings, 40th convention, 1907",
+   "quote": "Tubes are to be cold drawn, seamless"
+  },
+  "mmaxle": {
+   "url": "https://archive.org/details/reportproceedin04unkngoog/page/n396",
+   "page": "p. 389",
+   "title": "American Railway Master Mechanics Association, Proceedings, 40th convention, 1907",
+   "quote": "Tensile strength — not less than 80,000 lbs. per square inch"
+  },
+  "mmbloom": {
+   "url": "https://archive.org/details/reportproceedin04unkngoog/page/n398",
+   "page": "p. 391",
+   "title": "American Railway Master Mechanics Association, Proceedings, 40th convention, 1907",
+   "quote": "Grade"
+  },
+  "mmcyl": {
+   "url": "https://archive.org/details/reportproceedin04unkngoog/page/n402",
+   "page": "p. 395",
+   "title": "American Railway Master Mechanics Association, Proceedings, 40th convention, 1907",
+   "quote": "Tensile strength, 25,000 lbs. per sq. inch minimum"
+  },
+  "mmbronze": {
+   "url": "https://archive.org/details/reportproceedin14unkngoog/page/n288",
+   "page": "p. 286",
+   "title": "American Railway Master Mechanics Association, Proceedings, 33rd convention, 1900",
+   "quote": "phosphor-bronze"
+  },
+  "r_ash": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n79",
+   "page": "p. 70",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "No part of ash pan shall be less than",
+   "read_by_eye": "2 1/2 in read on the page picture; the text layer garbles the fraction"
+  },
+  "r_draw": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n81",
+   "page": "p. 72",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "carefully examined for defects not less frequently than once each three months"
+  },
+  "r_guide": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n81",
+   "page": "p. 72",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "not more than one-fourth inch vertical or five-sixteenths inch lateral play"
+  },
+  "r_rod": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n81",
+   "page": "p. 72",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "The bore of siderod bearings shall not exceed pin diameters more than five-thirty-seconds inch on main pin"
+  },
+  "r_mrod": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n81",
+   "page": "p. 72",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "at both ends shall not exceed five-thirty-seconds inch"
+  },
+  "r_axle": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n81",
+   "page": "p. 72",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "three-fourths inch below the original diameter"
+  },
+  "r_tender": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n81",
+   "page": "p. 72",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "collars broken or worn to one-fourth inch or less"
+  },
+  "r_box": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n82",
+   "page": "p. 73",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "Not more than one shim may be used between box and bearing"
+  },
+  "r_spring": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n82",
+   "page": "p. 73",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "",
+   "read_by_eye": "springs with one long leaf or two shorter leaves broken; read on the page picture"
+  },
+  "r_truck": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n82",
+   "page": "p. 73",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "",
+   "read_by_eye": "engine-truck male centre plate at least 3/4 in into the female; safety chains; read on the page picture"
+  },
+  "r_trucktyre": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n83",
+   "page": "p. 74",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "",
+   "read_by_eye": "truck tyres: tread worn 5/16 in, flange 15/16 in, flat spot 2 1/2 in, 1 in least thickness (Figs. 4-7); read on the page picture"
+  },
+  "r_wheel": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n84",
+   "page": "p. 75",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "three adjacent spokes"
+  },
+  "r_tyre": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n84",
+   "page": "p. 75",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "",
+   "read_by_eye": "rule 51: over 55,000 lb per axle, centre over 68 to 74 in, least tyre for road service 1 15/16 in; read on the page picture"
+  },
+  "r_pilot": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n82",
+   "page": "p. 73",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "",
+   "read_by_eye": "pilot 3 to 6 in above the rail; read on the page picture"
+  },
+  "r_gage": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n80",
+   "page": "p. 71",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "Air gages shall be tested at least once each three months"
+  },
+  "r_res": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n80",
+   "page": "p. 71",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "at least once each 12 months thereafter, shall be subjected to hydrostatic pressure"
+  },
+  "r_tank": {
+   "url": "https://archive.org/details/locomotivedictio00amer/page/n85",
+   "page": "p. 76",
+   "title": "Federal rules for inspection of locomotives, in force January 1, 1916 (Locomotive Dictionary, 1916)",
+   "quote": "Tanks shall be maintained free from leaks"
+  },
+  "pistonshrink": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n8",
+   "page": "p. 113",
+   "title": "Railway Age Gazette, Mechanical Edition, Mar 1915",
+   "quote": "Allow for Shrinking"
+  },
+  "shoetin": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9",
+   "page": "p. 114",
+   "title": "Railway Age Gazette, Mechanical Edition, Mar 1915",
+   "quote": ""
+  },
+  "knucklepin": {
+   "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n10",
+   "page": "p. 115",
+   "title": "Railway Age Gazette, Mechanical Edition, Mar 1915",
+   "quote": "this size is used to keep the bearing pressure per square inch down"
+  }
+ },
+ "build": [
+  {
+   "id": "steel_in",
+   "shop": "stores",
+   "do": "Sheets, blooms, billets and castings come in. Each boiler sheet is matched to its two test pieces; a sheet without them is chalked and set aside",
+   "after": [],
+   "starts": [],
+   "makes": [],
+   "uses": [],
+   "tools": "crane, chalk, testing machine",
+   "hours": 8,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "two test pieces pulled for every sheet",
+   "limit": "no test piece, no use",
+   "who": [
+    "testpiece",
+    "mmplate"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "steel_castings",
+   "shop": "steel foundry",
+   "do": "Cast the frames, wheel centres, boxes, crossheads and brackets; let them cool in the sand, then anneal",
+   "after": [
+    "steel_in"
+   ],
+   "starts": [
+    "wheels_drv1/centre",
+    "wheels_drv2/centre",
+    "wheels_drv3/centre",
+    "wheels_trk/centre",
+    "wheels_trl/centre",
+    "wheels_tnd/centre",
+    "wheels_drv1/spokes",
+    "wheels_drv2/spokes",
+    "wheels_drv3/spokes",
+    "wheels_drv1/balance",
+    "wheels_drv2/balance",
+    "wheels_drv3/balance",
+    "frame/cast",
+    "frame/fit#0-5",
+    "frame/fit#6-8",
+    "frame/fit#9",
+    "frame/fit#10",
+    "frame/fit#11",
+    "frame/boxes#0-5",
+    "frame/boxes#6-9",
+    "frame/boxes#10-11",
+    "frame/boxes#12-13",
+    "frame/truck#0-1",
+    "frame/truck#2",
+    "frame/truck#3-4",
+    "frame/truck#5-6",
+    "frame/truck#7-8",
+    "piston/xhd",
+    "guides/cast#0",
+    "guides/cast#4",
+    "guides/cast#5",
+    "guides/cast#7",
+    "guides/cast#11",
+    "guides/cast#13",
+    "link_bracket/cast#0",
+    "link_bracket/cast#1",
+    "link_bracket/cast#2",
+    "link_bracket/cast#3",
+    "cylinders/heads#0",
+    "springs/hanger#1",
+    "springs/hanger#9",
+    "brakes/gear#0",
+    "backhead/door",
+    "grate/bars",
+    "grate/frame",
+    "pilot/coupler",
+    "tender_frame/cast#0",
+    "tender_frame/paint#7",
+    "tender_frame/paint#9",
+    "tender_frame/paint#10",
+    "tender_frame/boxes#0",
+    "tender_frame/boxes#1"
+   ],
+   "makes": [],
+   "uses": [],
+   "tools": "moulds, electric furnace for the crossheads, annealing furnace",
+   "hours": 24,
+   "wait_hours": 72,
+   "wait_for": "cooling in the mould, then annealing",
+   "time_is": "assumed",
+   "check": "looked over for cracks and sand; frames tried for straightness",
+   "limit": "no crack at a jaw or a spoke",
+   "who": [
+    "k4frame",
+    "axlesteel",
+    "xhdsteel"
+   ],
+   "settle": "Foundry practice for 1914 frame castings. The waits are our guess",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "iron_castings",
+   "shop": "iron foundry",
+   "do": "Cast each cylinder in one with half the saddle and its valve chest. Cast the bushes, rings, heads, header, nozzle and stack",
+   "after": [
+    "steel_in"
+   ],
+   "starts": [
+    "cylinders/cast",
+    "cylinders/bore#0",
+    "cylinders/bore#1-2",
+    "cylinders/heads#1",
+    "cylinders/heads#2-3",
+    "cylinders/heads#4",
+    "piston/rings",
+    "piston/shoe",
+    "valve/bull",
+    "valve/rings",
+    "superheater/header",
+    "nozzle/tip",
+    "nozzle/projections",
+    "nozzle/stand",
+    "stack/extension",
+    "stack/cast",
+    "brakes/shoe"
+   ],
+   "makes": [],
+   "uses": [],
+   "tools": "cores, cupola, crane ladle",
+   "hours": 16,
+   "wait_hours": 72,
+   "wait_for": "a cylinder cooling in the sand",
+   "time_is": "assumed",
+   "check": "test bar broken",
+   "limit": "25,000 psi; silicon 1.25 to 1.60 per cent",
+   "who": [
+    "mmcyl"
+   ],
+   "settle": "Foundry practice for a 9,000 lb cylinder. The wait is our guess",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "forge",
+   "shop": "smith shop",
+   "do": "Hammer the axles, crank pins, piston rods and main and side rods out of billets. One main rod starts at 1,985 lb",
+   "after": [
+    "steel_in"
+   ],
+   "starts": [
+    "wheels_drv1/axle",
+    "wheels_drv2/axle",
+    "wheels_drv3/axle",
+    "wheels_drv1/pin",
+    "wheels_drv2/pin",
+    "wheels_drv3/pin",
+    "mainrod/steel",
+    "siderod_front/steel",
+    "siderod_rear/steel",
+    "piston/rod",
+    "piston/pin"
+   ],
+   "makes": [],
+   "uses": [],
+   "tools": "steam hammers, oil furnaces, trepanning machine",
+   "hours": 20,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "sized by template under the hammer",
+   "limit": "enough left on to clean up everywhere",
+   "who": [
+    "rodforge",
+    "axlesteel",
+    "trepan"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "heat_treat",
+   "shop": "heat treating plant",
+   "do": "Bore the axles, pins and piston rods through, then heat 8 hours, quench in water for 8 minutes, heat again 8 hours and let them cool in the air, stacked in a pyramid",
+   "after": [
+    "forge"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [],
+   "tools": "vertical and muffle furnaces, quenching tank, hollow drill for the test core",
+   "hours": 4,
+   "wait_hours": 40,
+   "wait_for": "8 h heating, 8 min in the tank, 8 h drawing, cooling in air",
+   "time_is": "furnace times from the source (16 h); air cooling and handling assumed",
+   "check": "a core is cut out and pulled, then the axle is dropped on",
+   "limit": "85,000 psi, elastic limit over 50,000, stretch 20 per cent, reduction 40",
+   "who": [
+    "htaxle",
+    "ht1913",
+    "k4heat",
+    "axlelight"
+   ],
+   "settle": "Cooling time of the stack",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "axles",
+   "shop": "machine shop",
+   "do": "Turn the driving axles, roll the journals, mill both keyways at 90 degrees, turn a proof circle on each end for the valve setters",
+   "after": [
+    "heat_treat"
+   ],
+   "starts": [],
+   "makes": [
+    "wheels_drv1/axle",
+    "wheels_drv2/axle",
+    "wheels_drv3/axle",
+    "missing/axle_keys"
+   ],
+   "uses": [],
+   "tools": "axle lathe, keyseat miller",
+   "hours": 10,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "thumbnail run along the surface; a lamp on a rod down the bore",
+   "limit": "no ridge the nail can feel; no crack in the bore",
+   "who": [
+    "thumbnail",
+    "axlelight",
+    "quarter"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "centres",
+   "shop": "machine shop",
+   "do": "Bore the hubs, turn the rims, drill for the retaining plates, pour the lead counterweights",
+   "after": [
+    "steel_castings"
+   ],
+   "starts": [],
+   "makes": [
+    "wheels_drv1/centre",
+    "wheels_drv2/centre",
+    "wheels_drv3/centre",
+    "wheels_drv1/spokes",
+    "wheels_drv2/spokes",
+    "wheels_drv3/spokes",
+    "wheels_drv1/balance",
+    "wheels_drv2/balance",
+    "wheels_drv3/balance"
+   ],
+   "uses": [],
+   "tools": "boring mill, driller, lead ladle",
+   "hours": 14,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "inside gauge against the axle",
+   "limit": "hub 0.010 in under the axle",
+   "who": [
+    "cweight",
+    "wheelpress"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "tyres",
+   "shop": "machine shop",
+   "do": "Bore the rolled tyres",
+   "after": [
+    "steel_in"
+   ],
+   "starts": [],
+   "makes": [
+    "wheels_drv1/tyre",
+    "wheels_drv2/tyre",
+    "wheels_drv3/tyre",
+    "missing/tyre_plates"
+   ],
+   "uses": [],
+   "tools": "boring mill, solid gauge",
+   "hours": 8,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "solid gauge cut to the shrink size",
+   "limit": "1/60 in small for every foot of diameter: about 0.10 in on this wheel",
+   "who": [
+    "tyreroll",
+    "shrink"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "press_wheels",
+   "shop": "wheel gang",
+   "do": "Press both centres on each axle, keys in",
+   "after": [
+    "axles",
+    "centres"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "wheels_drv1/axle",
+    "wheels_drv2/axle",
+    "wheels_drv3/axle",
+    "wheels_drv1/centre",
+    "wheels_drv2/centre",
+    "wheels_drv3/centre",
+    "wheels_drv1/spokes",
+    "wheels_drv2/spokes",
+    "wheels_drv3/spokes",
+    "wheels_drv1/balance",
+    "wheels_drv2/balance",
+    "wheels_drv3/balance",
+    "missing/axle_keys"
+   ],
+   "tools": "hydraulic wheel press with a gauge",
+   "hours": 4,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "pressure read as it goes on, and written down",
+   "limit": "120 to 145 tons for a wheel this size",
+   "who": [
+    "presstons",
+    "wheelpress",
+    "pinpress"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "shrink_tyres",
+   "shop": "wheel gang",
+   "do": "Heat the tyres two at a time on a turntable pushed round by hand. When the gauge drops in any way, lay the tyre on the floor and lower the wheel into it. Chalk an H on a hot one",
+   "after": [
+    "press_wheels",
+    "tyres"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "wheels_drv1/tyre",
+    "wheels_drv2/tyre",
+    "wheels_drv3/tyre",
+    "missing/tyre_plates"
+   ],
+   "tools": "turntable, oil burner, crane, solid gauge, chalk",
+   "hours": 3,
+   "wait_hours": 6,
+   "wait_for": "tyres cooling until they grip",
+   "time_is": "assumed; another shop put on eight with a wood fire in 42 minutes",
+   "check": "gauge enters the hot tyre in every direction",
+   "limit": "tyre seats on its lip all round",
+   "who": [
+    "hot",
+    "shrink",
+    "tyreshrink"
+   ],
+   "settle": "A wheel shop log. The cooling wait is our guess",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "crank_pins",
+   "shop": "machine shop",
+   "do": "Turn and grind the crank pins",
+   "after": [
+    "heat_treat"
+   ],
+   "starts": [],
+   "makes": [
+    "wheels_drv1/pin",
+    "wheels_drv2/pin",
+    "wheels_drv3/pin"
+   ],
+   "uses": [],
+   "tools": "lathe, Norton grinder",
+   "hours": 10,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "micrometer",
+   "limit": ".002 to .005 in",
+   "who": [
+    "grind"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "quarter",
+   "shop": "wheel gang",
+   "do": "Bore both crank pin holes at once at 90 degrees, press the pins in and rivet them over",
+   "after": [
+    "shrink_tyres",
+    "crank_pins"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "wheels_drv1/pin",
+    "wheels_drv2/pin",
+    "wheels_drv3/pin"
+   ],
+   "tools": "quartering machine, press",
+   "hours": 6,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "the bore must clean up to the line scribed from the keyway; checked again with plumb lines and a spirit level",
+   "limit": "90 degrees; a pin off the line would throw out the return crank",
+   "who": [
+    "quarter",
+    "pinpress",
+    "leftlead"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation. Which side led on the K4s: a dated photograph of both sides",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "small_wheels",
+   "shop": "wheel gang",
+   "do": "Bore, press and shrink the truck, trailer and tender wheels",
+   "after": [
+    "steel_castings",
+    "shrink_tyres"
+   ],
+   "starts": [],
+   "makes": [
+    "wheels_trk/tyre",
+    "wheels_trk/centre",
+    "wheels_trk/axle",
+    "wheels_trl/tyre",
+    "wheels_trl/centre",
+    "wheels_trl/axle",
+    "wheels_tnd/tyre",
+    "wheels_tnd/centre",
+    "wheels_tnd/axle"
+   ],
+   "uses": [],
+   "tools": "press, turntable, lathe",
+   "hours": 10,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "wheels gauged back to back",
+   "limit": "within 1/4 in back to back, 3/32 in in size on one axle",
+   "who": [
+    "r_box",
+    "r_trucktyre"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation. The limits are the 1916 service limits, not the shop's",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "boxes",
+   "shop": "machine shop",
+   "do": "Face the driving boxes, plane and press in the crown brasses, bore each box to its journal, corners rounded",
+   "after": [
+    "steel_castings"
+   ],
+   "starts": [],
+   "makes": [
+    "frame/boxes#0-5",
+    "frame/boxes#6-9",
+    "frame/boxes#10-11",
+    "frame/boxes#12-13",
+    "missing/box_brass",
+    "missing/box_cellar",
+    "missing/hub_liner"
+   ],
+   "uses": [],
+   "tools": "duplex miller, press, boring mill",
+   "hours": 30,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "55 minutes to bore a box, 22 minutes for two brasses, facing 2 h; the total is assumed",
+   "check": "tried on the journal",
+   "limit": "flanges tapered both ways so the frames can rock",
+   "who": [
+    "crown",
+    "boxtime"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "rods",
+   "shop": "machine shop",
+   "do": "Channel and profile the rods, slot the jaw, bore the eyes, grind the bores",
+   "after": [
+    "heat_treat"
+   ],
+   "starts": [],
+   "makes": [
+    "mainrod/steel",
+    "mainrod/fit#0-1",
+    "mainrod/fit#2-3",
+    "mainrod/fit#4",
+    "mainrod/fit#5",
+    "siderod_front/steel",
+    "siderod_front/fit#0-1",
+    "siderod_rear/steel",
+    "siderod_rear/fit#0",
+    "siderod_rear/fit#1",
+    "siderod_rear/fit#2",
+    "missing/knuckle_bush"
+   ],
+   "uses": [],
+   "tools": "millers, slotter, Norton and Pratt & Whitney grinders",
+   "hours": 30,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "8 h to channel a pair is printed for another year; the total is assumed",
+   "check": "fitted so a sheet of paper is the difference between right and wrong",
+   "limit": ".002 to .005 in on ground work",
+   "who": [
+    "rodfit",
+    "rodfinish",
+    "grind",
+    "knucklepin"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "rod_brasses",
+   "shop": "machine shop",
+   "do": "Cast, turn and press the bushes; bore the split brasses to the pins",
+   "after": [
+    "rods",
+    "crank_pins"
+   ],
+   "starts": [],
+   "makes": [
+    "mainrod/brass#0",
+    "mainrod/brass#1",
+    "siderod_front/brass#0",
+    "siderod_front/brass#1",
+    "siderod_rear/brass#0"
+   ],
+   "uses": [
+    "mainrod/brass#0",
+    "mainrod/brass#1",
+    "siderod_front/brass#0",
+    "siderod_front/brass#1",
+    "siderod_rear/brass#0",
+    "mainrod/steel",
+    "siderod_front/steel",
+    "siderod_rear/steel",
+    "missing/knuckle_bush"
+   ],
+   "tools": "lathe, press, boring mill",
+   "hours": 10,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "fitted to its own pin",
+   "limit": "running clearance not printed",
+   "who": [
+    "mmbronze"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "pistons",
+   "shop": "machine shop",
+   "do": "Turn the rolled piston, the rings and the hollow rod; shrink the piston on its rod and nut it",
+   "after": [
+    "heat_treat",
+    "iron_castings"
+   ],
+   "starts": [],
+   "makes": [
+    "piston/head",
+    "piston/rings",
+    "piston/rod",
+    "piston/nut#0",
+    "piston/nut#1",
+    "piston/shoe",
+    "piston/pin",
+    "piston/key"
+   ],
+   "uses": [],
+   "tools": "lathe, grinder, press",
+   "hours": 22,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "piston tried in the bore; rings sprung in",
+   "limit": "26 13/16 in piston in a 27 in bore",
+   "who": [
+    "pistonmat",
+    "ringturn",
+    "rodsteel",
+    "quarterturn",
+    "pistonshrink"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "crossheads",
+   "shop": "machine shop",
+   "do": "Bore the crosshead for rod and pin, cut the keyway, line the shoe with block tin, plane it",
+   "after": [
+    "steel_castings"
+   ],
+   "starts": [],
+   "makes": [
+    "piston/xhd",
+    "piston/babbitt"
+   ],
+   "uses": [],
+   "tools": "boring mill, slotter, babbitt ladle, planer",
+   "hours": 16,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "key drawn to length on its own rod",
+   "limit": "key must still have draw left when it is home",
+   "who": [
+    "xhdsteel",
+    "shoetin"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "valves",
+   "shop": "machine shop",
+   "do": "Weld the drawn tube between two pressed plate ends, turn it, fit bull rings, followers and snap rings; make the stem",
+   "after": [
+    "iron_castings"
+   ],
+   "starts": [],
+   "makes": [
+    "valve/body#0",
+    "valve/body#1-2",
+    "valve/bull",
+    "valve/follower#0-1",
+    "valve/follower#2-3",
+    "valve/rings",
+    "valve/spindle",
+    "valve/xhd",
+    "missing/valve_xhd_key"
+   ],
+   "uses": [],
+   "tools": "electric welder, lathe, drop hammer",
+   "hours": 24,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "rings turned 3/32 in full and sprung in",
+   "limit": "ring lands placed to 1/64 in, since lap is 1 5/16 in",
+   "who": [
+    "k4valve",
+    "e6valve",
+    "vrings",
+    "valvemonth"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "gear_blanks",
+   "shop": "machine shop",
+   "do": "Forge and mill the rods and levers. Drill three holes in the link, slot between them, leave .01 in a side",
+   "after": [
+    "steel_in"
+   ],
+   "starts": [
+    "ecc_crank/steel",
+    "ecc_crank/pins#1",
+    "ecc_rod/steel",
+    "ecc_rod/pins#1",
+    "link/steel",
+    "link/pins#2-4",
+    "radius_bar/steel",
+    "radius_bar/pins#0",
+    "comb_lever/steel",
+    "comb_lever/pins#2",
+    "union_link/steel",
+    "lift_link/steel",
+    "reverse_shaft/steel#0",
+    "reverse_shaft/steel#1-2",
+    "reverse_shaft/steel#3",
+    "reach_rod/steel",
+    "missing/crank_key",
+    "ecc_crank/pins#0",
+    "ecc_rod/bush",
+    "ecc_rod/pins#0",
+    "link/bush",
+    "link/pins#0-1",
+    "die/steel",
+    "die/bush",
+    "radius_bar/bush",
+    "radius_bar/pins#1-2",
+    "comb_lever/bush",
+    "comb_lever/pins#0",
+    "comb_lever/pins#1",
+    "union_link/bush",
+    "union_link/pins",
+    "lift_link/bush",
+    "lift_link/pins",
+    "link_bracket/bush"
+   ],
+   "makes": [],
+   "uses": [],
+   "tools": "smith fires, millers, radial planer, slotter",
+   "hours": 40,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "jigs for every pair of holes",
+   "limit": "holes placed from the slot, never the other way",
+   "who": [
+    "linkjig",
+    "bushfit"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "case_harden",
+   "shop": "hardening room",
+   "do": "Pack the pins, bushes, blocks and links in bone, wall up the furnace and soak them, then drop them in the tank. A test piece of the same iron goes in with them",
+   "after": [
+    "gear_blanks"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [],
+   "tools": "packing boxes, furnace, water tank",
+   "hours": 4,
+   "wait_hours": 14,
+   "wait_for": "14 hours in the furnace, more or less",
+   "time_is": "soak from the source; handling assumed",
+   "check": "the test piece is broken and half of it kept two years",
+   "limit": "a clear hard case and a tough middle",
+   "who": [
+    "caseh",
+    "halfkept"
+   ],
+   "settle": "Heating and unpacking time",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "gear_grind",
+   "shop": "machine shop",
+   "do": "Grind the link slot on the radius grinder, then the blocks, pins and bushes",
+   "after": [
+    "case_harden"
+   ],
+   "starts": [],
+   "makes": [
+    "ecc_crank/steel",
+    "ecc_crank/pins#1",
+    "ecc_rod/steel",
+    "ecc_rod/pins#1",
+    "link/steel",
+    "link/pins#2-4",
+    "radius_bar/steel",
+    "radius_bar/pins#0",
+    "comb_lever/steel",
+    "comb_lever/pins#2",
+    "union_link/steel",
+    "lift_link/steel",
+    "reverse_shaft/steel#0",
+    "reverse_shaft/steel#1-2",
+    "reverse_shaft/steel#3",
+    "reach_rod/steel",
+    "missing/crank_key",
+    "ecc_crank/pins#0",
+    "ecc_rod/bush",
+    "ecc_rod/pins#0",
+    "link/bush",
+    "link/pins#0-1",
+    "die/steel",
+    "die/bush",
+    "radius_bar/bush",
+    "radius_bar/pins#1-2",
+    "comb_lever/bush",
+    "comb_lever/pins#0",
+    "comb_lever/pins#1",
+    "union_link/bush",
+    "union_link/pins",
+    "lift_link/bush",
+    "lift_link/pins",
+    "link_bracket/bush",
+    "link_bracket/bush#4"
+   ],
+   "uses": [],
+   "tools": "radius grinder, internal and plain grinders",
+   "hours": 24,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "the slot rubbed with a templet of true radius",
+   "limit": ".002 in",
+   "who": [
+    "linkjig",
+    "blocks",
+    "bushfit"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "cylinders",
+   "shop": "machine shop",
+   "do": "Plane the joints, bore cylinder and chest in one setting, press in the bushes, face and drill the flanges; draw in the valve bushes with a screw",
+   "after": [
+    "iron_castings",
+    "steel_castings"
+   ],
+   "starts": [],
+   "makes": [
+    "cylinders/cast",
+    "cylinders/bore#0",
+    "cylinders/bore#1-2",
+    "cylinders/heads#0",
+    "cylinders/heads#1",
+    "cylinders/heads#2-3",
+    "cylinders/heads#4",
+    "cylinders/gland#0",
+    "cylinders/gland#1",
+    "fine_cylinder_nuts/nuts",
+    "missing/head_studs",
+    "missing/cylinder_cocks"
+   ],
+   "uses": [],
+   "tools": "planer, double boring mill, radial drill, air motor",
+   "hours": 44,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "ports measured from one face",
+   "limit": "valve bush .002 to .004 in large; ports to .004 in",
+   "who": [
+    "vbush",
+    "vbush2",
+    "k4cyl",
+    "mmcyl"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "frames",
+   "shop": "machine shop",
+   "do": "Straighten the frames hot under the steam hammer, mill the sides two at a time, slot the jaws, drill, round every edge with a chisel hammer",
+   "after": [
+    "steel_castings"
+   ],
+   "starts": [],
+   "makes": [
+    "frame/cast"
+   ],
+   "uses": [],
+   "tools": "steam hammer, frame miller, slotter, air hammers",
+   "hours": 36,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "one cut is timed in the source; the total is assumed",
+   "check": "straightedge and line",
+   "limit": "one 5 ft 8 in face takes 56 minutes to mill",
+   "who": [
+    "framehammer",
+    "framemill",
+    "frameround"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "frame_parts",
+   "shop": "machine shop",
+   "do": "Plane the cross-ties, guide yoke, brackets, binders, guides, shoes and wedges; turn the taper bolts",
+   "after": [
+    "steel_castings"
+   ],
+   "starts": [],
+   "makes": [
+    "frame/fit#0-5",
+    "frame/fit#6-8",
+    "frame/fit#9",
+    "frame/fit#10",
+    "frame/fit#11",
+    "guides/bar#0",
+    "guides/bar#1",
+    "guides/cast#0",
+    "guides/cast#4",
+    "guides/cast#5",
+    "guides/cast#7",
+    "guides/cast#11",
+    "guides/cast#13",
+    "guides/bolts",
+    "link_bracket/cast#0",
+    "link_bracket/cast#1",
+    "link_bracket/cast#2",
+    "link_bracket/cast#3",
+    "missing/shoe_wedge",
+    "missing/saddle_bolts",
+    "missing/frame_bolts",
+    "missing/waist_sheet",
+    "missing/expansion_pads"
+   ],
+   "uses": [],
+   "tools": "planers, bolt lathes",
+   "hours": 30,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "bolts gauged on one taper",
+   "limit": "3/32 in in a foot",
+   "who": [
+    "framebolt2",
+    "mmbloom"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "springs",
+   "shop": "spring shop",
+   "do": "Shear, bend, harden and band the springs; forge hangers and equalizers",
+   "after": [
+    "steel_castings"
+   ],
+   "starts": [],
+   "makes": [
+    "springs/leaf#0-2",
+    "springs/leaf#3",
+    "springs/hanger#0",
+    "springs/hanger#1",
+    "springs/hanger#9",
+    "springs/hanger#10",
+    "springs/hanger#15",
+    "springs/hanger#17",
+    "missing/truck_springs",
+    "missing/trailer_hangers"
+   ],
+   "uses": [],
+   "tools": "spring furnace, oil bath, banding press",
+   "hours": 16,
+   "wait_hours": 4,
+   "wait_for": "bands cooling",
+   "time_is": "assumed",
+   "check": "loaded in a press",
+   "limit": "height under load to the print",
+   "who": [
+    "r_spring"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "trucks",
+   "shop": "truck shop",
+   "do": "Build the engine truck and the trailer frame on their wheels",
+   "after": [
+    "small_wheels",
+    "boxes",
+    "springs"
+   ],
+   "starts": [],
+   "makes": [
+    "frame/truck#0-1",
+    "frame/truck#2",
+    "frame/truck#3-4",
+    "frame/truck#5-6",
+    "frame/truck#7-8",
+    "missing/truck_centre"
+   ],
+   "uses": [
+    "wheels_trk/tyre",
+    "wheels_trk/centre",
+    "wheels_trk/axle",
+    "wheels_trl/tyre",
+    "wheels_trl/centre",
+    "wheels_trl/axle",
+    "frame/boxes#6-9",
+    "frame/boxes#10-11",
+    "frame/boxes#12-13",
+    "springs/leaf#3",
+    "springs/hanger#17",
+    "missing/truck_springs",
+    "missing/trailer_hangers"
+   ],
+   "tools": "planer, crane",
+   "hours": 16,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "level and square on a true floor",
+   "limit": "side play as drawn",
+   "who": [
+    "k4trail",
+    "e6truck",
+    "r_truck"
+   ],
+   "settle": "K4s truck drawings: the E6s equalized its front truck with the drivers, and whether this engine did is not printed",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "brake_parts",
+   "shop": "machine shop",
+   "do": "Forge and bore the brake rigging, cylinders and heads",
+   "after": [
+    "steel_castings",
+    "iron_castings"
+   ],
+   "starts": [],
+   "makes": [
+    "brakes/shoe",
+    "brakes/gear#0",
+    "brakes/gear#1",
+    "brakes/gear#2",
+    "brakes/gear#9",
+    "brakes/gear#20-21",
+    "missing/brake_rigging"
+   ],
+   "uses": [],
+   "tools": "smith fires, drill",
+   "hours": 14,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "pins gauged",
+   "limit": "free on the pin",
+   "who": [
+    "k4brake"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "lay_out",
+   "shop": "boiler shop",
+   "do": "Lay the sheets out from templates, shear, punch small and plane the edges",
+   "after": [
+    "steel_in"
+   ],
+   "starts": [
+    "boiler_shell/plate",
+    "boiler_shell/tubesheet",
+    "firebox/plate",
+    "firebox/fireside#0",
+    "firebox/fireside#1",
+    "backhead/plate#0",
+    "backhead/plate#1",
+    "dome/plate",
+    "smokebox/shell#0",
+    "smokebox/shell#1"
+   ],
+   "makes": [],
+   "uses": [],
+   "tools": "templates, centre punch, shears, plate planer, multiple punch",
+   "hours": 24,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "every sheet laid on the same template",
+   "limit": "holes punched under size, to be reamed when the sheets are together",
+   "who": [
+    "drift",
+    "testpiece"
+   ],
+   "settle": "Altoona boiler shop records",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "flange",
+   "shop": "boiler shop",
+   "do": "Press the throat and half the dome course out of one sheet, the back head, the tube sheets and the dome",
+   "after": [
+    "lay_out"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [],
+   "tools": "700 ton flanging press, oil furnaces, dies",
+   "hours": 16,
+   "wait_hours": 24,
+   "wait_for": "annealing. Everything flanged is annealed last",
+   "time_is": "about three heats for a dome is printed; hours are assumed",
+   "check": "laid on the template when cold",
+   "limit": "no wrinkle or thin corner",
+   "who": [
+    "press700",
+    "k4throat",
+    "k4dome",
+    "domedraw",
+    "dome31"
+   ],
+   "settle": "Altoona boiler shop records",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "mud_ring",
+   "shop": "machine shop",
+   "do": "Machine the wrought iron mud ring all round, corners on the slotter",
+   "after": [
+    "steel_in"
+   ],
+   "starts": [],
+   "makes": [
+    "firebox/ring"
+   ],
+   "uses": [],
+   "tools": "slotter, miller",
+   "hours": 14,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "templates of the corners",
+   "limit": "sheets must lie tight in the corners before riveting",
+   "who": [
+    "mudring"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "roll",
+   "shop": "boiler shop",
+   "do": "Roll the barrel courses and the smokebox; press the Belpaire sheets to shape in the same rolls",
+   "after": [
+    "lay_out"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [],
+   "tools": "bending rolls, templates",
+   "hours": 14,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "templates every few passes",
+   "limit": "seam edges meet without force",
+   "who": [
+    "bendroll",
+    "belpaire"
+   ],
+   "settle": "Altoona boiler shop records",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "sheets_done",
+   "shop": "boiler shop",
+   "do": "Turn the edge of the front tube sheet, drill the tube holes, trim and bevel for caulking",
+   "after": [
+    "flange",
+    "roll"
+   ],
+   "starts": [],
+   "makes": [
+    "boiler_shell/plate",
+    "boiler_shell/tubesheet",
+    "firebox/plate",
+    "firebox/fireside#0",
+    "firebox/fireside#1",
+    "backhead/plate#0",
+    "backhead/plate#1",
+    "dome/plate",
+    "smokebox/shell#0",
+    "smokebox/shell#1",
+    "smokebox/ring"
+   ],
+   "uses": [],
+   "tools": "boring mill, radial drill",
+   "hours": 10,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "plug gauge in the tube holes",
+   "limit": "edges bevelled for caulking",
+   "who": [
+    "mudring",
+    "k4plate"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "barrel",
+   "shop": "boiler shop",
+   "do": "Bolt the courses, dome and smokebox together, ream every hole through both sheets, rivet hot, caulk",
+   "after": [
+    "sheets_done"
+   ],
+   "starts": [],
+   "makes": [
+    "missing/boiler_rivets",
+    "fine_rivets_smokebox/rivets"
+   ],
+   "uses": [
+    "boiler_shell/plate",
+    "boiler_shell/tubesheet",
+    "dome/plate",
+    "smokebox/shell#0",
+    "smokebox/shell#1",
+    "smokebox/ring",
+    "missing/boiler_rivets",
+    "fine_rivets_smokebox/rivets"
+   ],
+   "tools": "reamers, hydraulic riveter, air hammers, caulking tools",
+   "hours": 30,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "no drift pin driven through a hole that does not meet",
+   "limit": "every seam caulked inside and out",
+   "who": [
+    "drift",
+    "press700"
+   ],
+   "settle": "Altoona boiler shop records",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "firebox",
+   "shop": "boiler shop",
+   "do": "Rivet crown, sides, door sheet and tube sheet into a box, lower it into the wrapper and rivet both to the mud ring and door ring",
+   "after": [
+    "sheets_done",
+    "mud_ring",
+    "barrel"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "firebox/fireside#0",
+    "firebox/fireside#1",
+    "firebox/plate",
+    "firebox/ring",
+    "backhead/plate#0",
+    "backhead/plate#1"
+   ],
+   "tools": "riveter, crane",
+   "hours": 26,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "water space gauged all round",
+   "limit": "5 in water space",
+   "who": [
+    "k4plate",
+    "staycents"
+   ],
+   "settle": "Altoona boiler shop records",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "stays",
+   "shop": "boiler shop",
+   "do": "Tap both sheets in one pass, screw in the staybolts and crown stays, cut them and head them over",
+   "after": [
+    "firebox"
+   ],
+   "starts": [],
+   "makes": [
+    "fine_staybolts/stays#0-71",
+    "fine_staybolts/stays#72",
+    "missing/stays_rest"
+   ],
+   "uses": [
+    "fine_staybolts/stays#0-71",
+    "fine_staybolts/stays#72",
+    "missing/stays_rest"
+   ],
+   "tools": "long taps on air motors, air hammers",
+   "hours": 36,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed; eight cents a bolt on piece work in another shop",
+   "check": "each one rung with a hammer",
+   "limit": "no broken or loose bolt",
+   "who": [
+    "staycents",
+    "caps18"
+   ],
+   "settle": "Altoona boiler shop records",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "tubes",
+   "shop": "boiler shop",
+   "do": "Ferrule, roll, prosser and bead 237 tubes and 40 flues; bell the arch tubes into both sheets",
+   "after": [
+    "stays"
+   ],
+   "starts": [],
+   "makes": [
+    "tubes/steel",
+    "flues/steel",
+    "brick_arch/tubes"
+   ],
+   "uses": [
+    "tubes/steel",
+    "flues/steel",
+    "brick_arch/tubes"
+   ],
+   "tools": "tube roller, prosser expander, beading tool",
+   "hours": 22,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "lamp at the far end",
+   "limit": "beads tight on the sheet",
+   "who": [
+    "prosser",
+    "ferrule",
+    "mmtube"
+   ],
+   "settle": "Altoona boiler shop records",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "boiler_fittings",
+   "shop": "machine shop",
+   "do": "Make the throttle, dry pipe, steam pipes, superheater, gauges, cocks, injectors and valves; bend every pipe to length from templates",
+   "after": [
+    "steel_castings",
+    "iron_castings"
+   ],
+   "starts": [],
+   "makes": [
+    "throttle/cast#0",
+    "throttle/cast#1",
+    "throttle/cast#2",
+    "throttle/cast#3",
+    "dry_pipe/steel#0",
+    "dry_pipe/steel#1",
+    "steam_pipes/pipe",
+    "superheater/header",
+    "superheater/elements",
+    "superheater/ends",
+    "cab_fittings/brass#0-1",
+    "cab_fittings/brass#2",
+    "cab_fittings/brass#4",
+    "cab_fittings/brass#6",
+    "cab_fittings/brass#10",
+    "cab_fittings/brass#16",
+    "cab_fittings/brass#17",
+    "cab_fittings/brass#19",
+    "cab_fittings/brass#21",
+    "cab_fittings/brass#22",
+    "cab_fittings/handles#0",
+    "cab_fittings/handles#1",
+    "cab_fittings/handles#8",
+    "cab_fittings/handles#9",
+    "cab_fittings/handles#10",
+    "cab_fittings/handles#11",
+    "cab_fittings/handles#14",
+    "cab_fittings/glass",
+    "cab_fittings/cast#0",
+    "cab_fittings/cast#1",
+    "cab_fittings/cast#3",
+    "cab_fittings/cast#4",
+    "cab_fittings/cast#5",
+    "cab_fittings/cast#6",
+    "cab_fittings/copper#0",
+    "cab_fittings/copper#4",
+    "cab_fittings/copper#6",
+    "injectors/brass#0",
+    "injectors/brass#1",
+    "injectors/brass#3",
+    "injectors/copper#0",
+    "injectors/copper#1",
+    "injectors/copper#2",
+    "injectors/copper#3",
+    "details/brass#0",
+    "details/brass#1",
+    "details/brass#3",
+    "details/brass#5",
+    "details/piping#0",
+    "details/piping#2",
+    "details/piping#3",
+    "missing/washout_plugs",
+    "missing/blower",
+    "missing/air_piping",
+    "backhead/door",
+    "grate/bars",
+    "grate/frame"
+   ],
+   "uses": [],
+   "tools": "brass foundry, lathes, pipe benders",
+   "hours": 40,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "ball joints ground together",
+   "limit": "steam tight at 205 lb",
+   "who": [
+    "k4super",
+    "pipes"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "fg_frames",
+   "shop": "frame gang",
+   "do": "Block up both frames level, true to a line and straightedge, clamp in the cross-ties, ream and drive the bolts",
+   "after": [
+    "frames",
+    "frame_parts"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "frame/cast",
+    "frame/fit#6-8",
+    "frame/fit#9",
+    "missing/frame_bolts"
+   ],
+   "tools": "jacks, line, straightedge, air reamer",
+   "hours": 9,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "the gang total is printed (frame 27, boiler 29, erecting 33 hours); how it divides is our guess",
+   "check": "distance between pedestals gauged jaw to jaw; bolt must bear its whole length as its head comes home",
+   "limit": "83 in between jaws; taper bolt drives home",
+   "who": [
+    "t_frame",
+    "framegang",
+    "simul",
+    "framebolt",
+    "framebolt2"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "fg_cylinders",
+   "shop": "frame gang",
+   "do": "Bolt the two cylinder castings together, lower them on the frames, nudge the crane hook until the level reads true, ream and bolt",
+   "after": [
+    "fg_frames",
+    "cylinders"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "cylinders/cast",
+    "cylinders/bore#0",
+    "cylinders/bore#1-2",
+    "missing/saddle_bolts"
+   ],
+   "tools": "crane, level, jacks, reamer",
+   "hours": 6,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "the gang total is printed (frame 27, boiler 29, erecting 33 hours); how it divides is our guess",
+   "check": "a line down each bore, centred by a wire feeler that just scrapes; every jaw measured from it",
+   "limit": "frame sprung over by jacks if it is out, and held by its braces",
+   "who": [
+    "level",
+    "t_frame",
+    "framebolt"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "fg_motion",
+   "shop": "frame gang",
+   "do": "Set guides and yoke to the line, put in crosshead and piston, bolt on the heads",
+   "after": [
+    "fg_cylinders",
+    "pistons",
+    "crossheads"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "guides/bar#0",
+    "guides/bar#1",
+    "guides/cast#0",
+    "guides/cast#4",
+    "guides/cast#5",
+    "guides/cast#7",
+    "guides/cast#11",
+    "guides/cast#13",
+    "guides/bolts",
+    "piston/head",
+    "piston/rings",
+    "piston/rod",
+    "piston/nut#0",
+    "piston/nut#1",
+    "piston/shoe",
+    "piston/xhd",
+    "piston/babbitt",
+    "piston/pin",
+    "piston/key",
+    "cylinders/heads#0",
+    "cylinders/heads#1",
+    "cylinders/heads#2-3",
+    "cylinders/heads#4",
+    "cylinders/gland#0",
+    "cylinders/gland#1",
+    "fine_cylinder_nuts/nuts",
+    "missing/head_studs",
+    "missing/cylinder_cocks"
+   ],
+   "tools": "line, feelers, spanners",
+   "hours": 7,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "the gang total is printed (frame 27, boiler 29, erecting 33 hours); how it divides is our guess",
+   "check": "crosshead pushed end to end by hand",
+   "limit": "free all the way, no play up or down",
+   "who": [
+    "t_frame",
+    "framegang"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "fg_rigging",
+   "shop": "frame gang",
+   "do": "Hang brake rigging, springs and equalizers; fit pilot, buffer beam and deck plate; put up the link brackets",
+   "after": [
+    "fg_motion",
+    "brake_parts",
+    "springs",
+    "pilot_parts",
+    "gear_grind"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "brakes/shoe",
+    "brakes/gear#0",
+    "brakes/gear#1",
+    "brakes/gear#2",
+    "brakes/gear#9",
+    "brakes/gear#20-21",
+    "missing/brake_rigging",
+    "link_bracket/cast#0",
+    "link_bracket/cast#1",
+    "link_bracket/cast#2",
+    "link_bracket/cast#3",
+    "link_bracket/bush",
+    "link_bracket/bush#4",
+    "frame/fit#10",
+    "frame/fit#11",
+    "pilot/slats#0",
+    "pilot/slats#29",
+    "pilot/slats#30",
+    "pilot/slats#31",
+    "pilot/coupler",
+    "pilot/rod#0",
+    "pilot/rod#2",
+    "missing/draft_gear",
+    "springs/leaf#0-2",
+    "springs/hanger#0",
+    "springs/hanger#1",
+    "springs/hanger#9",
+    "springs/hanger#10",
+    "springs/hanger#15"
+   ],
+   "tools": "crane, spanners",
+   "hours": 5,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "the gang total is printed (frame 27, boiler 29, erecting 33 hours); how it divides is our guess",
+   "check": "link bracket measured from the main jaw",
+   "limit": "trunnion within 1/32 in: that much moves cutoff by 1 per cent (tolerances/sensitivity.csv)",
+   "who": [
+    "t_frame",
+    "framegang",
+    "valveS"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "pilot_parts",
+   "shop": "machine shop",
+   "do": "Make pilot, coupler gear, steps and brackets",
+   "after": [
+    "steel_castings"
+   ],
+   "starts": [],
+   "makes": [
+    "pilot/slats#0",
+    "pilot/slats#29",
+    "pilot/slats#30",
+    "pilot/slats#31",
+    "pilot/coupler",
+    "pilot/rod#0",
+    "pilot/rod#2",
+    "missing/draft_gear"
+   ],
+   "uses": [],
+   "tools": "smith fires, saw, drill",
+   "hours": 10,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "templates",
+   "limit": "bolt holes match",
+   "who": [
+    "framegang"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "bm_fit",
+   "shop": "boiler mounting gang",
+   "do": "Put in dry pipe, throttle, steam pipes, header, water glass and try cocks. Find the crown sheet from inside with a water hose and a glass, and set the cocks from that",
+   "after": [
+    "tubes",
+    "boiler_fittings",
+    "barrel"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "throttle/cast#0",
+    "throttle/cast#1",
+    "throttle/cast#2",
+    "throttle/cast#3",
+    "dry_pipe/steel#0",
+    "dry_pipe/steel#1",
+    "steam_pipes/pipe",
+    "superheater/header",
+    "cab_fittings/brass#6",
+    "cab_fittings/brass#10",
+    "cab_fittings/glass",
+    "injectors/brass#3",
+    "missing/washout_plugs"
+   ],
+   "tools": "crane, spanners, rubber hose with a glass at each end",
+   "hours": 14,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "29 h for the gang with the tests is printed; 11 h of it is the tests",
+   "check": "crown height taken two ways, one against the other",
+   "limit": "lowest cock above the crown sheet",
+   "who": [
+    "t_boiler",
+    "gagecocks"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "hydro",
+   "shop": "boiler mounting gang",
+   "do": "Fill with water, pump to 256 lb, look at every seam, stay and tube end",
+   "after": [
+    "bm_fit"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [],
+   "tools": "test pump, lamp, hand hammer",
+   "hours": 4,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "10 to 12 h for both tests is printed; the split is assumed",
+   "check": "every seam and stay looked at under pressure",
+   "limit": "256 lb, a quarter over the working 205; no weep",
+   "who": [
+    "hydro",
+    "hydrotime",
+    "safety"
+   ],
+   "settle": "The Juniata boiler test book",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "steam_test",
+   "shop": "boiler mounting gang",
+   "do": "Drain, raise steam to 205 lb from the stationary plant, look again hot. Set the safety valves",
+   "after": [
+    "hydro"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "details/brass#1",
+    "cab_fittings/brass#2"
+   ],
+   "tools": "steam line, test gauge",
+   "hours": 7,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "10 to 12 h for both tests is printed; the split is assumed",
+   "check": "heat and pressure together, to open any seam the cold test missed",
+   "limit": "205 lb; nothing opens. Valves no more than 6 lb over",
+   "who": [
+    "hydrotime",
+    "hydro",
+    "safety"
+   ],
+   "settle": "The Juniata boiler test book",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "lag",
+   "shop": "jacket gang",
+   "do": "Wire on the magnesia blocks, strap them, put on the jackets",
+   "after": [
+    "steam_test",
+    "sheet_metal"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "boiler_shell/lagging",
+    "boiler_shell/jacket",
+    "boiler_shell/band",
+    "firebox/lagging",
+    "firebox/jacket",
+    "dome/jacket"
+   ],
+   "tools": "wire, straps, snips",
+   "hours": 4,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed to fill the rest of the 29 h",
+   "check": "jacket lies flat",
+   "limit": "blocks close jointed",
+   "who": [
+    "lagging",
+    "t_boiler"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "superheat",
+   "shop": "boiler mounting gang",
+   "do": "Slide 40 superheater units into the flues and clamp them; hang diaphragm, table, netting and blower",
+   "after": [
+    "steam_test"
+   ],
+   "starts": [],
+   "makes": [
+    "smokebox/plates#0",
+    "smokebox/plates#1",
+    "smokebox/plates#2"
+   ],
+   "uses": [
+    "superheater/elements",
+    "superheater/ends",
+    "smokebox/plates#0",
+    "smokebox/plates#1",
+    "smokebox/plates#2",
+    "missing/blower"
+   ],
+   "tools": "chain fall, long spanners",
+   "hours": 8,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "units tried with water",
+   "limit": "clamp joints dry",
+   "who": [
+    "k4super"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "er_trial",
+   "shop": "erecting gang",
+   "do": "Lower the boiler on to the saddle, chalk line it, scribe the saddle flange from the shell, mark the bolt holes, lift it off again",
+   "after": [
+    "fg_rigging",
+    "lag"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "missing/expansion_pads"
+   ],
+   "tools": "crane, chalk line, scriber",
+   "hours": 2,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "the gang total is printed (frame 27, boiler 29, erecting 33 hours); how it divides is our guess",
+   "check": "plumb and square over the frames",
+   "limit": "flange scribed all round; pads marked",
+   "who": [
+    "saddle",
+    "t_erect"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "er_chip",
+   "shop": "erecting gang",
+   "do": "Three or four men chip the saddle to the line with air hammers behind canvas screens, while others drill the boiler and plane the pads",
+   "after": [
+    "er_trial"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [],
+   "tools": "air chisels, canvas screens, drill, planer",
+   "hours": 4,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "the gang total is printed (frame 27, boiler 29, erecting 33 hours); how it divides is our guess",
+   "check": "bearing seen by marking",
+   "limit": "metal to metal over the whole saddle",
+   "who": [
+    "chip",
+    "t_erect"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "er_boiler",
+   "shop": "erecting gang",
+   "do": "Bolt the boiler to the saddle and waist sheet, clamp the firebox to slide on its pads",
+   "after": [
+    "er_chip"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "missing/waist_sheet"
+   ],
+   "tools": "crane, reamers, spanners",
+   "hours": 3,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "the gang total is printed (frame 27, boiler 29, erecting 33 hours); how it divides is our guess",
+   "check": "boiler and frame now hold one another true",
+   "limit": "back end free to slide as it heats",
+   "who": [
+    "cylboiler",
+    "chip",
+    "saddle",
+    "t_erect"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "er_shoes",
+   "shop": "erecting gang",
+   "do": "Set shoes and wedges by gauge",
+   "after": [
+    "er_boiler",
+    "boxes"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "missing/shoe_wedge"
+   ],
+   "tools": "fixed gauge, feelers",
+   "hours": 2,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "the gang total is printed (frame 27, boiler 29, erecting 33 hours); how it divides is our guess",
+   "check": "face to face of neighbouring jaws, both sides",
+   "limit": "one or two pieces of paper: about 0.010 in",
+   "who": [
+    "paper",
+    "t_erect"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "er_wheel",
+   "shop": "erecting gang",
+   "do": "Lift the engine, roll truck, drivers and trailer under, lower it on, put up the binders",
+   "after": [
+    "er_shoes",
+    "quarter",
+    "trucks"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "frame/boxes#0-5",
+    "frame/fit#0-5",
+    "frame/truck#0-1",
+    "frame/truck#2",
+    "frame/truck#3-4",
+    "frame/truck#5-6",
+    "frame/truck#7-8",
+    "missing/box_brass",
+    "missing/box_cellar",
+    "missing/hub_liner",
+    "missing/truck_centre"
+   ],
+   "tools": "two cranes",
+   "hours": 2,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "the gang total is printed (frame 27, boiler 29, erecting 33 hours); how it divides is our guess",
+   "check": "boxes slide in the jaws",
+   "limit": "axles square to the line",
+   "who": [
+    "t_erect",
+    "paper"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "er_rods",
+   "shop": "erecting gang",
+   "do": "Put up side rods, main rods, eccentric cranks and the whole valve gear",
+   "after": [
+    "er_wheel",
+    "rod_brasses",
+    "gear_grind",
+    "valves"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "mainrod/fit#0-1",
+    "mainrod/fit#2-3",
+    "mainrod/fit#4",
+    "mainrod/fit#5",
+    "siderod_front/fit#0-1",
+    "siderod_rear/fit#0",
+    "siderod_rear/fit#1",
+    "siderod_rear/fit#2",
+    "ecc_crank/steel",
+    "ecc_crank/pins#0",
+    "ecc_crank/pins#1",
+    "ecc_rod/steel",
+    "ecc_rod/bush",
+    "ecc_rod/pins#0",
+    "ecc_rod/pins#1",
+    "link/steel",
+    "link/bush",
+    "link/pins#0-1",
+    "link/pins#2-4",
+    "die/steel",
+    "die/bush",
+    "radius_bar/steel",
+    "radius_bar/bush",
+    "radius_bar/pins#0",
+    "radius_bar/pins#1-2",
+    "comb_lever/steel",
+    "comb_lever/bush",
+    "comb_lever/pins#0",
+    "comb_lever/pins#1",
+    "comb_lever/pins#2",
+    "union_link/steel",
+    "union_link/bush",
+    "union_link/pins",
+    "lift_link/steel",
+    "lift_link/bush",
+    "lift_link/pins",
+    "reverse_shaft/steel#0",
+    "reverse_shaft/steel#1-2",
+    "reverse_shaft/steel#3",
+    "valve/body#0",
+    "valve/body#1-2",
+    "valve/bull",
+    "valve/follower#0-1",
+    "valve/follower#2-3",
+    "valve/rings",
+    "valve/spindle",
+    "valve/xhd",
+    "missing/crank_key",
+    "missing/valve_xhd_key"
+   ],
+   "tools": "hand crane, spanners, mallet",
+   "hours": 4,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "the gang total is printed (frame 27, boiler 29, erecting 33 hours); how it divides is our guess",
+   "check": "turned over by hand and bar",
+   "limit": "everything free, with side play in every fork",
+   "who": [
+    "t_erect",
+    "retcrank",
+    "taperpin"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "er_tram",
+   "shop": "valve setters",
+   "do": "Find the dead centres with a tram from the proof circles on the axle",
+   "after": [
+    "er_rods"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [],
+   "tools": "tram, dividers, wheel rollers",
+   "hours": 1,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "the gang total is printed (frame 27, boiler 29, erecting 33 hours); how it divides is our guess",
+   "check": "crosshead at one mark both ways, half the arc between",
+   "limit": "a fine punch mark on the tyre",
+   "who": [
+    "tram",
+    "t_erect"
+   ],
+   "settle": "The time one valve setter took",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "er_valves",
+   "shop": "valve setters",
+   "do": "Measure lead at both ends, both gears. Divide it by facing the shoulder on the stem or changing washers. There is nothing for the engineman to adjust",
+   "after": [
+    "er_tram"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [],
+   "tools": "tram, scribed port marks, lathe",
+   "hours": 5,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed; about eight hours on a heavy engine is printed for 1921",
+   "check": "figures written down, signed, kept against complaint",
+   "limit": "lead alike front and back",
+   "who": [
+    "valveS",
+    "vsrecord",
+    "t_erect",
+    "setvalves"
+   ],
+   "settle": "A Juniata valve setting report. K4s lead is not printed",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "er_mount",
+   "shop": "erecting gang",
+   "do": "All at once: stack, nozzle, grates, arch, sand box, bell, cab, running boards, pump, reservoirs, reverse gear",
+   "after": [
+    "er_rods",
+    "superheat",
+    "cab_made",
+    "sheet_metal",
+    "boiler_fittings",
+    "brick",
+    "mountings"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "stack/extension",
+    "stack/cast",
+    "nozzle/tip",
+    "nozzle/projections",
+    "nozzle/stand",
+    "grate/bars",
+    "grate/frame",
+    "brick_arch/brick",
+    "backhead/door",
+    "cab/paint#0",
+    "cab/rivets",
+    "cab/paint#2",
+    "cab/paint#3",
+    "cab/trim#0-3",
+    "cab/trim#4-6",
+    "cab/glass",
+    "cab/wood",
+    "cab/seats#0",
+    "cab/seats#2",
+    "cab/floor",
+    "cab/handrail",
+    "running_boards/plate#0",
+    "running_boards/plate#5",
+    "smokebox/front#0",
+    "smokebox/front#1",
+    "smokebox_fittings/dogs#0-11",
+    "smokebox_fittings/dogs#12-13",
+    "smokebox_fittings/dogs#14",
+    "missing/nozzle_bolts",
+    "missing/ashpan",
+    "missing/small_fasteners",
+    "reach_rod/steel",
+    "cylinders/jacket",
+    "steam_pipes/casing",
+    "cab_fittings/cast#0",
+    "cab_fittings/cast#1",
+    "cab_fittings/cast#3",
+    "cab_fittings/cast#4",
+    "cab_fittings/cast#5",
+    "cab_fittings/cast#6",
+    "details/jacket",
+    "details/paint#0",
+    "details/paint#1",
+    "details/paint#4",
+    "details/paint#7",
+    "details/brass#0",
+    "details/brass#3",
+    "details/brass#5",
+    "details/cast#0",
+    "details/cast#1",
+    "details/cast#4",
+    "details/cast#7",
+    "details/cast#19",
+    "details/rail",
+    "details/rail#2",
+    "details/glass",
+    "details/reflector",
+    "details/keystone",
+    "details/pump#0",
+    "details/pump#4",
+    "details/pump#7"
+   ],
+   "tools": "crane, spanners",
+   "hours": 6,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "the gang total is printed (frame 27, boiler 29, erecting 33 hours); how it divides is our guess; it runs beside the valve setting",
+   "check": "stack plumb over the nozzle by line",
+   "limit": "stack and nozzle on one axis",
+   "who": [
+    "swarm",
+    "t_erect"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "er_pipe",
+   "shop": "pipe gang",
+   "do": "Connect injectors, pump, brakes, sand, lubricator and gauges with pipe already cut and bent",
+   "after": [
+    "er_mount"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "injectors/brass#0",
+    "injectors/brass#1",
+    "injectors/copper#0",
+    "injectors/copper#1",
+    "injectors/copper#2",
+    "injectors/copper#3",
+    "cab_fittings/brass#0-1",
+    "cab_fittings/brass#4",
+    "cab_fittings/brass#16",
+    "cab_fittings/brass#17",
+    "cab_fittings/brass#19",
+    "cab_fittings/brass#21",
+    "cab_fittings/brass#22",
+    "cab_fittings/handles#0",
+    "cab_fittings/handles#1",
+    "cab_fittings/handles#8",
+    "cab_fittings/handles#9",
+    "cab_fittings/handles#10",
+    "cab_fittings/handles#11",
+    "cab_fittings/handles#14",
+    "cab_fittings/copper#0",
+    "cab_fittings/copper#4",
+    "cab_fittings/copper#6",
+    "details/piping#0",
+    "details/piping#2",
+    "details/piping#3",
+    "missing/air_piping"
+   ],
+   "tools": "pipe wrenches",
+   "hours": 5,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "the gang total is printed (frame 27, boiler 29, erecting 33 hours); how it divides is our guess",
+   "check": "blown through; air held",
+   "limit": "no pipe bent on the engine",
+   "who": [
+    "pipes",
+    "t_erect"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "sheet_metal",
+   "shop": "sheet iron shop",
+   "do": "Cut and roll jackets, casings, running boards, ashpan, reservoirs and sand box",
+   "after": [
+    "steel_in"
+   ],
+   "starts": [],
+   "makes": [
+    "boiler_shell/lagging",
+    "boiler_shell/jacket",
+    "boiler_shell/band",
+    "firebox/lagging",
+    "firebox/jacket",
+    "dome/jacket",
+    "cylinders/jacket",
+    "steam_pipes/casing",
+    "running_boards/plate#0",
+    "running_boards/plate#5",
+    "details/jacket",
+    "details/paint#0",
+    "details/paint#1",
+    "details/paint#4",
+    "details/paint#7",
+    "details/reflector",
+    "details/glass",
+    "missing/ashpan"
+   ],
+   "uses": [],
+   "tools": "shears, rolls, folder",
+   "hours": 26,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "templates",
+   "limit": "edges beaded",
+   "who": [
+    "lagging"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "mountings",
+   "shop": "machine shop",
+   "do": "Finish stack and nozzle; make bell, handrails, steps, smokebox front and door, stand bolts, plates and small fastenings",
+   "after": [
+    "iron_castings",
+    "steel_castings"
+   ],
+   "starts": [],
+   "makes": [
+    "stack/extension",
+    "stack/cast",
+    "nozzle/tip",
+    "nozzle/projections",
+    "nozzle/stand",
+    "details/cast#0",
+    "details/cast#1",
+    "details/cast#4",
+    "details/cast#7",
+    "details/cast#19",
+    "details/rail",
+    "details/rail#2",
+    "details/keystone",
+    "details/letters#0",
+    "details/letters#2",
+    "details/letters#4",
+    "details/pump#0",
+    "details/pump#4",
+    "details/pump#7",
+    "smokebox/front#0",
+    "smokebox/front#1",
+    "smokebox_fittings/dogs#0-11",
+    "smokebox_fittings/dogs#12-13",
+    "smokebox_fittings/dogs#14",
+    "missing/nozzle_bolts",
+    "missing/small_fasteners"
+   ],
+   "uses": [],
+   "tools": "lathes, smith fires, brass foundry",
+   "hours": 24,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "templates",
+   "limit": "bolt holes match",
+   "who": [
+    "swarm",
+    "pieces"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "brick",
+   "shop": "stores",
+   "do": "Draw the fire brick",
+   "after": [],
+   "starts": [],
+   "makes": [
+    "brick_arch/brick"
+   ],
+   "uses": [],
+   "tools": "barrow",
+   "hours": 1,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "whole, square and dry",
+   "limit": "no broken corner",
+   "who": [
+    "k4super"
+   ],
+   "settle": "Security arch drawing for this firebox",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "cab_made",
+   "shop": "cab shop",
+   "do": "Build the cab on the floor: sides, roof, windows, floor and seats",
+   "after": [
+    "steel_in"
+   ],
+   "starts": [],
+   "makes": [
+    "cab/paint#0",
+    "cab/rivets",
+    "cab/paint#2",
+    "cab/paint#3",
+    "cab/trim#0-3",
+    "cab/trim#4-6",
+    "cab/glass",
+    "cab/wood",
+    "cab/seats#0",
+    "cab/seats#2",
+    "cab/floor",
+    "cab/handrail"
+   ],
+   "uses": [],
+   "tools": "shears, riveter, carpenter",
+   "hours": 30,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "tried on a template of the firebox",
+   "limit": "slips over with clearance for the boiler to grow",
+   "who": [
+    "swarm"
+   ],
+   "settle": "A Juniata shop time card or routing sheet for this operation",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "tender_parts",
+   "shop": "tender shop",
+   "do": "Lay out, shear and punch the tank sheets; cast and plane truck frames; coil springs",
+   "after": [
+    "steel_in",
+    "steel_castings",
+    "springs"
+   ],
+   "starts": [],
+   "makes": [
+    "tender_tank/paint#0",
+    "tender_tank/paint#1",
+    "tender_tank/paint#2",
+    "tender_tank/paint#3",
+    "tender_tank/paint#12",
+    "tender_tank/pipes#0",
+    "tender_tank/pipes#1",
+    "fine_rivets_tender/rivets",
+    "missing/tender_hose",
+    "tender_frame/paint#0",
+    "tender_frame/paint#6",
+    "tender_frame/paint#7",
+    "tender_frame/paint#9",
+    "tender_frame/paint#10",
+    "tender_frame/paint#15",
+    "tender_frame/boxes#0",
+    "tender_frame/boxes#1",
+    "tender_frame/cast#0",
+    "tender_frame/cast#1",
+    "tender_frame/springs",
+    "missing/tender_brake",
+    "missing/drawbar"
+   ],
+   "uses": [],
+   "tools": "shears, punches, planer",
+   "hours": 30,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "templates",
+   "limit": "holes meet",
+   "who": [
+    "tnd_truck",
+    "k4brake"
+   ],
+   "settle": "Altoona tender shop records",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "tender_build",
+   "shop": "tender shop",
+   "do": "Build trucks and frame, rivet and caulk the tank, fill it with water and leave it standing",
+   "after": [
+    "tender_parts",
+    "small_wheels"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "tender_tank/paint#0",
+    "tender_tank/paint#1",
+    "tender_tank/paint#2",
+    "tender_tank/paint#3",
+    "tender_tank/paint#12",
+    "tender_tank/pipes#0",
+    "tender_tank/pipes#1",
+    "fine_rivets_tender/rivets",
+    "missing/tender_hose",
+    "tender_frame/paint#0",
+    "tender_frame/paint#6",
+    "tender_frame/paint#7",
+    "tender_frame/paint#9",
+    "tender_frame/paint#10",
+    "tender_frame/paint#15",
+    "tender_frame/boxes#0",
+    "tender_frame/boxes#1",
+    "tender_frame/cast#0",
+    "tender_frame/cast#1",
+    "tender_frame/springs",
+    "missing/tender_brake",
+    "wheels_tnd/tyre",
+    "wheels_tnd/centre",
+    "wheels_tnd/axle"
+   ],
+   "tools": "riveter, caulking tools, crane",
+   "hours": 44,
+   "wait_hours": 12,
+   "wait_for": "standing full of water",
+   "time_is": "assumed",
+   "check": "full of water, dry outside",
+   "limit": "no leak",
+   "who": [
+    "r_tank",
+    "tnd_truck"
+   ],
+   "settle": "Altoona tender shop records",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "paint_prime",
+   "shop": "painters",
+   "do": "Clean, prime, then putty and glaze the tank and cab",
+   "after": [
+    "tender_build",
+    "cab_made"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [],
+   "tools": "wire brush, benzine, brushes",
+   "hours": 8,
+   "wait_hours": 24,
+   "wait_for": "primer, then putty, each overnight",
+   "time_is": "one operation a day in the 1914 schedule, two or three if pressed",
+   "check": "by eye and hand",
+   "limit": "no scale, no grease",
+   "who": [
+    "paint",
+    "paintday"
+   ],
+   "settle": "Juniata paint shop schedule",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "paint_surface",
+   "shop": "painters",
+   "do": "Knife on surfacer to tank, cab, dome and sand box, rub it down with emery, oil and benzine",
+   "after": [
+    "paint_prime"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [],
+   "tools": "knives, emery cloth",
+   "hours": 10,
+   "wait_hours": 24,
+   "wait_for": "surfacer hardening",
+   "time_is": "one operation a day in the 1914 schedule, two or three if pressed",
+   "check": "rubbed until flat",
+   "limit": "flat to the hand",
+   "who": [
+    "paint",
+    "paintday"
+   ],
+   "settle": "Juniata paint shop schedule",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "paint_colour",
+   "shop": "painters",
+   "do": "Black, letter, number, one coat of varnish",
+   "after": [
+    "paint_surface"
+   ],
+   "starts": [],
+   "makes": [
+    "tender_tank/letters",
+    "tender_tank/letters#2",
+    "cab/letters",
+    "cab/letters#2"
+   ],
+   "uses": [
+    "tender_tank/letters",
+    "tender_tank/letters#2",
+    "cab/letters",
+    "cab/letters#2"
+   ],
+   "tools": "brushes, stencils, size",
+   "hours": 10,
+   "wait_hours": 36,
+   "wait_for": "enamel, lettering and varnish drying",
+   "time_is": "one operation a day in the 1914 schedule, two or three if pressed",
+   "check": "by eye",
+   "limit": "no brush mark",
+   "who": [
+    "paint",
+    "paintday"
+   ],
+   "settle": "Juniata paint shop schedule. Lettering colour in 1914",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "paint_engine",
+   "shop": "painters",
+   "do": "Paint the engine while the others are still on it; plates on",
+   "after": [
+    "er_mount"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [
+    "details/letters#0",
+    "details/letters#2",
+    "details/letters#4"
+   ],
+   "tools": "brushes",
+   "hours": 5,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed; they get what time is left",
+   "check": "what can be seen",
+   "limit": "black everywhere",
+   "who": [
+    "paint",
+    "evening"
+   ],
+   "settle": "Juniata paint shop schedule",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "couple",
+   "shop": "erecting gang",
+   "do": "Couple engine and tender, connect hoses, fill tank and coal",
+   "after": [
+    "er_pipe",
+    "er_valves",
+    "tender_build",
+    "paint_colour"
+   ],
+   "starts": [],
+   "makes": [
+    "coal/coal"
+   ],
+   "uses": [
+    "missing/drawbar",
+    "coal/coal"
+   ],
+   "tools": "crane, coal chute",
+   "hours": 2,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "drawbar pins held from below",
+   "limit": "lost motion not over 1/2 in",
+   "who": [
+    "r_draw"
+   ],
+   "settle": "Not in the source",
+   "operation_is": "assumed: the link gives a limit or a mention, not the job"
+  },
+  {
+   "id": "steam_up",
+   "shop": "erecting gang",
+   "do": "Raise steam from the stationary boiler and run her out, the painters following",
+   "after": [
+    "couple",
+    "paint_engine"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [],
+   "tools": "steam hose",
+   "hours": 3,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "gauge, glass and brakes tried",
+   "limit": "205 lb; brakes hold",
+   "who": [
+    "evening",
+    "r_gage"
+   ],
+   "settle": "The visitor in the source saw it happen in minutes; the hours are assumed",
+   "operation_is": "described in the source"
+  },
+  {
+   "id": "trial",
+   "shop": "the road",
+   "do": "The same evening, push a freight twelve miles up to the tunnel at Gallitzin. No slow running in",
+   "after": [
+    "steam_up"
+   ],
+   "starts": [],
+   "makes": [],
+   "uses": [],
+   "tools": "a helper crew",
+   "hours": 4,
+   "wait_hours": 0,
+   "wait_for": "nothing",
+   "time_is": "assumed",
+   "check": "hand on every box and pin at the top",
+   "limit": "nothing hot",
+   "who": [
+    "evening",
+    "pieces",
+    "t_erect"
+   ],
+   "settle": "An Altoona engine record card",
+   "operation_is": "described in the source"
+  }
+ ],
+ "live_steam": {
+  "_": "One side of the gear at 1/8 full size, 1 1/2 in to the foot, for 7 1/2 in gauge. DXF outlines are full size in inches: scale by 0.125. Cut the CUT layer, drill the HOLES layer, ignore NOTE. Hours are our guess for a home shop, both sides. Sensitivities are computed for the full-size gear in tolerances/sensitivity.csv; an error scales with the engine, so 1/32 in there is .004 in here. Nobody has built or run this set. The front end of the link slot, the eccentric crank and the reverse shaft are inferred from the E6s, since the K4s print does not give them. At the time of writing the solid has the lifting arm cutting into the link (faults.md): check that clearance on the printed set.",
+  "steps": [
+   {
+    "id": "trial_set",
+    "do": "Print the patterns and pin them together on a board. Swing the crank one full turn in full gear, both ways, before cutting any metal",
+    "after": [],
+    "files": [
+     "cad/print/valve_gear_1-8.3mf",
+     "cad/print/link.stl",
+     "cad/print/die.stl",
+     "cad/print/eccentric_crank.stl",
+     "cad/print/eccentric_rod.stl",
+     "cad/print/radius_bar.stl",
+     "cad/print/combination_lever.stl",
+     "cad/print/union_link.stl",
+     "cad/print/lift_link.stl",
+     "cad/print/lifting_arm.stl",
+     "cad/print/link_saddle_x2.stl",
+     "drawings/LS-1_valve_gear_at_1-8_scale_live_steam.pdf"
+    ],
+    "stock": "plastic for a 3D printer; 3/16 and 5/32 in rod for pins",
+    "fits": "loose is fine",
+    "check": "nothing touches in a whole turn, and the valve reverses when the die crosses the trunnion",
+    "parts": [
+     "link/steel",
+     "die/steel",
+     "radius_bar/steel",
+     "comb_lever/steel"
+    ],
+    "hours": 12,
+    "wait_hours": 0,
+    "who": []
+   },
+   {
+    "id": "jig",
+    "do": "Bore one drill jig for each part and use it for both sides. The two sides must match one another better than either matches the book",
+    "after": [
+     "trial_set"
+    ],
+    "files": [
+     "drawings/GA-1_valve_gear_general_arrangement.pdf",
+     "drawings/LS-1_valve_gear_at_1-8_scale_live_steam.pdf"
+    ],
+    "stock": "3/8 in mild steel plate, hardened bushes",
+    "fits": "centres within .002 in",
+    "check": "eccentric rod 6.625, link foot 2.281, radius bar 11.109 and 1.750, lever .4375 and 3.375, union 1.754, lifting link 1.625 in",
+    "parts": [
+     "link/steel",
+     "radius_bar/steel",
+     "comb_lever/steel",
+     "ecc_rod/steel"
+    ],
+    "hours": 10,
+    "wait_hours": 0,
+    "who": []
+   },
+   {
+    "id": "link",
+    "do": "Cut the link outline and slot, mill the slot .010 in small on an arm of 11.109 in radius, then lap it to size. Place every other hole from the slot",
+    "after": [
+     "jig"
+    ],
+    "files": [
+     "cad/dxf/link.dxf",
+     "drawings/LK-1_link.pdf"
+    ],
+    "stock": "5/16 x 1 1/2 in O-1 tool steel, or 4130",
+    "fits": "slot 5/16 in; lap both faces with a dummy die",
+    "check": "die slides end to end by its own weight and does not rock",
+    "parts": [
+     "link/steel"
+    ],
+    "hours": 14,
+    "wait_hours": 0,
+    "who": [
+     "linkjig"
+    ]
+   },
+   {
+    "id": "die",
+    "do": "Saw the die from the outline a little full, file and lap it to the slot after hardening",
+    "after": [
+     "link",
+     "harden_link"
+    ],
+    "files": [
+     "cad/dxf/link_die.dxf",
+     "drawings/UL-1_union_link_lift_link_and_die.pdf"
+    ],
+    "stock": "5/16 in O-1 plate",
+    "fits": ".001 to .002 in clear in the slot. This is the one fit you can feel through the reverse lever",
+    "check": "no shake at mid gear, where the slot wears first",
+    "parts": [
+     "die/steel",
+     "die/bush"
+    ],
+    "hours": 6,
+    "wait_hours": 0,
+    "who": [
+     "blocks"
+    ]
+   },
+   {
+    "id": "harden_link",
+    "do": "Harden and draw the link, then clean the slot with a lap",
+    "after": [
+     "link"
+    ],
+    "files": [
+     "drawings/LK-1_link.pdf"
+    ],
+    "stock": "oil, furnace or torch",
+    "fits": "slot closes or opens a little: lap after, never before",
+    "check": "same dummy die slides again",
+    "parts": [
+     "link/steel"
+    ],
+    "hours": 4,
+    "wait_hours": 0,
+    "who": [
+     "caseh"
+    ]
+   },
+   {
+    "id": "crank",
+    "do": "Cut the eccentric crank profile, bore it for the main pin, split it and fit the clamp bolt. Key it only after the valve is set",
+    "after": [
+     "jig"
+    ],
+    "files": [
+     "cad/dxf/eccentric_crank.dxf",
+     "drawings/EC-1_eccentric_crank.pdf"
+    ],
+    "stock": "1/4 x 1 in 1018; 5/16 in drill rod for the pin",
+    "fits": "pin .001 in press; bore .0005 in on the main pin before the bolt closes it",
+    "check": "pin runs true on a .875 in radius about the axle; half a degree out moves cutoff by .16 per cent",
+    "parts": [
+     "ecc_crank/steel",
+     "ecc_crank/pins#0",
+     "ecc_crank/pins#1",
+     "missing/crank_key"
+    ],
+    "hours": 10,
+    "wait_hours": 0,
+    "who": [
+     "retcrank"
+    ]
+   },
+   {
+    "id": "bars",
+    "do": "Mill the eccentric rod, radius bar, combination lever, union link and lifting links from bar. There is no DXF for these: work from the sheets or the STEP solids",
+    "after": [
+     "jig"
+    ],
+    "files": [
+     "drawings/ER-1_eccentric_rod.pdf",
+     "drawings/RB-1_radius_bar.pdf",
+     "drawings/CL-1_combination_lever.pdf",
+     "drawings/UL-1_union_link_lift_link_and_die.pdf",
+     "cad/step/ecc_rod_R.step",
+     "cad/step/radius_bar_R.step",
+     "cad/step/comb_lever_R.step",
+     "cad/step/union_link_R.step",
+     "cad/step/lift_link_R.step"
+    ],
+    "stock": "5/8 x 5/8, 5/8 x 1/2 and 1/2 x 3/8 in 1018 cold rolled",
+    "fits": "forks .316 and .191 in wide; .003 to .005 in side play",
+    "check": "radius bar .004 in long or short moves cutoff by about 1.2 per cent each way, front against back",
+    "parts": [
+     "ecc_rod/steel",
+     "radius_bar/steel",
+     "comb_lever/steel",
+     "union_link/steel",
+     "lift_link/steel"
+    ],
+    "hours": 44,
+    "wait_hours": 0,
+    "who": [
+     "k4gear"
+    ]
+   },
+   {
+    "id": "pins",
+    "do": "Bush every eye and make shouldered pins. Do not scale the 1 5/8 in journals: .203 in is not a stock size and 3/16 in is strong enough",
+    "after": [
+     "bars",
+     "crank"
+    ],
+    "files": [
+     "drawings/LS-1_valve_gear_at_1-8_scale_live_steam.pdf"
+    ],
+    "stock": "3/16, 5/32 and 5/16 in ground drill rod; SAE 660 bronze, 1/4 in outside; 5-40 nuts",
+    "fits": ".0010 to .0015 in running clearance; ream the bushes after pressing",
+    "check": "each pin drops through oiled and does not rock",
+    "parts": [
+     "link/bush",
+     "ecc_rod/bush",
+     "ecc_rod/pins#0",
+     "radius_bar/bush",
+     "radius_bar/pins#1-2",
+     "comb_lever/bush",
+     "comb_lever/pins#0",
+     "union_link/bush",
+     "union_link/pins",
+     "lift_link/bush",
+     "lift_link/pins"
+    ],
+    "hours": 16,
+    "wait_hours": 0,
+    "who": [
+     "bushfit",
+     "taperpin"
+    ]
+   },
+   {
+    "id": "stand",
+    "do": "Machine the link bracket, trunnion saddles, lifting arms and reverse shaft. Make the outer bracket arm removable, or the link will not go in. Our solid does not show that joint, and its foot stops 3.4 in short of the frame (.42 in at this scale): make the foot to suit your own frame",
+    "after": [
+     "link"
+    ],
+    "files": [
+     "cad/step/link_bracket.step",
+     "cad/step/reverse_shaft.step",
+     "cad/print/link_saddle_x2.stl",
+     "cad/print/lifting_arm.stl"
+    ],
+    "stock": "1 in mild steel plate or a casting; 7/16 in shaft",
+    "fits": "trunnion 5/16 in, .001 in clear; both arms pinned at one angle within .1 degree",
+    "check": "trunnion within .004 in fore and aft: that much moves cutoff by 1 per cent",
+    "parts": [
+     "link_bracket/cast#0",
+     "link_bracket/cast#3",
+     "link/pins#0-1",
+     "reverse_shaft/steel#0",
+     "reverse_shaft/steel#1-2"
+    ],
+    "hours": 30,
+    "wait_hours": 0,
+    "who": []
+   },
+   {
+    "id": "valve",
+    "do": "Turn the valve and liner. The steam edges are the gear: lap .164 in, travel up to .875 in",
+    "after": [
+     "trial_set"
+    ],
+    "files": [
+     "drawings/PV-1_piston_valve.pdf",
+     "cad/step/valve_R.step"
+    ],
+    "stock": "1 1/2 in cast iron bar, or bronze liner and iron valve",
+    "fits": "ringless: .0005 to .0010 in clear, lapped; port edges within .002 in of each other",
+    "check": "edges square with the bore; .002 in along the stem moves cutoff by .7 per cent",
+    "parts": [
+     "valve/body#0",
+     "valve/rings",
+     "valve/spindle",
+     "cylinders/bore#1-2"
+    ],
+    "hours": 26,
+    "wait_hours": 0,
+    "who": [
+     "k4valve"
+    ]
+   },
+   {
+    "id": "assemble",
+    "do": "Put it up dry on one side, then the other. Turn by hand through a whole turn at full, half and mid gear",
+    "after": [
+     "die",
+     "pins",
+     "stand",
+     "valve"
+    ],
+    "files": [
+     "drawings/GA-1_valve_gear_general_arrangement.pdf"
+    ],
+    "stock": "none",
+    "fits": "side play in every fork, end play on every pin",
+    "check": "at mid gear the valve moves lap plus lead each side, .195 in with our assumed .031 in lead",
+    "parts": [
+     "link/steel",
+     "radius_bar/steel",
+     "comb_lever/steel",
+     "valve/xhd"
+    ],
+    "hours": 12,
+    "wait_hours": 0,
+    "who": [
+     "k4gear"
+    ]
+   },
+   {
+    "id": "set",
+    "do": "Find both dead centres with a tram. Divide the lead front and back by moving the valve on its stem. Then pin the eccentric crank",
+    "after": [
+     "assemble"
+    ],
+    "files": [
+     "drawings/LS-1_valve_gear_at_1-8_scale_live_steam.pdf"
+    ],
+    "stock": "tram, dividers; compressed air at a few pounds",
+    "fits": "air just heard at each dead centre, equal at both ends",
+    "check": "four even beats on air, both ways",
+    "parts": [
+     "valve/spindle",
+     "ecc_crank/steel"
+    ],
+    "hours": 6,
+    "wait_hours": 0,
+    "who": [
+     "tram",
+     "valveS"
+    ]
+   }
+  ]
+ },
+ "computed": {
+  "_": "written by build_check.py --write; hours, no shortage of men or tools",
+  "elapsed_hours": 331,
+  "elapsed_days_at_10_h": 24.3,
+  "sum_of_step_hours": 1030,
+  "critical_path": [
+   "steel_in",
+   "steel_castings",
+   "springs",
+   "tender_parts",
+   "tender_build",
+   "paint_prime",
+   "paint_surface",
+   "paint_colour",
+   "couple",
+   "steam_up",
+   "trial"
+  ],
+  "erecting_floor_hours": 62,
+  "erecting_floor_path": [
+   "bm_fit",
+   "hydro",
+   "steam_test",
+   "lag",
+   "er_trial",
+   "er_chip",
+   "er_boiler",
+   "er_shoes",
+   "er_wheel",
+   "er_rods",
+   "er_mount",
+   "er_pipe",
+   "couple",
+   "steam_up"
+  ],
+  "frame_gang_hours": 27
+ }
+}

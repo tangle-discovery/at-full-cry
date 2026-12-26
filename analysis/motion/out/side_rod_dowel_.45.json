@@ -1,0 +1,255 @@
+{
+ "body": "side_rod",
+ "points": 46245,
+ "tets": 194326,
+ "dof": 936030,
+ "volume": 1272.0,
+ "cases": {
+  "pull": {
+   "zones": {
+    "eye on the main pin": {
+     "pull": 65013,
+     "at": [
+      0.0,
+      -0.1,
+      5.6
+     ],
+     "pull_beyond": 25915,
+     "squeeze": -35270,
+     "squeeze_at": [
+      5.7,
+      -1.3,
+      0.0
+     ],
+     "mises": 58545
+    },
+    "shank": {
+     "pull": 15300,
+     "at": [
+      9.1,
+      1.6,
+      -3.8
+     ],
+     "pull_beyond": 14374,
+     "squeeze": -3445,
+     "squeeze_at": [
+      10.2,
+      0.1,
+      -3.6
+     ],
+     "mises": 15119
+    },
+    "eye on the front pin": {
+     "pull": 86933,
+     "at": [
+      83.0,
+      -0.1,
+      4.0
+     ],
+     "pull_beyond": 32403,
+     "squeeze": -32925,
+     "squeeze_at": [
+      78.8,
+      -1.3,
+      0.0
+     ],
+     "mises": 75260
+    },
+    "tip of the front eye (31,700 printed)": {
+     "pull": 23291,
+     "at": [
+      88.5,
+      -1.8,
+      0.3
+     ],
+     "pull_beyond": 22689,
+     "squeeze": -7528,
+     "squeeze_at": [
+      87.3,
+      -0.1,
+      0.1
+     ],
+     "mises": 23297
+    },
+    "tongue at the knuckle": {
+     "pull": 8888,
+     "at": [
+      -10.3,
+      0.1,
+      0.0
+     ],
+     "pull_beyond": 8315,
+     "squeeze": -2385,
+     "squeeze_at": [
+      -8.7,
+      -1.0,
+      -1.9
+     ],
+     "mises": 8555
+    },
+    "dowel hole, main eye": {
+     "pull": 6496,
+     "at": [
+      5.9,
+      -1.8,
+      0.1
+     ],
+     "pull_beyond": 924,
+     "squeeze": -35270,
+     "squeeze_at": [
+      5.7,
+      -1.3,
+      0.0
+     ],
+     "mises": 29465
+    },
+    "dowel hole, front eye": {
+     "pull": 7053,
+     "at": [
+      79.0,
+      -1.1,
+      -0.2
+     ],
+     "pull_beyond": 952,
+     "squeeze": -32925,
+     "squeeze_at": [
+      78.8,
+      -1.3,
+      0.0
+     ],
+     "mises": 28758
+    }
+   },
+   "moves_in": 1.168,
+   "soft_spring_lb": [
+    0,
+    0,
+    114
+   ],
+   "rests": {}
+  },
+  "push": {
+   "zones": {
+    "eye on the main pin": {
+     "pull": 8889,
+     "at": [
+      1.8,
+      -0.7,
+      7.1
+     ],
+     "pull_beyond": 6592,
+     "squeeze": -11251,
+     "squeeze_at": [
+      8.9,
+      1.8,
+      3.7
+     ],
+     "mises": 11126
+    },
+    "shank": {
+     "pull": 3112,
+     "at": [
+      9.1,
+      -1.8,
+      -2.8
+     ],
+     "pull_beyond": 1697,
+     "squeeze": -12713,
+     "squeeze_at": [
+      10.7,
+      1.6,
+      3.5
+     ],
+     "mises": 12513
+    },
+    "eye on the front pin": {
+     "pull": 9207,
+     "at": [
+      81.0,
+      -0.0,
+      5.1
+     ],
+     "pull_beyond": 5898,
+     "squeeze": -15469,
+     "squeeze_at": [
+      76.4,
+      -0.6,
+      -2.7
+     ],
+     "mises": 17360
+    },
+    "tip of the front eye (31,700 printed)": {
+     "pull": 3708,
+     "at": [
+      87.0,
+      -0.5,
+      -0.3
+     ],
+     "pull_beyond": 3579,
+     "squeeze": -2389,
+     "squeeze_at": [
+      88.5,
+      1.8,
+      -0.1
+     ],
+     "mises": 3538
+    },
+    "tongue at the knuckle": {
+     "pull": 550,
+     "at": [
+      -14.5,
+      -0.1,
+      4.2
+     ],
+     "pull_beyond": 464,
+     "squeeze": -1686,
+     "squeeze_at": [
+      -10.3,
+      0.1,
+      0.0
+     ],
+     "mises": 1624
+    },
+    "dowel hole, main eye": {
+     "pull": 7400,
+     "at": [
+      5.8,
+      -1.2,
+      -0.2
+     ],
+     "pull_beyond": 4738,
+     "squeeze": -1985,
+     "squeeze_at": [
+      5.9,
+      -1.2,
+      0.4
+     ],
+     "mises": 7311
+    },
+    "dowel hole, front eye": {
+     "pull": 6000,
+     "at": [
+      78.8,
+      -0.7,
+      0.2
+     ],
+     "pull_beyond": 3396,
+     "squeeze": -2452,
+     "squeeze_at": [
+      78.4,
+      -0.5,
+      0.1
+     ],
+     "mises": 6554
+    }
+   },
+   "moves_in": 0.2843,
+   "soft_spring_lb": [
+    0,
+    0,
+    -188
+   ],
+   "rests": {}
+  }
+ }
+}

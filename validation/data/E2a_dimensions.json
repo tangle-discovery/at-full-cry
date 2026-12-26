@@ -1,0 +1,253 @@
+{
+ "locomotive": "Pennsylvania Railroad No. 5266, class E2a, 4-4-2, saturated steam, slide valves, built Juniata July 1904",
+ "source": "PRR Bulletin 5, Tests of an E2A Locomotive (1910), pp 48-52. https://archive.org/details/locomotivetestin00penn_0 ; page p = image n(p+9), e.g. https://archive.org/download/locomotivetestin00penn_0/page/n58_w2000.jpg",
+ "why_it_matters": "The only engine in these bulletins with clearance given for each cylinder end (12 %, not the 7 % backed out of cards for E3sd), a measured lead, a signed exhaust lap and compression points for every run.",
+ "params": {
+  "bore_in": {
+   "value": {
+    "right": 20.518,
+    "left": 20.812
+   },
+   "tag": "measured",
+   "page": 49,
+   "col": "32,33"
+  },
+  "stroke_in": {
+   "value": 25.97,
+   "tag": "measured",
+   "page": 49,
+   "col": "36,37",
+   "note": "printed 2.164 ft both sides"
+  },
+  "rodD_in": {
+   "value": {
+    "right": 3.472,
+    "left": 3.501
+   },
+   "tag": "measured",
+   "page": 50,
+   "col": "74,75"
+  },
+  "tailD_in": {
+   "value": 0,
+   "tag": "published",
+   "page": 50,
+   "col": "78,79"
+  },
+  "clear": {
+   "value": {
+    "R_head": 0.127,
+    "R_crank": 0.121,
+    "L_head": 0.124,
+    "L_crank": 0.119
+   },
+   "tag": "measured",
+   "page": 49,
+   "col": "40-43",
+   "note": "fraction of piston displacement; the sheet does not say how it was measured"
+  },
+  "driver_in": {
+   "value": {
+    "before_1907-03-01": 80.24,
+    "after": 79.85
+   },
+   "tag": "measured",
+   "page": 48,
+   "col": "3-13",
+   "note": "from circumferences 21.01 and 20.91 ft. The printed speeds show 21.01 belongs to the earlier runs and 20.91 to runs 906 and 929, in March 1907"
+  },
+  "valve_type": {
+   "value": "Wilson balanced double-ported slide valve, outside admission",
+   "tag": "published",
+   "page": 50,
+   "col": "82",
+   "note": "outside admission is inferred from the type"
+  },
+  "gear": {
+   "value": "Stephenson link",
+   "tag": "published",
+   "page": 50,
+   "col": "85"
+  },
+  "travel_max_in": {
+   "value": {
+    "right": 7.0,
+    "left": 7.2
+   },
+   "tag": "measured",
+   "page": 50,
+   "col": "86,87"
+  },
+  "lap_in": {
+   "value": 1.5,
+   "tag": "measured",
+   "page": 50,
+   "col": "90-93"
+  },
+  "exh_in": {
+   "value": {
+    "right": 0.16,
+    "left": 0.14
+   },
+   "tag": "measured",
+   "page": 50,
+   "col": "98-101",
+   "note": "printed as inside lap, negative: so an exhaust CLEARANCE, positive in params.mjs"
+  },
+  "lead_in": {
+   "value": {
+    "right": -0.171875,
+    "left": -0.0625
+   },
+   "tag": "measured",
+   "page": 50,
+   "col": "108,109",
+   "note": "printed 11/64 and 4/64 negative, forward motion, right and left. At full gear presumably; Stephenson lead grows as the gear is notched up"
+  },
+  "port_admission_in": {
+   "value": {
+    "length": 19.85,
+    "width": 1.48
+   },
+   "tag": "measured",
+   "page": 49,
+   "col": "50-57",
+   "note": "mean of four lengths 19.82-19.87"
+  },
+  "port_exhaust_in": {
+   "value": {
+    "length": 19.88,
+    "width": 2.98
+   },
+   "tag": "measured",
+   "page": 49,
+   "col": "66-69"
+  },
+  "valve_port_area_in2": {
+   "value": 8.2,
+   "tag": "measured",
+   "page": 51,
+   "col": "110,111",
+   "note": "second port through the double-ported valve"
+  },
+  "pBoiler_psig": {
+   "value": 205,
+   "tag": "published",
+   "page": 51,
+   "col": "124"
+  },
+  "weight_lb": {
+   "value": 184167,
+   "tag": "measured",
+   "page": 48,
+   "col": "27"
+  },
+  "onDrivers_lb": {
+   "value": 110001,
+   "tag": "measured",
+   "page": 48,
+   "col": "28"
+  },
+  "tubes": {
+   "value": 315,
+   "tag": "measured",
+   "page": 51,
+   "col": "115"
+  },
+  "tubeOD_in": {
+   "value": 2.0,
+   "tag": "measured",
+   "page": 51,
+   "col": "116"
+  },
+  "tubeW_in": {
+   "value": 0.125,
+   "tag": "measured",
+   "page": 51,
+   "col": "117"
+  },
+  "len_in": {
+   "value": 179.78,
+   "tag": "measured",
+   "page": 51,
+   "col": "118"
+  },
+  "grate_ft2": {
+   "value": 55.5,
+   "tag": "measured",
+   "page": 51,
+   "col": "145"
+  },
+  "grate_air_ft2": {
+   "value": 15.0,
+   "tag": "measured",
+   "page": 51,
+   "col": "149"
+  },
+  "ashpan_air_ft2": {
+   "value": {
+    "to_1906-11-27": 2.3,
+    "after": 6.3
+   },
+   "tag": "measured",
+   "page": 51,
+   "col": "138,139",
+   "note": "changed during the series: runs 904, 908, 910 and 918 were before it"
+  },
+  "hsFb_ft2": {
+   "value": 156.86,
+   "tag": "measured",
+   "page": 52,
+   "col": "156"
+  },
+  "hsTubes_fire_ft2": {
+   "value": 2162.4,
+   "tag": "measured",
+   "page": 52,
+   "col": "155"
+  },
+  "hsTubes_water_ft2": {
+   "value": 2471.04,
+   "tag": "measured",
+   "page": 52,
+   "col": "154"
+  },
+  "vWater_ft3": {
+   "value": 338.6,
+   "tag": "measured",
+   "page": 52,
+   "col": "160"
+  },
+  "vSteam_ft3": {
+   "value": 109.9,
+   "tag": "measured",
+   "page": 52,
+   "col": "161"
+  },
+  "nozzle_in": {
+   "value": {
+    "dia": 5.625,
+    "area_in2": 24.85
+   },
+   "tag": "measured",
+   "page": 52,
+   "col": "163,167"
+  },
+  "ihp_constants": {
+   "value": {
+    "R_head": 0.02168,
+    "R_crank": 0.02106,
+    "L_head": 0.02231,
+    "L_crank": 0.02168
+   },
+   "tag": "measured",
+   "page": 52,
+   "col": "180-183"
+  }
+ },
+ "missing": [
+  "Stack and choke diameters: drawing on images n133 and n129, not read",
+  "Eccentric and link geometry: drawing on image n137, not read",
+  "Travel, lead and cut-off by notch at rest"
+ ]
+}

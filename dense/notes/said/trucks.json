@@ -1,0 +1,828 @@
+{
+ "Bolts of the leading truck": {
+  "does": {
+   "at": "as drawn",
+   "is": "ours",
+   "of": "36125cc9a3fd"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "5410aaf8a8c0"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "a868f71b5989"
+  },
+  "size_from": {
+   "at": "plate VIII, leaf n127; the rest is said to be assumed",
+   "is": "ours",
+   "of": "a37377b4b2ea"
+  }
+ },
+ "Bracket over the trailer bearing": {
+  "does": {
+   "at": "plate XLIV, leaf n821, fig. 49, and p. 701, leaf n802",
+   "is": "yes",
+   "of": "da33e5ab8c47"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "5e962c18abf3"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "d559e7ad89e9"
+  },
+  "size_from": {
+   "at": "plate XLIV, leaf n822, figs. 106 to 109; 1 Sept. 1916 plate XXII, leaf n17, fig. 97",
+   "is": "yes",
+   "of": "5ef02da0fce2"
+  }
+ },
+ "Brake on the trailing wheels": {
+  "does": {
+   "at": "it says in ours",
+   "is": "ours",
+   "of": "4a456e75b7af"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "a5c4f8a63015"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "55754c9a3257"
+  },
+  "size_from": {
+   "at": "4 Aug. 1916 p. 98, leaf n5, fig. 2; Dictionary p. 473, leaf n480",
+   "is": "ours",
+   "of": "86444f550fbb"
+  },
+  "surprise": {
+   "at": "Engineering 25 June 1915 p. 701, leaf n802: the fact that this rear truck is braked",
+   "is": "yes",
+   "of": "98a53b4358cb"
+  },
+  "why": {
+   "at": "our reading of 4 Aug. 1916 p. 98, leaf n5, fig. 2",
+   "is": "ours",
+   "of": "50e4ba5d1830"
+  }
+ },
+ "Cellar of the truck box": {
+  "does": {
+   "at": "Dictionary p. 49, leaf n58, Engine Truck Box Cellar",
+   "is": "yes",
+   "of": "41702fb7fca8"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "77bf358f3971"
+  },
+  "learned": {
+   "at": "Aug. 1914 p. 409, leaf n16: when washing, a sheet of canvas over the engine truck, so that the cinders from the front end will not fall into the boxes",
+   "is": "yes",
+   "of": "23fee5b93aca"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "aaa90fea5dc8"
+  },
+  "size_from": {
+   "at": "scaled by us; p. 468, leaf n475",
+   "is": "ours",
+   "of": "3342da1700f5"
+  },
+  "surprise": {
+   "at": "it follows from does",
+   "is": "ours",
+   "of": "14eb2109dacd"
+  }
+ },
+ "Cross-bearer": {
+  "does": {
+   "at": "Engineering 30 July 1915 p. 108, leaf n125",
+   "is": "yes",
+   "of": "3258ad6fe8fa"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "5a617d3f01ae"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "746f4fed4524"
+  },
+  "size_from": {
+   "at": "plate VIII, leaf n127; the sum is ours",
+   "is": "ours",
+   "of": "15456743846f"
+  }
+ },
+ "Date in the wheel rim": {
+  "does": {
+   "at": "it says we take it",
+   "is": "ours",
+   "of": "396b068beb7d"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "4ea29964f5b5"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "a5ca89d6a938"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "41df487e8758"
+  }
+ },
+ "Dust guard of the trailing box": {
+  "does": {
+   "at": "Dictionary p. 47, leaf n56, Dust Guard",
+   "is": "yes",
+   "of": "4e43f00616fd"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "798ca8373360"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1e418f396607"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Equaliser of the leading truck": {
+  "does": {
+   "at": "Engineering 30 July 1915 p. 108, leaf n125: resting on the tops of the axle-boxes, springs slung from the beams",
+   "is": "yes",
+   "of": "218ea4e79aac"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "c9ea04f390d9"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "90c6a9b34b47"
+  },
+  "size_from": {
+   "at": "plate VIII, leaf n128, figs. 22 and 23; ours is longer, as it says",
+   "is": "ours",
+   "of": "a2ef79d327fd"
+  },
+  "why": {
+   "at": "Dictionary p. 50, leaf n59, Equalizer",
+   "is": "yes",
+   "of": "fcb2d4d4fc04"
+  }
+ },
+ "Frame of the leading truck": {
+  "does": {
+   "at": "Engineering 30 July 1915 p. 108, leaf n125: the main frame resting on the buckles of the springs",
+   "is": "yes",
+   "of": "7f725d5e13bc"
+  },
+  "fails": {
+   "at": "Fowler p. 100, leaf n105",
+   "is": "yes",
+   "of": "bec8be26a1ed"
+  },
+  "made": {
+   "at": "Engineering 30 July 1915 p. 108, leaf n125",
+   "is": "yes",
+   "of": "9c787634b9e0"
+  },
+  "size_from": {
+   "at": "Engineering 30 July 1915 plate VIII, leaf n127, figs. 7 to 13; ours is longer: 4 Aug. 1916 p. 98, leaf n5, 6 ft. 10 in.",
+   "is": "ours",
+   "of": "dceddc3f64ee"
+  }
+ },
+ "Hangers of the trailing spring": {
+  "does": {
+   "at": "Engineering 25 June 1915 p. 701, leaf n802: spring-links and gibs, by which the frame is suspended from the springs",
+   "is": "yes",
+   "of": "2e63784f74c3"
+  },
+  "fails": {
+   "at": "April 1916 p. 178, leaf n15",
+   "is": "yes",
+   "of": "4eb1d101bd28"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "95a862765582"
+  },
+  "size_from": {
+   "at": "plate XLIV, leaf n822",
+   "is": "ours",
+   "of": "4e257fa93177"
+  }
+ },
+ "Hinge eye of the trailing truck": {
+  "does": {
+   "at": "Engineering 25 June 1915 p. 701, leaf n802: ball socket on the pin, vertical movement up or down about 3 in.",
+   "is": "yes",
+   "of": "01840596bc32"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "502ba987d3c5"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "bf14eb0125d9"
+  },
+  "size_from": {
+   "at": "plate XLIV, leaf n822, figs. 100 to 105; the rest is said",
+   "is": "ours",
+   "of": "c5fbfa1806fa"
+  }
+ },
+ "Hub and tyre screws of the trailing wheel": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "e46bce20b7b8"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "265b92e09144"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "fbac4039ac6e"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Jaws of the leading truck": {
+  "does": {
+   "at": "as drawn; the liner is ours",
+   "is": "ours",
+   "of": "536b97bbf22a"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "335736b3ee70"
+  },
+  "made": {
+   "at": "Engineering 30 July 1915 p. 108, leaf n125: eight pedestal castings; the rest is said to be assumed",
+   "is": "yes",
+   "of": "8e21feec85f6"
+  },
+  "size_from": {
+   "at": "scaled by us: plate VIII, leaf n127, fig. 5",
+   "is": "ours",
+   "of": "33e049873d2b"
+  }
+ },
+ "Jaws of the trailing box": {
+  "does": {
+   "at": "Dictionary p. 128, leaf n137, Trailing Truck Box Shoe and Pedestal Tie Bolt; Engineering 25 June 1915 p. 701, leaf n802: lined horns",
+   "is": "yes",
+   "of": "520584120717"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "25a7d653848e"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "db35d4405aad"
+  },
+  "size_from": {
+   "at": "plate XLIV, leaves n821 and n822, figs. 56, 67 to 74; the tie said to be assumed",
+   "is": "ours",
+   "of": "78e6388b2b49"
+  }
+ },
+ "Leading truck axle": {
+  "does": {
+   "at": "as drawn: two axles, four boxes",
+   "is": "ours",
+   "of": "073bb19da2e3"
+  },
+  "fails": {
+   "at": "Fowler p. 97, leaf n102",
+   "is": "yes",
+   "of": "d530faba7e12"
+  },
+  "learned": {
+   "at": "Fowler p. 97, leaf n102: ample strength at the start and limiting the life of the axle",
+   "is": "yes",
+   "of": "2d2c2237eaa4"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "be39d5e8a724"
+  },
+  "size_from": {
+   "at": "July 1914 p. 348, leaf n9; 4 Aug. 1916 p. 99, leaf n6",
+   "is": "yes",
+   "of": "31ebd4eeb59a"
+  },
+  "surprise": {
+   "at": "Fowler p. 97, leaf n102: usually next to the wheel on the inside, where it is impossible to inspect",
+   "is": "yes",
+   "of": "80891159b585"
+  }
+ },
+ "Leading truck box": {
+  "does": {
+   "at": "Dictionary p. 49, leaf n58, Engine Truck Journal Box",
+   "is": "yes",
+   "of": "e1392681437e"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "367dba9a392b"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "41208ce416a1"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "1d0edcda09fb"
+  }
+ },
+ "Leading truck wheel": {
+  "does": {
+   "at": "Dictionary p. 49, leaf n58, Engine Truck",
+   "is": "yes",
+   "of": "b04fe0905ab5"
+  },
+  "fails": {
+   "at": "March 1915 p. 146, leaf n35",
+   "is": "yes",
+   "of": "46c598b4978c"
+  },
+  "learned": {
+   "at": "Aug. 1914 p. 409, leaf n16",
+   "is": "yes",
+   "of": "d3f1dbf453ac"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "a767458c7dc6"
+  },
+  "size_from": {
+   "at": "36 in.: July 1914 p. 348, leaf n9; the rest is said to be assumed",
+   "is": "ours",
+   "of": "a4b0463212f6"
+  },
+  "surprise": {
+   "at": "as drawn: no rod drives them",
+   "is": "ours",
+   "of": "65389dd22dea"
+  }
+ },
+ "Lid of the trailing box": {
+  "does": {
+   "at": "Dictionary p. 65, leaf n74, Journal Box Lid",
+   "is": "yes",
+   "of": "bb995a04ba31"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "79a1016b1a66"
+  },
+  "learned": {
+   "at": "March 1918 p. 143, leaf n18: hot boxes due to journal boxes being stripped off by snow and ice",
+   "is": "yes",
+   "of": "21051b587a00"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "5d1a54509540"
+  },
+  "size_from": {
+   "at": "scaled by us",
+   "is": "ours",
+   "of": "f685f46f6ef0"
+  }
+ },
+ "Oil for the trailer bearing": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "cbc84cb308ba"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "1e670005b371"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "9ff156d2108d"
+  },
+  "size_from": {
+   "at": "it says assumed; the print has a 3/8 inch oil hole: plate XLIV, leaf n822, fig. 109",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Oil for the truck box": {
+  "does": {
+   "at": "Dictionary p. 49, leaf n58, Engine Truck Oil Cup",
+   "is": "yes",
+   "of": "cc9cbc206c9c"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "8be0cebd1ea6"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "cb79ad8d72cd"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Safety chains of the leading truck": {
+  "does": {
+   "at": "Dictionary p. 107, leaf n116: to prevent the truck from turning in case of derailment",
+   "is": "yes",
+   "of": "d4cd73cc0c53"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "cb4e00ddbd89"
+  },
+  "learned": {
+   "at": "Dictionary p. 73, leaf n82, rule 43",
+   "is": "yes",
+   "of": "5fe2b8ba8d9d"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1f5edbe036fe"
+  },
+  "size_from": {
+   "at": "it says assumed; plate VIII, leaf n127, fig. 7: 1 ft. 3 in. each side of the middle",
+   "is": "ours",
+   "of": "717f88eb733c"
+  },
+  "surprise": {
+   "at": "it says in ours",
+   "is": "ours",
+   "of": "a6f7d91481aa"
+  }
+ },
+ "Seat of the long equaliser": {
+  "made": {
+   "at": "says itself that the grease is assumed; four 1/4 in wrought-iron plates: Engineering 30 July 1915 p. 108, leaf n125: 'a nest of four 1/4-in. wrought-iron plates'",
+   "is": "ours",
+   "of": "b579525357a3"
+  }
+ },
+ "Side rub of the truck wheel": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "cc1657194cb5"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "3d7abc282ad4"
+  },
+  "learned": {
+   "at": "Dictionary p. 73, leaf n82, rule 40: engine truck wheels, swing centres, 1 inch; order of 11 Oct. 1915, July 1916 p. 333",
+   "is": "yes",
+   "of": "f1355a25cba2"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "03d26d62bd70"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Spring of the leading truck": {
+  "does": {
+   "at": "Engineering 30 July 1915 p. 108, leaf n125: one large laminated spring on either side, inverted",
+   "is": "yes",
+   "of": "3967130034fe"
+  },
+  "fails": {
+   "at": "Sinclair p. 163, leaf n213: take out the equaliser, block the frame above the boxes; two iron surfaces hammer each other to pieces",
+   "is": "yes",
+   "of": "b59e72c64fe3"
+  },
+  "learned": {
+   "at": "Sinclair p. 163, leaf n213: wood or rubber has more elasticity and acts as a spring",
+   "is": "yes",
+   "of": "7e11e34952ee"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "460be97cab55"
+  },
+  "size_from": {
+   "at": "counted and summed by us: plate VIII, leaf n127, fig. 9; tables: July 1914 p. 356, leaf n17",
+   "is": "ours",
+   "of": "a76a647d07db"
+  }
+ },
+ "Trailing axle box": {
+  "does": {
+   "at": "Dictionary p. 64, leaf n73, Journal Bearing Wedge",
+   "is": "yes",
+   "of": "bab1744c2090"
+  },
+  "fails": {
+   "at": "June 1914 p. 299, leaf n22: Northwest System, last six months of 1912, 18,043; the heating of one journal delays car and train",
+   "is": "yes",
+   "of": "88c3a665fa26"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "a0c0ef061506"
+  },
+  "size_from": {
+   "at": "plate XLIV, leaf n821, figs. 67 to 70; the rest is said to be assumed",
+   "is": "ours",
+   "of": "971a29248c7e"
+  }
+ },
+ "Trailing spring": {
+  "does": {
+   "at": "Engineering 25 June 1915 p. 701, leaf n802: directly over the axle-boxes, the frame is suspended from the springs",
+   "is": "yes",
+   "of": "02529af085d3"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "7d2d410199d0"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "475ae8922d34"
+  },
+  "size_from": {
+   "at": "Dictionary p. 473, leaf n480, fig. 1022: 7 in.; counted and summed by us",
+   "is": "ours",
+   "of": "a732bc8d73cd"
+  },
+  "why": {
+   "at": "July 1914 p. 344, leaf n5",
+   "is": "yes",
+   "of": "b68926e6e466"
+  }
+ },
+ "Trailing truck axle": {
+  "does": {
+   "at": "plate XLIV, leaf n821, fig. 50 seen as a picture",
+   "is": "yes",
+   "of": "55f1ef833b1d"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "157fd0fa8e1e"
+  },
+  "learned": {
+   "at": "Dictionary p. 73, leaf n82, rule 40",
+   "is": "yes",
+   "of": "bdf9aa720ec5"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "deb5a0db592b"
+  },
+  "size_from": {
+   "at": "July 1914 p. 348, leaf n9; 4 Aug. 1916 p. 99, leaf n6",
+   "is": "yes",
+   "of": "6da9ca2984c6"
+  }
+ },
+ "Trailing truck frame": {
+  "does": {
+   "at": "Engineering 25 June 1915 p. 701, leaf n802",
+   "is": "yes",
+   "of": "c194c7ccf8b5"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "c0a4c4f83a33"
+  },
+  "made": {
+   "at": "July 1914 p. 344, leaf n5: substantial steel casting all in one piece",
+   "is": "yes",
+   "of": "3c1aff042210"
+  },
+  "size_from": {
+   "at": "plate XLIV, leaves n821 and n822, figs. 49 to 66; p. 701, leaf n802: same type for 4-6-2 engines; the foot follows 4 Aug. 1916 p. 98",
+   "is": "ours",
+   "of": "602462a98237"
+  },
+  "surprise": {
+   "at": "Engineering 25 June 1915 p. 701, leaf n802: functions of truck and equalising gear combined in one unit",
+   "is": "yes",
+   "of": "3ff486fc476f"
+  },
+  "why": {
+   "at": "July 1914 p. 344, leaf n5: same trailer truck on all three locomotives, equalised with the two rear pairs of drivers",
+   "is": "yes",
+   "of": "f9cb54b4911f"
+  }
+ },
+ "Trailing wheel": {
+  "does": {
+   "at": "Dictionary p. 128, leaf n137, Trailing Truck",
+   "is": "yes",
+   "of": "b3f546681f6b"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "5092b2474a2a"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "3334561cbeab"
+  },
+  "size_from": {
+   "at": "July 1914 p. 348, leaf n9; spokes said to be assumed",
+   "is": "ours",
+   "of": "399b4fb6b94a"
+  },
+  "surprise": {
+   "at": "our reasoning, given under why",
+   "is": "ours",
+   "of": "b9f45c20cd21"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "99b3b6c5472f"
+  }
+ },
+ "Truck centre": {
+  "does": {
+   "at": "Engineering 30 July 1915 p. 108, leaf n125: the centre fits inside a casting under the saddle and is allowed vertical movement; the equaliser beam rests on it",
+   "is": "yes",
+   "of": "f5406c4a0a44"
+  },
+  "surprise": {
+   "at": "Engineering 30 July 1915 p. 108, leaf n125: does not support a centre casting fixed to the frame as in ordinary practice; the beam rests on plates inside it",
+   "is": "yes",
+   "of": "5ef651d11807"
+  }
+ },
+ "Wheel cleaner": {
+  "does": {
+   "at": "it says we take it",
+   "is": "ours",
+   "of": "2bd95252b2f7"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "a111b2eaa1f1"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "167784797573"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "surprise": {
+   "at": "as we drew it",
+   "is": "ours",
+   "of": "0f536945bc6b"
+  }
+ },
+ "Where the engine sits on the truck": {
+  "does": {
+   "at": "Engineering 25 June 1915 p. 701, leaf n802",
+   "is": "yes",
+   "of": "9d71871abd6e"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "7dd59bd332cb"
+  },
+  "made": {
+   "at": "plate XLIV, leaf n822, fig. 111: 6 in. radius; the rest is said to be assumed",
+   "is": "yes",
+   "of": "ddbcf0aa8393"
+  },
+  "size_from": {
+   "at": "plate XLIV, leaf n822, figs. 106 to 111",
+   "is": "ours",
+   "of": "543aec5cf348"
+  },
+  "surprise": {
+   "at": "Engineering 25 June 1915 p. 701, leaf n802: part of a sphere, its flat side in contact with the fulcrum bracket",
+   "is": "yes",
+   "of": "a2aadc2d16c0"
+  },
+  "why": {
+   "at": "Engineering 25 June 1915 p. 701, leaf n802: swing horizontally, the fulcrum points moving in their cups at the same time; the sum is said to be ours",
+   "is": "yes",
+   "of": "93e2270c0f4c"
+  }
+ },
+ "Wool in the trailing box": {
+  "does": {
+   "at": "Dictionary p. 65, leaf n74, Journal Packing: waste, wool or other fibrous material saturated with oil",
+   "is": "yes",
+   "of": "5489658f8576"
+  },
+  "fails": {
+   "at": "July 1914 p. 369, leaf n30: packing above the centre is caught and drawn between journal and bearing, producing friction and hot boxes",
+   "is": "yes",
+   "of": "4f145596ad53"
+  },
+  "learned": {
+   "at": "July 1914 p. 369, leaf n30: the centering hole in the end of the journal serves as a guide to the height",
+   "is": "yes",
+   "of": "3aa995ef342c"
+  },
+  "made": {
+   "at": "July 1914 p. 369, leaf n30: stands 48 hours in oil, then part of the oil is drawn off (G. J. Charlton)",
+   "is": "yes",
+   "of": "4d6768af85cd"
+  },
+  "size_from": {
+   "at": "it says assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "surprise": {
+   "at": "it follows from fails",
+   "is": "ours",
+   "of": "2167cf0dc421"
+  }
+ }
+}

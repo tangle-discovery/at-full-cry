@@ -1,0 +1,25 @@
+// Was it the star, or the chimney? Splits the extra gas moved by a K4s with a star nozzle (B1) over one with a lugged nozzle (B) into four parts.
+// All flows, pressures, temperatures and pulls are Vincent's (analysis/vincent1938_altoona.csv); chimney bores from his Fig. 1.   node analysis/star/split.mjs
+import {rows} from '../../validation/vincent.mjs'; import * as S from '../../physics/steam.mjs'; import {writeFileSync} from 'fs';
+const inW=249.09, ft2=.09290304, I=.0254, GR=70, k=1.3, A=d=>Math.PI/4*(d*I)**2, mean=a=>a.reduce((s,v)=>s+v,0)/a.length, sd=a=>{const m=mean(a);return Math.sqrt(mean(a.map(v=>(v-m)**2)));};
+// bore at the narrowest and at the top, inches. B measured on the page image (8.01 px an inch): 17.6 and 24.1. B1 printed 19 (approximate), measured 19.15; top 23.3. B2 printed 25 1/4 (approximate); top 27.5
+export const CHIM={B:[17.5,24.1],B3:[17.5,24.1],B4:[17.5,24.1],B1:[19,23.3],B2:[25.25,27.5]};
+const jetU=(p1,T)=>{ const p=p1*S.psi, v=S.vOf(p,T); return Math.sqrt(2*k/(k-1)*p*v*(1-Math.pow(S.ATM/p,(k-1)/k))); }, flux=(p1,T)=>{ const p=p1*S.psi; return S.flux(p,S.vOf(p,T),S.ATM); };
+// what one run says: effective opening, loss along the gas path, share of the jet's push that reaches the gas
+export function read(r,[c,t],eta){ const ms=r.exhaust_steam_lb_h*S.lb/3600, T=(r.exh_T_F-32)/1.8+273.15, mg=r.gas_lb_ft2_h*GR*S.lb/3600, D=r.draft_front_in*inW, J=ms*jetU(r.p1_psia,T);
+  return {An:ms/flux(r.p1_psia,T), k:D/mg**2, eps:(D+out(ms,mg,T,c,t,eta))*A(c)/J, T, p:r.p1_psia, ms, mg, D}; }
+const out=(ms,mg,T,c,t,eta,Tg=550)=>{ const M=ms+mg, R=(ms*461.5+mg*288)/M, Tm=(ms*2000*T+mg*1080*Tg)/(ms*2000+mg*1080), rho=S.ATM/(R*Tm), V=M/(rho*A(c)); return rho*V*V*(1-.5*eta*(1-(A(c)/A(t))**2)); };
+// gas moved by a front end made of parts, at a given pressure drop
+export function gas(q,dP,T,eta){ const p1=14.696+dP, ms=q.An*flux(p1,T), J=ms*jetU(p1,T); let lo=.1,hi=60; for(let i=0;i<50;i++){ const m=(lo+hi)/2; if(q.eps*J/A(q.ch[0])-out(ms,m,T,...q.ch,eta)>q.k*m*m) lo=m; else hi=m; } return {mg:lo,ms,pull:q.k*lo*lo/inW}; }
+const perms=a=>a.length<2?[a]:a.flatMap((x,i)=>perms([...a.slice(0,i),...a.slice(i+1)]).map(p=>[x,...p])), PARTS={An:'larger opening',ch:'wider chimney',k:'easier path',eps:"the star's shape"};
+export function config(g,R,ch,eta){ const q=R.map(r=>read(r,ch,eta)); return {An:mean(q.map(x=>x.An)),k:mean(q.map(x=>x.k)),eps:mean(q.map(x=>x.eps)),ch}; }
+export function split(a,b,dP,T,eta){ const g0=gas(a,dP,T,eta).mg, P={}; for(const o of perms(Object.keys(PARTS))){ let q={...a},was=g0; for(const x of o){ q={...q,[x]:b[x]}; const now=gas(q,dP,T,eta).mg; (P[x]||=[]).push(100*Math.log(now/was)); was=now; } } const tot=100*(gas(b,dP,T,eta).mg/g0-1), f=tot/(100*Math.log(1+tot/100)); return {tot,parts:Object.fromEntries(Object.entries(P).map(([x,v])=>[x,[mean(v)*f,Math.min(...v)*f,Math.max(...v)*f]]))}; }
+const G=g=>rows.filter(r=>r.group==g&&r.gas_lb_ft2_h&&r.draft_front_in); const f=(v,d=1)=>v.toFixed(d);
+if(process.argv[1]?.endsWith('split.mjs')){ const eta=.96, RES={};
+  for(const g of ['B4','B3','B','B1','B2']){ const q=G(g).map(r=>read(r,CHIM[g],eta)); console.log(g.padEnd(3),`share of the jet's push that reaches the gas ${f(mean(q.map(x=>x.eps)),3)} ± ${f(sd(q.map(x=>x.eps)),3)}   loss along the path ${f(1e0*mean(q.map(x=>x.k)),2)} ± ${f(sd(q.map(x=>x.k)),2)} Pa s2/kg2   effective opening ${f(mean(q.map(x=>x.An))/ft2,3)} sq ft (printed ${G(g)[0].nozzle_ft2})`); }
+  const a=config('B',G('B'),CHIM.B,eta), b=config('B1',G('B1').filter(r=>r.nozzle_ft2==.28),CHIM.B1,eta); const VIN={8:[15,4.8,10.2],10:[16.3,4.2,12.1],12:[18,4.5,13.5]};
+  for(const dP of [8,10,12]){ const T=(222+5.6*(dP-3)-32)/1.8+273.15, s=split(a,b,dP,T,eta); RES[dP]=s; console.log(`\ndrop ${dP} lb: ${f(s.tot)} % more gas (Vincent ${VIN[dP][0]}: opening ${VIN[dP][1]}, contour ${VIN[dP][2]})`); for(const x in PARTS) console.log('  ',PARTS[x].padEnd(18),f(s.parts[x][0]).padStart(5),`  (${f(s.parts[x][1])} to ${f(s.parts[x][2])} by the order the changes are made)`); }
+  // how far the answer moves when what we do not know moves: which runs, chimney bores, flare recovery
+  let sd0=7; const rnd=()=>(sd0=(sd0*16807)%2147483647)/2147483647, nrm=()=>Math.sqrt(-2*Math.log(rnd()))*Math.cos(6.2832*rnd()), pick=R=>R.map(()=>R[Math.floor(rnd()*R.length)]), M={tot:[]}; for(let i=0;i<400;i++){ const e=.6+.4*rnd(), c=[17.5+.35*nrm(),24.1+.5*nrm()], c1=[19+.35*nrm(),23.3+.5*nrm()], s=split(config('B',pick(G('B')),c,e),config('B1',pick(G('B1').filter(r=>r.nozzle_ft2==.28)),c1,e),10,540/1.8+0+116,e); M.tot.push(s.tot); for(const x in PARTS) (M[x]||=[]).push(s.parts[x][0]); }
+  const q=(v,p)=>v.sort((a,b)=>a-b)[Math.floor(p*(v.length-1))]; console.log('\n400 shaken sums at 10 lb, 5th, middle, 95th:'); RES.shaken={}; for(const x in M){ RES.shaken[x]=[q(M[x],.05),q(M[x],.5),q(M[x],.95)]; console.log('  ',(PARTS[x]||'all of it').padEnd(18),RES.shaken[x].map(v=>f(v)).join('  ')); }
+  writeFileSync(new URL('split.json',import.meta.url).pathname,JSON.stringify(RES,null,1)); }

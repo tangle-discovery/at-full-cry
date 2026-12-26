@@ -1,0 +1,185 @@
+{
+ "results": [
+  {
+   "id": "valve.lead_full_gear",
+   "value": 0.3033935217830219,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "combination lever 3.5 and 27, lap 1 5/16: published",
+   "note": "both ends the same; hand 0.2941",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.trunnion_x",
+   "value": 54.82419466082606,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "worked out from the eccentric rod; the print has 55",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.trunnion_x_from_lever",
+   "value": 54.986390940477676,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "worked out from the plumb lever, another condition; the print has 55",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.trunnion_z",
+   "value": 18.097085727546464,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "worked out; the print has 18.25",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.die_at_7in_travel",
+   "value": 8.498461274829902,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "the printed slot allows 11.5 less half the die, about 9.2",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.cutoff_full_front",
+   "value": 83.06315691158368,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.cutoff_full_back",
+   "value": 80.23963771399018,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.cutoff_front_50",
+   "value": 51.85394199184085,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.release_front_50",
+   "value": 74.19639632612815,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.compression_front_50",
+   "value": 13.184525835586532,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.cutoff_back_50",
+   "value": 48.149488703700136,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.release_back_50",
+   "value": 71.22385552954024,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.compression_back_50",
+   "value": 11.25164698252205,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.cutoff_front_25",
+   "value": 25.343347613712147,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.release_front_25",
+   "value": 56.02533703342662,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.compression_front_25",
+   "value": 23.06003472888814,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.cutoff_back_25",
+   "value": 24.660834650345443,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.release_back_25",
+   "value": 55.71834295482869,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.compression_back_25",
+   "value": 21.866646863913434,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.two_code_worst_gap",
+   "value": 0.0013179600463875119,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "compression, back, 60 %",
+   "script": "analysis/valvegear_report.py"
+  }
+ ],
+ "data": null
+}

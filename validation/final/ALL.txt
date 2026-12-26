@@ -1,0 +1,18 @@
+subsystem       pieces  kinds  through  floating   saved
+backhead         1,373    607        0         0   01:39:29
+boiler           2,863    194        0         0   01:39:29
+brakes           2,039    529        0         0   01:39:29
+cab              3,658    317        0         6   01:39:29
+cylinders        1,330    187        0         0   01:39:29
+drivers          1,113     74        0         0   01:39:30
+firebox          6,992    198        0         0   01:39:30
+frame            1,122    108        0         0   01:39:30
+frontend         1,782    186        0         0   01:39:30
+mountings        1,299    312        0         0   01:39:30
+rods               384     97        0         0   01:39:30
+smokebox         1,834    271        0         0   01:39:30
+tender           4,616    327        0         0   01:39:30
+tendertrucks     3,139    413        0         0   01:39:31
+trucks             780    186        0         0   01:39:31
+valvegear          920    222        0         0   01:39:31
+all             35,244   4228        0         6   judged 01:41:11 UTC

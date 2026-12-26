@@ -1,0 +1,9 @@
+# Misprints in the bulletin corrected in the run table: run, column, what the page prints, what is used, why.
+# Corrections to held-back runs are in E3sd_heldback_errata.csv (sealed).
+run,col,name,printed,used,why
+3122,202,cutoff_actual_pct,37.1,31.1,the four card readings (cols 268-271) average 31.1 and Table XVI p87 prints 31.1
+3122,210,branch_pipe_temp_F,607.1,609.1,Table II p20 prints 609.1; saturation temperature at the printed branch-pipe pressure plus the printed superheat gives 609
+3122,397,friction_pull_lb,2612,2638,col 394 less col 265 
+3124,220,branch_pipe_psig,186.4,186.0,Table I p19 and Bulletin 23 p37 both print 186.0
+3112,378,ihp_L,781.14,481.14,sum of cols 367 and 368
+3124,382,Btu_per_ihp_h,40383,43083,col 380 x col 248

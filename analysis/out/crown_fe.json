@@ -1,0 +1,111 @@
+{
+ "results": [
+  {
+   "id": "crown_fe.sag_200C",
+   "value": 0.001914654,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "205 psi, 4.5 x 4.35 in bay",
+   "note": "sheet still on its stays",
+   "published": null,
+   "script": "analysis/crown_fe.py"
+  },
+  {
+   "id": "crown_fe.sag_680C",
+   "value": 0.003991414,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "205 psi, 4.5 x 4.35 in bay",
+   "note": "sheet still on its stays",
+   "published": null,
+   "script": "analysis/crown_fe.py"
+  },
+  {
+   "id": "crown_fe.sag_720C",
+   "value": 0.006866965,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "205 psi, 4.5 x 4.35 in bay",
+   "note": "sheet still on its stays",
+   "published": null,
+   "script": "analysis/crown_fe.py"
+  },
+  {
+   "id": "crown_fe.sag_740C",
+   "value": 0.1599013,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "205 psi, 4.5 x 4.35 in bay",
+   "note": "sheet still on its stays",
+   "published": null,
+   "script": "analysis/crown_fe.py"
+  },
+  {
+   "id": "crown_fe.sag_760C",
+   "value": 0.3130878,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "205 psi, 4.5 x 4.35 in bay",
+   "note": "sheet still on its stays",
+   "published": null,
+   "script": "analysis/crown_fe.py"
+  },
+  {
+   "id": "crown_fe.sag_680C_fine",
+   "value": 0.003858629,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "finer mesh",
+   "published": null,
+   "script": "analysis/crown_fe.py"
+  },
+  {
+   "id": "crown_fe.temp_sag_sixteenth",
+   "value": 727.2706605351015,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "",
+   "note": "mid-bay sag 1/16 in, where the bay has folded; hand folding temperature 723 C",
+   "published": null,
+   "script": "analysis/crown_fe.py"
+  }
+ ],
+ "data": {
+  "200": [
+   [
+    205.0,
+    0.001914654
+   ],
+   true
+  ],
+  "680": [
+   [
+    205.0,
+    0.003991414
+   ],
+   true
+  ],
+  "720": [
+   [
+    205.0,
+    0.006866965
+   ],
+   true
+  ],
+  "740": [
+   [
+    205.0,
+    0.1599013
+   ],
+   true
+  ],
+  "760": [
+   [
+    205.0,
+    0.3130878
+   ],
+   true
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+firebox: 5 pairs of pieces share space and no joint is declared (2 kinds). Worst first; place in inches, engine frame. Counted for both owners when the two are of different files.
+Mend the shape. If it really is a joint, tell the owner of joints.json what kind.
+
+  1. firebox/staybolt  <->  firebox/throat sheet  (2 places)
+     0.257 cu in, 8 % of the smaller, 0.160 in thick, at [-86.7, 44.1, 111.9]; as a stay: not round about the axis: 0.23 in off, shank radius 0.38; it grazes an edge or misses its hole
+     firebox/staybolt#906 | throat sheet#0, firebox/staybolt#905 | throat sheet#0
+  2. firebox/combustion chamber sheet  <->  firebox/staybolt, painted head  (3 places)
+     0.048 cu in, 1 % of the smaller, 0.098 in thick, at [-113.9, 12.1, 84.9]; as a stay: not round about the axis: 0.24 in off, shank radius 0.38; it grazes an edge or misses its hole
+     firebox/combustion chamber sheet#0 | staybolt, painted head#595, firebox/combustion chamber sheet#0 | staybolt, painted head#594, firebox/combustion chamber sheet#0 | staybolt, painted head#691

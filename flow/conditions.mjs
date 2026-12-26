@@ -1,0 +1,5 @@
+// smokebox gas temperature at the plant's test points, which Vincent's table does not print: taken from physics/boiler.mjs at the plant's own gas flow and coal. node flow/conditions.mjs -> flow/conditions.json
+import {writeFileSync} from 'fs'; import {rows} from '../validation/vincent.mjs'; import {gas,geometry} from '../physics/boiler.mjs'; import {K4S,L1S,CAL} from '../physics/params.mjs'; import * as S from '../physics/steam.mjs';
+const o={}; for(const r of rows){ if(!r.gas_lb_ft2_h||!['B','B3','B4'].includes(r.group)) continue; const P=r.class=='L1s'?L1S:K4S, X=geometry(P), mg=r.gas_lb_ft2_h*P.grate*S.lb/3600, mc=(r.coal_lb_ft2_h||60)*P.grate*S.lb/3600, ms=r.evap_lb_h*S.lb/3600;
+  let lo=mg*.7,hi=mg; for(let i=0;i<30;i++){ const m=(lo+hi)/2; if(gas(P,CAL,X,m,mc,ms,219*S.psi).mg<mg) lo=m; else hi=m; } const g=gas(P,CAL,X,lo,mc,ms,219*S.psi); o[r.test]={Tsb:+g.Tsb.toFixed(1),mg:+mg.toFixed(3),ms:+(r.exhaust_steam_lb_h*S.lb/3600).toFixed(3)}; }
+writeFileSync(new URL('conditions.json',import.meta.url).pathname,JSON.stringify(o)); console.log(o);

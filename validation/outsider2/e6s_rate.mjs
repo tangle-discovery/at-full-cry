@@ -1,0 +1,6 @@
+// The thirty E6s runs recomputed with today's code: steam per horsepower hour, the figure a motive power man would ask for. node validation/outsider2/e6s_rate.mjs
+import {csv,one} from '../e6s_engine.mjs';
+const st=a=>{const m=a.reduce((s,v)=>s+v,0)/a.length,w=a.reduce((x,y)=>Math.abs(y)>Math.abs(x)?y:x);return `${(100*m).toFixed(1)} ± ${(100*Math.sqrt(a.reduce((s,v)=>s+(v-m)**2,0)/a.length)).toFixed(1)} %, worst ${(100*w).toFixed(1)}`;};
+const R=csv('E6s_bulletin27_runs.csv').filter(r=>r.superheat_F&&r.ihp).map(r=>{const o=one(r);return {t:r.test,rpm:r.rpm,cut:r.cutoff_pct,ihp:r.ihp,p:o.ihp/r.ihp-1,s:r.steam_to_engines_lb_h?o.steamLbh/r.steam_to_engines_lb_h-1:null,rate:r.steam_to_engines_lb_h?(o.steamLbh/o.ihp)/(r.steam_to_engines_lb_h/r.ihp)-1:null};});
+for(const [n,f] of [['all',()=>1],['cut-off under 30 %',r=>r.cut<30],['30 % and over',r=>r.cut>=30],['under 25 %',r=>r.cut<25]]){ const q=R.filter(f); console.log(`${n.padEnd(20)} n ${q.length} power ${st(q.map(r=>r.p))} | steam ${st(q.filter(r=>r.s!=null).map(r=>r.s))} | steam per ihp h ${st(q.filter(r=>r.rate!=null).map(r=>r.rate))}`); }
+for(const r of R.sort((a,b)=>b.p-a.p).slice(0,5)) console.log(r.t,r.rpm,'rpm',r.cut+'%',r.ihp,'ihp, ours',(100*r.p).toFixed(1)+' %','steam',(100*r.s).toFixed(1)+' %');

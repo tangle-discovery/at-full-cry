@@ -1,0 +1,21 @@
+The part files the final pictures and the page were made from: copied from dense/out at 06:40 UTC on 2026-12-24 (freeze.sh).
+They are not kept in the repository; the scripts in this folder write them. Time of this list, checksums (md5) and total size:
+
+Thu Dec 24 06:42:57 UTC 2026
+3675e5c1e43623fe478b4f4ef9f50af2  backhead.npz
+65747d85eed26937fce8ae2ac916fba9  boiler.npz
+15c49106471c9793aff3293cf2657ffc  brakes.npz
+7aa0d5e2eb7121178aee25c756bd90b4  cab.npz
+906b2ebe7fd93acd5506a37826f9546e  cylinders.npz
+540470bb510b4544649062a38b8a710e  drivers.npz
+e43416d51172b1c0fca084dd9bfbc613  firebox.npz
+9319d626cefe212b3904a195992fa424  frame.npz
+5e9d1275c5b1a6ab6e731995abf71731  frontend.npz
+9c91933be73cb0dc516d701f939677d6  mountings.npz
+7543c71782996816ed3482a1f20ed421  rods.npz
+4533a656511995daf2bc04ba018ffe9d  smokebox.npz
+f508b89a5c0a8fce734062997fa7410c  tender.npz
+b463b3dd3abedb92983a3a29c0d66da0  tendertrucks.npz
+ee17a36ac941de753f2cea0546490d26  trucks.npz
+b984a5ef86f8c433b182d8f76d7eb251  valvegear.npz
+76M	.

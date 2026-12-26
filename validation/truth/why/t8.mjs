@@ -1,0 +1,6 @@
+// how much of the steam's push on one piston gets out at the rail, through one turn (one side, even speed)
+import {ENGINE,CAL} from './m/physics/params.mjs'; import {Engine,rpmOf} from './m/physics/engine.mjs'; import * as S from './m/physics/steam.mjs';
+console.log('by geometry alone, mean over the stroke: 2 x 28 / (pi x 80) =',(56/Math.PI/80).toFixed(3));
+for(const [mph,cut] of [[43,25],[43,45],[43,60],[47.3,50]]){ const e=new Engine(ENGINE,CAL); e.setCutoff(cut); const p=202*S.psi+S.ATM, r=e.cycle(rpmOf(mph,80),{p,T:S.Tsat(p)+95,K:CAL.kPipe,open:1},S.ATM-2500,14,720), c=r.card, n=c.length, lam=14/129;
+ let G=0,dx=0,Gx=0,P=0,hi=0,mx=0,lo=1e9,top=-1e9; c.forEach((q,i)=>{ const th=(i+.5)/n*2*Math.PI, g=((q[1]-S.ATM)*e.Af-(q[2]-S.ATM)*e.Ab)/4.448, sn=Math.sin(th)*lam, k=14*(Math.sin(th)+Math.cos(th)*sn/Math.sqrt(1-sn*sn)), t=g*k/40; G+=Math.abs(g)/n; Gx+=Math.abs(g)*Math.abs(k); dx+=Math.abs(k); P+=t/n; hi=Math.max(hi,Math.abs(k)/40); mx=Math.max(mx,Math.abs(g)); lo=Math.min(lo,t); top=Math.max(top,t); });
+ console.log(mph,'mph',cut,'%: push on one piston, mean over the turn',G.toFixed(0),', over the stroke',(Gx/dx).toFixed(0),', most',mx.toFixed(0),'lb; pull of this side mean',P.toFixed(0),'(least',lo.toFixed(0),'most',top.toFixed(0)+'); share: mean/mean',(P/G*100).toFixed(0),'% , by the moment 0 to',(hi*100).toFixed(0),'%'); }

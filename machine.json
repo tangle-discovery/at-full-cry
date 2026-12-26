@@ -1,0 +1,1027 @@
+{
+ "_note": "Single source of truth. Units: inches, pounds, psi unless the key says otherwise. tag: P published, M measured from a print, C computed, A assumed. Key S names the source in sources/SOURCES.md.",
+ "class": "K4s",
+ "road": "Pennsylvania Railroad",
+ "number": 1737,
+ "year": 1914,
+ "cylinder": {
+  "bore": 27,
+  "stroke": 28,
+  "rod_d": 4.5,
+  "tail_rod_d": 3.5,
+  "clearance_frac": {
+   "v": 0.083,
+   "tag": "C",
+   "S": "L1s No. 1165 measured 7.7 % (Bulletin 30 Table I); same bore and valve, scaled to a 28 in stroke. E6s No. 51 printed 10.4 %",
+   "settle": "Altoona Bulletin 29"
+  },
+  "S": "RAG1914-07 p346-347"
+ },
+ "wheels": {
+  "driver_d": 80,
+  "driver_spacing": 83,
+  "main_driver_index": 2,
+  "truck_d": 36,
+  "trailer_d": 50,
+  "tender_d": 36,
+  "engine_wheelbase": 434,
+  "tag": "P (engine_wheelbase, spacing)",
+  "S": "RAG1914-07 p346-347; RAG1915-03 p115"
+ },
+ "rods": {
+  "main_len": 129,
+  "crank_r": 14,
+  "side_len": 83,
+  "knuckle_from_main": 14.5,
+  "S": "RAG1915-03 p114-115"
+ },
+ "valve": {
+  "type": "inside-admission piston",
+  "dia": 12,
+  "max_travel": 7,
+  "lap": 1.3125,
+  "lead": {
+   "v": 0.27,
+   "tag": "C",
+   "why": "follows from the printed levers and slot arc; .26 to .33 through the gear"
+  },
+  "exhaust_clearance": {
+   "v": 0.3125,
+   "tag": "C",
+   "why": "3 in valve face less 1 5/16 lap less 2 in port; hangs on the port width"
+  },
+  "port_width": {
+   "v": 2.09375,
+   "front": 2.125,
+   "back": 2.0625,
+   "tag": "P",
+   "S": "Engineering, 4 Aug and 15 Sept 1916: 2 1/8 and 2 1/16 in; v is the mean; which end has the wider one is not said, front is assumed"
+  }
+ },
+ "gear_E6s_print": {
+  "_": "RAG1914-02 p68, dimensioned E6s arrangement; the K4s gear is stated to be similar",
+  "ecc_circle_d": 14,
+  "ecc_rod": 55,
+  "radius_bar": 91.78125,
+  "link_foot_r": 16.5,
+  "comb_lever_lower": 24,
+  "union_link": 13.125,
+  "lift_arm": 18.5,
+  "lift_link": 13.1875,
+  "reach_arm": 23.5
+ },
+ "boiler": {
+  "pressure": 205,
+  "grate_ft2": 70,
+  "firebox_len": 126,
+  "firebox_w": 80,
+  "tubes_n": 237,
+  "tube_od": 2.25,
+  "tube_wall": 0.125,
+  "flues_n": 40,
+  "flue_od": 5.5,
+  "flue_wall": 0.148,
+  "walls_note": "tube_wall and flue_wall are borrowed, not printed for the K4s: .125 and .148 are printed for the E6s (Railway Age Gazette, Mech. Ed., Feb 1914 p. 69) and for the E3sd (Bulletin 11 p. 126), same road, smaller tubes. The gas area through the boiler rests on them.",
+  "tube_len": 228,
+  "hs_tubes_ft2": 3746.8,
+  "hs_firebox_ft2": 288.6,
+  "hs_superheater_ft2": 1153.9,
+  "front_course_id": 76.625,
+  "front_course_od": [81.9375, 78.5],
+  "dome_course_od": 89,
+  "centre_above_rail": 121,
+  "ashpan_air_ft2": 7.8,
+  "S": "RAG1914-07 p344-347; RME1917-06 p329"
+ },
+ "front_end": {
+  "nozzle_area_in2": 38.19,
+  "nozzle_equiv_d": 7,
+  "nozzle_projections": 4,
+  "stack_top_d": 24,
+  "stack_choke_d": 17,
+  "stack_len": 70,
+  "nozzle_to_stack_bottom": 13.5,
+  "smokebox_id": 80.5,
+  "S": "RAG1915-04; RME1917-06 p328",
+  "stack_top_above_rail": {
+   "v": 180,
+   "tag": "M",
+   "S": "RAG1914-07 p344 prints 15 ft 0 in for the L1s; taken for the K4s as the same road clearance"
+  }
+ },
+ "weights": {
+  "engine_working": 308890,
+  "on_drivers": 201830,
+  "by_axle_group": {"engine_truck": 53640, "driver_1": 67550, "driver_2": 67630, "driver_3": 66650, "trailing": 53420, "S": "Engineering, 4 Aug 1916, p. 99"},
+  "engine_working_1914": 305000,
+  "on_drivers_1914": 200000,
+  "tender_loaded": 158000,
+  "engine_tender": 463000,
+  "recip": {
+   "piston_rod_xhd": 520,
+   "xhd_etc": 480,
+   "lap_lead_conn": 11,
+   "main_rod_front": 365,
+   "main_rod_back": 565
+  },
+  "recip_balanced_frac": 0.6,
+  "S": "RAG1914-07 p347; RAG1915-03 p111 (Table VI; verify)"
+ },
+ "tender": {
+  "water_gal": 7000,
+  "coal_tons": 12.5,
+  "wheel_d": 36
+ },
+ "gear_K4s": {
+  "_": "copied from physics/valvegear.mjs, which owns these numbers; inches from the main axle, x forward, z up. trX, shaftX, valveX are derived there and in cad/src/gear.py",
+  "cylZ": 1,
+  "ecc": 7.5,
+  "eccRod": 53,
+  "trX": 55.0,
+  "trZ": 18.25,
+  "foot": 18.25,
+  "footOff": 4.86,
+  "footOff_note": "derived, not printed: 6 1/2 in from the foot to the curve of the slot, read square to the slot, on the 18 1/4 arc (RAG1915-04 p164)",
+  "bar": 88.875,
+  "lapArm": 3.5,
+  "valveArm": 27,
+  "valveZ": 27,
+  "union": 14.03125,
+  "liftAt": 14,
+  "liftLink": 13,
+  "liftArm": 18.4375,
+  "reachArm": 22,
+  "shaftZ": 33,
+  "shaftBack": 5.0,
+  "slotUp": 10.375,
+  "slotDn": 11.5,
+  "dieHalf": 2.5,
+  "fullFwd": -8.27,
+  "S": "RAG1915-04 p164 fig 16; Engineering, 29 Sept 1916, plate XXVI, figs. 168 to 171 (K4s)",
+  "tag": "P; ecc trX trZ shaftZ shaftBack liftArm reachArm P since 24 Dec 2026, were from the E6s; dieHalf A, not printed; fullFwd is an INPUT: the die height set so that the valve travels the published 7 in, no print gives the stop (the end of the slot would give 7.43); same as fullFwd in physics/valvegear.mjs"
+ },
+ "layout_K4s": {
+  "_": "plan and elevation positions, inches, main axle origin in x, rail in z",
+  "cyl_x": {
+   "v": 184,
+   "tag": "C",
+   "why": "main rod 129 + crosshead 16.375-9.75 + piston rod B 49.625 - 3 + rim/2 = 183.9; same 8 ft 5 in from the front driver as the E6s print"
+  },
+  "cyl_y": {
+   "v": 44.5,
+   "tag": "P",
+   "S": "Engineering, 4 Aug 1916, p. 98 fig. 4 and p. 99 table: cylinders 7 ft 5 in apart; Engineering, 29 Sept 1916, plate XXVI, figs. 168 to 171 (K4s): 3 ft 8 1/2"
+  },
+  "valve_outboard": {
+   "v": 6,
+   "tag": "P",
+   "S": "Engineering, 29 Sept 1916, plate XXVI, figs. 168 to 171 (K4s), fig. 171"
+  },
+  "gear_outboard": {
+   "v": 1.25,
+   "tag": "P",
+   "S": "Engineering, 29 Sept 1916, plate XXVI, figs. 168 to 171 (K4s): link 4 ft 3 3/4 from the middle; RAG1915-04 p164 radius bar offset"
+  },
+  "siderod_y": {
+   "v": 38,
+   "tag": "P",
+   "S": "Engineering, 29 Sept 1916, plate XXVI, figs. 168 to 171 (K4s), fig. 170: 3 ft 2 in"
+  },
+  "truck_x": {
+   "v": [
+    225,
+    143
+   ],
+   "tag": "P",
+   "S": "Engineering, 4 Aug 1916, p. 98 fig. 2: 6 ft 10 in apart about the cylinder centre"
+  },
+  "trailer_x": {
+   "v": -209,
+   "tag": "P",
+   "S": "Engineering, 4 Aug 1916, p. 98 fig. 2: 10 ft 6 in behind the third driver"
+  },
+  "smokebox_axis_drop": {
+   "v": 3.3125,
+   "tag": "P",
+   "S": "RAG1914-07 p344"
+  },
+  "frame_y": {
+   "v": [
+    18,
+    24
+   ],
+   "tag": "P",
+   "S": "RAG1914-07 p343, p347: 6 in frames"
+  },
+  "union_outboard": {
+   "v": 1.5,
+   "tag": "P",
+   "S": "RAG1915-04 p164 no. 7"
+  }
+ },
+ "boiler_K4s": {
+  "_": "RAG1914-07 p344 longitudinal section; x from the stack centre, z from the dome-course axis",
+  "S": "RAG1914-07 p344-345",
+  "tag": "P",
+  "stack_to_front_tubesheet": 36,
+  "stack_to_smokebox_front": 39.5,
+  "dome_from_back_tubesheet": 44,
+  "roof_front_from_dome": 45.8125,
+  "roof_len": 156.9375,
+  "backhead_slope": 23,
+  "roof_back_z": 38.25,
+  "roof_front_z": 44.5,
+  "ring_back_z": -52,
+  "ring_front_z": -64,
+  "ring_len": 136.375,
+  "crown_back_z": 14.625,
+  "crown_front_z": 20.75,
+  "roof_R": 192,
+  "crown_R": 168,
+  "dome_course_len": 81.5,
+  "second_course_len": 82,
+  "third_course_len": 82,
+  "second_front_od": 81.9375,
+  "plate_dome": 1.0,
+  "plate_barrel": 0.9375,
+  "plate_smokebox": 0.75,
+  "wrapper": 0.375,
+  "side_sheet": 0.3125,
+  "crown_sheet": 0.375,
+  "back_tubesheet": 0.5,
+  "front_tubesheet": 0.5,
+  "water_space": 5,
+  "side_half_width_top": 41,
+  "dome_h": {
+   "v": 8.5,
+   "tag": "M"
+  },
+  "dome_d": {
+   "v": 31,
+   "tag": "M"
+  },
+  "lagging": {
+   "v": 1.75,
+   "tag": "A",
+   "why": "jacket thickness not printed"
+  },
+  "flue_cols": [
+   3.3125,
+   9.9375,
+   16.5625,
+   23.1875
+  ],
+  "flue_rows": [
+   16,
+   9.5,
+   3,
+   -3.5,
+   -10
+  ],
+  "dry_pipe_z": 29,
+  "dry_pipe_id": 8.5,
+  "tubes_half": {
+   "v": [
+    [
+     4.72,
+     20.44
+    ],
+    [
+     7.86,
+     20.18
+    ],
+    [
+     13.1,
+     19.47
+    ],
+    [
+     0.0,
+     19.36
+    ],
+    [
+     19.62,
+     19.31
+    ],
+    [
+     27.48,
+     19.16
+    ],
+    [
+     29.94,
+     17.67
+    ],
+    [
+     27.48,
+     16.18
+    ],
+    [
+     29.94,
+     14.79
+    ],
+    [
+     27.48,
+     13.25
+    ],
+    [
+     32.56,
+     13.25
+    ],
+    [
+     0.0,
+     12.89
+    ],
+    [
+     6.57,
+     12.84
+    ],
+    [
+     13.1,
+     12.84
+    ],
+    [
+     19.72,
+     12.79
+    ],
+    [
+     29.94,
+     11.81
+    ],
+    [
+     27.48,
+     10.38
+    ],
+    [
+     32.51,
+     10.38
+    ],
+    [
+     29.94,
+     8.88
+    ],
+    [
+     32.51,
+     7.45
+    ],
+    [
+     27.48,
+     7.4
+    ],
+    [
+     0.0,
+     6.42
+    ],
+    [
+     6.63,
+     6.32
+    ],
+    [
+     19.67,
+     6.32
+    ],
+    [
+     13.05,
+     6.27
+    ],
+    [
+     29.84,
+     5.86
+    ],
+    [
+     27.48,
+     4.47
+    ],
+    [
+     32.46,
+     4.42
+    ],
+    [
+     35.03,
+     2.98
+    ],
+    [
+     29.94,
+     2.93
+    ],
+    [
+     27.48,
+     1.59
+    ],
+    [
+     32.51,
+     1.49
+    ],
+    [
+     30.0,
+     0.05
+    ],
+    [
+     35.03,
+     0.0
+    ],
+    [
+     6.63,
+     -0.1
+    ],
+    [
+     0.0,
+     -0.15
+    ],
+    [
+     13.05,
+     -0.15
+    ],
+    [
+     19.57,
+     -0.2
+    ],
+    [
+     32.67,
+     -1.28
+    ],
+    [
+     27.53,
+     -1.39
+    ],
+    [
+     29.94,
+     -2.88
+    ],
+    [
+     34.93,
+     -2.88
+    ],
+    [
+     27.48,
+     -4.42
+    ],
+    [
+     32.46,
+     -4.42
+    ],
+    [
+     30.1,
+     -5.75
+    ],
+    [
+     0.0,
+     -6.63
+    ],
+    [
+     6.57,
+     -6.68
+    ],
+    [
+     13.1,
+     -6.78
+    ],
+    [
+     19.67,
+     -6.78
+    ],
+    [
+     27.53,
+     -7.24
+    ],
+    [
+     32.46,
+     -7.34
+    ],
+    [
+     29.84,
+     -8.73
+    ],
+    [
+     32.51,
+     -10.22
+    ],
+    [
+     27.53,
+     -10.27
+    ],
+    [
+     30.0,
+     -11.76
+    ],
+    [
+     32.56,
+     -13.2
+    ],
+    [
+     27.53,
+     -13.25
+    ],
+    [
+     4.98,
+     -14.59
+    ],
+    [
+     19.93,
+     -14.64
+    ],
+    [
+     24.96,
+     -14.64
+    ],
+    [
+     9.96,
+     -14.69
+    ],
+    [
+     14.59,
+     -14.69
+    ],
+    [
+     0.0,
+     -14.74
+    ],
+    [
+     29.94,
+     -14.74
+    ],
+    [
+     12.28,
+     -16.08
+    ],
+    [
+     7.5,
+     -16.13
+    ],
+    [
+     2.52,
+     -16.18
+    ],
+    [
+     27.43,
+     -16.18
+    ],
+    [
+     17.26,
+     -16.23
+    ],
+    [
+     22.39,
+     -16.23
+    ],
+    [
+     9.81,
+     -17.51
+    ],
+    [
+     4.93,
+     -17.57
+    ],
+    [
+     14.95,
+     -17.62
+    ],
+    [
+     19.77,
+     -17.62
+    ],
+    [
+     0.0,
+     -17.72
+    ],
+    [
+     24.91,
+     -17.72
+    ],
+    [
+     29.94,
+     -17.72
+    ],
+    [
+     7.24,
+     -19.0
+    ],
+    [
+     12.43,
+     -19.0
+    ],
+    [
+     2.46,
+     -19.05
+    ],
+    [
+     17.46,
+     -19.05
+    ],
+    [
+     22.19,
+     -19.16
+    ],
+    [
+     27.48,
+     -19.16
+    ],
+    [
+     0.0,
+     -20.39
+    ],
+    [
+     4.78,
+     -20.39
+    ],
+    [
+     9.81,
+     -20.54
+    ],
+    [
+     14.89,
+     -20.6
+    ],
+    [
+     20.03,
+     -20.6
+    ],
+    [
+     24.76,
+     -20.8
+    ],
+    [
+     2.31,
+     -21.88
+    ],
+    [
+     12.48,
+     -21.98
+    ],
+    [
+     22.45,
+     -21.98
+    ],
+    [
+     7.55,
+     -22.03
+    ],
+    [
+     17.41,
+     -22.03
+    ],
+    [
+     27.38,
+     -22.19
+    ],
+    [
+     0.0,
+     -23.37
+    ],
+    [
+     5.03,
+     -23.42
+    ],
+    [
+     10.02,
+     -23.47
+    ],
+    [
+     19.93,
+     -23.47
+    ],
+    [
+     25.01,
+     -23.52
+    ],
+    [
+     14.89,
+     -23.57
+    ],
+    [
+     2.62,
+     -24.86
+    ],
+    [
+     12.43,
+     -24.91
+    ],
+    [
+     7.4,
+     -24.96
+    ],
+    [
+     22.6,
+     -24.96
+    ],
+    [
+     17.36,
+     -25.01
+    ],
+    [
+     5.19,
+     -26.3
+    ],
+    [
+     10.02,
+     -26.4
+    ],
+    [
+     0.0,
+     -26.45
+    ],
+    [
+     15.0,
+     -26.45
+    ],
+    [
+     19.98,
+     -26.45
+    ],
+    [
+     7.76,
+     -27.79
+    ],
+    [
+     12.38,
+     -27.79
+    ],
+    [
+     2.46,
+     -27.84
+    ],
+    [
+     17.57,
+     -27.94
+    ],
+    [
+     10.22,
+     -29.17
+    ],
+    [
+     0.0,
+     -29.33
+    ],
+    [
+     19.98,
+     -29.43
+    ],
+    [
+     4.78,
+     -29.48
+    ],
+    [
+     15.1,
+     -29.48
+    ],
+    [
+     12.69,
+     -30.66
+    ],
+    [
+     7.45,
+     -30.82
+    ],
+    [
+     17.62,
+     -30.82
+    ],
+    [
+     2.46,
+     -30.87
+    ]
+   ],
+   "tag": "M",
+   "why": "every small tube of the printed front tube sheet found by circle detection on p345, mirror-averaged, +/-0.15 in; 237 exactly; centres [across, up] on one side and the centreline"
+  },
+  "axis_height_note": "RAG1914-07 p348 prints 10 ft 1 in for the K4s, P. The axis is the dome course: the same table's L1s figure, 9 ft 9 in, is drawn to that axis on p344",
+  "throat_outer": {
+   "v": [
+    -2.4,
+    -9.2,
+    1.17
+   ],
+   "tag": "M",
+   "S": "RAG1914-07 p344 longitudinal section, scaled from the printed 29 in; a point on the flange line from the back tube sheet and the axis, and its slope"
+  },
+  "throat_inner": {
+   "v": [
+    -8.3,
+    -5.0,
+    1.18
+   ],
+   "tag": "M",
+   "S": "RAG1914-07 p344 longitudinal section, scaled from the printed 29 in; the same for the fire side"
+  },
+  "chamber_floor": {
+   "v": 35.75,
+   "tag": "P",
+   "S": "RAG1914-07 p344, below the axis"
+  },
+  "chamber_R": {
+   "v": 39,
+   "tag": "M",
+   "S": "RAG1914-07 p345 cross section: round below the axis, flat floor"
+  },
+  "chamber_drop": {
+   "v": 1,
+   "tag": "A",
+   "S": "centre of that circle below the axis, so that every tube on p345 lands inside it"
+  }
+ },
+ "cylinder_K4s": {
+  "_": "RAG1914-07 p346, the L1s casting shortened by the 2 in stroke difference",
+  "S": "RAG1914-07 p346",
+  "tag": "P",
+  "bushing": 0.75,
+  "wall": 1.375,
+  "face_to_centre": 20,
+  "wall_note": "wall and face_to_centre are not printed; scaled about 1.45, and 21 shortened by us",
+  "counterbore": 27.5,
+  "head_bolts": 24,
+  "head_bolt_circle": 30.25,
+  "head_flange_d": 32.5,
+  "valve_bush_id": 12,
+  "valve_bush_od": 13.25,
+  "steam_chest_half": 7,
+  "port_from_centre": {
+   "v": 12.75,
+   "tag": "P",
+   "why": "cylinder section: 7+4.5+1.25"
+  },
+  "port_w": 2.75,
+  "chest_half_len": 26.6,
+  "saddle_half": 20,
+  "exhaust_from_centre": 17.5
+ },
+ "rods_K4s": {
+  "_": "RAG1915-03 p114-115 figs 11, 12",
+  "S": "RAG1915-03",
+  "tag": "P",
+  "main_depth_back": 8.25,
+  "main_depth_front": 7.75,
+  "main_flange_w": 3.625,
+  "main_flange_t_back": 1.375,
+  "main_flange_t_front": 1.125,
+  "main_web": 0.4375,
+  "main_pin_d": 8,
+  "main_pin_l": 6.96875,
+  "wrist_pin_d": 5.5,
+  "side_depth": 7,
+  "side_flange_w": 3.5,
+  "side_flange_t": 0.75,
+  "side_web": 0.375,
+  "side_pin_d": 6,
+  "side_pin_l": 4.71875,
+  "side_main_d": 9,
+  "side_main_l": 5.96875,
+  "side_main_pin_l": 6,
+  "side_end_pin_l": 4.75,
+  "main_rod_pin_l": 7,
+  "eye_end_d": 11,
+  "eye_main_d": 14.75,
+  "eye_knuckle_d": 13,
+  "side_eye_w": 4,
+  "knuckle_gap": 2.0625,
+  "knuckle_pin_big": 7.34375,
+  "knuckle_bush_od": {
+   "v": 8.5,
+   "tag": "P",
+   "S": "RAG1915-03 p115 fig 12",
+   "note": "6 1/2 in radius outside and 2 1/4 in of metal round the bush"
+  }
+ },
+ "piston_K4s": {
+  "_": "RAG1915-03 p113 figs 8, 9",
+  "S": "RAG1915-03",
+  "tag": "P",
+  "d": 26.8125,
+  "rim_w": 3.25,
+  "rim_t": 1.25,
+  "web_t_rim": 0.6875,
+  "web_t_hub": 1.0,
+  "hub_d": 7.5,
+  "hub_len": 4.5,
+  "hub_from_face": 3,
+  "fit_d": 4.75,
+  "ring_w": 0.8125,
+  "ring_depth": 0.6875,
+  "rod_A": 105.75,
+  "rod_B": 49.625,
+  "rod_bore": 2.5,
+  "tail_d": 3.5,
+  "collar_d": 5.75
+ },
+ "crosshead_K4s": {
+  "_": "RAG1915-03 p114 fig 10",
+  "S": "RAG1915-03",
+  "tag": "P",
+  "shoe_len": 24,
+  "shoe_w": 12,
+  "shoe_t": 1.375,
+  "shoe_top": 10.5,
+  "body_w": 10.5,
+  "cheek_t": 2.125,
+  "mouth": 5.5,
+  "eye_r": 5.5,
+  "neck_len": 16.375,
+  "neck_d": 8.5,
+  "collar_d": 11,
+  "collar_t": 3
+ },
+ "valve_K4s": {
+  "_": "RAG1915-04 p164 fig 15",
+  "S": "RAG1915-04",
+  "tag": "P",
+  "len_over_rings": 30,
+  "len_over_all": 30.75,
+  "len_between_rings": 24,
+  "body_id": 5.5,
+  "body_t": 0.148,
+  "follower_d": 11.625,
+  "ring_w": 0.5,
+  "land": 2,
+  "seat_d": 9.75,
+  "hub_l": 2.5,
+  "stem_d": 2.015625
+ },
+ "nozzle_K4s": {
+  "S": "RAG1915-04; RME1917-06 p328; RAG1914-07 p346",
+  "height": 20,
+  "base_z_below_axis": {
+   "v": 40.25,
+   "tag": "C"
+  },
+  "projection": {
+   "v": "internal",
+   "tag": "P"
+  }
+ },
+ "wheels_K4s": {
+  "_": "tyre thickness from p348 (4 in; the L1s has 3.5); spokes counted on the p343 photograph",
+  "tyre_t": {
+   "v": 4,
+   "tag": "P",
+   "S": "RAG1914-07 p348, K4s column"
+  },
+  "left_ahead": {
+   "v": 90,
+   "unit": "deg",
+   "tag": "A",
+   "S": "Flanders, Locomotive Building, Part II, Wheels, Axles and Driving Boxes (Machinery's Reference Series No. 80, 1911), on the quartering machine at the Juniata shop: 'Engines are now made with the left side leading as standard practice, but some of the older designs ... call for the right side leading.' Shop practice three years before No. 1737; no K4s print or photograph seen says which. Degrees the left crank stands ahead of the right, running forward; -90 makes the right lead"
+  },
+  "tyre_w": {
+   "v": 5.5,
+   "tag": "P"
+  },
+  "back_to_back": {
+   "v": 53.375,
+   "tag": "P"
+  },
+  "flange": {
+   "v": 1.125,
+   "tag": "A"
+  },
+  "spokes": {
+   "v": 17,
+   "tag": "M"
+  },
+  "hub_d": {
+   "v": 15,
+   "tag": "M"
+  },
+  "axle_d": {
+   "v": 11,
+   "tag": "P"
+  },
+  "axle_bore": {
+   "v": 3,
+   "tag": "P"
+  },
+  "truck_journal_d": {
+   "v": 6.5,
+   "tag": "A"
+  }
+ },
+ "tender_K4s": {
+  "_": "belongs to the thin model in cad/ only; scaled from the p343 photograph, +/-4 in. The dense machine takes its tender from dense/layout.py (printed: truck wheelbase 77 in, truck centres 212 in, trailing axle to first tender axle 139 in)",
+  "tag": "M",
+  "S": "RAG1914-07 p343",
+  "front_axle_gap": {
+   "v": 136,
+   "tag": "C",
+   "why": "862 in engine+tender wheelbase - 434 - tender wheelbase"
+  },
+  "truck_wb": {
+   "v": 66,
+   "tag": "M"
+  },
+  "truck_centres": {
+   "v": 226,
+   "tag": "M"
+  },
+  "tank_len": 320,
+  "tank_w": 120,
+  "tank_h": 64,
+  "deck_z": 44
+ },
+  "trim_K4s": {
+    "_": "front end and mountings scaled from the side photograph, +/-2 in lengthwise and in height at the front, +/-4 in at the cab; widths are assumed, no front view is printed",
+    "S": "RAG1914-07 p343",
+    "tag": "M",
+    "deck_x0": 213.4, "deck_z": 51.4, "deck_edge": 3.4,
+    "deck_w": {"v": 104, "tag": "A", "why": "clears the tail-rod tubes at 44 in and stays inside the cylinders"},
+    "beam_x0": 258, "beam_x1": 268,
+    "beam_w": {"v": 76, "tag": "A", "why": "the photograph shows the tail-rod tube in front of a dark recess, so the beam ends inside the tubes"},
+    "pilot_x0": 262, "pilot_x1": 296, "pilot_z0": 6.4, "step_z": 14.4, "front_step_z": 65.8, "blower_x": 147,
+    "firebox_band_x": {"v": [-167, -122], "tag": "M", "why": "two faint upright lines on the Belpaire jacket"}
+  }
+}

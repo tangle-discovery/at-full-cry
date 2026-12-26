@@ -1,0 +1,458 @@
+[
+ {
+  "id": "pilot_parts.draft_spring_1",
+  "shop": "machine shop",
+  "title": "Put a draft spring together (front pair, left)",
+  "do": "The small coil goes into the large one, the spool into the small.",
+  "after": [],
+  "bench": "draft spring 1",
+  "add": [
+   "frontend/draft spring, outer coil#0",
+   "frontend/draft spring, inner coil#0",
+   "frontend/draft spring spool#0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "pilot_parts.draft_spring_2",
+  "shop": "machine shop",
+  "title": "Put a draft spring together (front pair, right)",
+  "do": "The small coil goes into the large one, the spool into the small.",
+  "after": [],
+  "bench": "draft spring 2",
+  "add": [
+   "frontend/draft spring, outer coil#1",
+   "frontend/draft spring, inner coil#1",
+   "frontend/draft spring spool#1"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "pilot_parts.draft_spring_3",
+  "shop": "machine shop",
+  "title": "Put a draft spring together (rear pair, left)",
+  "do": "The small coil goes into the large one, the spool into the small.",
+  "after": [],
+  "bench": "draft spring 3",
+  "add": [
+   "frontend/draft spring, outer coil#2",
+   "frontend/draft spring, inner coil#2",
+   "frontend/draft spring spool#2"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "pilot_parts.draft_spring_4",
+  "shop": "machine shop",
+  "title": "Put a draft spring together (rear pair, right)",
+  "do": "The small coil goes into the large one, the spool into the small.",
+  "after": [],
+  "bench": "draft spring 4",
+  "add": [
+   "frontend/draft spring, outer coil#3",
+   "frontend/draft spring, inner coil#3",
+   "frontend/draft spring spool#3"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "pilot_parts.draft_gear",
+  "shop": "machine shop",
+  "title": "Put the draft gear in its yoke",
+  "do": "Followers and springs are pushed in from the side, the springs pressed short.",
+  "after": [],
+  "bench": "draft gear",
+  "add": [
+   "frontend/coupler yoke#0",
+   "frontend/rear follower#0",
+   "bench:draft spring 3",
+   "bench:draft spring 4",
+   "frontend/middle follower#0",
+   "bench:draft spring 1",
+   "bench:draft spring 2",
+   "frontend/front follower with buffing shoe#0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "pilot_parts.lock",
+  "shop": "machine shop",
+  "title": "Pin the lift pin to the coupler lock",
+  "do": "Lock, lift pin and the small pin through both.",
+  "after": [],
+  "bench": "coupler lock",
+  "add": [
+   "frontend/coupler lock#0",
+   "frontend/lock lift pin#0",
+   "frontend/lock toggle pin#0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "pilot_parts.coupler",
+  "shop": "machine shop",
+  "title": "Put the coupler together",
+  "do": "The lock goes up into the head from below; the split cap closes under the ring of its lift pin and carries it.",
+  "after": [],
+  "bench": "coupler",
+  "add": [
+   "frontend/coupler head and shank#0",
+   "bench:coupler lock",
+   "frontend/lock chamber cap#0-1",
+   "frontend/lock cap stud#0-3",
+   "frontend/lock cap nut#0-3",
+   "frontend/pivot bushing#0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "pilot_parts.knuckle",
+  "shop": "machine shop",
+  "title": "Pin the knuckle in the coupler",
+  "do": "The knuckle goes in between the ears, the pin down through them.",
+  "after": [
+   "pilot_parts.coupler"
+  ],
+  "bench": "coupler",
+  "add": [
+   "frontend/coupler knuckle#0",
+   "frontend/knuckle pin#0",
+   "frontend/knuckle pin cotter#0"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_rigging.beam",
+  "shop": "frame gang",
+  "title": "Bolt on the front casting, the beam and the draft gear",
+  "do": "The bumper beam goes on the front frame casting; the draft gear is slid into its pocket.",
+  "after": [
+   "fg_frames.front_bolts",
+   "er_rods.right_cap_front",
+   "er_rods.left_cap_front",
+   "er_rods.right_tail",
+   "er_rods.left_tail"
+  ],
+  "bench": "",
+  "add": [
+   "frontend/front frame casting#0",
+   "frontend/bumper beam#0",
+   "frontend/beam and casting bolt, through the frame#0-17",
+   "frontend/beam and casting bolt, through the frame nut#0-17",
+   "frontend/push pole pocket#0-1",
+   "frontend/push pole pocket bolt#0-7",
+   "frontend/push pole pocket bolt nut#0-7",
+   "bench:draft gear",
+   "frontend/draft gear carrier plate#0",
+   "frontend/carrier plate stud#0-11",
+   "frontend/carrier plate nut#0-11",
+   "frontend/coupler striking plate#0",
+   "frontend/striking plate bolt#0-5",
+   "frontend/striking plate bolt nut#0-5",
+   "bench:coupler",
+   "frontend/coupler pivot pin#0",
+   "frontend/pivot pin cotter#0",
+   "frontend/coupler carry iron#0",
+   "frontend/carry iron stud#0-1",
+   "frontend/carry iron nut#0-1"
+  ],
+  "how": "straight",
+  "held": "trestles",
+  "until": "fg_rigging.pilot",
+  "is": "assumed",
+  "note": "A photograph in No. 84 p. 18 (Fig. 15, leaf n219) shows a beam on the frame already when the boiler is first tried in place. Ours comes later, because the tail rods go in from the front."
+ },
+ {
+  "id": "pilot_parts.pilot",
+  "shop": "machine shop",
+  "title": "Build the pilot",
+  "do": "The slats are bolted to the rails on the floor.",
+  "after": [],
+  "bench": "pilot",
+  "add": [
+   "frontend/pilot bottom rail#0-1",
+   "frontend/pilot nose shoe#0",
+   "frontend/nose shoe bolt#0-3",
+   "frontend/pilot slat#0-32",
+   "frontend/slat foot bolt#0-25",
+   "frontend/slat foot bolt nut#0-25",
+   "frontend/slat head bolt#0-32",
+   "frontend/slat head bolt nut#0-32",
+   "frontend/pilot top rail, angle iron#0-1",
+   "frontend/pilot middle rail under the coupler#0",
+   "frontend/pilot middle rail hanger#0-1",
+   "frontend/middle rail hanger bolt#0-7",
+   "frontend/middle rail hanger bolt nut#0-7",
+   "frontend/pilot bracket block#0-5",
+   "frontend/pilot bracket bolt#0-11",
+   "frontend/pilot back brace#0-5",
+   "frontend/back brace foot bolt#0-5",
+   "frontend/back brace foot bolt nut#0-5",
+   "frontend/pilot back tie bar#0",
+   "frontend/back tie bar bolt#0-3",
+   "frontend/back tie bar bolt nut#0-3",
+   "frontend/pilot cross bar#0-3",
+   "frontend/cross stay bolt#0-7",
+   "frontend/cross stay bolt nut#0-7",
+   "frontend/dummy coupling#0-1",
+   "frontend/dummy coupling bolt#0-1",
+   "frontend/dummy coupling bolt nut#0-1"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_rigging.side_steps",
+  "shop": "frame gang",
+  "title": "Hang the side steps on the beam",
+  "do": "Before the pilot, whose slats stand in front of the nuts.",
+  "after": [
+   "fg_rigging.beam"
+  ],
+  "bench": "",
+  "add": [
+   "frontend/step hanger stud#0-7",
+   "frontend/side step hanger#0-1",
+   "frontend/step hanger nut#0-7",
+   "frontend/side step tread#0-1",
+   "frontend/side step bolt#0-5",
+   "frontend/side step bolt nut#0-5"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "fg_rigging.pilot",
+  "shop": "frame gang",
+  "title": "Bolt the pilot to the beam",
+  "do": "The finished pilot is lifted against the beam and bolted.",
+  "after": [
+   "fg_rigging.side_steps"
+  ],
+  "bench": "",
+  "add": [
+   "bench:pilot",
+   "frontend/back brace beam lug#0-5",
+   "frontend/back brace lug stud#0-23",
+   "frontend/back brace lug nut#0-23",
+   "frontend/pilot bracket bolt nut#0-11"
+  ],
+  "how": "straight",
+  "held": "crane",
+  "is": "borrowed",
+  "src": "Machinery No. 84 p. 7, leaf n208: one gang attaches brackets, brake rigging, pilot, guides, crosshead, piston. Which of them first is not said; that beam and pilot follow the pistons is ours, because the tail rods go in from the front",
+  "note": "The page gives the pilot to the frame gang, with guides, crosshead and piston, and says no order among them. A photograph on p. 20 (Fig. 17, leaf n221) shows the pilot on before the engine is let down on her wheels; ours comes after."
+ },
+ {
+  "id": "fg_rigging.deck",
+  "shop": "frame gang",
+  "title": "Lay the front deck",
+  "do": "The bearers and brackets go on the frame, then the plates.",
+  "after": [
+   "fg_rigging.pilot",
+   "er_rods.right_cap_front",
+   "er_rods.left_cap_front",
+   "er_rods.right_tail",
+   "er_rods.left_tail"
+  ],
+  "bench": "",
+  "add": [
+   "frontend/front deck plate, middle#0",
+   "frontend/front deck plate, side#0-1",
+   "frontend/deck edge plate, front#0",
+   "frontend/deck edge plate, side#0-1",
+   "frontend/deck edge angle iron#0-3",
+   "frontend/deck back angle iron#0-1",
+   "frontend/deck edge rivet#0-27",
+   "frontend/deck edge plate rivet#0-11",
+   "frontend/deck to beam bolt#0-17",
+   "frontend/deck to beam bolt nut#0-17",
+   "frontend/deck seam bolt#0-15",
+   "frontend/deck bolt washer#0-15",
+   "frontend/deck bearer on the frame#0-1",
+   "frontend/deck bearer screw#0-5",
+   "frontend/deck back upstand, angle iron#0",
+   "frontend/deck back upstand rivet#0-7",
+   "frontend/deck bracket from the frame#0-3",
+   "frontend/deck bracket bolt#0-7",
+   "frontend/deck bracket rivet#0-31",
+   "frontend/tail rod tube clip, lower half#0-1",
+   "frontend/tail rod tube clip, upper half#0-1",
+   "frontend/tube clip bolt#0-3",
+   "frontend/tube clip bolt nut#0-3",
+   "frontend/tube clip hanger#0-1",
+   "frontend/tube clip hanger rivet#0-7",
+   "frontend/draft gear hatch frame#0",
+   "frontend/hatch frame screw#0-15",
+   "frontend/draft gear hatch lid#0",
+   "frontend/hatch hinge leaf#0-1",
+   "frontend/hatch hinge leaf, fixed#0-1",
+   "frontend/hatch hinge pin#0-1",
+   "frontend/hatch lift ring#0",
+   "frontend/hatch lift staple#0",
+   "frontend/beam cover casting#0",
+   "frontend/beam cover bolt#0-5",
+   "frontend/flag socket bolt nut#0-3"
+  ],
+  "how": "hot rivet",
+  "is": "assumed"
+ },
+ {
+  "id": "pilot_parts.lever",
+  "shop": "machine shop",
+  "title": "Thread the uncoupling lever",
+  "do": "Stanchions, collars and lifting arm go on the straight bar; then its two handles are bent.",
+  "after": [],
+  "bench": "uncoupling lever",
+  "add": [
+   "frontend/lever stanchion on the deck#0-5",
+   "frontend/uncoupling lever collar#0-3",
+   "frontend/uncoupling lever lifting arm#0",
+   "frontend/uncoupling lever#0",
+   "frontend/lifting arm taper pin#0",
+   "frontend/collar set screw#0-3"
+  ],
+  "how": "straight",
+  "held": "trestles",
+  "is": "assumed"
+ },
+ {
+  "id": "er_mount.front_steps",
+  "shop": "erecting gang",
+  "title": "Put on the steps, sockets and uncoupling gear",
+  "do": "The steps at the front, the lever and its chain.",
+  "after": [
+   "fg_rigging.deck"
+  ],
+  "bench": "",
+  "add": [
+   "frontend/stanchion stud#0-5",
+   "bench:uncoupling lever",
+   "frontend/lift chain link#0-13",
+   "frontend/lift chain shackle#0",
+   "frontend/lift chain shackle pin#0",
+   "frontend/front step tread#0-1",
+   "frontend/front step leg#0-3",
+   "frontend/front step foot plate#0-3",
+   "frontend/front step leg bolt#0-7",
+   "frontend/front step leg bolt nut#0-7",
+   "frontend/foot plate bolt#0-7",
+   "frontend/step leg foot bolt#0-3",
+   "frontend/step leg foot bolt nut#0-3",
+   "frontend/front step tie rod#0-1",
+   "frontend/tie rod nut#0-3",
+   "frontend/lamp socket#0-1",
+   "frontend/lamp socket bolt#0-7",
+   "frontend/lamp socket set screw#0-1",
+   "frontend/flag socket#0-1",
+   "frontend/flag socket bolt#0-3"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_mount.board_brackets",
+  "shop": "erecting gang",
+  "title": "Put up the running board brackets",
+  "do": "Each bracket stands on studs in the boiler or on the valve chest; along the firebox an angle is studded to the wrapper under the inner edge of the board.",
+  "after": [
+   "er_mount.front_steps",
+   "er_boiler.down",
+   "er_boards.reservoirs"
+  ],
+  "bench": "",
+  "add": [
+   "frontend/board wall angle#0-7",
+   "frontend/wall angle distance ring#0-23",
+   "frontend/wall angle stud#0-23",
+   "frontend/wall angle stud nut#0-23",
+   "frontend/running board bracket, barrel#0-11",
+   "frontend/board bracket stud#0-47",
+   "frontend/board bracket nut#0-47",
+   "frontend/board bracket bolt#0-95",
+   "frontend/board bracket bolt nut#0-95",
+   "frontend/running board bracket, front#0-3",
+   "frontend/running board stool on the valve chest#0-3",
+   "frontend/stool foot tap bolt#0-15"
+  ],
+  "how": "straight",
+  "is": "assumed"
+ },
+ {
+  "id": "er_mount.boards",
+  "shop": "erecting gang",
+  "title": "Lay the running boards",
+  "do": "The angles and plates are bolted to the brackets.",
+  "after": [
+   "er_mount.board_brackets",
+   "er_cab.lower"
+  ],
+  "bench": "",
+  "add": [
+   "frontend/board end strut#0-1",
+   "frontend/board end strut bolt#0-3",
+   "frontend/board end strut bolt nut#0-3",
+   "frontend/running board plate, rear length#0-7",
+   "frontend/running board plate, front length#0-3",
+   "frontend/running board edge angle#0-7",
+   "frontend/running board edge angle, front#0-3",
+   "frontend/running board rivet#0-273",
+   "frontend/running board butt strap#0-4",
+   "frontend/running board butt strap, front#0-1",
+   "frontend/butt strap rivet#0-63",
+   "frontend/running board riser plate#0-1",
+   "frontend/riser angle iron, top#0-1",
+   "frontend/riser angle iron, foot#0-1",
+   "frontend/riser rivet#0-35",
+   "frontend/wall angle bolt#0-21",
+   "frontend/wall angle bolt nut#0-21",
+   "frontend/board hanger#0",
+   "frontend/board hanger bolt#0-1",
+   "frontend/board hanger bolt nut#0-1",
+   "frontend/board hanger U bolt#0",
+   "frontend/board hanger U bolt nut#0-1"
+  ],
+  "how": "hot rivet",
+  "is": "assumed"
+ },
+ {
+  "id": "er_mount.board_fittings",
+  "shop": "erecting gang",
+  "title": "Put the boxes, steps and lever on the board",
+  "do": "These come after the boards; the pieces of the reach rod box stand round its lever.",
+  "after": [
+   "er_mount.boards"
+  ],
+  "bench": "",
+  "add": [
+   "frontend/frame round the reach arm notch#0",
+   "frontend/notch frame rivet#0-7",
+   "frontend/box over the front end of the reverse gear#0",
+   "frontend/toolbox#0",
+   "frontend/toolbox lid#0",
+   "frontend/toolbox back plate#0",
+   "frontend/toolbox skid#0-2",
+   "frontend/toolbox strap iron#0-1",
+   "frontend/toolbox rivet#0-37",
+   "frontend/toolbox hasp#0",
+   "frontend/toolbox staple#0",
+   "frontend/padlock body#0",
+   "frontend/padlock shackle#0",
+   "frontend/padlock key cover#0",
+   "frontend/toolbox lid hinge#0-1",
+   "frontend/toolbox end handle#0-1",
+   "frontend/toolbox bolt#0-5",
+   "frontend/toolbox bolt nut#0-5"
+  ],
+  "how": "hot rivet",
+  "is": "assumed"
+ }
+]

@@ -1,0 +1,602 @@
+  1 of 39 parts, 16 s
+  2 of 39 parts, 16 s
+  3 of 39 parts, 17 s
+  4 of 39 parts, 17 s
+  5 of 39 parts, 18 s
+  6 of 39 parts, 18 s
+  7 of 39 parts, 18 s
+  8 of 39 parts, 18 s
+  9 of 39 parts, 19 s
+  10 of 39 parts, 19 s
+  11 of 39 parts, 21 s
+  12 of 39 parts, 21 s
+  13 of 39 parts, 22 s
+  14 of 39 parts, 23 s
+  15 of 39 parts, 24 s
+  16 of 39 parts, 27 s
+  17 of 39 parts, 28 s
+  18 of 39 parts, 28 s
+  19 of 39 parts, 28 s
+  20 of 39 parts, 29 s
+  21 of 39 parts, 29 s
+  22 of 39 parts, 29 s
+  23 of 39 parts, 30 s
+  24 of 39 parts, 30 s
+  25 of 39 parts, 31 s
+  26 of 39 parts, 31 s
+  27 of 39 parts, 31 s
+  28 of 39 parts, 32 s
+  29 of 39 parts, 32 s
+  30 of 39 parts, 33 s
+  31 of 39 parts, 33 s
+  32 of 39 parts, 33 s
+  33 of 39 parts, 33 s
+  34 of 39 parts, 33 s
+  35 of 39 parts, 34 s
+  36 of 39 parts, 34 s
+  37 of 39 parts, 35 s
+  38 of 39 parts, 35 s
+  39 of 39 parts, 38 s
+planted: square end on the strip of the guide, left: found, rods/crosshead body, first of 137 positions [-0.045, 60]
+planted: bar over the reach arm, met between two settings only: found, valvegear/reverse shaft arm, lifting and reach arm in one, first of 10 positions [-0.367, 0]
+planted: peg beside the front side rod: found, rods/front side rod, first of 39 positions [-0.045, 90]
+allpairs, planted: all found
+  1 of 109 parts, 338 s
+  6 of 109 parts, 348 s
+  11 of 109 parts, 360 s
+  16 of 109 parts, 364 s
+  21 of 109 parts, 372 s
+  26 of 109 parts, 381 s
+  31 of 109 parts, 400 s
+  36 of 109 parts, 585 s
+  41 of 109 parts, 594 s
+  46 of 109 parts, 602 s
+  51 of 109 parts, 610 s
+  56 of 109 parts, 613 s
+  61 of 109 parts, 625 s
+  66 of 109 parts, 732 s
+  71 of 109 parts, 741 s
+  76 of 109 parts, 748 s
+  81 of 109 parts, 757 s
+  86 of 109 parts, 771 s
+  91 of 109 parts, 789 s
+  96 of 109 parts, 805 s
+  101 of 109 parts, 830 s
+  106 of 109 parts, 841 s
+39335 pieces, 1393 of them move, 2604 positions; 13886 pairs of pieces tried, 277 pairs of kinds and sides nearer than 0.125 in; 277 declared in bearing.json
+moving pieces that came near nothing, so no pair was tried: 210: drivers/axle bore plug, driven in 4, drivers/axle end, blackened with oil 4, drivers/axle key 4, drivers/collar screw locking wire 2, drivers/cover plate screw 2, drivers/crank pin dowel 10, drivers/crank pin retaining plate 2, drivers/hub bearing ring 2, drivers/hub ring screw 48, drivers/hub ring, painted line 3, drivers/hub step ring, turned 3, drivers/retaining plate cap screw 8, rods/oil drop 8, rods/stub bolt cotter 2, rods/stub bolt lock nut 2, rods/stub bolt nut 2, rods/stub bolt washer 2, rods/wrist pin retaining bolt 2, rods/wrist pin split pin 2, tendertrucks/raised mark on wheel rim 44, trucks/hub face ring, engine truck wheel 2, trucks/hub liner screw 8, trucks/painted end of the truck axle 4, valvegear/eccentric pin cotter 2, valvegear/eccentric pin oil plug 2, valvegear/lifting arm bolt 2, valvegear/lifting arm bolt nut 2, valvegear/lifting arm key 1, valvegear/lifting arm pin castle nut 2, valvegear/lifting arm pin cotter 2, valvegear/lifting arm pin oil plug 2, valvegear/lifting pin castle nut 2, valvegear/lifting pin cotter 2, valvegear/lifting pin oil plug 2, valvegear/link foot pin castle nut 2, valvegear/link foot pin cotter 2, valvegear/link foot pin key 2, valvegear/link foot pin oil plug 2, valvegear/link foot pin washer 2, valvegear/link through bolt castle nut 2, valvegear/link through bolt cotter 2, valvegear/radius bar fork distance bolt cotter 2, valvegear/reverse shaft end cotter 2, valvegear/spring rod jaw jam nut 1
+
+bears or runs by design:
+  backhead/bottom slide screw | backhead/reverse gear crosshead, right: 0.040 left, 0.024 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  backhead/indicator pointer | backhead/reverse gear top slide, right: 0.050 left, 0.027 asked; two flat faces pass each other with side play
+  backhead/reach rod pin washer | valvegear/reach rod rear bushing, right: 0.050 left, 0.03 asked; two flat faces pass each other with side play
+  backhead/reach rod pin washer | valvegear/reach rod rear end, bent up to the screw, right: 0.050 left, 0.03 asked; two flat faces pass each other with side play
+  backhead/reverse gear bottom slide | backhead/reverse gear crosshead, right: 0.020 left, 0.012 asked; two flat faces pass each other with side play
+  backhead/reverse gear bracket bolt | valvegear/reach rod rear end, bent up to the screw, right: 0.101 left, 0.06 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  backhead/reverse gear crosshead | backhead/reverse gear top slide, right: 0.020 left, 0.012 asked; two flat faces pass each other with side play
+  backhead/reverse gear crosshead | valvegear/reach rod rear bushing, right: 0.040 left, 0.018 asked; a round part turns in its bearing with running room
+  backhead/reverse screw | backhead/reverse screw nut, right: 0.033 left, 0.018 asked; a ring, packing or guide closes round what slides through it
+  backhead/reverse screw | backhead/screw nut key, right: 0.050 left, 0.03 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  cylinders/cylinder bushing | cylinders/piston head, left: 0.090 left, 0.054 asked; a ring, packing or guide closes round what slides through it
+  cylinders/cylinder bushing | cylinders/piston head, right: 0.090 left, 0.054 asked; a ring, packing or guide closes round what slides through it
+  cylinders/cylinder bushing | cylinders/piston packing ring, left: 0.006 left, 0.004 asked; packing ring sprung out against its bore
+  cylinders/cylinder bushing | cylinders/piston packing ring, right: 0.006 left, 0.004 asked; packing ring sprung out against its bore
+  cylinders/front valve stem gland | cylinders/valve spindle, left: 0.025 left, 0.015 asked; a ring, packing or guide closes round what slides through it
+  cylinders/front valve stem gland | cylinders/valve spindle, right: 0.025 left, 0.015 asked; a ring, packing or guide closes round what slides through it
+  cylinders/front valve stem packing | cylinders/valve spindle, left: 0.010 left, 0.006 asked; a ring, packing or guide closes round what slides through it
+  cylinders/front valve stem packing | cylinders/valve spindle, right: 0.010 left, 0.006 asked; a ring, packing or guide closes round what slides through it
+  cylinders/front valve stem packing collar | cylinders/valve spindle, left: 0.020 left, 0.012 asked; a ring, packing or guide closes round what slides through it
+  cylinders/front valve stem packing collar | cylinders/valve spindle, right: 0.020 left, 0.012 asked; a ring, packing or guide closes round what slides through it
+  cylinders/liner of the valve crosshead guide | valvegear/valve crosshead, left: 0.015 left, 0.009 asked; two flat faces pass each other with side play
+  cylinders/liner of the valve crosshead guide | valvegear/valve crosshead, right: 0.015 left, 0.009 asked; two flat faces pass each other with side play
+  cylinders/liner of the valve crosshead guide | valvegear/valve crosshead bushing, left: 0.035 left, 0.021 asked; two flat faces pass each other with side play
+  cylinders/liner of the valve crosshead guide | valvegear/valve crosshead bushing, right: 0.035 left, 0.021 asked; two flat faces pass each other with side play
+  cylinders/liner of the valve crosshead guide | valvegear/valve crosshead pin, left: 0.100 left, 0.06 asked; two flat faces pass each other with side play
+  cylinders/liner of the valve crosshead guide | valvegear/valve crosshead pin, right: 0.100 left, 0.06 asked; two flat faces pass each other with side play
+  cylinders/packing ring | cylinders/piston rod, left: 0.009 left, 0.006 asked; packing ring sprung out against its bore
+  cylinders/packing ring | cylinders/piston rod, right: 0.009 left, 0.006 asked; packing ring sprung out against its bore
+  cylinders/piston rod | cylinders/swab, left: shares 0.0077 deep, 0.01 allowed; a round part bears in its seat
+  cylinders/piston rod | cylinders/swab, right: shares 0.0077 deep, 0.01 allowed; a round part bears in its seat
+  cylinders/tail rod guide tube | cylinders/tail rod shoe, left: 0.008 left, 0.005 asked; two flat faces pass each other with side play
+  cylinders/tail rod guide tube | cylinders/tail rod shoe, right: 0.008 left, 0.005 asked; two flat faces pass each other with side play
+  cylinders/valve bull ring | cylinders/valve chest bushing, left: 0.050 left, 0.03 asked; a ring, packing or guide closes round what slides through it
+  cylinders/valve bull ring | cylinders/valve chest bushing, right: 0.050 left, 0.03 asked; a ring, packing or guide closes round what slides through it
+  cylinders/valve chest bushing | cylinders/valve packing ring, left: 0.005 left, 0.003 asked; packing ring sprung out against its bore
+  cylinders/valve chest bushing | cylinders/valve packing ring, right: 0.005 left, 0.003 asked; packing ring sprung out against its bore
+  cylinders/valve spindle | cylinders/valve spindle bushing, left: 0.017 left, 0.01 asked; a ring, packing or guide closes round what slides through it
+  cylinders/valve spindle | cylinders/valve spindle bushing, right: 0.017 left, 0.01 asked; a ring, packing or guide closes round what slides through it
+  cylinders/valve spindle | cylinders/valve stem gland, left: 0.025 left, 0.015 asked; a ring, packing or guide closes round what slides through it
+  cylinders/valve spindle | cylinders/valve stem gland, right: 0.025 left, 0.015 asked; a ring, packing or guide closes round what slides through it
+  cylinders/valve spindle | cylinders/valve stem packing, left: 0.010 left, 0.006 asked; a ring, packing or guide closes round what slides through it
+  cylinders/valve spindle | cylinders/valve stem packing, right: 0.010 left, 0.006 asked; a ring, packing or guide closes round what slides through it
+  cylinders/valve spindle | cylinders/valve stem packing collar, left: 0.020 left, 0.012 asked; a ring, packing or guide closes round what slides through it
+  cylinders/valve spindle | cylinders/valve stem packing collar, right: 0.020 left, 0.012 asked; a ring, packing or guide closes round what slides through it
+  drivers/babbitt strip of the crown brass | drivers/driving axle, left: 0.013 left, 0.008 asked; wheel, axle or shoe of another owner
+  drivers/cellar hand-hole lid | drivers/driving axle, left: 0.050 left, 0.03 asked; wheel, axle or shoe of another owner
+  drivers/crank boss face, machined | rods/end bush of side rod, left: 0.086 left, 0.051 asked; two flat faces pass each other with side play
+  drivers/crank boss face, machined | rods/end bush of side rod, right: 0.086 left, 0.051 asked; two flat faces pass each other with side play
+  drivers/crank boss face, machined | rods/main bush of side rod, left: 0.070 left, 0.051 asked; two flat faces pass each other with side play
+  drivers/crank boss face, machined | rods/main bush of side rod, right: 0.070 left, 0.051 asked; two flat faces pass each other with side play
+  drivers/crank pin collar | rods/end bush of side rod, left: 0.016 left, 0.009 asked; two flat faces pass each other with side play
+  drivers/crank pin collar | rods/end bush of side rod, right: 0.016 left, 0.009 asked; two flat faces pass each other with side play
+  drivers/crown brass | drivers/driving axle, left: 0.023 left, 0.014 asked; wheel, axle or shoe of another owner
+  drivers/driving axle | drivers/driving box, cast steel, left: 0.111 left, 0.066 asked; wheel, axle or shoe of another owner
+  drivers/driving axle | drivers/dust guard felt ring, left: 0.005 left, 0.003 asked; wheel, axle or shoe of another owner
+  drivers/driving axle | drivers/dust guard, lower half, left: 0.058 left, 0.035 asked; wheel, axle or shoe of another owner
+  drivers/driving axle | drivers/dust guard, upper half, left: 0.058 left, 0.035 asked; wheel, axle or shoe of another owner
+  drivers/driving axle | drivers/hand-hole gasket, left: 0.100 left, 0.06 asked; wheel, axle or shoe of another owner
+  drivers/driving axle | drivers/hub liner, bronze, left: 0.118 left, 0.071 asked; wheel, axle or shoe of another owner
+  drivers/driving axle | drivers/perforated plate under the journal, left: 0.015 left, 0.009 asked; wheel, axle or shoe of another owner
+  drivers/main crank pin | rods/grease stick in main brass, left: 0.020 left, 0.012 asked; a round part turns in its bearing with running room
+  drivers/main crank pin | rods/grease stick in main brass, right: 0.020 left, 0.012 asked; a round part turns in its bearing with running room
+  drivers/main crank pin | rods/grease stick in side rod bush, left: 0.056 left, 0.034 asked; a round part turns in its bearing with running room
+  drivers/main crank pin | rods/grease stick in side rod bush, right: 0.056 left, 0.034 asked; a round part turns in its bearing with running room
+  drivers/main crank pin | rods/main brass liner, left: 0.062 left, 0.037 asked; a round part turns in its bearing with running room
+  drivers/main crank pin | rods/main brass liner, right: 0.062 left, 0.037 asked; a round part turns in its bearing with running room
+  drivers/main crank pin | rods/main bush of side rod, left: 0.046 left, 0.03 asked; a round part turns in its bearing with running room
+  drivers/main crank pin | rods/main bush of side rod, right: 0.046 left, 0.03 asked; a round part turns in its bearing with running room
+  drivers/main crank pin | rods/main rod back brass, left: shares 0.0014 deep, 0.006 allowed; a round part bears in its seat
+  drivers/main crank pin | rods/main rod back brass, right: shares 0.0014 deep, 0.006 allowed; a round part bears in its seat
+  drivers/main crank pin | rods/main rod front brass, left: shares 0.0014 deep, 0.006 allowed; a round part bears in its seat
+  drivers/main crank pin | rods/main rod front brass, right: shares 0.0014 deep, 0.006 allowed; a round part bears in its seat
+  drivers/main crank pin | valvegear/return crank, left: shares 0.0000 deep, 0.006 allowed; a round part bears in its seat
+  drivers/main crank pin | valvegear/return crank, right: shares 0.0000 deep, 0.006 allowed; a round part bears in its seat
+  drivers/main crank pin | valvegear/return crank clamp bolt, left: 0.029 left, 0.018 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  drivers/main crank pin | valvegear/return crank clamp bolt, right: 0.029 left, 0.018 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  drivers/main crank pin | valvegear/return crank key, left: 0.013 left, 0.008 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  drivers/main crank pin | valvegear/return crank key, right: 0.013 left, 0.008 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  drivers/side rod crank pin | rods/end bush of side rod, left: 0.017 left, 0.01 asked; a round part turns in its bearing with running room
+  drivers/side rod crank pin | rods/end bush of side rod, right: 0.017 left, 0.01 asked; a round part turns in its bearing with running room
+  drivers/side rod crank pin | rods/grease stick in side rod bush, left: 0.020 left, 0.012 asked; a round part turns in its bearing with running room
+  drivers/side rod crank pin | rods/grease stick in side rod bush, right: 0.020 left, 0.012 asked; a round part turns in its bearing with running room
+  drivers/wheel centre, cast steel | rods/main bush of side rod, left: 0.120 left, 0.072 asked; two flat faces pass each other with side play
+  drivers/wheel centre, cast steel | rods/main bush of side rod, right: 0.120 left, 0.072 asked; two flat faces pass each other with side play
+  rods/crosshead body | rods/lower guide bar, left: 0.084 left, 0.051 asked; two flat faces pass each other with side play
+  rods/crosshead body | rods/lower guide bar, right: 0.084 left, 0.051 asked; two flat faces pass each other with side play
+  rods/crosshead body | rods/main rod, left: 0.016 left, 0.009 asked; two flat faces pass each other with side play
+  rods/crosshead body | rods/main rod, right: 0.016 left, 0.009 asked; two flat faces pass each other with side play
+  rods/crosshead body | rods/wrist brass liner, left: 0.104 left, 0.062 asked; two flat faces pass each other with side play
+  rods/crosshead body | rods/wrist brass liner, right: 0.104 left, 0.062 asked; two flat faces pass each other with side play
+  rods/crosshead body | rods/wrist pin back brass, left: 0.031 left, 0.01 asked; two flat faces pass each other with side play
+  rods/crosshead body | rods/wrist pin back brass, right: 0.031 left, 0.01 asked; two flat faces pass each other with side play
+  rods/crosshead body | rods/wrist pin front brass, left: 0.031 left, 0.01 asked; two flat faces pass each other with side play
+  rods/crosshead body | rods/wrist pin front brass, right: 0.031 left, 0.01 asked; two flat faces pass each other with side play
+  rods/crosshead body | rods/wrist pin wedge block, left: 0.026 left, 0.024 asked; two flat faces pass each other with side play
+  rods/crosshead body | rods/wrist pin wedge block, right: 0.026 left, 0.024 asked; two flat faces pass each other with side play
+  rods/crosshead shoe tin, lower face | rods/lower guide bar, left: 0.015 left, 0.009 asked; two flat faces pass each other with side play
+  rods/crosshead shoe tin, lower face | rods/lower guide bar, right: 0.015 left, 0.009 asked; two flat faces pass each other with side play
+  rods/crosshead shoe tin, top face | rods/guide bolt, left: 0.115 left, 0.069 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  rods/crosshead shoe tin, top face | rods/guide bolt, right: 0.115 left, 0.069 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  rods/crosshead shoe tin, top face | rods/stirrup bolt, left: 0.065 left, 0.039 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  rods/crosshead shoe tin, top face | rods/stirrup bolt, right: 0.065 left, 0.039 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  rods/crosshead shoe tin, top face | rods/upper guide bar, left: 0.015 left, 0.009 asked; two flat faces pass each other with side play
+  rods/crosshead shoe tin, top face | rods/upper guide bar, right: 0.015 left, 0.009 asked; two flat faces pass each other with side play
+  rods/crosshead web tin | rods/lower guide bar, left: 0.058 left, 0.035 asked; two flat faces pass each other with side play
+  rods/crosshead web tin | rods/lower guide bar, right: 0.058 left, 0.035 asked; two flat faces pass each other with side play
+  rods/front side rod | rods/rear side rod, left: 0.010 left, 0.006 asked; two flat faces pass each other with side play
+  rods/front side rod | rods/rear side rod, right: 0.010 left, 0.006 asked; two flat faces pass each other with side play
+  rods/knuckle bush | rods/knuckle pin, left: 0.009 left, 0.005 asked; a round part turns in its bearing with running room
+  rods/knuckle bush | rods/knuckle pin, right: 0.009 left, 0.005 asked; a round part turns in its bearing with running room
+  rods/knuckle bush | rods/rear side rod, left: 0.025 left, 0.022 asked; two flat faces pass each other with side play
+  rods/knuckle bush | rods/rear side rod, right: 0.025 left, 0.022 asked; two flat faces pass each other with side play
+  rods/knuckle oil cup | rods/rear side rod, left: 0.078 left, 0.061 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  rods/knuckle oil cup | rods/rear side rod, right: 0.078 left, 0.061 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  rods/lower guide bar | rods/oil hole plug in crosshead neck, left: 0.090 left, 0.054 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  rods/lower guide bar | rods/oil hole plug in crosshead neck, right: 0.090 left, 0.054 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  rods/main brass liner | rods/main bush of side rod, left: 0.047 left, 0.019 asked; two flat faces pass each other with side play
+  rods/main brass liner | rods/main bush of side rod, right: 0.047 left, 0.019 asked; two flat faces pass each other with side play
+  rods/main brass liner | valvegear/return crank, left: 0.016 left, 0.009 asked; two flat faces pass each other with side play
+  rods/main brass liner | valvegear/return crank, right: 0.016 left, 0.009 asked; two flat faces pass each other with side play
+  rods/main bush of side rod | rods/main rod back brass, left: 0.047 left, 0.019 asked; two flat faces pass each other with side play
+  rods/main bush of side rod | rods/main rod back brass, right: 0.047 left, 0.019 asked; two flat faces pass each other with side play
+  rods/main bush of side rod | rods/main rod front brass, left: 0.047 left, 0.019 asked; two flat faces pass each other with side play
+  rods/main bush of side rod | rods/main rod front brass, right: 0.047 left, 0.019 asked; two flat faces pass each other with side play
+  rods/main rod | rods/wrist pin, left: 0.047 left, 0.032 asked; a round part turns in its bearing with running room
+  rods/main rod | rods/wrist pin, right: 0.047 left, 0.032 asked; a round part turns in its bearing with running room
+  rods/main rod | rods/wrist pin key fast in crosshead, left: 0.106 left, 0.072 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  rods/main rod | rods/wrist pin key fast in crosshead, right: 0.106 left, 0.072 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  rods/main rod back brass | valvegear/return crank, left: 0.016 left, 0.009 asked; two flat faces pass each other with side play
+  rods/main rod back brass | valvegear/return crank, right: 0.016 left, 0.009 asked; two flat faces pass each other with side play
+  rods/main rod front brass | valvegear/return crank, left: 0.016 left, 0.009 asked; two flat faces pass each other with side play
+  rods/main rod front brass | valvegear/return crank, right: 0.016 left, 0.009 asked; two flat faces pass each other with side play
+  rods/oil film on main brass | valvegear/return crank, left: shares 0.0000 deep, 0.006 allowed; drawn in contact, end faces of one joint
+  rods/oil film on main brass | valvegear/return crank, right: shares 0.0000 deep, 0.006 allowed; drawn in contact, end faces of one joint
+  rods/union link sleeve on wrist pin | valvegear/union link, left: 0.120 left, 0.072 asked; two flat faces pass each other with side play
+  rods/union link sleeve on wrist pin | valvegear/union link, right: 0.120 left, 0.072 asked; two flat faces pass each other with side play
+  rods/union link sleeve on wrist pin | valvegear/union link eye bushing, left: 0.013 left, 0.008 asked; a round part turns in its bearing with running room
+  rods/union link sleeve on wrist pin | valvegear/union link eye bushing, right: 0.013 left, 0.008 asked; a round part turns in its bearing with running room
+  rods/wrist brass liner | rods/wrist pin, left: 0.030 left, 0.018 asked; a round part turns in its bearing with running room
+  rods/wrist brass liner | rods/wrist pin, right: 0.030 left, 0.018 asked; a round part turns in its bearing with running room
+  rods/wrist pin | rods/wrist pin back brass, left: 0.006 left, 0.004 asked; a round part turns in its bearing with running room
+  rods/wrist pin | rods/wrist pin back brass, right: 0.006 left, 0.004 asked; a round part turns in its bearing with running room
+  rods/wrist pin | rods/wrist pin front brass, left: 0.006 left, 0.004 asked; a round part turns in its bearing with running room
+  rods/wrist pin | rods/wrist pin front brass, right: 0.006 left, 0.004 asked; a round part turns in its bearing with running room
+  rods/wrist pin back brass | rods/wrist pin key fast in crosshead, left: 0.121 left, 0.064 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  rods/wrist pin back brass | rods/wrist pin key fast in crosshead, right: 0.121 left, 0.064 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  rods/wrist pin front brass | rods/wrist pin key fast in crosshead, left: 0.121 left, 0.064 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  rods/wrist pin front brass | rods/wrist pin key fast in crosshead, right: 0.121 left, 0.064 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  rods/wrist pin washer | valvegear/union link, left: 0.045 left, 0.027 asked; two flat faces pass each other with side play
+  rods/wrist pin washer | valvegear/union link, right: 0.045 left, 0.027 asked; two flat faces pass each other with side play
+  rods/wrist pin washer | valvegear/union link eye bushing, left: 0.045 left, 0.027 asked; two flat faces pass each other with side play
+  rods/wrist pin washer | valvegear/union link eye bushing, right: 0.045 left, 0.027 asked; two flat faces pass each other with side play
+  tendertrucks/brake shoe | tendertrucks/rolled steel tender wheel, left: 0.050 left, 0.03 asked; wheel, axle or shoe of another owner
+  tendertrucks/brake shoe | tendertrucks/rolled steel tender wheel, right: 0.050 left, 0.03 asked; wheel, axle or shoe of another owner
+  tendertrucks/journal brass | tendertrucks/tender axle, left: 0.071 left, 0.043 asked; wheel, axle or shoe of another owner
+  tendertrucks/journal brass lining | tendertrucks/tender axle, left: shares 0.0033 deep, 0.006 allowed; wheel, axle or shoe of another owner
+  trucks/brake shoe, trailing wheel | trucks/trailing wheel tyre, 50 in, left: 0.071 left, 0.043 asked; wheel, axle or shoe of another owner
+  trucks/brake shoe, trailing wheel | trucks/trailing wheel tyre, 50 in, right: 0.071 left, 0.043 asked; wheel, axle or shoe of another owner
+  trucks/brake shoe, trailing wheel | trucks/tread of the trailing tyre, run bright, left: 0.072 left, 0.043 asked; wheel, axle or shoe of another owner
+  trucks/brake shoe, trailing wheel | trucks/tread of the trailing tyre, run bright, right: 0.072 left, 0.043 asked; wheel, axle or shoe of another owner
+  trucks/cellar of the trailing box | trucks/trailing truck axle, left: 0.006 left, 0.004 asked; wheel, axle or shoe of another owner
+  trucks/dust guard, lower part | trucks/trailing truck axle, left: 0.063 left, 0.038 asked; wheel, axle or shoe of another owner
+  trucks/dust guard, upper part | trucks/trailing truck axle, left: 0.063 left, 0.038 asked; wheel, axle or shoe of another owner
+  trucks/engine truck axle | trucks/engine truck brass, left: 0.042 left, 0.025 asked; wheel, axle or shoe of another owner
+  trucks/engine truck axle | trucks/oil cellar, left: 0.063 left, 0.038 asked; wheel, axle or shoe of another owner
+  trucks/engine truck axle | trucks/oily waste in the cellar, left: 0.062 left, 0.037 asked; wheel, axle or shoe of another owner
+  trucks/engine truck axle | trucks/white metal strip in the brass, left: 0.022 left, 0.013 asked; wheel, axle or shoe of another owner
+  trucks/engine truck box | trucks/hub liner, engine truck wheel, left: 0.092 left, 0.056 asked; wheel, axle or shoe of another owner
+  trucks/engine truck box | trucks/hub liner, engine truck wheel, right: 0.092 left, 0.056 asked; wheel, axle or shoe of another owner
+  trucks/engine truck brass | trucks/hub liner, engine truck wheel, left: 0.042 left, 0.026 asked; wheel, axle or shoe of another owner
+  trucks/engine truck brass | trucks/hub liner, engine truck wheel, right: 0.042 left, 0.026 asked; wheel, axle or shoe of another owner
+  trucks/oily waste packing | trucks/trailing truck axle, left: 0.012 left, 0.007 asked; wheel, axle or shoe of another owner
+  trucks/scraper bolt | trucks/tread and flange of the rolled wheel, left: 0.056 left, 0.037 asked; wheel, axle or shoe of another owner
+  trucks/scraper bolt | trucks/tread and flange of the rolled wheel, right: 0.056 left, 0.037 asked; wheel, axle or shoe of another owner
+  trucks/trailing truck axle | trucks/white metal lining of the brass, left: 0.009 left, 0.006 asked; wheel, axle or shoe of another owner
+  trucks/tread and flange of the rolled wheel | trucks/wheel cleaner scraper, left: 0.084 left, 0.05 asked; wheel, axle or shoe of another owner
+  trucks/tread and flange of the rolled wheel | trucks/wheel cleaner scraper, right: 0.084 left, 0.05 asked; wheel, axle or shoe of another owner
+  valvegear/back wear plate countersunk screw | valvegear/link body, left: 0.044 left, 0.027 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  valvegear/back wear plate countersunk screw | valvegear/link body, right: 0.044 left, 0.027 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  valvegear/combination lever | valvegear/radius bar, left: 0.016 left, 0.01 asked; two flat faces pass each other with side play
+  valvegear/combination lever | valvegear/radius bar, right: 0.016 left, 0.01 asked; two flat faces pass each other with side play
+  valvegear/combination lever | valvegear/radius bar front bushing, left: 0.026 left, 0.016 asked; two flat faces pass each other with side play
+  valvegear/combination lever | valvegear/radius bar front bushing, right: 0.026 left, 0.016 asked; two flat faces pass each other with side play
+  valvegear/combination lever | valvegear/union link, left: 0.016 left, 0.009 asked; two flat faces pass each other with side play
+  valvegear/combination lever | valvegear/union link, right: 0.016 left, 0.009 asked; two flat faces pass each other with side play
+  valvegear/combination lever | valvegear/valve crosshead, left: 0.030 left, 0.018 asked; two flat faces pass each other with side play
+  valvegear/combination lever | valvegear/valve crosshead, right: 0.030 left, 0.018 asked; two flat faces pass each other with side play
+  valvegear/combination lever | valvegear/valve crosshead bushing, left: 0.035 left, 0.021 asked; two flat faces pass each other with side play
+  valvegear/combination lever | valvegear/valve crosshead bushing, right: 0.035 left, 0.021 asked; two flat faces pass each other with side play
+  valvegear/combination lever foot bushing | valvegear/union link, left: 0.026 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/combination lever foot bushing | valvegear/union link, right: 0.026 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/combination lever foot bushing | valvegear/union link pin, left: 0.004 left, 0.003 asked; a round part turns in its bearing with running room
+  valvegear/combination lever foot bushing | valvegear/union link pin, right: 0.004 left, 0.003 asked; a round part turns in its bearing with running room
+  valvegear/counterbalance spring | valvegear/spring seat under the deck, left: shares 0.0000 deep, 0.006 allowed; drawn in contact, end faces of one joint
+  valvegear/die pin | valvegear/link block, left: 0.120 left, 0.073 asked; two flat faces pass each other with side play
+  valvegear/die pin | valvegear/link block, right: 0.120 left, 0.073 asked; two flat faces pass each other with side play
+  valvegear/die pin | valvegear/link block bushing, left: shares 0.0023 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/die pin | valvegear/link block bushing, right: shares 0.0023 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/die pin oil plug | valvegear/link outer side plate with trunnion, left: 0.080 left, 0.048 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  valvegear/die pin oil plug | valvegear/link outer side plate with trunnion, right: 0.080 left, 0.048 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  valvegear/eccentric pin | valvegear/eccentric rod big end bushing, left: 0.016 left, 0.01 asked; a round part turns in its bearing with running room
+  valvegear/eccentric pin | valvegear/eccentric rod big end bushing, right: 0.016 left, 0.01 asked; a round part turns in its bearing with running room
+  valvegear/eccentric rod | valvegear/link body, left: 0.015 left, 0.009 asked; two flat faces pass each other with side play
+  valvegear/eccentric rod | valvegear/link body, right: 0.015 left, 0.009 asked; two flat faces pass each other with side play
+  valvegear/eccentric rod | valvegear/link foot bushing, left: 0.025 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/eccentric rod | valvegear/link foot bushing, right: 0.025 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/eccentric rod | valvegear/return crank, left: shares 0.0000 deep, 0.006 allowed; drawn in contact, end faces of one joint
+  valvegear/eccentric rod | valvegear/return crank, right: shares 0.0000 deep, 0.006 allowed; drawn in contact, end faces of one joint
+  valvegear/eccentric rod big end bushing | valvegear/return crank, left: shares 0.0000 deep, 0.006 allowed; drawn in contact, end faces of one joint
+  valvegear/eccentric rod big end bushing | valvegear/return crank, right: shares 0.0000 deep, 0.006 allowed; drawn in contact, end faces of one joint
+  valvegear/front wear plate countersunk screw | valvegear/link body, left: 0.050 left, 0.03 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  valvegear/front wear plate countersunk screw | valvegear/link body, right: 0.050 left, 0.03 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  valvegear/lifting arm | valvegear/lifting arm pin, left: 0.115 left, 0.069 asked; a round part turns in its bearing with running room
+  valvegear/lifting arm | valvegear/lifting link, left: 0.025 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/lifting arm end bushing | valvegear/lifting arm pin, left: shares 0.0026 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/lifting arm end bushing | valvegear/lifting arm pin, right: shares 0.0026 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/lifting arm end bushing | valvegear/lifting link, left: 0.045 left, 0.027 asked; two flat faces pass each other with side play
+  valvegear/lifting arm end bushing | valvegear/lifting link, right: 0.045 left, 0.027 asked; two flat faces pass each other with side play
+  valvegear/lifting arm pin | valvegear/reverse shaft arm, lifting and reach arm in one, right: 0.115 left, 0.069 asked; a round part turns in its bearing with running room
+  valvegear/lifting link | valvegear/radius bar, left: 0.015 left, 0.009 asked; two flat faces pass each other with side play
+  valvegear/lifting link | valvegear/radius bar, right: 0.015 left, 0.009 asked; two flat faces pass each other with side play
+  valvegear/lifting link | valvegear/reverse shaft arm, lifting and reach arm in one, right: 0.025 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/lifting link lower bushing | valvegear/lifting pin, left: shares 0.0003 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/lifting link lower bushing | valvegear/lifting pin, right: shares 0.0003 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/lifting link lower bushing | valvegear/radius bar, left: 0.025 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/lifting link lower bushing | valvegear/radius bar, right: 0.025 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/link bearing arm, outer | valvegear/trunnion end washer, left: 0.075 left, 0.045 asked; two flat faces pass each other with side play
+  valvegear/link bearing arm, outer | valvegear/trunnion end washer, right: 0.075 left, 0.045 asked; two flat faces pass each other with side play
+  valvegear/link bearing bottom brass, inner | valvegear/link inner side plate with trunnion, left: shares 0.0009 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/link bearing bottom brass, inner | valvegear/link inner side plate with trunnion, right: shares 0.0009 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/link bearing bottom brass, outer | valvegear/link outer side plate with trunnion, left: shares 0.0009 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/link bearing bottom brass, outer | valvegear/link outer side plate with trunnion, right: shares 0.0009 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/link bearing bottom brass, outer | valvegear/trunnion end washer, left: 0.085 left, 0.051 asked; two flat faces pass each other with side play
+  valvegear/link bearing bottom brass, outer | valvegear/trunnion end washer, right: 0.085 left, 0.051 asked; two flat faces pass each other with side play
+  valvegear/link bearing cap, outer | valvegear/trunnion end washer, left: 0.075 left, 0.045 asked; two flat faces pass each other with side play
+  valvegear/link bearing cap, outer | valvegear/trunnion end washer, right: 0.075 left, 0.045 asked; two flat faces pass each other with side play
+  valvegear/link bearing top brass, inner | valvegear/link inner side plate with trunnion, left: shares 0.0010 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/link bearing top brass, inner | valvegear/link inner side plate with trunnion, right: shares 0.0010 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/link bearing top brass, outer | valvegear/link outer side plate with trunnion, left: shares 0.0010 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/link bearing top brass, outer | valvegear/link outer side plate with trunnion, right: shares 0.0010 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/link bearing top brass, outer | valvegear/trunnion end washer, left: 0.085 left, 0.051 asked; two flat faces pass each other with side play
+  valvegear/link bearing top brass, outer | valvegear/trunnion end washer, right: 0.085 left, 0.051 asked; two flat faces pass each other with side play
+  valvegear/link block | valvegear/link body, left: 0.035 left, 0.022 asked; two flat faces pass each other with side play
+  valvegear/link block | valvegear/link body, right: 0.035 left, 0.022 asked; two flat faces pass each other with side play
+  valvegear/link block | valvegear/radius bar, left: 0.025 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/link block | valvegear/radius bar, right: 0.025 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/link block back wear plate | valvegear/link body, left: 0.014 left, 0.009 asked; a ring, packing or guide closes round what slides through it
+  valvegear/link block back wear plate | valvegear/link body, right: 0.014 left, 0.009 asked; a ring, packing or guide closes round what slides through it
+  valvegear/link block back wear plate | valvegear/radius bar, left: 0.025 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/link block back wear plate | valvegear/radius bar, right: 0.025 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/link block bushing | valvegear/radius bar, left: 0.025 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/link block bushing | valvegear/radius bar, right: 0.025 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/link block front wear plate | valvegear/link body, left: 0.024 left, 0.014 asked; a ring, packing or guide closes round what slides through it
+  valvegear/link block front wear plate | valvegear/link body, right: 0.024 left, 0.014 asked; a ring, packing or guide closes round what slides through it
+  valvegear/link block front wear plate | valvegear/radius bar, left: 0.025 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/link block front wear plate | valvegear/radius bar, right: 0.025 left, 0.015 asked; two flat faces pass each other with side play
+  valvegear/link body | valvegear/radius bar, left: 0.015 left, 0.009 asked; two flat faces pass each other with side play
+  valvegear/link body | valvegear/radius bar, right: 0.015 left, 0.009 asked; two flat faces pass each other with side play
+  valvegear/link foot bushing | valvegear/link foot pin, left: shares 0.0003 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/link foot bushing | valvegear/link foot pin, right: shares 0.0003 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/radius bar front bushing | valvegear/radius bar front pin, left: shares 0.0003 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/radius bar front bushing | valvegear/radius bar front pin, right: shares 0.0003 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/reach arm bushing | valvegear/reach arm pin sleeve, right: 0.005 left, 0.003 asked; a round part turns in its bearing with running room
+  valvegear/reach arm bushing | valvegear/reach rod front jaw, forged with its offset, right: 0.060 left, 0.036 asked; two flat faces pass each other with side play
+  valvegear/reach rod front jaw, forged with its offset | valvegear/reverse shaft arm, lifting and reach arm in one, right: 0.060 left, 0.036 asked; two flat faces pass each other with side play
+  valvegear/reach rod pipe, cab length | valvegear/reach rod rest pad, right: 0.100 left, 0.06 asked; a ring, packing or guide closes round what slides through it
+  valvegear/reach rod pipe, middle length | valvegear/reach rod rest pad, right: 0.101 left, 0.061 asked; a ring, packing or guide closes round what slides through it
+  valvegear/reverse shaft | valvegear/reverse shaft bearing liner, left: 0.020 left, 0.012 asked; a round part turns in its bearing with running room
+  valvegear/reverse shaft | valvegear/spring arm pin, left: 0.117 left, 0.07 asked; a key, plug or bolt head stands beside what moves, inside the same joint
+  valvegear/reverse shaft | valvegear/spring rod jaw, left: 0.040 left, 0.024 asked; two flat faces pass each other with side play
+  valvegear/reverse shaft bearing liner | valvegear/shaft journal, left: shares 0.0049 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/reverse shaft bearing liner | valvegear/shaft journal, right: shares 0.0049 deep, 0.006 allowed; a round part bears in its seat
+  valvegear/spring rod | valvegear/spring seat under the deck, left: 0.122 left, 0.073 asked; a ring, packing or guide closes round what slides through it
+  valvegear/valve crosshead | valvegear/valve crosshead pin, left: 0.104 left, 0.062 asked; two flat faces pass each other with side play
+  valvegear/valve crosshead | valvegear/valve crosshead pin, right: 0.104 left, 0.062 asked; two flat faces pass each other with side play
+  valvegear/valve crosshead bushing | valvegear/valve crosshead pin, left: 0.013 left, 0.008 asked; a round part turns in its bearing with running room
+  valvegear/valve crosshead bushing | valvegear/valve crosshead pin, right: 0.013 left, 0.008 asked; a round part turns in its bearing with running room
+
+0 FAULTS, 0 NOT JUDGED:
+
+0 ERRORS in bearing.json
+allpairs: clear
+  1 of 216 parts, 225 s
+  11 of 216 parts, 251 s
+  21 of 216 parts, 264 s
+  31 of 216 parts, 297 s
+  41 of 216 parts, 531 s
+  51 of 216 parts, 538 s
+  61 of 216 parts, 559 s
+  71 of 216 parts, 757 s
+  81 of 216 parts, 774 s
+  91 of 216 parts, 797 s
+  101 of 216 parts, 989 s
+  111 of 216 parts, 1009 s
+  121 of 216 parts, 1029 s
+  131 of 216 parts, 1211 s
+  141 of 216 parts, 1241 s
+  151 of 216 parts, 1258 s
+  161 of 216 parts, 1435 s
+  171 of 216 parts, 1478 s
+  181 of 216 parts, 1507 s
+  191 of 216 parts, 1565 s
+  201 of 216 parts, 1675 s
+  211 of 216 parts, 1700 s
+worn: 864 positions by 32 ways to push, 13953 pairs tried, 19 pairs of kinds left out because they bear; 226 come nearer than 0.03125 in, 2 of them known
+  cylinders/cylinder bushing | cylinders/piston head, right: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/piston head#0', 'cylinders/cylinder bushing#0']
+  cylinders/cylinder bushing | cylinders/piston head, left: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/piston head#1', 'cylinders/cylinder bushing#1']
+  cylinders/cylinder bushing | cylinders/piston packing ring, right: 0.0000 in, 13824 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/piston packing ring#0', 'cylinders/cylinder bushing#0']
+  cylinders/cylinder bushing | cylinders/piston packing ring, left: 0.0000 in, 13824 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/piston packing ring#1', 'cylinders/cylinder bushing#1']
+  cylinders/packing ring | cylinders/piston rod, right: 0.0000 in, 41472 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/piston rod#0', 'cylinders/packing ring#0']
+  cylinders/packing spring follower | cylinders/piston rod, right: 0.0000 in, 6912 places, [0.307, 300, -1, -1, -1, -1, -1] ['cylinders/piston rod#0', 'cylinders/packing spring follower#2']
+  cylinders/ball joint ring | cylinders/piston rod, right: 0.0000 in, 6912 places, [0.307, 330, -1, -1, -1, -1, -1] ['cylinders/piston rod#0', 'cylinders/ball joint ring#2']
+  cylinders/packing ring | cylinders/piston rod, left: 0.0000 in, 41472 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/piston rod#1', 'cylinders/packing ring#1']
+  cylinders/packing spring follower | cylinders/piston rod, left: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/piston rod#1', 'cylinders/packing spring follower#3']
+  cylinders/ball joint ring | cylinders/piston rod, left: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/piston rod#1', 'cylinders/ball joint ring#3']
+  cylinders/tail rod guide tube | cylinders/tail rod shoe, right: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/tail rod shoe#0', 'cylinders/tail rod guide tube#0']
+  cylinders/tail rod guide tube | cylinders/tail rod shoe, left: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/tail rod shoe#1', 'cylinders/tail rod guide tube#1']
+  drivers/wheel centre, cast steel | rods/main bush of side rod, right: 0.0000 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/wheel centre, cast steel#0', 'rods/main bush of side rod#0']
+  drivers/main crank pin | rods/grease stick in main brass, right: 0.0000 in, 27648 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/main crank pin#0', 'rods/grease stick in main brass#0']
+  drivers/main crank pin | rods/main brass liner, left: 0.0000 in, 27648 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/main crank pin#1', 'rods/main brass liner#2']
+  drivers/main crank pin | rods/grease stick in main brass, left: 0.0000 in, 27648 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/main crank pin#1', 'rods/grease stick in main brass#4']
+  drivers/main crank pin | rods/oil film on main brass, left: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/main crank pin#1', 'rods/oil film on main brass#1']
+  drivers/crank boss face, machined | rods/main bush of side rod, right: 0.0000 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/crank boss face, machined#0', 'rods/main bush of side rod#0']
+  drivers/wheel centre, cast steel | rods/end bush of side rod, right: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/wheel centre, cast steel#2', 'rods/end bush of side rod#0']
+  drivers/side rod crank pin | rods/end bush of side rod, right: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/side rod crank pin#0', 'rods/end bush of side rod#0']
+  drivers/side rod crank pin | rods/end bush of side rod, left: 0.0000 in, 3456 places, [0.307, 240, -1, 1, -1, -1, -1] ['drivers/side rod crank pin#1', 'rods/end bush of side rod#1']
+  drivers/crank pin collar | rods/end bush of side rod, left: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/crank pin collar#1', 'rods/end bush of side rod#1']
+  drivers/crank boss face, machined | rods/end bush of side rod, right: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/crank boss face, machined#2', 'rods/end bush of side rod#0']
+  drivers/hub bearing ring | drivers/hub liner, bronze, left: 0.0000 in, 2592 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/hub bearing ring#1', 'drivers/hub liner, bronze#3']
+  drivers/hub bearing ring | drivers/hub liner stud, riveted over, left: 0.0000 in, 23328 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/hub bearing ring#1', 'drivers/hub liner stud, riveted over#27']
+  drivers/hub liner, bronze | drivers/hub ring screw, left: 0.0000 in, 15552 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/hub ring screw#8', 'drivers/hub liner, bronze#3']
+  drivers/hub liner stud, riveted over | drivers/hub ring screw, left: 0.0000 in, 5184 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/hub ring screw#10', 'drivers/hub liner stud, riveted over#33']
+  rods/crosshead body | rods/main rod, right: 0.0000 in, 25344 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/main rod#0', 'rods/crosshead body#0']
+  rods/crosshead body | rods/main rod, left: 0.0000 in, 25344 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/main rod#1', 'rods/crosshead body#1']
+  rods/main rod front brass | valvegear/return crank, right: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/main rod front brass#0', 'valvegear/return crank#0']
+  rods/main bush of side rod | rods/main rod front brass, left: 0.0000 in, 6336 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/main rod front brass#1', 'rods/main bush of side rod#1']
+  rods/main rod back brass | valvegear/return crank, right: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/main rod back brass#0', 'valvegear/return crank#0']
+  rods/main bush of side rod | rods/main rod back brass, left: 0.0000 in, 6336 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/main rod back brass#1', 'rods/main bush of side rod#1']
+  rods/main brass liner | valvegear/return crank, right: 0.0000 in, 27648 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/main brass liner#0', 'valvegear/return crank#0']
+  rods/main brass liner | rods/main bush of side rod, left: 0.0000 in, 25344 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/main brass liner#2', 'rods/main bush of side rod#1']
+  rods/crosshead body | rods/wrist pin front brass, right: 0.0000 in, 25344 places, [0.307, 240, -1, -1, 1, -1, -1] ['rods/wrist pin front brass#0', 'rods/crosshead body#0']
+  rods/wrist pin | rods/wrist pin front brass, right: 0.0000 in, 25344 places, [0.307, 240, -1, -1, -1, -1, 1] ['rods/wrist pin front brass#0', 'rods/wrist pin#0']
+  rods/crosshead body | rods/wrist pin front brass, left: 0.0000 in, 25344 places, [0.307, 240, -1, -1, 1, -1, -1] ['rods/wrist pin front brass#1', 'rods/crosshead body#1']
+  rods/wrist pin | rods/wrist pin front brass, left: 0.0000 in, 25344 places, [0.307, 240, -1, -1, -1, -1, 1] ['rods/wrist pin front brass#1', 'rods/wrist pin#1']
+  rods/crosshead body | rods/wrist pin back brass, right: 0.0000 in, 25344 places, [0.307, 240, -1, -1, 1, -1, -1] ['rods/wrist pin back brass#0', 'rods/crosshead body#0']
+  rods/wrist pin | rods/wrist pin back brass, right: 0.0000 in, 25344 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/wrist pin back brass#0', 'rods/wrist pin#0']
+  rods/crosshead body | rods/wrist pin back brass, left: 0.0000 in, 25344 places, [0.307, 240, -1, -1, 1, -1, -1] ['rods/wrist pin back brass#1', 'rods/crosshead body#1']
+  rods/wrist pin | rods/wrist pin back brass, left: 0.0000 in, 25344 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/wrist pin back brass#1', 'rods/wrist pin#1']
+  rods/crosshead body | rods/wrist pin wedge block, right: 0.0000 in, 25344 places, [0.307, 240, -1, -1, 1, -1, -1] ['rods/wrist pin wedge block#0', 'rods/crosshead body#0']
+  rods/crosshead body | rods/wrist pin wedge block, left: 0.0000 in, 25344 places, [0.307, 240, -1, -1, 1, -1, -1] ['rods/wrist pin wedge block#1', 'rods/crosshead body#1']
+  rods/crosshead body | rods/lower guide bar, right: 0.0000 in, 11520 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/crosshead body#0', 'rods/lower guide bar#0']
+  rods/crosshead body | rods/lower guide bar, left: 0.0000 in, 11520 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/crosshead body#1', 'rods/lower guide bar#2']
+  rods/crosshead shoe tin, lower face | rods/lower guide bar, right: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/crosshead shoe tin, lower face#0', 'rods/lower guide bar#1']
+  rods/crosshead shoe tin, lower face | rods/lower guide bar, left: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/crosshead shoe tin, lower face#2', 'rods/lower guide bar#3']
+  rods/crosshead web tin | rods/lower guide bar, right: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/crosshead web tin#1', 'rods/lower guide bar#0']
+  rods/crosshead web tin | rods/lower guide bar, left: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/crosshead web tin#2', 'rods/lower guide bar#3']
+  rods/lower guide bar | rods/oil hole plug in crosshead neck, right: 0.0000 in, 47808 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/oil hole plug in crosshead neck#7', 'rods/lower guide bar#0']
+  rods/lower guide bar | rods/oil hole plug in crosshead neck, left: 0.0000 in, 47808 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/oil hole plug in crosshead neck#14', 'rods/lower guide bar#3']
+  rods/union link sleeve on wrist pin | valvegear/union link, right: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/union link sleeve on wrist pin#0', 'valvegear/union link#0']
+  rods/union link sleeve on wrist pin | valvegear/union link eye bushing, right: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/union link sleeve on wrist pin#0', 'valvegear/union link eye bushing#0']
+  rods/union link sleeve on wrist pin | valvegear/union link, left: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/union link sleeve on wrist pin#1', 'valvegear/union link#1']
+  rods/union link sleeve on wrist pin | valvegear/union link eye bushing, left: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/union link sleeve on wrist pin#1', 'valvegear/union link eye bushing#1']
+  tendertrucks/journal box | tendertrucks/rolled steel tender wheel, right: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, -1, -1] ['tendertrucks/rolled steel tender wheel#1', 'tendertrucks/journal box#5']
+  tendertrucks/brake shoe | tendertrucks/rolled steel tender wheel, right: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, -1, -1] ['tendertrucks/rolled steel tender wheel#1', 'tendertrucks/brake shoe#0']
+  tendertrucks/journal box | tendertrucks/tender axle, left: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['tendertrucks/tender axle#0', 'tendertrucks/journal box#5']
+  trucks/scraper bolt | trucks/tread and flange of the rolled wheel, right: 0.0000 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/tread and flange of the rolled wheel#0', 'trucks/scraper bolt#1']
+  trucks/engine truck axle | trucks/engine truck brass, left: 0.0000 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/engine truck axle#0', 'trucks/engine truck brass#0']
+  trucks/engine truck axle | trucks/oil cellar, left: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/engine truck axle#0', 'trucks/oil cellar#2']
+  trucks/engine truck box | trucks/hub liner, engine truck wheel, left: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/hub liner, engine truck wheel#1', 'trucks/engine truck box#2']
+  trucks/engine truck brass | trucks/hub liner, engine truck wheel, left: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/hub liner, engine truck wheel#1', 'trucks/engine truck brass#2']
+  trucks/hub liner, engine truck wheel | trucks/oil cellar, left: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/hub liner, engine truck wheel#1', 'trucks/oil cellar#2']
+  trucks/hub liner screw | trucks/oil cellar, left: 0.0000 in, 2304 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/hub liner screw#4', 'trucks/oil cellar#2']
+  trucks/engine truck box | trucks/hub liner screw, left: 0.0000 in, 4608 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/hub liner screw#5', 'trucks/engine truck box#2']
+  trucks/engine truck brass | trucks/hub liner screw, left: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/hub liner screw#6', 'trucks/engine truck brass#2']
+  trucks/trailing truck frame, one steel casting | trucks/trailing wheel tyre, 50 in, right: 0.0000 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/trailing wheel tyre, 50 in#0', 'trucks/trailing truck frame, one steel casting#0']
+  trucks/brake shoe, trailing wheel | trucks/trailing wheel tyre, 50 in, right: 0.0000 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/trailing wheel tyre, 50 in#0', 'trucks/brake shoe, trailing wheel#0']
+  trucks/dust guard, lower part | trucks/trailing truck axle, left: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/trailing truck axle#0', 'trucks/dust guard, lower part#0']
+  trucks/dust guard, upper part | trucks/trailing truck axle, left: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/trailing truck axle#0', 'trucks/dust guard, upper part#0']
+  trucks/journal brass | trucks/trailing truck axle, left: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/trailing truck axle#0', 'trucks/journal brass#1']
+  trucks/trailing truck axle | trucks/white metal lining of the brass, left: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/trailing truck axle#0', 'trucks/white metal lining of the brass#1']
+  trucks/cellar of the trailing box | trucks/trailing truck axle, left: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/trailing truck axle#0', 'trucks/cellar of the trailing box#1']
+  valvegear/eccentric pin | valvegear/eccentric rod big end bushing, right: 0.0000 in, 3456 places, [0.307, 240, -1, 1, -1, -1, -1] ['valvegear/eccentric pin#0', 'valvegear/eccentric rod big end bushing#0']
+  valvegear/eccentric pin | valvegear/eccentric rod big end bushing, left: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/eccentric pin#1', 'valvegear/eccentric rod big end bushing#1']
+  valvegear/eccentric rod | valvegear/link body, right: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/eccentric rod#0', 'valvegear/link body#0']
+  valvegear/eccentric rod | valvegear/link foot bushing, right: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/eccentric rod#0', 'valvegear/link foot bushing#0']
+  valvegear/eccentric rod | valvegear/link body, left: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/eccentric rod#1', 'valvegear/link body#1']
+  valvegear/eccentric rod | valvegear/link foot bushing, left: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/eccentric rod#1', 'valvegear/link foot bushing#1']
+  valvegear/combination lever | valvegear/radius bar, right: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/radius bar#0', 'valvegear/combination lever#0']
+  valvegear/combination lever | valvegear/radius bar, left: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/radius bar#1', 'valvegear/combination lever#1']
+  valvegear/combination lever | valvegear/radius bar front bushing, right: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/radius bar front bushing#0', 'valvegear/combination lever#0']
+  valvegear/combination lever | valvegear/radius bar front bushing, left: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/radius bar front bushing#1', 'valvegear/combination lever#1']
+  valvegear/combination lever | valvegear/valve crosshead, right: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/combination lever#0', 'valvegear/valve crosshead#0']
+  valvegear/combination lever | valvegear/valve crosshead bushing, right: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/combination lever#0', 'valvegear/valve crosshead bushing#1']
+  valvegear/combination lever | valvegear/valve crosshead, left: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/combination lever#1', 'valvegear/valve crosshead#1']
+  valvegear/combination lever | valvegear/valve crosshead bushing, left: 0.0000 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/combination lever#1', 'valvegear/valve crosshead bushing#2']
+  rods/crosshead body | rods/upper guide bar, right: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, 1, -1] ['rods/crosshead body#0', 'rods/upper guide bar#0']
+  rods/crosshead body | rods/guide bolt, right: 0.0000 in, 4896 places, [0.307, 240, -1, -1, -1, 1, -1] ['rods/crosshead body#0', 'rods/guide bolt#0']
+  rods/crosshead body | rods/upper guide bar, left: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, 1, -1] ['rods/crosshead body#1', 'rods/upper guide bar#1']
+  rods/crosshead shoe tin, top face | rods/upper guide bar, right: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, 1, -1] ['rods/crosshead shoe tin, top face#0', 'rods/upper guide bar#0']
+  rods/crosshead shoe tin, top face | rods/guide bolt, right: 0.0000 in, 5328 places, [0.307, 240, -1, -1, -1, 1, -1] ['rods/crosshead shoe tin, top face#0', 'rods/guide bolt#0']
+  rods/crosshead shoe tin, top face | rods/upper guide bar, left: 0.0000 in, 3456 places, [0.307, 240, -1, -1, -1, 1, -1] ['rods/crosshead shoe tin, top face#1', 'rods/upper guide bar#1']
+  rods/tin anchor in shoe | rods/upper guide bar, right: 0.0000 in, 13680 places, [0.307, 240, -1, -1, -1, 1, -1] ['rods/tin anchor in shoe#0', 'rods/upper guide bar#0']
+  rods/tin anchor in shoe | rods/upper guide bar, left: 0.0000 in, 13680 places, [0.307, 240, -1, -1, -1, 1, -1] ['rods/tin anchor in shoe#4', 'rods/upper guide bar#1']
+  drivers/wheel centre, cast steel | rods/main bush of side rod, left: 0.0000 in, 864 places, [0.307, 240, -1, 1, -1, -1, -1] ['drivers/wheel centre, cast steel#1', 'rods/main bush of side rod#1']
+  drivers/main crank pin | rods/main brass liner, right: 0.0000 in, 27648 places, [0.307, 240, -1, 1, -1, -1, -1] ['drivers/main crank pin#0', 'rods/main brass liner#0']
+  drivers/main crank pin | rods/oil film on main brass, right: 0.0000 in, 6912 places, [0.307, 240, -1, 1, -1, -1, -1] ['drivers/main crank pin#0', 'rods/oil film on main brass#0']
+  drivers/crank boss face, machined | rods/main bush of side rod, left: 0.0000 in, 864 places, [0.307, 240, -1, 1, -1, -1, -1] ['drivers/crank boss face, machined#1', 'rods/main bush of side rod#1']
+  drivers/wheel centre, cast steel | rods/end bush of side rod, left: 0.0000 in, 1728 places, [0.307, 240, -1, 1, -1, -1, -1] ['drivers/wheel centre, cast steel#3', 'rods/end bush of side rod#1']
+  drivers/crank pin collar | rods/end bush of side rod, right: 0.0000 in, 1728 places, [0.307, 240, -1, 1, -1, -1, -1] ['drivers/crank pin collar#0', 'rods/end bush of side rod#0']
+  drivers/crank boss face, machined | rods/end bush of side rod, left: 0.0000 in, 1728 places, [0.307, 240, -1, 1, -1, -1, -1] ['drivers/crank boss face, machined#3', 'rods/end bush of side rod#1']
+  rods/main bush of side rod | rods/main rod front brass, right: 0.0000 in, 6336 places, [0.307, 240, -1, 1, -1, -1, -1] ['rods/main rod front brass#0', 'rods/main bush of side rod#0']
+  rods/main rod front brass | valvegear/return crank, left: 0.0000 in, 6912 places, [0.307, 240, -1, 1, -1, -1, -1] ['rods/main rod front brass#1', 'valvegear/return crank#1']
+  rods/main bush of side rod | rods/main rod back brass, right: 0.0000 in, 6336 places, [0.307, 240, -1, 1, -1, -1, -1] ['rods/main rod back brass#0', 'rods/main bush of side rod#0']
+  rods/main rod back brass | valvegear/return crank, left: 0.0000 in, 6912 places, [0.307, 240, -1, 1, -1, -1, -1] ['rods/main rod back brass#1', 'valvegear/return crank#1']
+  rods/main brass liner | rods/main bush of side rod, right: 0.0000 in, 25344 places, [0.307, 240, -1, 1, -1, -1, -1] ['rods/main brass liner#0', 'rods/main bush of side rod#0']
+  rods/main brass liner | valvegear/return crank, left: 0.0000 in, 27648 places, [0.307, 240, -1, 1, -1, -1, -1] ['rods/main brass liner#2', 'valvegear/return crank#1']
+  drivers/hub bearing ring | drivers/hub liner, bronze, right: 0.0000 in, 2592 places, [0.307, 240, 1, -1, -1, -1, -1] ['drivers/hub bearing ring#0', 'drivers/hub liner, bronze#0']
+  drivers/hub bearing ring | drivers/hub liner stud, riveted over, right: 0.0000 in, 23328 places, [0.307, 240, 1, -1, -1, -1, -1] ['drivers/hub bearing ring#0', 'drivers/hub liner stud, riveted over#0']
+  drivers/hub liner, bronze | drivers/hub ring screw, right: 0.0000 in, 15552 places, [0.307, 240, 1, -1, -1, -1, -1] ['drivers/hub ring screw#0', 'drivers/hub liner, bronze#0']
+  drivers/hub liner stud, riveted over | drivers/hub ring screw, right: 0.0000 in, 5184 places, [0.307, 240, 1, -1, -1, -1, -1] ['drivers/hub ring screw#0', 'drivers/hub liner stud, riveted over#6']
+  tendertrucks/journal box | tendertrucks/rolled steel tender wheel, left: 0.0000 in, 3456 places, [0.307, 240, 1, -1, -1, -1, -1] ['tendertrucks/rolled steel tender wheel#0', 'tendertrucks/journal box#1']
+  tendertrucks/brake shoe | tendertrucks/rolled steel tender wheel, left: 0.0000 in, 3456 places, [0.307, 240, 1, -1, -1, -1, -1] ['tendertrucks/rolled steel tender wheel#0', 'tendertrucks/brake shoe#1']
+  trucks/scraper bolt | trucks/tread and flange of the rolled wheel, left: 0.0000 in, 864 places, [0.307, 240, 1, -1, -1, -1, -1] ['trucks/tread and flange of the rolled wheel#1', 'trucks/scraper bolt#3']
+  trucks/engine truck box | trucks/hub liner, engine truck wheel, right: 0.0000 in, 1728 places, [0.307, 240, 1, -1, -1, -1, -1] ['trucks/hub liner, engine truck wheel#0', 'trucks/engine truck box#0']
+  trucks/engine truck brass | trucks/hub liner, engine truck wheel, right: 0.0000 in, 1728 places, [0.307, 240, 1, -1, -1, -1, -1] ['trucks/hub liner, engine truck wheel#0', 'trucks/engine truck brass#0']
+  trucks/hub liner, engine truck wheel | trucks/oil cellar, right: 0.0000 in, 1728 places, [0.307, 240, 1, -1, -1, -1, -1] ['trucks/hub liner, engine truck wheel#0', 'trucks/oil cellar#0']
+  trucks/hub liner screw | trucks/oil cellar, right: 0.0000 in, 2304 places, [0.307, 240, 1, -1, -1, -1, -1] ['trucks/hub liner screw#0', 'trucks/oil cellar#0']
+  trucks/engine truck box | trucks/hub liner screw, right: 0.0000 in, 4608 places, [0.307, 240, 1, -1, -1, -1, -1] ['trucks/hub liner screw#1', 'trucks/engine truck box#0']
+  trucks/engine truck brass | trucks/hub liner screw, right: 0.0000 in, 3456 places, [0.307, 240, 1, -1, -1, -1, -1] ['trucks/hub liner screw#2', 'trucks/engine truck brass#0']
+  trucks/trailing truck frame, one steel casting | trucks/trailing wheel tyre, 50 in, left: 0.0000 in, 864 places, [0.307, 240, 1, -1, -1, -1, -1] ['trucks/trailing wheel tyre, 50 in#1', 'trucks/trailing truck frame, one steel casting#0']
+  trucks/brake shoe, trailing wheel | trucks/trailing wheel tyre, 50 in, left: 0.0000 in, 864 places, [0.307, 240, 1, -1, -1, -1, -1] ['trucks/trailing wheel tyre, 50 in#1', 'trucks/brake shoe, trailing wheel#1']
+  cylinders/front cylinder cover | cylinders/ring joint dowel, left: 0.0000 in, 144 places, [0.307, 270, -1, -1, -1, 1, -1] ['cylinders/ring joint dowel#3', 'cylinders/front cylinder cover#1']
+  rods/crosshead shoe tin, top face | rods/guide bolt, left: 0.0000 in, 5328 places, [0.307, 330, -1, -1, -1, 1, -1] ['rods/crosshead shoe tin, top face#1', 'rods/guide bolt#2']
+  rods/crosshead body | rods/guide bolt, left: 0.0000 in, 4896 places, [0.307, 330, -1, -1, -1, 1, -1] ['rods/crosshead body#1', 'rods/guide bolt#2']
+  cylinders/front cylinder cover | cylinders/ring joint dowel, right: 0.0000 in, 144 places, [0.15, 0, -1, -1, 1, 1, -1] ['cylinders/ring joint dowel#2', 'cylinders/front cylinder cover#0']
+  rods/crosshead body | rods/main rod safety stirrup, left: 0.0000 in, 1728 places, [0.15, 60, -1, -1, -1, -1, -1] ['rods/crosshead body#1', 'rods/main rod safety stirrup#1']  known, printed against printed
+  rods/crosshead shoe tin, top face | rods/main rod safety stirrup, left: 0.0000 in, 1728 places, [0.15, 60, -1, -1, -1, -1, -1] ['rods/crosshead shoe tin, top face#1', 'rods/main rod safety stirrup#1']
+  rods/crosshead shoe tin, lower face | rods/main rod safety stirrup, left: 0.0000 in, 1728 places, [0.15, 60, -1, -1, -1, -1, -1] ['rods/crosshead shoe tin, lower face#2', 'rods/main rod safety stirrup#1']
+  rods/crosshead body | rods/stirrup bolt, left: 0.0000 in, 1728 places, [0.15, 60, -1, -1, -1, 1, -1] ['rods/crosshead body#1', 'rods/stirrup bolt#2']
+  rods/crosshead shoe tin, top face | rods/stirrup bolt, left: 0.0000 in, 1728 places, [0.15, 60, -1, -1, -1, 1, -1] ['rods/crosshead shoe tin, top face#1', 'rods/stirrup bolt#2']
+  rods/stirrup bolt | rods/tin anchor in shoe, left: 0.0000 in, 1584 places, [0.15, 60, -1, -1, -1, 1, -1] ['rods/tin anchor in shoe#4', 'rods/stirrup bolt#3']
+  rods/main rod safety stirrup | rods/wrist pin key, left: 0.0000 in, 432 places, [0.15, 90, 1, -1, 1, -1, -1] ['rods/wrist pin key#1', 'rods/main rod safety stirrup#1']
+  rods/crosshead body | rods/main rod safety stirrup, right: 0.0000 in, 1728 places, [-0.337, 150, -1, -1, -1, -1, -1] ['rods/crosshead body#0', 'rods/main rod safety stirrup#0']  known, printed against printed
+  rods/crosshead shoe tin, top face | rods/main rod safety stirrup, right: 0.0000 in, 1728 places, [-0.337, 150, -1, -1, -1, -1, -1] ['rods/crosshead shoe tin, top face#0', 'rods/main rod safety stirrup#0']
+  rods/crosshead shoe tin, lower face | rods/main rod safety stirrup, right: 0.0000 in, 1728 places, [-0.337, 150, -1, -1, -1, -1, -1] ['rods/crosshead shoe tin, lower face#1', 'rods/main rod safety stirrup#0']
+  rods/crosshead body | rods/stirrup bolt, right: 0.0000 in, 1728 places, [-0.337, 150, -1, -1, -1, 1, -1] ['rods/crosshead body#0', 'rods/stirrup bolt#0']
+  rods/crosshead shoe tin, top face | rods/stirrup bolt, right: 0.0000 in, 1728 places, [-0.337, 150, -1, -1, -1, 1, -1] ['rods/crosshead shoe tin, top face#0', 'rods/stirrup bolt#0']
+  rods/stirrup bolt | rods/tin anchor in shoe, right: 0.0000 in, 1584 places, [-0.337, 150, -1, -1, -1, 1, -1] ['rods/tin anchor in shoe#0', 'rods/stirrup bolt#1']
+  rods/main rod safety stirrup | rods/wrist pin key, right: 0.0000 in, 432 places, [-0.337, 180, -1, -1, -1, -1, -1] ['rods/wrist pin key#0', 'rods/main rod safety stirrup#0']
+  drivers/hub liner, bronze | drivers/wheel centre, cast steel, left: 0.0010 in, 1296 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/wheel centre, cast steel#3', 'drivers/hub liner, bronze#3']
+  drivers/hub liner, bronze | drivers/wheel centre, cast steel, right: 0.0010 in, 1296 places, [0.307, 240, 1, -1, -1, -1, -1] ['drivers/wheel centre, cast steel#2', 'drivers/hub liner, bronze#0']
+  valvegear/combination lever | valvegear/union link, left: 0.0040 in, 1728 places, [0.227, 120, -1, -1, -1, -1, -1] ['valvegear/combination lever#1', 'valvegear/union link#1']
+  valvegear/combination lever | valvegear/union link, right: 0.0040 in, 1728 places, [0.227, 210, -1, -1, 1, -1, -1] ['valvegear/combination lever#0', 'valvegear/union link#0']
+  valvegear/combination lever foot bushing | valvegear/union link pin, right: 0.0044 in, 1728 places, [-0.347, 90, -1, -1, -1, -1, -1] ['valvegear/combination lever foot bushing#0', 'valvegear/union link pin#0']
+  valvegear/combination lever foot bushing | valvegear/union link pin, left: 0.0044 in, 1728 places, [-0.347, 0, -1, -1, -1, -1, -1] ['valvegear/combination lever foot bushing#1', 'valvegear/union link pin#1']
+  drivers/driving axle | drivers/dust guard felt ring, left: 0.0048 in, 10368 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/driving axle#0', 'drivers/dust guard felt ring#0']
+  valvegear/reach arm bushing | valvegear/reach arm pin sleeve, right: 0.0051 in, 216 places, [0.227, 120, -1, -1, -1, -1, -1] ['valvegear/reach arm bushing#0', 'valvegear/reach arm pin sleeve#0']
+  cylinders/valve chest bushing | cylinders/valve packing ring, right: 0.0051 in, 3456 places, [-0.337, 210, -1, -1, -1, -1, -1] ['cylinders/valve packing ring#6', 'cylinders/valve chest bushing#2']
+  cylinders/valve chest bushing | cylinders/valve packing ring, left: 0.0051 in, 3456 places, [-0.337, 120, -1, -1, -1, -1, -1] ['cylinders/valve packing ring#7', 'cylinders/valve chest bushing#3']
+  rods/knuckle bush | rods/knuckle pin, right: 0.0090 in, 216 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/knuckle bush#0', 'rods/knuckle pin#0']
+  rods/knuckle bush | rods/knuckle pin, left: 0.0090 in, 216 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/knuckle bush#1', 'rods/knuckle pin#1']
+  cylinders/valve spindle | cylinders/valve stem packing, right: 0.0100 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/valve spindle#0', 'cylinders/valve stem packing#0']
+  cylinders/front valve stem packing | cylinders/valve spindle, right: 0.0100 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/valve spindle#0', 'cylinders/front valve stem packing#0']
+  cylinders/valve spindle | cylinders/valve stem packing, left: 0.0100 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/valve spindle#1', 'cylinders/valve stem packing#2']
+  cylinders/front valve stem packing | cylinders/valve spindle, left: 0.0100 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/valve spindle#1', 'cylinders/front valve stem packing#2']
+  rods/front side rod | rods/rear side rod, right: 0.0100 in, 216 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/front side rod#0', 'rods/rear side rod#0']
+  rods/front side rod | rods/rear side rod, left: 0.0100 in, 216 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/front side rod#1', 'rods/rear side rod#1']
+  trucks/oily waste packing | trucks/trailing truck axle, left: 0.0117 in, 3456 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/trailing truck axle#0', 'trucks/oily waste packing#0']
+  rods/main rod safety stirrup | rods/wrist pin key cotter, left: 0.0126 in, 144 places, [0.15, 90, 1, 1, 1, -1, -1] ['rods/wrist pin key cotter#1', 'rods/main rod safety stirrup#1']
+  rods/main rod safety stirrup | rods/wrist pin key cotter, right: 0.0126 in, 144 places, [-0.337, 180, -1, -1, -1, -1, -1] ['rods/wrist pin key cotter#0', 'rods/main rod safety stirrup#0']
+  drivers/main crank pin | valvegear/return crank key, left: 0.0130 in, 576 places, [-0.337, 150, -1, -1, -1, -1, -1] ['drivers/main crank pin#1', 'valvegear/return crank key#1']
+  drivers/main crank pin | valvegear/return crank key, right: 0.0130 in, 576 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/main crank pin#0', 'valvegear/return crank key#0']
+  drivers/babbitt strip of the crown brass | drivers/driving axle, left: 0.0130 in, 41472 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/driving axle#0', 'drivers/babbitt strip of the crown brass#12']
+  valvegear/valve crosshead bushing | valvegear/valve crosshead pin, right: 0.0134 in, 3456 places, [0.086, 210, -1, -1, -1, -1, -1] ['valvegear/valve crosshead pin#0', 'valvegear/valve crosshead bushing#0']
+  valvegear/valve crosshead bushing | valvegear/valve crosshead pin, left: 0.0134 in, 3456 places, [-0.196, 240, -1, -1, -1, -1, -1] ['valvegear/valve crosshead pin#1', 'valvegear/valve crosshead bushing#2']
+  rods/wrist brass liner | rods/wrist pin, right: 0.0145 in, 20736 places, [0.15, 90, -1, -1, -1, 1, -1] ['rods/wrist brass liner#0', 'rods/wrist pin#0']
+  rods/wrist brass liner | rods/wrist pin, left: 0.0145 in, 20736 places, [0.15, 0, -1, -1, -1, 1, -1] ['rods/wrist brass liner#2', 'rods/wrist pin#1']
+  drivers/driving axle | drivers/perforated plate under the journal, left: 0.0146 in, 10368 places, [0.307, 270, -1, -1, -1, -1, -1] ['drivers/driving axle#0', 'drivers/perforated plate under the journal#0']
+  cylinders/liner of the valve crosshead guide | valvegear/valve crosshead, right: 0.0150 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/valve crosshead#0', 'cylinders/liner of the valve crosshead guide#0']
+  cylinders/liner of the valve crosshead guide | valvegear/valve crosshead, left: 0.0150 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/valve crosshead#1', 'cylinders/liner of the valve crosshead guide#1']
+  valvegear/link body | valvegear/radius bar, right: 0.0150 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/link body#0', 'valvegear/radius bar#0']
+  valvegear/link body | valvegear/radius bar, left: 0.0150 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/link body#1', 'valvegear/radius bar#1']
+  valvegear/lifting link | valvegear/radius bar, right: 0.0150 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/radius bar#0', 'valvegear/lifting link#0']
+  valvegear/lifting link | valvegear/radius bar, left: 0.0150 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/radius bar#1', 'valvegear/lifting link#1']
+  valvegear/link block back wear plate | valvegear/link body, left: 0.0153 in, 864 places, [0.307, 0, -1, -1, -1, -1, -1] ['valvegear/link body#1', 'valvegear/link block back wear plate#1']
+  valvegear/link block back wear plate | valvegear/link body, right: 0.0153 in, 864 places, [0.307, 90, -1, -1, -1, -1, -1] ['valvegear/link body#0', 'valvegear/link block back wear plate#0']
+  cylinders/valve spindle | cylinders/valve spindle bushing, right: 0.0169 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/valve spindle#0', 'cylinders/valve spindle bushing#0']
+  cylinders/valve spindle | cylinders/valve spindle bushing, left: 0.0169 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/valve spindle#1', 'cylinders/valve spindle bushing#1']
+  valvegear/combination lever foot bushing | valvegear/union link, right: 0.0181 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/combination lever foot bushing#0', 'valvegear/union link#0']
+  valvegear/combination lever foot bushing | valvegear/union link, left: 0.0181 in, 1728 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/combination lever foot bushing#1', 'valvegear/union link#1']
+  valvegear/reverse shaft | valvegear/reverse shaft bearing liner, left: 0.0196 in, 864 places, [-0.136, 120, -1, -1, -1, -1, -1] ['valvegear/reverse shaft#0', 'valvegear/reverse shaft bearing liner#6']
+  cylinders/front cylinder cover | cylinders/piston head, left: 0.0199 in, 288 places, [0.307, 270, -1, -1, -1, -1, 1] ['cylinders/piston head#1', 'cylinders/front cylinder cover#1']
+  cylinders/front cylinder cover | cylinders/piston head, right: 0.0199 in, 288 places, [0.15, 0, -1, -1, -1, -1, 1] ['cylinders/piston head#0', 'cylinders/front cylinder cover#0']
+  cylinders/valve spindle | cylinders/valve stem packing collar, right: 0.0200 in, 864 places, [-0.19, 270, -1, -1, -1, -1, -1] ['cylinders/valve spindle#0', 'cylinders/valve stem packing collar#0']
+  cylinders/front valve stem packing collar | cylinders/valve spindle, right: 0.0200 in, 864 places, [0.307, 90, -1, -1, -1, -1, -1] ['cylinders/valve spindle#0', 'cylinders/front valve stem packing collar#0']
+  cylinders/valve spindle | cylinders/valve stem packing collar, left: 0.0200 in, 864 places, [-0.337, 300, -1, -1, -1, -1, -1] ['cylinders/valve spindle#1', 'cylinders/valve stem packing collar#1']
+  cylinders/front valve stem packing collar | cylinders/valve spindle, left: 0.0200 in, 864 places, [-0.226, 180, -1, -1, -1, -1, -1] ['cylinders/valve spindle#1', 'cylinders/front valve stem packing collar#1']
+  drivers/main crank pin | rods/main bush of side rod, left: 0.0200 in, 864 places, [0.15, 30, -1, 1, -1, -1, -1] ['drivers/main crank pin#1', 'rods/main bush of side rod#1']
+  drivers/main crank pin | rods/main bush of side rod, right: 0.0200 in, 864 places, [0.15, 30, -1, -1, -1, -1, -1] ['drivers/main crank pin#0', 'rods/main bush of side rod#0']
+  drivers/side rod crank pin | rods/grease stick in side rod bush, left: 0.0200 in, 13824 places, [0.307, 270, -1, -1, -1, -1, -1] ['drivers/side rod crank pin#1', 'rods/grease stick in side rod bush#17']
+  drivers/side rod crank pin | rods/grease stick in side rod bush, right: 0.0200 in, 13824 places, [-0.337, 180, -1, -1, -1, -1, -1] ['drivers/side rod crank pin#0', 'rods/grease stick in side rod bush#8']
+  backhead/reverse gear bottom slide | backhead/reverse gear crosshead, right: 0.0200 in, 216 places, [0.307, 240, -1, -1, -1, -1, -1] ['backhead/reverse gear crosshead#0', 'backhead/reverse gear bottom slide#0']
+  backhead/reverse gear crosshead | backhead/reverse gear top slide, right: 0.0200 in, 216 places, [0.307, 240, -1, -1, -1, -1, -1] ['backhead/reverse gear crosshead#0', 'backhead/reverse gear top slide#0']
+  trucks/engine truck axle | trucks/white metal strip in the brass, left: 0.0217 in, 6912 places, [0.307, 240, -1, -1, -1, -1, -1] ['trucks/engine truck axle#1', 'trucks/white metal strip in the brass#1']
+  drivers/crown brass | drivers/driving axle, left: 0.0227 in, 10368 places, [0.307, 240, -1, -1, -1, -1, -1] ['drivers/driving axle#0', 'drivers/crown brass#3']
+  valvegear/link block front wear plate | valvegear/link body, right: 0.0237 in, 864 places, [-0.367, 270, -1, -1, -1, -1, -1] ['valvegear/link body#0', 'valvegear/link block front wear plate#0']
+  valvegear/link block front wear plate | valvegear/link body, left: 0.0237 in, 864 places, [-0.367, 180, -1, -1, -1, -1, -1] ['valvegear/link body#1', 'valvegear/link block front wear plate#1']
+  cylinders/valve spindle | cylinders/valve stem gland, right: 0.0249 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/valve spindle#0', 'cylinders/valve stem gland#0']
+  cylinders/front valve stem gland | cylinders/valve spindle, right: 0.0249 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/valve spindle#0', 'cylinders/front valve stem gland#0']
+  cylinders/valve spindle | cylinders/valve stem gland, left: 0.0249 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/valve spindle#1', 'cylinders/valve stem gland#1']
+  cylinders/front valve stem gland | cylinders/valve spindle, left: 0.0249 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['cylinders/valve spindle#1', 'cylinders/front valve stem gland#1']
+  valvegear/lifting link lower bushing | valvegear/radius bar, right: 0.0250 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/radius bar#0', 'valvegear/lifting link lower bushing#0']
+  valvegear/lifting link lower bushing | valvegear/radius bar, left: 0.0250 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/radius bar#1', 'valvegear/lifting link lower bushing#1']
+  valvegear/lifting link | valvegear/reverse shaft arm, lifting and reach arm in one, right: 0.0250 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/lifting link#0', 'valvegear/reverse shaft arm, lifting and reach arm in one#0']
+  valvegear/lifting arm | valvegear/lifting link, left: 0.0250 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/lifting link#1', 'valvegear/lifting arm#0']
+  valvegear/link block | valvegear/radius bar, right: 0.0250 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/link block#0', 'valvegear/radius bar#0']
+  valvegear/link block | valvegear/radius bar, left: 0.0250 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/link block#1', 'valvegear/radius bar#1']
+  valvegear/link block front wear plate | valvegear/radius bar, right: 0.0250 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/link block front wear plate#0', 'valvegear/radius bar#0']
+  valvegear/link block front wear plate | valvegear/radius bar, left: 0.0250 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/link block front wear plate#1', 'valvegear/radius bar#1']
+  valvegear/link block back wear plate | valvegear/radius bar, right: 0.0250 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/link block back wear plate#0', 'valvegear/radius bar#0']
+  valvegear/link block back wear plate | valvegear/radius bar, left: 0.0250 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/link block back wear plate#1', 'valvegear/radius bar#1']
+  valvegear/link block bushing | valvegear/radius bar, right: 0.0250 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/link block bushing#0', 'valvegear/radius bar#0']
+  valvegear/link block bushing | valvegear/radius bar, left: 0.0250 in, 864 places, [0.307, 240, -1, -1, -1, -1, -1] ['valvegear/link block bushing#1', 'valvegear/radius bar#1']
+  rods/knuckle bush | rods/rear side rod, right: 0.0250 in, 216 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/knuckle bush#0', 'rods/rear side rod#0']
+  rods/knuckle bush | rods/rear side rod, left: 0.0250 in, 216 places, [0.307, 240, -1, -1, -1, -1, -1] ['rods/knuckle bush#1', 'rods/rear side rod#1']
+  rods/main rod | rods/wrist pin, left: 0.0281 in, 1152 places, [0.15, 0, 1, 1, -1, 1, 1] ['rods/main rod#1', 'rods/wrist pin#1']
+  rods/main rod | rods/wrist pin, right: 0.0281 in, 1152 places, [0.15, 90, -1, -1, 1, 1, 1] ['rods/main rod#0', 'rods/wrist pin#0']
+  drivers/hub liner stud, riveted over | drivers/wheel centre, cast steel, right: 0.0285 in, 144 places, [0.307, 270, 1, -1, -1, -1, -1] ['drivers/wheel centre, cast steel#2', 'drivers/hub liner stud, riveted over#4']
+  drivers/hub liner stud, riveted over | drivers/wheel centre, cast steel, left: 0.0285 in, 144 places, [-0.337, 180, -1, -1, -1, -1, -1] ['drivers/wheel centre, cast steel#3', 'drivers/hub liner stud, riveted over#31']
+  drivers/main crank pin | valvegear/return crank clamp bolt, right: 0.0293 in, 576 places, [-0.337, 120, -1, -1, -1, -1, -1] ['drivers/main crank pin#0', 'valvegear/return crank clamp bolt#0']
+  drivers/main crank pin | valvegear/return crank clamp bolt, left: 0.0293 in, 576 places, [0.307, 270, -1, -1, -1, -1, -1] ['drivers/main crank pin#1', 'valvegear/return crank clamp bolt#1']
+allpairs, worn: NOT PASSED: 2 known, 224 others
+all pairs job: exit 0 (0: all results are there; whether the engine passes stands in the lines above)

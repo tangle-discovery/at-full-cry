@@ -1,0 +1,1035 @@
+{
+ "Apron": {
+  "does": {
+   "at": "p. 28, n37: and thus make a safe standing place",
+   "is": "yes",
+   "of": "79c1a750d058"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "19d6c6142cc6"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0c62c8bf9919"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Our sum\"",
+   "is": "ours",
+   "of": "bf0926505a88"
+  },
+  "surprise": {
+   "at": "p. 28, n37: Cab Apron, hinged to the back end of the deck to cover the connection between engine and tender",
+   "is": "yes",
+   "of": "288248f7964d"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "6355a29644cc"
+  }
+ },
+ "Arm rest": {
+  "does": {
+   "at": "p. 8, n17: usually upholstered, for the engineer or fireman to rest the arm upon",
+   "is": "yes",
+   "of": "ecdb15e1ae48"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "70b04101a655"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "82dcd0da201b"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "c304baf715cf"
+  },
+  "surprise": {
+   "at": "p. 8, n17: Arm Rest",
+   "is": "yes",
+   "of": "402a9e54b2b8"
+  }
+ },
+ "Back of the cab": {
+  "does": {
+   "at": "p. 98, n5, fig. 3, left half",
+   "is": "yes",
+   "of": "f953afbb5e9b"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "7d52a290bbf4"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ceb91a6c8bab"
+  },
+  "size_from": {
+   "at": "p. 507, n514, fig. 1138: 12 1/2 in; the rest says assumed",
+   "is": "yes",
+   "of": "f14103bb1a10"
+  }
+ },
+ "Bell cord": {
+  "does": {
+   "at": "p. 13, n22: Bell Cord, Bell, Bell Ringer",
+   "is": "yes",
+   "of": "e634938bb946"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "1a8fe4d1f69c"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ba7da62d02a4"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "f0fe4aac2983"
+  }
+ },
+ "Cab floor frame": {
+  "does": {
+   "at": "the sentence says so itself: \"our model\"",
+   "is": "ours",
+   "of": "8e7e73a05900"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "1b85eb9a4227"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "2d471c359966"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b767649549d9"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"our sum\"",
+   "is": "ours",
+   "of": "f4777d8f8cab"
+  }
+ },
+ "Cab roof": {
+  "does": {
+   "at": "p. 98, n5, figs. 1 and 2: roof runs out behind the side sheets",
+   "is": "yes",
+   "of": "2b8f8214310a"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "5c68b1fe2f08"
+  },
+  "learned": {
+   "at": "July 1914 p. 345, n6; Engineering p. 195, n8",
+   "is": "yes",
+   "of": "a8f77a172dfa"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "5e0d20391547"
+  },
+  "size_from": {
+   "at": "p. 98, n5, fig. 2: 9 ft 6 3/4 in, 14 ft 6 in",
+   "is": "yes",
+   "of": "895edd8a2b5d"
+  },
+  "why": {
+   "at": "July 1914 p. 345, n6; Engineering p. 195, n8: reduction possible by screw reversing gear",
+   "is": "yes",
+   "of": "93d0fa2d7606"
+  }
+ },
+ "Cab side": {
+  "does": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "17f92908f5d5"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d853902e6563"
+  },
+  "learned": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ae6874c602f9"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a5bc24ec50b6"
+  },
+  "size_from": {
+   "at": "p. 98, n5, fig. 2: 2 ft 6 3/4 in and 3 ft 1 in; the lap says scaled",
+   "is": "yes",
+   "of": "18e86d99622f"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ffd53e35c31d"
+  }
+ },
+ "Cab steps": {
+  "does": {
+   "at": "p. 29, n38: Cab Step, to enable the enginemen to mount and dismount; two steps: photograph p. 98",
+   "is": "yes",
+   "of": "f2ce9821ec44"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "b34b0f29dc1e"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "85a9af542f19"
+  },
+  "size_from": {
+   "at": "p. 98, n5, fig. 2: 1 ft 4 1/2 in",
+   "is": "yes",
+   "of": "a8eff8439bd0"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "3cf062c2d96f"
+  }
+ },
+ "Class plate": {
+  "does": {
+   "at": "p. 98, n5: K4s engines of the Pacific type, four-wheeled leading truck, six coupled wheels, two-wheeled trailing truck; the s says we read",
+   "is": "yes",
+   "of": "c827b890451d"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "8e30b31e2b2e"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "f712a1212fc9"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "8e1bc4ddade1"
+  }
+ },
+ "Clothes hooks": {
+  "does": {
+   "at": "the sentence says so itself: \"We assume\"",
+   "is": "ours",
+   "of": "abc94a2168a3"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "06357d04e564"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "4e2b004b170b"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Drop seat": {
+  "does": {
+   "at": "the sentence says so itself: \"We guess\"",
+   "is": "ours",
+   "of": "18cc697dc62d"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ca0dae669a60"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "aee7dd894b0f"
+  },
+  "size_from": {
+   "at": "p. 507, n514, fig. 1136: 18, 17, 12 1/2, 17 in",
+   "is": "yes",
+   "of": "4c338cab7509"
+  }
+ },
+ "Fire irons": {
+  "does": {
+   "at": "July 1914 p. 352, n13: hoe or hook, poker",
+   "is": "yes",
+   "of": "5e764fc0beec"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "aeb29e0915e8"
+  },
+  "learned": {
+   "at": "June 1917 p. 303, n22, item 8",
+   "is": "yes",
+   "of": "e091d694ff60"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ce35efefa8d3"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "94cd05a22f86"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"we reason\"",
+   "is": "ours",
+   "of": "1348a6724117"
+  }
+ },
+ "Fireman's scoop": {
+  "does": {
+   "at": "rule 33, p. 278, n324: about 15 lb. of coal, or one shovelful",
+   "is": "yes",
+   "of": "bff235cc95df"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "78d5ba865480"
+  },
+  "learned": {
+   "at": "June 1917 p. 302, n21, item 4",
+   "is": "yes",
+   "of": "e4e3d762a674"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "aec8c783a089"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "surprise": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "5b627d67bfdc"
+  },
+  "why": {
+   "at": "June 1917 p. 302, n21, item 5",
+   "is": "yes",
+   "of": "e46dbe05d2c5"
+  }
+ },
+ "Front door": {
+  "does": {
+   "at": "p. 28, n37: Cab Door, leading out to the running board; p. 104, n113: Running Board",
+   "is": "yes",
+   "of": "e9de51a6d11b"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ca4883ff5e76"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "f1793b36faec"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "c304baf715cf"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "5688daca5e42"
+  }
+ },
+ "Front wall of the cab": {
+  "does": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "6af7ee7914ba"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "c96890a4d549"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ecba1d526a1b"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "8f55cc0b47d5"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"our sum\"",
+   "is": "ours",
+   "of": "901d319584df"
+  }
+ },
+ "Front window": {
+  "does": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "bf54c688490d"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "7b80de954c5f"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "77dd5a3192ea"
+  },
+  "size_from": {
+   "at": "p. 98, n5, fig. 3, right half; the rest says assumed",
+   "is": "yes",
+   "of": "8bd0678e3f9f"
+  }
+ },
+ "Gauge lamps": {
+  "does": {
+   "at": "p. 72, n81, rule 32",
+   "is": "yes",
+   "of": "b7b5db1aae69"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "9543424fd9b2"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "59627880bbaa"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "why": {
+   "at": "p. 72, n81, rule 32: shine only on those parts requiring illumination",
+   "is": "yes",
+   "of": "f2d473fe40eb"
+  }
+ },
+ "Gold line on the cab": {
+  "does": {
+   "at": "p. 98, n5, fig. 1: seen in the image, a double line round the panel with 1737; the photograph of July 1914 p. 343, n4",
+   "is": "yes",
+   "of": "a72111f70a63"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d58e5de0d350"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "35095d850a41"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Scaled\"",
+   "is": "ours",
+   "of": "51a704a31b0e"
+  }
+ },
+ "Gutter": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "470717bb2f31"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "22c8b272405e"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ffab63a1e227"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Scaled\"",
+   "is": "ours",
+   "of": "e8c2d0e80c38"
+  }
+ },
+ "Hand rails at the gangway": {
+  "does": {
+   "at": "p. 29, n38: Cab Handhold, to assist the men in mounting or getting off",
+   "is": "yes",
+   "of": "3e1a3a9a5785"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "e2d5f9e82b5d"
+  },
+  "learned": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d0035edd077d"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "4a06fbbf58fc"
+  },
+  "size_from": {
+   "at": "p. 507, n514, fig. 1137: 5/8; the rest says scaled, assumed",
+   "is": "yes",
+   "of": "1f017e1b3213"
+  }
+ },
+ "Lanterns": {
+  "does": {
+   "at": "p. 352, n13: white lanterns, red lanterns",
+   "is": "yes",
+   "of": "5047d66a0961"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "f2eff002bbb0"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "7b01ea601914"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Low deck": {
+  "does": {
+   "at": "the sentence says so itself: \"our reasoning\"",
+   "is": "ours",
+   "of": "42a219b3cc05"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "a888637a5608"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "352cf337bb39"
+  },
+  "size_from": {
+   "at": "p. 98, n5, fig. 2: 5 ft 6 1/2 in to engine deck plate; p. 194, n7",
+   "is": "yes",
+   "of": "ac40288bb480"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "bca66be5ec6d"
+  }
+ },
+ "Oil cans": {
+  "does": {
+   "at": "p. 352, n13: valve oil can, engine oil can",
+   "is": "yes",
+   "of": "0a397cf4ffed"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d92d446cf549"
+  },
+  "learned": {
+   "at": "p. 352, n13",
+   "is": "yes",
+   "of": "f9e659c8286c"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "fdc4f7165639"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Opening for the reverse gear": {
+  "does": {
+   "at": "the sentence says so itself: \"our model\"",
+   "is": "ours",
+   "of": "3d9d61b4b45f"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "b7295cf729e7"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "5018dfac2559"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Our sum\"",
+   "is": "ours",
+   "of": "92d4f6709afd"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"our model\"",
+   "is": "ours",
+   "of": "3792ec489542"
+  }
+ },
+ "Red flag": {
+  "does": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "59e4cd5df6ef"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "3c737d73dc65"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "79d744620ade"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"We take\"",
+   "is": "ours",
+   "of": "e2f5665cfa88"
+  }
+ },
+ "Road number": {
+  "does": {
+   "at": "July 1914 p. 343, n4; p. 98, n5, fig. 1: 1737",
+   "is": "yes",
+   "of": "50ab45f5022b"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "66f86ddba282"
+  },
+  "learned": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "f604edf7e112"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "b10fb5a032e8"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Scaled\"",
+   "is": "ours",
+   "of": "c5fb2b2ed2e1"
+  },
+  "surprise": {
+   "at": "she is named only No. 1737 on the pages read; that she has no name is our conclusion",
+   "is": "ours",
+   "of": "a9bac515ba3e"
+  }
+ },
+ "Roof hatch": {
+  "does": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "97fcef947344"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "a16aaa5c4421"
+  },
+  "learned": {
+   "at": "p. 195, n8: can be kept more comfortable in the summer-time",
+   "is": "yes",
+   "of": "5e4c901e27a5"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "cd0cfa882d2d"
+  },
+  "size_from": {
+   "at": "p. 194, n7, figs. 74, 75, 77; p. 98, n5, fig. 2: 3 ft 8 1/4 in",
+   "is": "yes",
+   "of": "e8c26fdd58ac"
+  },
+  "why": {
+   "at": "p. 195, n8: large opening, closed quite water-tight; doors could not be closed when running",
+   "is": "yes",
+   "of": "94a26d36e4cd"
+  }
+ },
+ "Roof lining": {
+  "does": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "50aabc62792a"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "26f37535d04b"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "4798af8b3065"
+  },
+  "size_from": {
+   "at": "p. 195, n8: built of steel and lined with wood; the rest says assumed",
+   "is": "yes",
+   "of": "69a215fc9956"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "4412ae5a220d"
+  }
+ },
+ "Seat box": {
+  "does": {
+   "at": "the sentence says so itself: \"our guess\"",
+   "is": "ours",
+   "of": "55e0d42a9af6"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "60fe5e879a7f"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "56529538f9ff"
+  },
+  "size_from": {
+   "at": "p. 507, n514, fig. 1135: 22 1/2, 23 1/2, 17, 14 3/4 in",
+   "is": "yes",
+   "of": "31d81567e859"
+  }
+ },
+ "Seat cushion": {
+  "does": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "f5689db6576c"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "2152fec8cbb5"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "a2bb18563dfa"
+  },
+  "size_from": {
+   "at": "p. 507, n514, fig. 1135",
+   "is": "yes",
+   "of": "41a8a17cf771"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "d9070b9cb911"
+  }
+ },
+ "Side curtain": {
+  "does": {
+   "at": "p. 28, n37, Cab Door: generally a curtain is used",
+   "is": "yes",
+   "of": "de910ce8add0"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "b5428ae34c8b"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "0adea261a493"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "0f83437c9b28"
+  }
+ },
+ "Side floors": {
+  "does": {
+   "at": "p. 194, n7, figs. 74 and 75",
+   "is": "yes",
+   "of": "3f923b691b2f"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "9a90d78576c1"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "9581462efa97"
+  },
+  "size_from": {
+   "at": "p. 194, n7, fig. 75: 6 ft 6 in; 2 in is not written there, so called scaled",
+   "is": "yes",
+   "of": "8ba255977a57"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ef1641b65f29"
+  }
+ },
+ "Side windows": {
+  "does": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "d821ce05a5d0"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "abe15b8625b0"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "ae2d87f1cf09"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"scaled\"",
+   "is": "ours",
+   "of": "f9007e6ca281"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "06f2c344abd4"
+  }
+ },
+ "Tools": {
+  "does": {
+   "at": "p. 352, n13: screw wrench, hand hammer, flat chisel",
+   "is": "yes",
+   "of": "b1328ae3cf33"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "dc2c6be4ebaa"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1a9c411b561c"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "4c432bf5c9f0"
+  },
+  "why": {
+   "at": "p. 352, n13",
+   "is": "yes",
+   "of": "8b3e80b5daae"
+  }
+ },
+ "Torch": {
+  "does": {
+   "at": "the sentence says so itself: \"We take\"",
+   "is": "ours",
+   "of": "10b36385791c"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "62771a319631"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "78a82f9218b4"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Water bottle": {
+  "does": {
+   "at": "the sentence says so itself: \"assum\"",
+   "is": "ours",
+   "of": "3d1055944178"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "ab69bad5b65f"
+  },
+  "learned": {
+   "at": "p. 352, n13: water cooler or jug, either but not both",
+   "is": "yes",
+   "of": "d8ed17abd867"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "cc6ba9e2431c"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "White flag": {
+  "does": {
+   "at": "p. 54, n63: Flag; Flag Fixture",
+   "is": "yes",
+   "of": "992b1e2aad40"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "745cfc2aaa84"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "959da92286ef"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Wind wing": {
+  "does": {
+   "at": "the sentence says so itself: \"We guess\"",
+   "is": "ours",
+   "of": "3f029fb5161b"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "0844621215e7"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "8a02b5a791a5"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "2673188fdf3e"
+  }
+ },
+ "Wooden lining": {
+  "does": {
+   "at": "p. 195, n8: built of steel and lined with wood; posts say assumed below",
+   "is": "yes",
+   "of": "07689e76dfde"
+  },
+  "fails": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "1439108018dd"
+  },
+  "made": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "83521f1813f2"
+  },
+  "size_from": {
+   "at": "the sentence says so itself: \"Assum\"",
+   "is": "ours",
+   "of": "740b65347bd5"
+  },
+  "why": {
+   "at": "the sentence says so itself: \"Our reasoning\"",
+   "is": "ours",
+   "of": "2bab99a84d64"
+  }
+ }
+}

@@ -1,0 +1,464 @@
+[
+ {
+  "id": "fire-heaps",
+  "trigger": "shovel",
+  "text": "Scatter the coal. Under a heap the ash soon fuses into clinker, and between the heaps cold air rushes straight for the tubes.",
+  "source": "Sinclair, Locomotive Engine Running and Management, 1908",
+  "url": "https://archive.org/details/locomotiveengin03sincgoog/page/n100",
+  "page": "50-51",
+  "quote": "Under these heaps, clinkers are prematurely formed",
+  "why": "The source's reason for the second half: that air never mixes with the burning gas. Our reasoning for the first: a heap chokes off its own air, and ash short of air melts more easily (see `clinker-air`)."
+ },
+ {
+  "id": "coal-lost-co",
+  "trigger": "shovel",
+  "text": "Hard firing wastes coal. On the test plant, engine No. 51 at her hardest sent up to a tenth of the coal's heat away as half-burned gas.",
+  "source": "American Railway Master Mechanics' Association, Proceedings, 1915",
+  "url": "https://archive.org/details/reportproceedin32unkngoog/page/n256",
+  "page": "210",
+  "quote": "the heat in the coal lost by the presence of CO increased to 10.4 per cent",
+  "why": "Carbon monoxide, from coal burned with too little air. No. 51 was a class E6s. In the same thirty runs the boiler turned 90 per cent of the heat into steam at 39 lb of coal per square foot of grate an hour, and 49 at 148 (`validation/data/E6s_bulletin27_runs.csv`). The page does not say where the rest of the loss went."
+ },
+ {
+  "id": "bank-convert",
+  "trigger": "thick fire",
+  "text": "One fireman argued for a high bank of coal at the door. After a railroad test in 1908 showed him the figures, he changed to a low one.",
+  "source": "PRR Test Department Bulletin 12, Bank versus Level Firing, 1912",
+  "url": "https://archive.org/details/locomotivetestin00penn_0/page/n740",
+  "page": "19",
+  "quote": "who formerly advocated this method of firing, changed to the small form of bank after seeing the results",
+  "why": "The high bank was tried once, on freight engine No. 2860: 6.9 lb of steam per pound of coal, where the other ten runs at that speed made 7.4 to 8.6. A low bank and a level fire came out the same. The report says this probably does not hold for deep, narrow fireboxes, or for every coal."
+ },
+ {
+  "id": "bank-heat",
+  "trigger": "thick fire",
+  "text": "Why pile the coal high at the door? The test men thought it was to shield the fireman from the heat. But it hid the fire he was feeding.",
+  "source": "PRR Test Department Bulletin 12, Bank versus Level Firing, 1912",
+  "url": "https://archive.org/details/locomotivetestin00penn_0/page/n741",
+  "page": "20",
+  "quote": "the firing must of necessity be performed in a haphazard manner, as the surface cannot be seen",
+  "why": "The report's own guess (\"seems to be\"), and its own reason: once the bank stands above the door, the surface cannot be seen. Its thermometer by the door read 116 F with a level fire and 99 F with a low bank. The high bank was not measured."
+ },
+ {
+  "id": "depth-ten",
+  "trigger": "thick fire",
+  "text": "On a stoker-fired engine, keep the fire ten inches deep or less. Too deep? Rock the front grates, wait a little, rock the back, then feed less coal.",
+  "source": "Course in Locomotive Firing, New York State, 1944",
+  "url": "https://www.railarchive.net/firing/p106.htm",
+  "page": "106",
+  "quote": "The fire should be ten inches or less in depth.",
+  "why": "The source's reason for the wait: not to disturb the whole fire at once. The course was written with the New York Central, for engines fed by machine. Ours is fed by hand."
+ },
+ {
+  "id": "creep",
+  "trigger": "thin fire",
+  "text": "On a sloping grate, vibration walks the fire forward and the back often goes bare. Look there when she rides rough or the speed changes.",
+  "source": "Course in Locomotive Firing, New York State, 1944",
+  "url": "https://www.railarchive.net/firing/p105.htm",
+  "page": "105",
+  "quote": "the vibration of the locomotive causes the fire to creep ahead on the grates",
+  "why": "From pp. 100, 101 and 105. The source blames a change of speed, or the engine \"riding rigid at high speed in short-running cut-off\"."
+ },
+ {
+  "id": "bright-spot",
+  "trigger": "thin fire",
+  "text": "A very bright fire with the pressure dropping can mean a thin spot beside it. On stoker engines that was how men found one they could not see.",
+  "source": "Course in Locomotive Firing, New York State, 1944",
+  "url": "https://www.railarchive.net/firing/p104.htm",
+  "page": "104",
+  "quote": "If the boiler pressure drops and the fire directly ahead of the distributing table has an especially bright appearance",
+  "why": "The spot is under the plate that spreads the stoker's coal, and the bright fire just ahead of it. The source gives no cause. Our reasoning: air rushing through the thin place fans the coal next to it."
+ },
+ {
+  "id": "ease-before-patch",
+  "trigger": "thin fire",
+  "text": "Before patching a hole in the fire, ask the engineer to ease off. Otherwise the blast can carry coal forward and plug the spark netting in the smokebox.",
+  "source": "Course in Locomotive Firing, New York State, 1944",
+  "url": "https://www.railarchive.net/firing/p105.htm",
+  "page": "105",
+  "quote": "or, if necessary, close the throttle so that the pull on the fire will be decreased",
+  "why": "The source's reason, on p. 105. Page 100 says what does the plugging: cinders and unburned coal carried over."
+ },
+ {
+  "id": "clinker-air",
+  "trigger": "clinker",
+  "text": "Clinker is ash melted into slabs. Too little air helps to make it, and railroad men reported curing many bad cases by opening up the ash pan.",
+  "source": "Railway Age Gazette, Mechanical Edition, June 1914",
+  "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-06_88_6/page/n7",
+  "page": "284",
+  "quote": "Many cases of bad clinkering and honeycombing have been eliminated by giving the ash pan more opening.",
+  "why": "The reason given by S. W. Parr: iron in the coal melts easily when it is only half burned; with enough air it burns on to an oxide that does not. Members added that sulphur, ash and a dirty boiler were not the sole causes."
+ },
+ {
+  "id": "clinker-dark",
+  "trigger": "clinker",
+  "text": "Look for the dark patch. Rock the grate: the part of the fire that moves with it shows how big the clinker is.",
+  "source": "Course in Locomotive Firing, New York State, 1944",
+  "url": "https://www.railarchive.net/firing/p107.htm",
+  "page": "106-107",
+  "quote": "by the area of the fire which moves when the grates are rocked",
+  "why": "The source: open the grates under it to break it and let air through; the rake is a last resort. Where coal tends to clinker, p. 108 says to keep the rake for emergencies, and p. 104 warns that it can mix unburned coal with the ash."
+ },
+ {
+  "id": "front-end-leak",
+  "trigger": "pressure falling",
+  "text": "Good fire, no steam? Look for air leaking into the smokebox, above all around the steam pipes. That air never went through the fire.",
+  "source": "Railway Mechanical Engineer, October 1919",
+  "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1919-10_93_10/page/n19",
+  "page": "584",
+  "quote": "A locomotive suffering from front end leaks invariably fails unless her guardians have compromised with her cost of keep and earning power by choking the nozzle.",
+  "why": "The writer ran the government's fuel saving office. He calls a smaller nozzle, the usual false cure, crippling the engine. Our reasoning: air that leaks in uses up the pull of the exhaust without burning any coal."
+ },
+ {
+  "id": "draft-budget",
+  "trigger": "pressure falling",
+  "text": "Little of the pull reaches the coal. On No. 51 at her hardest, a fifth drew air through the fire, 40 per cent went on the tubes, 37 on the smokebox plates.",
+  "source": "American Railway Master Mechanics' Association, Proceedings, 1915",
+  "url": "https://archive.org/details/reportproceedin32unkngoog/page/n256",
+  "page": "210",
+  "quote": "37 per cent in drawing the gases from the back to the front of diaphragm",
+  "why": "One run at 15 inches of water, class E6s. A sister with shorter tubes, No. 89, split it 18, 30 and 51.",
+  "model": "Our gas path, fitted to another class, gives 21, 43 and 36 for the same run, and 22, 45 and 33 for the K4s at its record (`analysis/card_checks.mjs draft`)."
+ },
+ {
+  "id": "injector-third",
+  "trigger": "pressure falling",
+  "text": "Shut the injector a while and the pressure climbs. The cold water was taking about a third of the fire.",
+  "source": "Prior, Twenty Lessons in Locomotive Fuel Economy, 1918",
+  "url": "https://archive.org/details/twentylessonsinl00prio/page/n61",
+  "page": "58",
+  "quote": "a third less heat is required from the fire than would be needed were the injector feeding",
+  "why": "The book means an injector feeding as fast as the engine uses water. It calls the hot water in the boiler a store of heat, to be spent on the hard work and put back when the pressure has recovered. Our reasoning: never spend what covers the firebox roof.",
+  "model": "Warming water from 70 F to boiling at 205 lb takes 28 per cent of the heat in the steam it becomes (`analysis/card_checks.mjs feed`)."
+ },
+ {
+  "id": "pops",
+  "trigger": "safety valves lifting",
+  "text": "A roaring safety valve is coal thrown away. One 2½ inch valve blows off 100 pounds of steam a minute, the work of 15 pounds of coal.",
+  "source": "Henderson, Locomotive Operation, 1904",
+  "url": "https://archive.org/details/locomotiveopera00hendgoog/page/n451",
+  "page": "439",
+  "quote": "represents the evaporation caused by burning 15 pounds of coal",
+  "why": "The source blames a carelessly managed fire, mostly on a side track or downhill, and says the injectors, dampers and fire door can prevent it all. Ten minutes a day on each of 1,000 engines, it reckons, is 75 tons of coal a day.",
+  "model": "One of our 3 1/2 inch valves passes 146 lb of steam a minute, about 19 lb of coal. Its lift is assumed (`analysis/card_checks.mjs pop`)."
+ },
+ {
+  "id": "pops-lift-water",
+  "trigger": "safety valves lifting",
+  "text": "Inspectors watched through windows in a steaming boiler. When the safety valves lifted, the water rose an inch or two around the edges of the firebox.",
+  "source": "Railway Mechanical Engineer, October 1920",
+  "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1920-10_94_10/page/n14",
+  "page": "631",
+  "quote": "When the safety valves lifted, the water rose with fountain effect",
+  "why": "A small switching engine, standing, tested for the federal Bureau of Locomotive Inspection. Our reasoning: a test tap in the back of the boiler, tried at that moment, reads too high."
+ },
+ {
+  "id": "fountain",
+  "trigger": "crown bare",
+  "text": "Men were taught to trust the test taps on the boiler over the glass. Windows in a steaming boiler showed those taps could read 4 inches high.",
+  "source": "Railway Mechanical Engineer, October 1920",
+  "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1920-10_94_10/page/n15",
+  "page": "632",
+  "quote": "practically all enginemen have been taught to rely on the gage cocks in preference to the water glass",
+  "why": "The source: water climbs the hot back wall of the firebox, where the taps are screwed in, while the glass shows the level further ahead. This was a small switching engine. On two road engines the rise was put at 9 inches and at 12 to 13 (pp. 630 and 631)."
+ },
+ {
+  "id": "light-water",
+  "trigger": "crown bare",
+  "text": "An open throttle makes water stand taller, because it is full of bubbles. Shut it slowly and see what you really have.",
+  "source": "Course in Locomotive Firing, New York State, 1944",
+  "url": "https://www.railarchive.net/firing/p119.htm",
+  "page": "119",
+  "quote": "The true water level is indicated when the throttle is closed",
+  "why": "The source's reason: with steam rushing out, the water bubbles freely; shut the throttle and it turns \"solid\". Watched through windows in 1920, the water in a small engine rose 1 to 1 1/2 inches as the throttle opened (Railway Mechanical Engineer, October 1920, pp. 631-632). Our reasoning: the trap is the top of a hill, where the throttle closes and the front end tips down."
+ },
+ {
+  "id": "quench",
+  "trigger": "crown bare",
+  "text": "Kill the fire before the water falls below the firebox roof. Drop it; or, where stirring it is a danger, smother it with wet earth or wet fine coal.",
+  "source": "Sinclair, Locomotive Engine Running and Management, 1908",
+  "url": "https://archive.org/details/locomotiveengin03sincgoog/page/n144",
+  "page": "94-95",
+  "quote": "quench the fire before the water gets below the crown-sheet",
+  "why": "The source ranks them. Knocking the fire out works best. If the burst of heat from that is a danger, smothering is safest. Drenching it with water is the last resort, because cold water on hot steel sheets can crack them."
+ },
+ {
+  "id": "six-reports",
+  "trigger": "crown bare",
+  "text": "Six times, different engineers reported this boiler foaming. It was not washed. Then the crown sheet, the roof of the firebox, overheated and failed.",
+  "source": "Railway Mechanical Engineer, August 1919",
+  "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1919-08_93_8/page/n6",
+  "page": "461",
+  "quote": "reported six times by different engineers prior to accident, but boiler not washed",
+  "why": "One line from the federal boiler inspector's accident reports; it says no more than this. Our reasoning: foam makes the water look higher than it is, so nobody sees the roof go bare."
+ },
+ {
+  "id": "welded-seam",
+  "trigger": "crown bare",
+  "text": "From 1916 to 1922 welded seams figured in 22 per cent of crown sheet failures but 44 per cent of the fatal accidents. A tearing seam makes the explosion worse.",
+  "source": "Railway Mechanical Engineer, July 1922",
+  "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1922-07_96_7/page/n37",
+  "page": "414",
+  "quote": "these seams have been involved in 22.1 per cent of the crown sheet failures",
+  "why": "A. G. Pack, the chief federal inspector, to the boiler makers. Low water was said to be the first cause; the failing seams, he held, greatly increased the violence. In 63 of 81 such failures the weld gave way."
+ },
+ {
+  "id": "flutter",
+  "trigger": "priming",
+  "text": "Open a gauge cock, the test tap on the boiler, and listen. Steam whistles, water rushes, and foam makes a choked flutter.",
+  "source": "Fowler, Locomotive Breakdowns, 1903",
+  "url": "https://archive.org/details/locomotivebreakd00fowl/page/n114",
+  "page": "109",
+  "quote": "It does not make the clear whistling noise of steam nor the rushing noise of water, but a choked flutter",
+  "why": "Our reasoning: foam can fill the glass and look like water, so the ear helps where the eye is fooled."
+ },
+ {
+  "id": "pyrometer-first",
+  "trigger": "priming",
+  "text": "The steam thermometer is a finer warning than the pressure gauge. A sudden drop, or a needle that wavers, means water is being carried into the superheater.",
+  "source": "Course in Locomotive Firing, New York State, 1944",
+  "url": "https://www.railarchive.net/firing/p127.htm",
+  "page": "126-127",
+  "quote": "indicates that water is being carried over into the superheater units",
+  "why": "The source adds that a slow drop means a bad fire or a poor draft. Not everyone wanted one: of fifteen who told the Master Mechanics in 1915 that they had tried it, nine were against it except for tests or teaching (Proceedings, p. 268)."
+ },
+ {
+  "id": "washes-oil",
+  "trigger": "priming",
+  "text": "Water carried over into the superheater washes the oil off the valves and cylinders. It can end in broken pistons, broken cylinder heads and bent rods.",
+  "source": "American Railway Master Mechanics' Association, Proceedings, 1915",
+  "url": "https://archive.org/details/reportproceedin32unkngoog/page/n326",
+  "page": "278 and 280",
+  "quote": "thus washing off the lubricant from the valves and cylinders",
+  "why": "The committee's rules 38 and 51. The cure, from the New York State course of 1944, p. 120: ease the throttle and open the cylinder cocks."
+ },
+ {
+  "id": "sand-catch",
+  "trigger": "slip",
+  "text": "Do not sand slipping wheels with the steam on. Shut off, sand, then open again. Stop the main wheels suddenly and the momentum of the others can bend the rods.",
+  "source": "Fowler, Locomotive Breakdowns, 1903",
+  "url": "https://archive.org/details/locomotivebreakd00fowl/page/n174",
+  "page": "168-169",
+  "quote": "the trailing wheels may bend the side rods",
+  "why": "The source's own reason. Our reasoning: the same energy, taken up slowly by the rail, does no harm."
+ },
+ {
+  "id": "slip-fire",
+  "trigger": "slip",
+  "text": "After a bad slip, look at the fire. Slipping wheels can tear holes in it, and the holes must be filled by hand.",
+  "source": "Course in Locomotive Firing, New York State, 1944",
+  "url": "https://www.railarchive.net/firing/p101.htm",
+  "page": "101",
+  "quote": "Holes may be torn in the fire if the wheels of the locomotive slip",
+  "why": "The source gives no reason. Our reasoning: the exhausts come faster and the pull on the fire jumps.",
+  "model": "At full throttle and 75 per cent cut-off, the jet up the stack is five times stronger with the wheels spinning at 40 mph than at 8 (`analysis/card_checks.mjs slip`)."
+ },
+ {
+  "id": "own-drip",
+  "trigger": "slip",
+  "text": "Look for your own leaks first. Engines have stalled on hills on rail wetted by their own dripping pipes and cocks.",
+  "source": "Sinclair, Locomotive Engine Running and Management, 1908",
+  "url": "https://archive.org/details/locomotiveengin03sincgoog/page/n111",
+  "page": "61",
+  "quote": "every engineer should endeavor to prevent the wetting of the rails by leaks from his engine",
+  "why": "The source: driving wheels hold less on half-wet rails than on clean, dry ones, and the drip lands just ahead of them. \"Hundreds of engines\", it says, have stalled this way."
+ },
+ {
+  "id": "sand-light",
+  "trigger": "slip",
+  "text": "A light sprinkle of sand often stops a slip as well as a heavy coat. The heavy coat drags on every wheel of the train and grinds into the bearings.",
+  "source": "Sinclair, Locomotive Engine Running and Management, 1908",
+  "url": "https://archive.org/details/locomotiveengin03sincgoog/page/n112",
+  "page": "62",
+  "quote": "every wheel on the train gets clogged with the powdered silica",
+  "why": "The source likes it to pulling a wagon through gravel. It speaks of plain hand-worked sand boxes; newer engines, it says on p. 63, already measured the sand out."
+ },
+ {
+  "id": "valve-ghost",
+  "trigger": "throttle shut at speed",
+  "text": "With water in the superheater, shutting the throttle does not stop the steam. It goes on boiling there and pushing.",
+  "source": "American Railway Master Mechanics' Association, Proceedings, 1915",
+  "url": "https://archive.org/details/reportproceedin32unkngoog/page/n326",
+  "page": "280",
+  "quote": "will flash into steam, even after the throttle is closed",
+  "why": "The committee's reason for its rule that a superheated engine must not be moved without air pressure and working brakes: she \"is not under control\". Our reasoning: men were used to a throttle that meant stop."
+ },
+ {
+  "id": "drift-suck",
+  "trigger": "throttle shut at speed",
+  "text": "Leave the throttle just cracked while drifting. Shut tight, the pistons become pumps and suck smokebox gas into the cylinders.",
+  "source": "American Railway Master Mechanics' Association, Proceedings, 1915",
+  "url": "https://archive.org/details/reportproceedin32unkngoog/page/n327",
+  "page": "281",
+  "quote": "keep the throttle slightly open when drifting or making stops",
+  "why": "The committee's reason. It adds: close the throttle completely just before the full stop. What the gas does to the oil is not on this page; see `carbon-from-smokebox` in `frontier.jsonl`.",
+  "model": "At 60 mph and 25 per cent cut-off our cylinders draw in 37 lb of smokebox gas a mile with the throttle shut. A crack of 2 per cent brings it to 24, not to nothing (`analysis/frontier_checks.mjs drift`)."
+ },
+ {
+  "id": "chill-flues",
+  "trigger": "throttle shut at speed",
+  "text": "Do not climb on low water and then flood the boiler at the top. With steam shut off, cold feed chills the flues and firebox.",
+  "source": "Sinclair, Locomotive Engine Running and Management, 1908",
+  "url": "https://archive.org/details/locomotiveengin03sincgoog/page/n115",
+  "page": "65",
+  "quote": "plunge cold water into the hot boiler",
+  "why": "The source: a boiler low in water is easily cooled, and with steam shut off little heat comes through the tubes to meet the chill. If you must feed, keep the blower going."
+ },
+ {
+  "id": "gauge-lies",
+  "trigger": "throttle shut at speed",
+  "text": "Coasting with the feed on, the gauge can flatter you. The water may cool by many degrees while the gauge still shows full pressure.",
+  "source": "Sinclair, Locomotive Engine Running and Management, 1908",
+  "url": "https://archive.org/details/locomotiveengin03sincgoog/page/n116",
+  "page": "66",
+  "quote": "the temperature of the water may be reduced many degrees, while the steam continues to show its highest pressure",
+  "why": "The source: with the throttle shut the water hardly circulates. It adds that the textbooks say this cannot happen and that every engineer on a hilly road has seen it. The Master Mechanics' rules of 1915, p. 278, say the rest: open the throttle, the cool water starts to move, and the pressure drops.",
+  "model": "Our boiler is one well-stirred pot, so it cannot show this."
+ },
+ {
+  "id": "door-crack",
+  "trigger": "throttle shut at speed",
+  "text": "When the throttle shuts for a station, put the blower on lightly and open the fire door half an inch. It stops a great cloud of black smoke.",
+  "source": "Swingle, Cyclopedia of Locomotive Engineering, 1919",
+  "url": "https://archive.org/details/cyclopedialocom00swingoog/page/n14",
+  "page": "15",
+  "quote": "put on the blower lightly and open the fire door",
+  "why": "The source: this lets a little air in above the fire. Our reasoning: fresh coal goes on giving off gas after the exhaust stops pulling, and the gas needs air to burn."
+ },
+ {
+  "id": "damper-units",
+  "trigger": "throttle shut at speed",
+  "text": "Blower on, throttle shut: check that the superheater damper has closed. With no steam flowing through them, the superheater tubes can burn out.",
+  "source": "American Railway Master Mechanics' Association, Proceedings, 1915",
+  "url": "https://archive.org/details/reportproceedin32unkngoog/page/n328",
+  "page": "282",
+  "quote": "the superheater tubes are apt to be burned out, due to no steam circulating",
+  "why": "The source's reason. The damper keeps the fire's gas off those tubes. A counterweight on the right side of the smokebox shows it: up is open, down is closed."
+ },
+ {
+  "id": "never-force",
+  "trigger": "starting",
+  "text": "If she will not move on a little steam, something is wrong. Never force her. One man did, and a hammer left in the cylinder went out through the cover.",
+  "source": "Sinclair, Locomotive Engine Running and Management, 1908",
+  "url": "https://archive.org/details/locomotiveengin03sincgoog/page/n90",
+  "page": "40",
+  "quote": "Never force an engine.",
+  "why": "Said of an engine leaving the shed with enough pressure in the boiler; the story is on p. 41. The commonest cause there, the book says, is a piston set so that it touches the cylinder head. Open the cylinder cocks first and let the water out."
+ },
+ {
+  "id": "reverse-pound",
+  "trigger": "starting",
+  "text": "To find a knock, block the wheels, crack the throttle and swing the reverse. Watch each joint until one jumps.",
+  "source": "Sinclair, Locomotive Engine Running and Management, 1908",
+  "url": "https://archive.org/details/locomotiveengin03sincgoog/page/n205",
+  "page": "155",
+  "quote": "have the fireman open the throttle a little, and reverse the engine with the steam on",
+  "why": "The source first puts one crank straight up or down. The steam then pushes and pulls the crosshead by turns. Our reasoning: standing still, the joints can be watched one at a time."
+ },
+ {
+  "id": "four-beats",
+  "trigger": "starting",
+  "text": "Lean out and watch the crank. On a slow, heavy pull, the place in the turn where steam blows tells you whether to suspect the right piston or the left.",
+  "source": "Sinclair, Locomotive Engine Running and Management, 1908",
+  "url": "https://archive.org/details/locomotiveengin03sincgoog/page/n178",
+  "page": "127-128",
+  "quote": "the chances will be that the right-hand piston needs to be examined",
+  "why": "A leak shows most just after a stroke begins, when the steam presses hardest. So a blow as the right crank passes its front or back point is likely the right piston; past the top or bottom, the left. The source puts the four beats \"a few inches\" before those points.",
+  "model": "At 80 per cent cut-off our four exhausts open about 35 degrees before those points; at 25 per cent, about 80 degrees before. The rule for the beats is for slow work with the lever well over (`analysis/card_checks.mjs beats`)."
+ },
+ {
+  "id": "square-lame",
+  "trigger": "starting",
+  "text": "Almost every railroad, one writer said in 1914, had an engine that sounded lame with its valves set by the book. One end was often doing up to a fifth more work.",
+  "source": "Railway Age Gazette, Mechanical Edition, September 1914",
+  "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-09_88_9/page/n13",
+  "page": "462",
+  "quote": "sounds lame even when the valve setting report is perfect",
+  "why": "Hal R. Stafford's view; he prints no test. His reason: setters made the cut-off equal at both ends and let the port openings differ. He would do the opposite. A difference of 1/32 inch in opening, he held, shows more than 2 inches of cut-off, in the sound and on the indicator card.",
+  "model": "He could be right. At 60 mph and 25 per cent cut-off our K4s, valves true, does 21 per cent more work in one end than the other. Move the valve 1/32 inch and it is 10 (`analysis/card_checks.mjs square`)."
+ },
+ {
+  "id": "left-pound",
+  "trigger": "starting",
+  "text": "Running forward, the driving box whose crank follows usually knocks harder. On most engines that was the left one. Where the left crank leads, it is the right.",
+  "source": "Fowler, Locomotive Breakdowns, 1903",
+  "url": "https://archive.org/details/locomotivebreakd00fowl/page/n93",
+  "page": "87-88",
+  "quote": "These conditions are reversed when the engine is running backward and the left is the leading crank",
+  "why": "The source's reason: the leading box has already been eased across by the other cylinder when its own steam arrives; the following one is thrown across. The Pennsylvania's Juniata shop said in 1911 that it made engines with the left side leading \"as standard practice\" (`faults.md`), so ours is drawn that way and it should be the right box. We have found no K4s print that says so.",
+  "model": "At 20 mph and 60 per cent cut-off the push on our following box reverses about five times as sharply as on the leading one, whichever side leads (`analysis/card_checks.mjs box`)."
+ },
+ {
+  "id": "full-throttle",
+  "trigger": "cut-off long at speed",
+  "text": "At speed, open the throttle wide and cut the steam off early in each stroke. At 1,500 horsepower on class E6s that saved a fifth of the coal.",
+  "source": "American Railway Master Mechanics' Association, Proceedings, 1915",
+  "url": "https://archive.org/details/reportproceedin32unkngoog/page/n313",
+  "page": "267",
+  "quote": "operating with a full throttle opening and a short cut-off than with a partial throttle opening and a longer cut-off",
+  "why": "2.52 lb of coal per horsepower hour at 40 per cent cut-off and part throttle, 2.02 at 20 per cent and full throttle, read from the plant's curves of 1913. The committee excepts starting, drifting, and running fast on very little steam.",
+  "model": "Of the steam alone the plant saved 16 per cent. Our E6s saves 9 at 47 mph and 14 at 66 (`analysis/card_checks.mjs throttle`)."
+ },
+ {
+  "id": "exhaust-eats",
+  "trigger": "cut-off long at speed",
+  "text": "Making the draft costs power. One huge Santa Fe engine at 25 mph spent as much power pushing out its exhaust as it had left to pull the train.",
+  "source": "Railway Age Gazette, Mechanical Edition, January 1915",
+  "url": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-01_89_1/page/n5",
+  "page": "6",
+  "quote": "an equal power was required to draft the boiler",
+  "why": "A Mallet, two engines under one boiler: 950 horsepower each way, winter of 1909. The speaker, who wanted fans instead, called it a defect of the type. On an ordinary freight engine tested beside it the loss was \"not appreciable except at high speed\".",
+  "model": "Our K4s spends 6 per cent of its cylinder power this way at 25 mph and 17 at its record run (`analysis/card_checks.mjs back`)."
+ },
+ {
+  "id": "wheel-lift",
+  "trigger": "hammer blow",
+  "text": "Goss fed wire under wheels on a test stand to see if they ever lifted. One with too heavy a counterweight did, near 60 mph. One weighted by the usual rules never did.",
+  "source": "Goss, Locomotive Performance, 1907",
+  "url": "https://archive.org/details/cu31924004619502/page/n352",
+  "page": "328-331",
+  "quote": "the wheel parted contact with this wire, and did not again touch it",
+  "why": "The wheel that lifted carried about half as much counterweight again as the usual rules gave; Goss thought such wheels not rare on the road. At 59 mph it barely touched the wire, at 63 it left it for 40 inches. It rose slowly and came down fast.",
+  "model": "Our K4s would lift its main wheel first, at about 108 mph (`analysis/hammer.py`)."
+ },
+ {
+  "id": "wheel-chatter",
+  "trigger": "hammer blow",
+  "text": "Even where it presses hardest, a fast wheel is not in steady contact with the track. It lands in a run of tiny blows.",
+  "source": "Goss, Locomotive Performance, 1907",
+  "url": "https://archive.org/details/cu31924004619502/page/n355",
+  "page": "331-332",
+  "quote": "is a rapid succession of impacts",
+  "why": "Goss's evidence, from a test stand: at high speed one chisel nick on the tyre printed twice on the wire, about an eighth of an inch apart. He put it down to the spring of the metal at the point of contact, not to the whole wheel bouncing."
+ },
+ {
+  "id": "stay-ring",
+  "trigger": "broken",
+  "text": "Tap each of the bolts that tie the firebox walls together. A sound one rings solid, a cracked one hollow. No book can teach it; only practice can.",
+  "source": "Fowler, Locomotive Breakdowns, 1903",
+  "url": "https://archive.org/details/locomotivebreakd00fowl/page/n127",
+  "page": "122",
+  "quote": "If a hollow sound is given out, the staybolt will undoubtedly be found to be cracked",
+  "why": "The source: they are most apt to break in the upper rows at the front, where the hot inner sheet and the cooler outer one move most against each other and bend the bolt each time."
+ },
+ {
+  "id": "both-rods",
+  "trigger": "fast slip",
+  "text": "If one side rod breaks, take down the good one on the other side too. Alone, it has no leverage at dead centre and may break too.",
+  "source": "Fowler, Locomotive Breakdowns, 1903",
+  "url": "https://archive.org/details/locomotivebreakd00fowl/page/n77",
+  "page": "72-73",
+  "quote": "the side rods on both sides of the engine are to be taken down",
+  "why": "The source: at dead centre one rod alone cannot turn the wheels. Start there, above all if the main wheels slip, and the strain can break it; with a little slack it may even roll the rear wheels backwards. Our reasoning: two rods a quarter turn apart cover for each other."
+ },
+ {
+  "id": "grease-pin",
+  "trigger": "hammer blow",
+  "text": "Do not throw water on a hot crank pin that runs in grease. The grease is made with lye, which dissolves in water, and the pin is left with none.",
+  "source": "Sinclair, Locomotive Engine Running and Management, 1908",
+  "url": "https://archive.org/details/locomotiveengin03sincgoog/page/n426",
+  "page": "374",
+  "quote": "the application of water to a pin will remove the \"grease\" and destroy lubrication",
+  "why": "The source's reason. On a pin that runs in oil with soft-metal bearings, it says, off-and-on water can clog the oil feed and shrink the pin unevenly; steady water, begun before the metal starts to melt, does no harm."
+ }
+]

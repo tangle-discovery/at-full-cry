@@ -1,0 +1,14 @@
+// Unpacks the solids in the page itself, in slices between two pictures (slice.js).
+import {Coder,MeshModel,codeMeshG,codeInstG,shadeG} from './codec.js'; import {simplify} from './simplify.js'; import {clock,drain,slices} from './slice.js';
+export const ERR=[.016,.05,.15,.60], PART=[.035,.06,.10,.17], SLIM=[.04,.05,.09,.14], off=(l,size,wide=1e9)=>Math.min(ERR[l],size*PART[l],wide*SLIM[l]); // how far, in inches, each fineness may stand off the true solid: never more than a part of its size, nor of its width (half its surface over its length), or rails and gold lines would break up
+// the next coarser version of a solid, made from the finer one: the page does this itself, so only the finest travels. Same code, same result in the packer.
+export const coarser=(...a)=>drain(coarserG(...a));
+export function* coarserG(m,step,size,l,wide){ const P=Float32Array.from(m.V,x=>x*step), I=yield* simplify(m.F,P,0,off(l,size,wide)), u=new Int32Array(m.V.length/3).fill(-1), V=[], F=new Uint32Array(I.length); let n=0; yield; for(let i=0;i<I.length;i++){ const v=I[i]; if(u[v]<0){ u[v]=n++; V.push(m.V[v*3],m.V[v*3+1],m.V[v*3+2]); } F[i]=u[v]; } return {V:Int32Array.from(V),F}; }
+export const unpack=(job,post)=>slices(unpackG(job,post));
+export function* unpackG(job,post){
+  if(job.inst){ const K=job.n.map((n,i)=>({n,fixed:!job.node[i]})), c=new Coder(job.inst); yield* codeInstG(c,K); let t=0; for(const k of K) t+=k.n; const P=new Float32Array(t*4), Q=new Float32Array(t*4); let i=0; for(const k of K) for(const o of k.out){ P[i*4]=o.p[0]; P[i*4+1]=o.p[1]; P[i*4+2]=o.p[2]; P[i*4+3]=o.m?-1:1; Q.set(o.q,i*4); i++; } yield; post({P,Q}); yield; }
+  const c=new Coder(job.bytes), M=new MeshModel(), ids=job.ids; let vb=job.vb||0, ib=job.ib||0, i=0;
+  while(i<ids.length){ const L=[], G=[]; let nv=0, ni=0; const v0=vb,i0=ib; while(i<ids.length&&nv<job.batch){ let m=yield* codeMeshG(c,M), id=ids[i], st=job.step[id]; for(;;){ const s=yield* shadeG(m.V,m.F,1/st), V=m.V; let a=1e9,b=1e9,d=1e9; for(let j=0;j<V.length;j+=3){ if(V[j]<a) a=V[j]; if(V[j+1]<b) b=V[j+1]; if(V[j+2]<d) d=V[j+2]; } L.push([id,ni+i0,s.I.length,a,b,d,nv+v0,s.n]); G.push([V,s,a,b,d,id,nv]); nv+=s.n; ni+=s.I.length; const nx=job.next[id]; if(!nx) break; m=yield* coarserG(m,1/st,nx[1],nx[2],nx[3]); id=nx[0]; } i++; }
+    yield; const pq=new Uint16Array(nv*4), nr=new Uint8Array(nv*4), ix=new Uint32Array(ni); let q=0,w=0; for(const [V,s,a,b,d,id,base] of G){ if(clock.up()) yield; for(let j=0;j<s.n;j++){ const p=s.P[j]*3, n=s.N[j]; pq[q]=V[p]-a; pq[q+1]=V[p+1]-b; pq[q+2]=V[p+2]-d; pq[q+3]=id; const hi=Math.floor(n/65536); nr[q]=hi&255; nr[q+1]=(n%65536)>>8; nr[q+2]=n%256; nr[q+3]=Math.floor(n/16777216); q+=4; } if(clock.up()) yield; const o=v0+base; for(let j=0;j<s.I.length;j++) ix[w++]=s.I[j]+o; }
+    vb+=nv; ib+=ni; yield; post({L,pq,nr,ix,v0,i0,done:i/ids.length}); yield; }
+  post({end:1}); }

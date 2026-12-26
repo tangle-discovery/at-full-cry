@@ -1,0 +1,5 @@
+# goes on from flow-eng40, coarse, OLD smokebox, nozzle and stack: turn by turn until a turn repeats the one before, six at most; then one turn more with the tubes 1.5 times as tight, to see whether the gas side moves the beats
+export PYTHONPATH=$PWD/flow/lib/gpu WARP_CACHE_PATH=$PWD/flowrun/warpcache FLOW_NOTE="OLD smokebox, nozzle and stack (2ae23a7); cylinders of 8bfa189; .4 in; plumbing only, not a result"; cd flow; O=../flowrun
+run() { python -u engine3d.py run $O/c40n.npz geom/state/${1}38.json $O/e40_$2 $3 2>&1 | grep --line-buffered -v Warp; cp $O/e40_$2/series.npz results/e40_OLDSMOKEBOX_$2.npz; }
+for s in w r; do n=2; until python turns.py repeats $O/e40_$s/series.npz 2>&1 | grep -v Warp; [ ${PIPESTATUS[0]} = 0 ] || [ $n = 6 ]; do n=$((n+1)); run $s $s $n; done; echo $n > $O/e40_$s/n; done
+n=$(cat $O/e40_w/n); mkdir -p $O/e40_wgas; cp $O/e40_w/save.npz $O/e40_wgas/; FLOW_GAS=1.5 run w wgas $((n+1)); run w w $((n+1)); python turns.py results/e40_OLDSMOKEBOX_*.npz 2>&1 | grep -v Warp

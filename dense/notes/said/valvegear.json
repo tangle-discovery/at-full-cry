@@ -1,0 +1,860 @@
+{
+ "Balance spring": {
+  "does": {
+   "at": "Dictionary p. 102, leaf n111: the tension balances the weight of the links and eccentric rods",
+   "is": "yes",
+   "of": "2416d9ce4761"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "a86d1407055e"
+  },
+  "made": {
+   "at": "plate XXVI, leaf n16, fig. 170: upright on the centre line, plate and nut at the foot; the rest says assumed",
+   "is": "yes",
+   "of": "5856f4a5ebbb"
+  },
+  "size_from": {
+   "at": "plate XXVI, leaf n16, figs 169 and 170; the note says scaled and assumed",
+   "is": "yes",
+   "of": "fbd36217b1fa"
+  },
+  "surprise": {
+   "at": "Dictionary p. 102, leaf n111: assists the engineman",
+   "is": "yes",
+   "of": "a2323e4b10cb"
+  }
+ },
+ "Bearings of the link": {
+  "does": {
+   "at": "it says our sum (7 1/2 in on a radius of 18 1/4) and as we drew it",
+   "is": "ours",
+   "of": "4ab9dfed15dc"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "8b5cb466b9ca"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "2961890594b9"
+  },
+  "size_from": {
+   "at": "July 1914 p. 343, leaf n4: the bracket arms are seen in the photograph; the note says scaled and assumed",
+   "is": "yes",
+   "of": "352e3584aa95"
+  }
+ },
+ "Bearings of the reversing shaft": {
+  "does": {
+   "at": "plate XXVI, leaf n16, fig. 170",
+   "is": "yes",
+   "of": "129dbd74b74c"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "30b6ed27bb79"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "f1f8b9c9ab9d"
+  },
+  "size_from": {
+   "at": "plate XXVI, leaf n16, figs 168 and 170; no figures, as the note says in outline",
+   "is": "yes",
+   "of": "e68d3c2e91c3"
+  }
+ },
+ "Bush and oil cup at the back of the eccentric rod": {
+  "does": {
+   "at": "leaf n9, fig. 16, looked at as a picture: cup 2 1/4 in against 1 3/32 on the others; that it turns full circle follows from plate XXVI",
+   "is": "yes",
+   "of": "f961766d7ef5"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "458dd326d1d3"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "3d89564ff0ff"
+  },
+  "size_from": {
+   "at": "leaf n9, fig. 16, looked at as a picture: No. 3, oil cup 2 1/4 tapped 18 threads; the note says what is assumed",
+   "is": "yes",
+   "of": "ebf02ad2dc56"
+  }
+ },
+ "Combination lever": {
+  "does": {
+   "at": "plate XXVI, leaf n16",
+   "is": "yes",
+   "of": "8601d43a8f4d"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "2661e9258e7e"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "c83952c4bceb"
+  },
+  "size_from": {
+   "at": "leaf n9, fig. 16, looked at as a picture: No. 7",
+   "is": "yes",
+   "of": "65303cb34a56"
+  },
+  "surprise": {
+   "at": "plate XXVI, leaf n16: joined to link and crosshead",
+   "is": "yes",
+   "of": "e4c9fc059d6c"
+  },
+  "why": {
+   "at": "Engineering p. 295, leaf n4, calls it the lap and lead lever; July 1914 p. 348, leaf n9: outside lap 1 5/16; the rest says ours",
+   "is": "yes",
+   "of": "d2cb8e45107a"
+  }
+ },
+ "Cover on the running board": {
+  "does": {
+   "at": "the sentence itself says: As we read",
+   "is": "ours",
+   "of": "7788aa193061"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "e83c94f9f6be"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "4705f26d8f98"
+  },
+  "size_from": {
+   "at": "leaf n4: low dark band along the board; the note says scaled and assumed",
+   "is": "yes",
+   "of": "520cde55ae3e"
+  }
+ },
+ "Cover over the reach rod": {
+  "does": {
+   "at": "the sentence itself says: As we read",
+   "is": "ours",
+   "of": "3b624010bfbd"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "ef546cb97a96"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "11718d46512e"
+  },
+  "size_from": {
+   "at": "leaf n4: a dark box along the board in the photograph; the note says scaled and assumed",
+   "is": "yes",
+   "of": "520cde55ae3e"
+  }
+ },
+ "Eccentric rod": {
+  "does": {
+   "at": "plate XXVI, leaf n16: from the crank pin to the foot of the link",
+   "is": "yes",
+   "of": "528eb3717c58"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "3e26617756a9"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1191c98cfa97"
+  },
+  "size_from": {
+   "at": "leaf n9, fig. 16, looked at as a picture: No. 3, 4 ft 5 in and all sections",
+   "is": "yes",
+   "of": "b803c04e9d25"
+  },
+  "surprise": {
+   "at": "p. 295, leaf n4, calls it eccentric rod; plate XXVI, leaf n16, shows a small crank driving it and no eccentric",
+   "is": "yes",
+   "of": "5c85621b3cc0"
+  },
+  "why": {
+   "at": "Feb. 1914 p. 67, leaf n10: as light as possible, a fluted eccentric rod; April 1915 p. 163, leaf n8: startlingly light (H. A. F. Campbell, Baldwin Locomotive Works)",
+   "is": "yes",
+   "of": "9b39bbf1aa6f"
+  }
+ },
+ "Fork of the radius bar": {
+  "does": {
+   "at": "it says our reasoning",
+   "is": "ours",
+   "of": "a994c8d91746"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "708defdeac1c"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "89f5b756dfc0"
+  },
+  "size_from": {
+   "at": "leaf n9, fig. 16, looked at as a picture: No. 1: 5/8 bolt, 8 1/2 from the end hole",
+   "is": "yes",
+   "of": "e617dc4212d9"
+  }
+ },
+ "Hard faces of the link block": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "be921463f018"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "94dcddb676e6"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "20f9908b6295"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "2feb05360468"
+  }
+ },
+ "Joint at the foot of the link": {
+  "does": {
+   "at": "plate XXVI, leaf n16",
+   "is": "yes",
+   "of": "a65223e488ac"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "217642cac978"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "a0219c3110b7"
+  },
+  "size_from": {
+   "at": "leaf n9, fig. 16, looked at as a picture: foot of the link and fork of rod No. 3",
+   "is": "yes",
+   "of": "4d1f3f1725aa"
+  },
+  "why": {
+   "at": "No. 82, p. 18, leaf n147: hole for the return crank rod drilled in a jig located by a templet fitting the slot; the rest says it is ours",
+   "is": "yes",
+   "of": "8c8720e2af8d"
+  }
+ },
+ "Lifting arm": {
+  "does": {
+   "at": "plate XXVI, leaf n16",
+   "is": "yes",
+   "of": "04fdd82c98cc"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "4d78aa5d1d9a"
+  },
+  "made": {
+   "at": "p. 256, leaf n17, fig. 166: arm bolted to a round hub; the rest says assumed",
+   "is": "yes",
+   "of": "fd394a80b599"
+  },
+  "size_from": {
+   "at": "plate XXVI, leaf n16: 1 ft 6 7/16; p. 256, leaf n17: bolts on the hub seen; the rest says assumed",
+   "is": "yes",
+   "of": "8173daf056d2"
+  }
+ },
+ "Lifting link": {
+  "does": {
+   "at": "plate XXVI, leaf n16; p. 295, leaf n4: reversing gear of the screw type",
+   "is": "yes",
+   "of": "85f331208e8c"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "f6338aed335e"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "c5a3da3635c4"
+  },
+  "size_from": {
+   "at": "leaf n9, fig. 16, looked at as a picture: No. 4, two thus, 13 in",
+   "is": "yes",
+   "of": "d5e1ed24e13a"
+  }
+ },
+ "Link": {
+  "does": {
+   "at": "plate XXVI, leaf n16: pivot in the middle, block shown below it",
+   "is": "yes",
+   "of": "318a6065a17c"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "d673fac77d78"
+  },
+  "learned": {
+   "at": "it says on our solids and by our sum",
+   "is": "ours",
+   "of": "3f4315227163"
+  },
+  "made": {
+   "at": "No. 82, p. 18, leaf n147: planing attachment, radius grinder and templet; following operations located from the slot",
+   "is": "yes",
+   "of": "1bc8cbb8c5f6"
+  },
+  "size_from": {
+   "at": "leaf n9, fig. 16, looked at as a picture: 6 1/2 is there; the 4.86 is said to be worked out",
+   "is": "yes",
+   "of": "7033165e9768"
+  },
+  "surprise": {
+   "at": "No. 82, p. 5, leaf n134: the radius rod is raised and lowered in the link for forward and backward running",
+   "is": "yes",
+   "of": "92475b1cc048"
+  }
+ },
+ "Link block": {
+  "does": {
+   "at": "No. 82, p. 5, leaf n134, and plate XXVI, leaf n16",
+   "is": "yes",
+   "of": "119f7909f640"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "68ca8c29b5da"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "31241cef1c06"
+  },
+  "size_from": {
+   "at": "leaf n9, fig. 16, looked at as a picture: pin and block in section A-A; the length says assumed",
+   "is": "yes",
+   "of": "62675b228c62"
+  },
+  "surprise": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "d121fd9320ac"
+  }
+ },
+ "Link bracket": {
+  "does": {
+   "at": "plate XXVI, leaf n16, fig. 170",
+   "is": "yes",
+   "of": "ddd48a66f527"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "ffc4b094d9bb"
+  },
+  "made": {
+   "at": "says assumed",
+   "is": "ours",
+   "of": "f0d0f71395e6"
+  },
+  "size_from": {
+   "at": "plate XXVI, leaf n16, figs 168 to 170; the rest says assumed",
+   "is": "yes",
+   "of": "4a2bf9afa4ce"
+  },
+  "surprise": {
+   "at": "plate XXVI, leaf n16, fig. 170: link 4 ft 3 3/4 from the middle, outside the wheel",
+   "is": "yes",
+   "of": "05bc03147d52"
+  },
+  "why": {
+   "at": "No. 82, p. 3, leaf n132: no room between the frames for sufficient size; always exposed to view",
+   "is": "yes",
+   "of": "3d73c8d9485b"
+  }
+ },
+ "Oil box for the link": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "4528646e0364"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "c44ee426163c"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "b52cfae83f44"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "6df6cf6ae98e"
+  }
+ },
+ "Pin at the return crank": {
+  "does": {
+   "at": "plate XXVI, leaf n16: circle of 1 ft 3 in",
+   "is": "yes",
+   "of": "f4917e658069"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "3c68328ee3b9"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "a0219c3110b7"
+  },
+  "size_from": {
+   "at": "plate XXVII, leaf n17: 2, 2 3/8, 3 in; p. 295, leaf n4: loose collar and bush",
+   "is": "yes",
+   "of": "24a8b50c54fa"
+  }
+ },
+ "Pins at the top of the combination lever": {
+  "does": {
+   "at": "plate XXVI, leaf n16",
+   "is": "yes",
+   "of": "de7d808b1226"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "c8063ae9f5fb"
+  },
+  "made": {
+   "at": "it says assumed and we take it; the print, leaf n9, has the words on the taper pins",
+   "is": "ours",
+   "of": "e7a726219c81"
+  },
+  "size_from": {
+   "at": "leaf n9, fig. 16, looked at as a picture: No. 7 and No. 1; the rest says assumed",
+   "is": "yes",
+   "of": "bb8f20c6e17c"
+  },
+  "surprise": {
+   "at": "leaf n9, fig. 16, looked at as a picture: 3 1/2",
+   "is": "yes",
+   "of": "57ee3e3eb52a"
+  }
+ },
+ "Radius bar": {
+  "does": {
+   "at": "plate XXVI, leaf n16",
+   "is": "yes",
+   "of": "b94d41fb544f"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "153915bc53da"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "e43b2ed9ddf6"
+  },
+  "size_from": {
+   "at": "leaf n9, fig. 16, looked at as a picture: No. 1",
+   "is": "yes",
+   "of": "b803c04e9d25"
+  },
+  "surprise": {
+   "at": "leaf n9, fig. 16, looked at as a picture: 7 ft 4 7/8 between the holes, and the slot has that radius",
+   "is": "yes",
+   "of": "1723479a16bb"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "0cbe72d77992"
+  }
+ },
+ "Reach arm": {
+  "does": {
+   "at": "Dictionary p. 102, leaf n111, reverse shaft lever: the arm to which the reach rod is attached",
+   "is": "yes",
+   "of": "a85f16a8b154"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "d2cffbf8a525"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "9abe447e7666"
+  },
+  "size_from": {
+   "at": "plate XXVI, leaf n16: 1 ft 10 in",
+   "is": "yes",
+   "of": "f41e9dd184f7"
+  },
+  "surprise": {
+   "at": "as we read the plate",
+   "is": "ours",
+   "of": "017533796b4d"
+  }
+ },
+ "Reach rod": {
+  "does": {
+   "at": "p. 98, leaf n5, fig. 2; Dictionary p. 102, leaf n111, reverse screw: the reach rod is attached to it by a nut",
+   "is": "yes",
+   "of": "c8846ece65d0"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "0d6e4ea7a84d"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "77f8f20e244a"
+  },
+  "size_from": {
+   "at": "p. 98, leaf n5, fig. 2: a straight rod, no section; the rest says assumed",
+   "is": "yes",
+   "of": "ba65ecf27598"
+  },
+  "surprise": {
+   "at": "p. 98, leaf n5, fig. 2",
+   "is": "yes",
+   "of": "a5b5315ff6e8"
+  }
+ },
+ "Rear end of the reach rod": {
+  "does": {
+   "at": "p. 98, leaf n5, fig. 2: dotted bend up to the screw; Dictionary p. 102, leaf n111: attached by a nut",
+   "is": "yes",
+   "of": "36c02ad67daa"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "6276c0622ef6"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "9abe447e7666"
+  },
+  "size_from": {
+   "at": "p. 98, leaf n5, fig. 2, dotted; the rest says assumed",
+   "is": "yes",
+   "of": "461826040aa2"
+  }
+ },
+ "Rests under the reach rod": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "24d3594a180f"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "29db8a6771bc"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "36789e2ae414"
+  },
+  "size_from": {
+   "at": "p. 98, leaf n5, fig. 2: one support over the board at the rear driver; the rest says assumed",
+   "is": "yes",
+   "of": "03874578673c"
+  }
+ },
+ "Return crank": {
+  "does": {
+   "at": "plate XXVI, leaf n16: drawn a quarter turn from the main pin and joined to the eccentric rod; p. 295, leaf n4: clamped by its bolt",
+   "is": "yes",
+   "of": "2985d9e1c4e4"
+  },
+  "fails": {
+   "at": "the sentence itself says: By our sum",
+   "is": "ours",
+   "of": "3e88b83df8a7"
+  },
+  "made": {
+   "at": "p. 295, leaf n4: the return crank is a drop forging and heat-treated; the rest says assumed",
+   "is": "yes",
+   "of": "0c590695ca67"
+  },
+  "size_from": {
+   "at": "plate XXVI, leaf n16: circle 1 ft 3 in; plate XXVII, leaf n17: 5 in radius, 2 3/4, 2, 1/2",
+   "is": "yes",
+   "of": "8a72c6165f4e"
+  },
+  "surprise": {
+   "at": "plate XXVI, leaf n16: the small crank sits on the end of the main crank pin",
+   "is": "yes",
+   "of": "4419a7e77be9"
+  }
+ },
+ "Reversing shaft": {
+  "does": {
+   "at": "Dictionary p. 102, leaf n111: a transverse shaft with two arms, one near each end",
+   "is": "yes",
+   "of": "67491a348d43"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "6e4378ec1025"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "617bce8dff14"
+  },
+  "size_from": {
+   "at": "leaf n16: 4 ft 2 in ahead; 2 ft 9 in above the wheel centre, which is 40 in above the rail",
+   "is": "yes",
+   "of": "02c7143a8939"
+  },
+  "why": {
+   "at": "Dictionary p. 102, leaf n111; plate XXVI, leaf n16",
+   "is": "yes",
+   "of": "18b876f45b5c"
+  }
+ },
+ "Rod of the balance spring": {
+  "does": {
+   "at": "plate XXVI, leaf n16, fig. 170; the second sentence says ours",
+   "is": "yes",
+   "of": "8cc4ca930516"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "6e3dcf4e21ac"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "9abe447e7666"
+  },
+  "size_from": {
+   "at": "plate XXVI, leaf n16; the note says scaled and assumed",
+   "is": "yes",
+   "of": "d62413ca09d5"
+  }
+ },
+ "Side plates and trunnions of the link": {
+  "does": {
+   "at": "No. 82, p. 5, leaf n134: supported in trunnions or saddles at the centre; section A-A of fig. 16, leaf n9",
+   "is": "yes",
+   "of": "e884caf1afa9"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "f4e196e26c3e"
+  },
+  "made": {
+   "at": "No. 82, p. 20, leaf n149, fig. 26: jig on Atlantic type link; the first sentence says assumed",
+   "is": "yes",
+   "of": "c2b494a540da"
+  },
+  "size_from": {
+   "at": "plate XXVI, leaf n16: 3 ft 5 1/2 and 1 ft 1 1/2 make 55 in; 1 ft 6 1/4",
+   "is": "yes",
+   "of": "dac81b106c63"
+  }
+ },
+ "Strap outside the rods": {
+  "does": {
+   "at": "July 1914 p. 343, leaf n4, photograph",
+   "is": "yes",
+   "of": "79f526303e31"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "f7c984b63abd"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "7eee169a16ba"
+  },
+  "size_from": {
+   "at": "leaf n4: strap seen in the photograph; the note says scaled",
+   "is": "yes",
+   "of": "e8e5cddc5d3c"
+  },
+  "surprise": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "28eec081dc95"
+  }
+ },
+ "Turnbuckle in the reach rod": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "474613a60aed"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "6dad85acc828"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "b54fd696f067"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "6df6cf6ae98e"
+  }
+ },
+ "Union link": {
+  "does": {
+   "at": "plate XXVI, leaf n16",
+   "is": "yes",
+   "of": "5f6bee475158"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "ea3dd7bb8701"
+  },
+  "learned": {
+   "at": "Feb. 1914 p. 67, leaf n10: two interesting features, one of them this simple connection",
+   "is": "yes",
+   "of": "96e4a64593dc"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "194bbdcf2718"
+  },
+  "size_from": {
+   "at": "leaf n9, fig. 16, looked at as a picture: No. 8, 14 1/32",
+   "is": "yes",
+   "of": "b803c04e9d25"
+  },
+  "why": {
+   "at": "March 1915 p. 111, leaf n6, table VI: K4s 11 lb, weights settled by the balance",
+   "is": "yes",
+   "of": "11507cec14e3"
+  }
+ },
+ "Valve crosshead": {
+  "does": {
+   "at": "plate XXVI, leaf n16, and Feb. 1914 p. 67, leaf n10: carried in a guide that forms part of the steam chest head",
+   "is": "yes",
+   "of": "2f2c6680ef40"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "9cbff52cf863"
+  },
+  "made": {
+   "at": "April 1915 p. 163, leaf n8: Drop Forging; one row for Atlantic and Pacific",
+   "is": "yes",
+   "of": "6a8dcd781e3d"
+  },
+  "size_from": {
+   "at": "April 1915 p. 163, leaf n8, fig. 14, table: Atlantic and Pacific A 9, F 12 1/4; Mikado 10, 12 3/4; plate XXIV, leaf n20: For L1S Class",
+   "is": "yes",
+   "of": "0cdcb40813f9"
+  }
+ },
+ "What keeps the return crank from turning": {
+  "does": {
+   "at": "p. 295, leaf n4: the head is cut through and the bolt gives the grip; plate XXVII, leaf n17, fig. 183: groove across the pin and keyway",
+   "is": "yes",
+   "of": "277152331979"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "3264d34112b5"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "89f5b756dfc0"
+  },
+  "size_from": {
+   "at": "plate XXVII, leaf n17: bolt drawn, no figure for it; the sentence says scaled and assumed",
+   "is": "yes",
+   "of": "1a687f92a1ff"
+  }
+ },
+ "Where the valve is set": {
+  "does": {
+   "at": "the key: leaf n8, fig. 14; the rest says ours",
+   "is": "ours",
+   "of": "2cb94dc75c80"
+  },
+  "fails": {
+   "at": "it says by our sum",
+   "is": "ours",
+   "of": "913bf90b8fd8"
+  },
+  "learned": {
+   "at": "our own mistake, on our solids",
+   "is": "ours",
+   "of": "58bfa4668fbb"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "a1e18618b3a7"
+  },
+  "size_from": {
+   "at": "leaf n8, fig. 14: 1 5/8, 3/8, 5 1/4",
+   "is": "yes",
+   "of": "1ffed57e2ee3"
+  }
+ }
+}

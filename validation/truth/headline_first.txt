@@ -1,0 +1,8 @@
+E6s runs used 30 cut-off 16.8 to 52.0 rpm to 360.0
+spread: card factor 0.031, filling 0.025, ln draught 0.110, efficiency 2.9 points, superheat 15 F; coal 14293 Btu/lb
+(47.3, 60.3, 201.3) {'rpm': 198.7, 'ihp': 3735.9, 'steam': 71432.3, 'per_turn': 5.99, 'coal': nan, 'superheat': nan, 'draught': nan, 'pull': 29618.4}
+(37.8, 46.4, 202.2) {'rpm': 158.8, 'ihp': 2548.6, 'steam': 47635.4, 'per_turn': 4.999, 'coal': 94.2, 'superheat': 211.8, 'draught': 10.0, 'pull': 25283.7}
+lead 0.36 +/- 0.06 in; longest cut-off 81.8 %
+pull by the rule 44460 lb
+weight 308890 on drivers 201830
+parts-dense: pieces 41665, kinds 4275, lb 351776

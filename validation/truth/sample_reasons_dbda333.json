@@ -1,0 +1,2516 @@
+{
+ "commit": "dbda3337a3a2585330390761e147290e2bf47245",
+ "seed": 1737,
+ "notes": [
+  {
+   "file": "dense/notes/brakes.json",
+   "title": "Rivets of the reservoir",
+   "field": "fails",
+   "text": "A rusted row lets go all at once.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 71",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n80"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/tendertrucks.json",
+   "title": "Shaft and links of the scoop",
+   "field": "does",
+   "text": "One shaft moves both sides of the mouth together. Lowered crooked, it would catch the edge of the trough.",
+   "basis": "assumed",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 677",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n684"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "title": "Gauge lamp",
+   "field": "why",
+   "text": "The law asked for a lamp at the water glass. The light was to fall on the gauges and nowhere else.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+     "p": "p. 14",
+     "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n18"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 72",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n81"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/frontend.json",
+   "title": "Sockets for lamps and flags",
+   "field": "fails",
+   "text": "Bent, it lets the flag fall, and the men at the next siding miss a train.",
+   "basis": "assumed",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mech. Ed., July 1914",
+     "p": "p. 352",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n13"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 32",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n41"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/brakes.json",
+   "title": "Angle cock",
+   "field": "does",
+   "text": "It opens or shuts the front end of the brake pipe. On a leading engine it stays shut, as drawn here, or the pipe could not be charged.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Sinclair, Locomotive Engine Running, 1908",
+     "p": "p. 360",
+     "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n412"
+    },
+    {
+     "t": "Westinghouse E-T Air Brake Pocket Book, 1909",
+     "p": "fig. 1",
+     "u": "https://archive.org/details/westinghouseetai00woodrich/page/n22"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/rods.json",
+   "title": "Knuckle pin",
+   "field": "fails",
+   "text": "A seized knuckle makes the two rods one stiff bar. Rough track then bends them.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mech. Ed., March 1915",
+     "p": "p. 115",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n10"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 440",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n447"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/smokebox.json",
+   "title": "Smokebox door",
+   "field": "does",
+   "text": "Behind it the blast pulls a vacuum, 18.8 inches of water on the test plant. By our sum the air outside leans on the door with 700 pounds.",
+   "basis": "computed",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mechanical Edition, April 1915",
+     "p": "p. 199",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n44"
+    },
+    {
+     "t": "Railway Mechanical Engineer, October 1919",
+     "p": "p. 584",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1919-10_93_10/page/n19"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/tender.json",
+   "title": "Sprinkling hose",
+   "field": "fails",
+   "text": "If the nozzle clogs, the dust stays in the cab.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 115",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n124"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "title": "Fire door",
+   "field": "does",
+   "text": "Two leaves swing apart. While they are open cold air pours in over the fire and chills the tubes.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Master Mechanics' Association, Proceedings, 1915",
+     "p": "p. 273",
+     "u": "https://archive.org/details/reportproceedin32unkngoog/page/n319"
+    },
+    {
+     "t": "Swingle, Cyclopedia of Locomotive Engineering, 1919",
+     "p": "p. 15",
+     "u": "https://archive.org/details/cyclopedialocom00swingoog/page/n14"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/boiler.json",
+   "title": "Foot of the firebox jacket",
+   "field": "does",
+   "text": "Studs hold an angle here, and the angle holds the bottom edge of the jacket off the hot side sheet. Our assumption.",
+   "basis": "assumed",
+   "src": null,
+   "url": null,
+   "mark": {
+    "at": "the sentence says so itself: \"assum\"",
+    "is": "ours",
+    "of": "378648904e65"
+   }
+  },
+  {
+   "file": "dense/notes/brakes.json",
+   "title": "Main valve of the pump",
+   "field": "fails",
+   "text": "If its rings blow, the pump limps and may stop.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 574, fig. 1412",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n581"
+    },
+    {
+     "t": "Sinclair, Locomotive Engine Running, 1908",
+     "p": "p. 397",
+     "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n449"
+    },
+    {
+     "t": "Sinclair, Locomotive Engine Running, 1908",
+     "p": "p. 399",
+     "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n451"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/boiler.json",
+   "title": "Blow-off cock pad",
+   "field": "fails",
+   "text": "Our reasoning: if the cock breaks off here, the boiler empties on the track.",
+   "basis": "assumed",
+   "src": null,
+   "url": null,
+   "mark": {
+    "at": "the sentence says so itself: \"Our reasoning\"",
+    "is": "ours",
+    "of": "14cd3be61351"
+   }
+  },
+  {
+   "file": "dense/notes/brakes.json",
+   "title": "Angle cock",
+   "field": "fails",
+   "text": "Closed inside the train, it cuts off every brake behind it.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Sinclair, Locomotive Engine Running, 1908",
+     "p": "p. 360",
+     "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n412"
+    },
+    {
+     "t": "Westinghouse E-T Air Brake Pocket Book, 1909",
+     "p": "fig. 1",
+     "u": "https://archive.org/details/westinghouseetai00woodrich/page/n22"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/tender.json",
+   "title": "Sprinkling hose",
+   "field": "does",
+   "text": "It wets the coal, so that it does not blow about as dust.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 115",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n124"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/boiler.json",
+   "title": "Standpipe",
+   "field": "why",
+   "text": "The joint to the dry pipe was usually a ground ball ring. Our reasoning: such a ring seats even if the pipes do not line up exactly.",
+   "basis": "assumed",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 126",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n135"
+    }
+   ],
+   "url": null,
+   "mark": {
+    "at": "p. 126, n135: a ball joint is generally made at the connection with the dry pipe, ring ground to a spherical surface; the reason says it is ours",
+    "is": "yes",
+    "of": "e79dbb6507d1"
+   }
+  },
+  {
+   "file": "dense/notes/rods.json",
+   "title": "Nuts on the stub bolt",
+   "field": "fails",
+   "text": "Look for the split pin. Without it the outer nut is free to walk, and the inner nut after it.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+     "p": "No. 79, p. 5",
+     "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n8"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/boiler.json",
+   "title": "Rivets of the long seam",
+   "field": "why",
+   "text": "Our reasoning: the outer row is set wide so that fewer holes weaken the plate where it first takes the load.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+     "p": "pp. 9-10",
+     "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n10"
+    },
+    {
+     "t": "Engineering, 18 August 1916",
+     "p": "p. 147",
+     "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+    },
+    {
+     "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+     "p": "p. 10",
+     "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n11"
+    }
+   ],
+   "url": null,
+   "mark": {
+    "at": "the sentence says so itself: \"Our reasoning\"",
+    "is": "ours",
+    "of": "f4739363f484"
+   }
+  },
+  {
+   "file": "dense/notes/trucks.json",
+   "title": "Trailing spring",
+   "field": "fails",
+   "text": "A broken leaf throws its load on the others until they follow.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mech. Ed., July 1914",
+     "p": "p. 344",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 473",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n480"
+    },
+    {
+     "t": "A. Schmidt, Elliptic Spring Tables, Railway Age Gazette, Mech. Ed., July 1914",
+     "p": "after p. 355",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7"
+    },
+    {
+     "t": "Engineering, London, 25 June 1915",
+     "p": "plate XLIV",
+     "u": "https://archive.org/details/sim_engineering_january-june-1915_99/page/n821"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/boiler.json",
+   "title": "Dome cap and its 20 studs",
+   "field": "does",
+   "text": "It closes the opening to the steam space. The rules had it taken off for the yearly cold water test, to look inside.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+     "p": "p. 10",
+     "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n14"
+    },
+    {
+     "t": "Engineering, 18 August 1916",
+     "p": "p. 149",
+     "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+    }
+   ],
+   "url": null,
+   "mark": {
+    "at": "rules 17 and 18, p. 10, n14: dome cap removed at the hydrostatic test, once every 12 months, and the interior examined",
+    "is": "yes",
+    "of": "0b8a1e0c6036"
+   }
+  },
+  {
+   "file": "dense/notes/cylinders.json",
+   "title": "Studs round the cylinder covers",
+   "field": "fails",
+   "text": "A stretched one lets the joint blow, and the leak cuts a groove in the metal.",
+   "basis": "computed",
+   "src": [],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/boiler.json",
+   "title": "Spring that sets the pressure",
+   "field": "why",
+   "text": "The two valves were not set alike. The master mechanics' standard put the second 2 pounds above the first.",
+   "basis": "assumed",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 108",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n117"
+    },
+    {
+     "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+     "p": "p. 13",
+     "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n17"
+    }
+   ],
+   "url": null,
+   "mark": {
+    "at": "Dictionary p. 108, n117: first at boiler pressure, second two pounds in excess",
+    "is": "yes",
+    "of": "19e7a6f1cfae"
+   }
+  },
+  {
+   "file": "dense/notes/boiler.json",
+   "title": "Lagging",
+   "field": "fails",
+   "text": "Our reasoning: wet or missing blocks cost coal.",
+   "basis": "assumed",
+   "src": [
+    {
+     "t": "Flanders, Erecting Practice (Juniata shops), Machinery's Reference No. 84",
+     "p": "p. 13",
+     "u": "https://archive.org/details/machinerysreferenceseriesno84locomotivebuildingpart6erectingpractice/page/n14"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "pp. 65-66",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n74"
+    },
+    {
+     "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+     "p": "p. 10",
+     "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n14"
+    }
+   ],
+   "url": null,
+   "mark": {
+    "at": "the sentence says so itself: \"Our reasoning\"",
+    "is": "ours",
+    "of": "bfc2b80d130d"
+   }
+  },
+  {
+   "file": "dense/notes/smokebox.json",
+   "title": "Front steps",
+   "field": "does",
+   "text": "A man stood here to reach the lamp and the door clamps.",
+   "basis": "measured",
+   "src": null,
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/drivers.json",
+   "title": "Driving box",
+   "field": "does",
+   "text": "It carries a sixth of 200,000 pounds and passes the push of the pistons to the frame.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+     "p": "No. 80, p. 37",
+     "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n74"
+    },
+    {
+     "t": "Fowler, Locomotive Breakdowns, 1903",
+     "p": "p. 88",
+     "u": "https://archive.org/details/locomotivebreakd00fowl/page/n93"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 447",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n454"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/rods.json",
+   "title": "Big-end brass",
+   "field": "learned",
+   "text": "New York Central men eased the throttle off in a stop and did not shut it until 15 miles an hour. Many broken back ends were put down to shutting it fully at speed.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mech. Ed., March 1915",
+     "p": "p. 114",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-03_89_3/page/n9"
+    },
+    {
+     "t": "Railway Mechanical Engineer, Oct. 1920",
+     "p": "p. 627",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1920-10_94_10/page/n10"
+    },
+    {
+     "t": "Sinclair, Locomotive Engine Running, 1908",
+     "p": "p. 154",
+     "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n204"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/cylinders.json",
+   "title": "Rods that work the cylinder cocks",
+   "field": "does",
+   "text": "One shaft across the engine opens all four cocks together.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Mechanical Engineer, June 1920",
+     "p": "p. 325",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1920-06_94_6/page/n6"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 378",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n385"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 71",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n80"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "title": "Badge plate",
+   "field": "fails",
+   "text": "Painted over, it is no use at an inspection.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+     "p": "p. 13",
+     "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n17"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/boiler.json",
+   "title": "Sand box lid",
+   "field": "fails",
+   "text": "Our reasoning: rain gets in, and frost makes a lump of the sand.",
+   "basis": "assumed",
+   "src": null,
+   "url": null,
+   "mark": {
+    "at": "the sentence says so itself: \"Our reasoning\"",
+    "is": "ours",
+    "of": "2d9a2fe0a393"
+   }
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "title": "Lubricator steam valve",
+   "field": "why",
+   "text": "It has to stand wide open. Half shut, the feed goes uneven.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Sinclair, Locomotive Engine Running and Management, 1908",
+     "p": "p. 325",
+     "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n377"
+    },
+    {
+     "t": "Fowler, Locomotive Breakdowns, 1903",
+     "p": "p. 148",
+     "u": "https://archive.org/details/locomotivebreakd00fowl/page/n153"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/frame.json",
+   "title": "Bolts of the waist sheets",
+   "field": "fails",
+   "text": "If they loosen, the sheet chatters and the holes grow long.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Engineering, London, 1 Sept. 1916",
+     "p": "plate XXII",
+     "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n17"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/firebox.json",
+   "title": "Mud ring",
+   "field": "fails",
+   "text": "Our reasoning: a leaking ring lets water into the ash pan and eats the sheets thin.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+     "p": "p. 32",
+     "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n33"
+    },
+    {
+     "t": "Engineering, 18 August 1916",
+     "p": "p. 147",
+     "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+    },
+    {
+     "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+     "p": "p. 345",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n6"
+    }
+   ],
+   "url": null,
+   "mark": {
+    "at": "the sentence says so itself: \"Our reasoning\"",
+    "is": "ours",
+    "of": "a70796ba193b"
+   }
+  },
+  {
+   "file": "dense/notes/valvegear.json",
+   "title": "Side plates and trunnions of the link",
+   "field": "does",
+   "text": "The two trunnions are the pivots the link rocks on. They stand on side plates, because the slot takes up the middle.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+     "p": "No. 82, p. 20",
+     "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n149"
+    },
+    {
+     "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+     "p": "No. 82, p. 5",
+     "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n134"
+    },
+    {
+     "t": "Engineering, London, 29 Sept. 1916",
+     "p": "plate XXVI",
+     "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+    },
+    {
+     "t": "Railway Age Gazette, Mech. Ed., April 1915",
+     "p": "p. 164",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+    }
+   ],
+   "url": null,
+   "mark": {
+    "at": "No. 82, p. 5, leaf n134: supported in trunnions or saddles at the centre; section A-A of fig. 16, leaf n9",
+    "is": "yes",
+    "of": "e884caf1afa9"
+   }
+  },
+  {
+   "file": "dense/notes/frontend.json",
+   "title": "Padlock",
+   "field": "does",
+   "text": "It keeps the tools on the engine they belong to.",
+   "basis": "assumed",
+   "src": [],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "title": "Reach rod pin",
+   "field": "fails",
+   "text": "If it drops out, the valve gear falls into full gear by its own weight.",
+   "basis": "assumed",
+   "src": null,
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/tendertrucks.json",
+   "title": "End sills",
+   "field": "does",
+   "text": "A box of plate across each end. In front the men step over it from the cab, at the back it takes the coupler's blow.",
+   "basis": "assumed",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 662",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n669"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 76",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n85"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/frontend.json",
+   "title": "Front deck",
+   "field": "does",
+   "text": "This is where the men stand to open the smokebox and to get at the valves and tail rods.",
+   "basis": "measured",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mech. Ed., July 1914",
+     "p": "p. 343",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/firebox.json",
+   "title": "Combustion chamber",
+   "field": "does",
+   "text": "It gives the flame room to finish burning before it goes into the tubes.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 33",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n42"
+    },
+    {
+     "t": "Railway Age Gazette, Mechanical Edition, June 1914",
+     "p": "p. 317",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-06_88_6/page/n40"
+    },
+    {
+     "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+     "p": "p. 344",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+    }
+   ],
+   "url": null,
+   "mark": {
+    "at": "Dictionary p. 33, n42: to promote combustion before the gases enter the tubes",
+    "is": "yes",
+    "of": "46e2fe914ee6"
+   }
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "title": "Engineer's brake valve",
+   "field": "why",
+   "text": "So if a hose bursts or the train parts, it stops by itself.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 50",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n59"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/firebox.json",
+   "title": "Brick arch",
+   "field": "why",
+   "text": "That gives gas and air a longer way in which to mix and burn. It also holds back sparks and shields the tubes.",
+   "basis": "assumed",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+     "p": "p. 345",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n6"
+    },
+    {
+     "t": "Master Mechanics' Association, Proceedings, 1915",
+     "p": "p. 279",
+     "u": "https://archive.org/details/reportproceedin32unkngoog/page/n325"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 278, figs. 275 to 277",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n285"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 934, American Arch Company",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n941"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 26",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n35"
+    }
+   ],
+   "url": null,
+   "mark": {
+    "at": "Dictionary p. 934, n941: better mixing of gases and air, more complete combustion; p. 26, n35: baffle sparks, protect flues",
+    "is": "yes",
+    "of": "f7a84d1c4dec"
+   }
+  },
+  {
+   "file": "dense/notes/cab.json",
+   "title": "Wind wing",
+   "field": "does",
+   "text": "A narrow glass that swings out ahead of the window.",
+   "basis": "assumed",
+   "src": null,
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/brakes.json",
+   "title": "Pump bracket",
+   "field": "fails",
+   "text": "A loose pump shakes its studs until they leak steam.",
+   "basis": "assumed",
+   "src": [
+    {
+     "t": "Engineering, 4 August 1916",
+     "p": "p. 98, fig. 2",
+     "u": "https://archive.org/details/sim_engineering_1916-08-04_102_2640/page/n5"
+    },
+    {
+     "t": "Westinghouse Air-Brake Handbook, 1913",
+     "p": "p. 32",
+     "u": "https://archive.org/details/westinghouseairb00inteuoft/page/n55"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 574, fig. 1412",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n581"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/frontend.json",
+   "title": "Push pole pocket",
+   "field": "does",
+   "text": "The pole goes slantwise from here to a car on the next track, and the engine pushes the car without being on its track.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 99",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n108"
+    }
+   ],
+   "url": null,
+   "mark": {
+    "at": "Dictionary p. 99, leaf n108: pole spans diagonally between engine and car on parallel tracks",
+    "is": "yes",
+    "of": "6342b92f5dd4"
+   }
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "title": "Feed check valves",
+   "field": "does",
+   "text": "The feed water enters the boiler here, one valve on each side. When the feed stops, the boiler's pressure shuts it.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 31",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n40"
+    },
+    {
+     "t": "Fowler, Locomotive Breakdowns, 1903",
+     "p": "p. 139",
+     "u": "https://archive.org/details/locomotivebreakd00fowl/page/n144"
+    },
+    {
+     "t": "Sinclair, Locomotive Engine Running and Management, 1908",
+     "p": "p. 34",
+     "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n84"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/brakes.json",
+   "title": "Brake pipe",
+   "field": "why",
+   "text": "So if the train parts, both halves stop.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Sinclair, Locomotive Engine Running, 1908",
+     "p": "p. 359",
+     "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n411"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 71",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n80"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/tender.json",
+   "title": "Rack for the fire irons",
+   "field": "does",
+   "text": "Horns along the tank edge. The irons lie outside, where they may cool.",
+   "basis": "assumed",
+   "src": null,
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/rods.json",
+   "title": "What keeps the knuckle pin in",
+   "field": "does",
+   "text": "The key stops the pin turning in the outer rod, so that the wear stays in the bush. Nut, lock nut and taper pin stop it leaving.",
+   "basis": "assumed",
+   "src": [],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/valvegear.json",
+   "title": "Combination lever",
+   "field": "does",
+   "text": "The crosshead moves its foot, the link moves it near the top, and the valve gets the sum.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mech. Ed., July 1914",
+     "p": "p. 348",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n9"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 402",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n409"
+    },
+    {
+     "t": "Railway Age Gazette, Mech. Ed., April 1915",
+     "p": "p. 164",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n9"
+    },
+    {
+     "t": "Engineering, London, 29 Sept. 1916",
+     "p": "plate XXVI",
+     "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+    },
+    {
+     "t": "Engineering, London, 29 Sept. 1916",
+     "p": "p. 295",
+     "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n4"
+    }
+   ],
+   "url": null,
+   "mark": {
+    "at": "plate XXVI, leaf n16",
+    "is": "yes",
+    "of": "8601d43a8f4d"
+   }
+  },
+  {
+   "file": "dense/notes/cab.json",
+   "title": "Cab steps",
+   "field": "does",
+   "text": "Two pockets of plate with plain treads.",
+   "basis": "assumed",
+   "src": null,
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "title": "Fire door liner",
+   "field": "does",
+   "text": "A second plate inside each leaf, held off it by distance pieces. It takes the white heat, and the air behind it keeps the outer leaf from glowing.",
+   "basis": "assumed",
+   "src": null,
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/smokebox.json",
+   "title": "Smokebox door",
+   "field": "fails",
+   "text": "A leak here lets in air that never went through the fire, and she will not steam.",
+   "basis": "computed",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mechanical Edition, April 1915",
+     "p": "p. 199",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n44"
+    },
+    {
+     "t": "Railway Mechanical Engineer, October 1919",
+     "p": "p. 584",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1919-10_93_10/page/n19"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/cylinders.json",
+   "title": "Valve rod",
+   "field": "does",
+   "text": "It pulls the valve to and fro.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mech. Ed., April 1915",
+     "p": "p. 163",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n8"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "title": "Throttle fulcrum",
+   "field": "does",
+   "text": "The lever swings on this. Its links let the end of the lever move in an arc while the stem goes straight.",
+   "basis": "assumed",
+   "src": null,
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "title": "Blower valve",
+   "field": "learned",
+   "text": "Before the throttle closes for a station, the blower goes on, lightly.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 14",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n23"
+    },
+    {
+     "t": "Swingle, Cyclopedia of Locomotive Engineering, 1919",
+     "p": "p. 15",
+     "u": "https://archive.org/details/cyclopedialocom00swingoog/page/n14"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "title": "Steam gauge",
+   "field": "fails",
+   "text": "Coasting with the feed on, it can flatter you: full pressure on the dial, the water many degrees colder.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 116",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n125"
+    },
+    {
+     "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+     "p": "p. 12",
+     "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n16"
+    },
+    {
+     "t": "Sinclair, Locomotive Engine Running and Management, 1908",
+     "p": "p. 66",
+     "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n116"
+    },
+    {
+     "t": "Fowler, Locomotive Breakdowns, 1903",
+     "p": "p. 152",
+     "u": "https://archive.org/details/locomotivebreakd00fowl/page/n157"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/boiler.json",
+   "title": "Throttle valve",
+   "field": "fails",
+   "text": "Is it the valve that leaks, or the dry pipe below it? The valve stands well above the water and leaks dry steam. The dry pipe lies near the water and leaks wet.",
+   "basis": "assumed",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 126",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n135"
+    },
+    {
+     "t": "Fowler, Locomotive Breakdowns, 1903",
+     "p": "p. 127",
+     "u": "https://archive.org/details/locomotivebreakd00fowl/page/n132"
+    }
+   ],
+   "url": null,
+   "mark": {
+    "at": "Fowler p. 127, n132: how to tell throttle from dry pipe",
+    "is": "yes",
+    "of": "7e86d8b0a0d0"
+   }
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "title": "Warning plate",
+   "field": "does",
+   "text": "Keep water in the glass. Try the cocks each trip.",
+   "basis": "assumed",
+   "src": [
+    {
+     "t": "Sinclair, Locomotive Engine Running and Management, 1908",
+     "p": "p. 37",
+     "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n87"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/boiler.json",
+   "title": "Waist tees",
+   "field": "fails",
+   "text": "Our reasoning: a loose tee would let the plate rub on the shell and wear it.",
+   "basis": "measured",
+   "src": [
+    {
+     "t": "Engineering, 18 August 1916",
+     "p": "plate XIV, fig. 10",
+     "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+    },
+    {
+     "t": "Flanders, Erecting Practice (Juniata shops), Machinery's Reference No. 84",
+     "p": "p. 20",
+     "u": "https://archive.org/details/machinerysreferenceseriesno84locomotivebuildingpart6erectingpractice/page/n21"
+    }
+   ],
+   "url": null,
+   "mark": {
+    "at": "the sentence says so itself: \"Our reasoning\"",
+    "is": "ours",
+    "of": "3d7e6546425e"
+   }
+  },
+  {
+   "file": "dense/notes/cab.json",
+   "title": "White flag",
+   "field": "does",
+   "text": "Flags 16 inches square went in sockets on the front of the engine.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+     "p": "p. 352",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n13"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 54",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n63"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/trucks.json",
+   "title": "Side rub of the truck wheel",
+   "field": "does",
+   "text": "Wheel and box rub here when the truck takes a curve.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Mechanical Engineer, July 1916",
+     "p": "p. 333",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1916-07_90_7/page/n4"
+    }
+   ],
+   "url": null,
+   "mark": null
+  },
+  {
+   "file": "dense/notes/tender.json",
+   "title": "Swash plates",
+   "field": "does",
+   "text": "These walls with holes in them break the wave up.",
+   "basis": "computed",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 121",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n130"
+    }
+   ],
+   "url": null,
+   "mark": null
+  }
+ ],
+ "steps": [
+  {
+   "file": "dense/order/firebox.json",
+   "index": 86,
+   "id": "superheat.units_3",
+   "shop": "boiler mounting gang",
+   "title": "Slide in the superheater units, row 3",
+   "do": "Eight finished units go into their flues from the smokebox.",
+   "after": [
+    "superheat.clamps_2",
+    "superheat.unit_17",
+    "superheat.unit_18",
+    "superheat.unit_19",
+    "superheat.unit_20",
+    "superheat.unit_21",
+    "superheat.unit_22",
+    "superheat.unit_23",
+    "superheat.unit_24"
+   ],
+   "bench": "boiler",
+   "add": [
+    "bench:superheater unit 17",
+    "bench:superheater unit 18",
+    "bench:superheater unit 19",
+    "bench:superheater unit 20",
+    "bench:superheater unit 21",
+    "bench:superheater unit 22",
+    "bench:superheater unit 23",
+    "bench:superheater unit 24"
+   ],
+   "way": [
+    [
+     -1,
+     0,
+     0,
+     250
+    ],
+    [
+     0,
+     0,
+     1,
+     0.35
+    ]
+   ],
+   "how": "legs",
+   "tool": "trolley, plank",
+   "is": "assumed",
+   "why": "The ball ends pass just under the header and are then lifted into their seats. From the top row down: each row is clamped while there is still room below it."
+  },
+  {
+   "file": "dense/order/frame.json",
+   "index": 76,
+   "id": "er_wheel.nose_key",
+   "shop": "erecting gang",
+   "title": "Hang the nose of the trailing truck from the springs of driver 3",
+   "do": "Jack the nose up between the links and push the gib through under its two hooks.",
+   "after": [
+    "er_wheel.hinge_pin",
+    "fg_rigging.links"
+   ],
+   "bench": "",
+   "add": [
+    "frame/hanger gib under the truck"
+   ],
+   "how": "straight",
+   "is": "recorded",
+   "why": "From now on the truck's casting shares the load between driver 3 and the trailing wheels.",
+   "src": "Engineering, 25 June 1915, p. 701 and plate XLIV"
+  },
+  {
+   "file": "dense/order/frame.json",
+   "index": 33,
+   "id": "fg_frames.binder_bolts",
+   "shop": "frame gang",
+   "title": "Hang the binder bolts in the feet of the jaws",
+   "do": "Drop each bolt from above through the foot of its jaw. It hangs by its head until the binder comes up under it.",
+   "after": [
+    "fg_frames.lower_bolts"
+   ],
+   "bench": "",
+   "add": [
+    "frame/binder bolt"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "how": "straight",
+   "is": "assumed",
+   "why": "Later the springs lie over the jaws, and no bolt of this length gets in.",
+   "no_tool": "by hand: it hangs by its head"
+  },
+  {
+   "file": "dense/order/rods.json",
+   "index": 67,
+   "id": "er_rods.right_main",
+   "shop": "erecting gang",
+   "title": "Bring main rod and crosshead in together, right side",
+   "do": "The big end goes on the crank pin, the shoe of the crosshead under the guide.",
+   "after": [
+    "er_rods.right_side_front",
+    "rods.right_main_wire",
+    "fg_motion.right_upper_bolts",
+    "fg_cylinders.right_jacket"
+   ],
+   "bench": "",
+   "add": [
+    "bench:main rod, right"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ],
+   "how": "straight",
+   "is": "assumed",
+   "held": "crane",
+   "why": "Our test moves things straight, so the two come together. A shop may have had the crosshead in its guides first and swung the rod into it."
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 6,
+   "id": "firebox.in",
+   "shop": "boiler shop",
+   "title": "Bring the box into the wrapper",
+   "do": "The box with its ring travels forward through the open back of the wrapper until the ring lies against throat and sides.",
+   "after": [
+    "firebox.ring_on",
+    "barrel.gusset_rivets",
+    "barrel.dome_rivets",
+    "barrel.pad_rivets"
+   ],
+   "bench": "boiler",
+   "add": [
+    "bench:firebox box"
+   ],
+   "way": [
+    1,
+    0,
+    0
+   ],
+   "how": "straight",
+   "tool": "crane, tackle",
+   "is": "assumed",
+   "why": "The back head is still off. When it is on, nothing of this size gets in."
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 52,
+   "id": "superheat.unit_15",
+   "shop": "boiler mounting gang",
+   "title": "Put together superheater unit 15",
+   "do": "Four pipes through four supports, two return bends at the fire end and one in front, and the two bent ends that go up to the header.",
+   "after": [],
+   "bench": "superheater unit 15",
+   "add": [
+    "firebox/element pipe#56",
+    "firebox/element pipe#57",
+    "firebox/element pipe#58",
+    "firebox/element pipe#59",
+    "firebox/element support#56",
+    "firebox/element support#57",
+    "firebox/element support#58",
+    "firebox/element support#59",
+    "firebox/element return bend, firebox end#28",
+    "firebox/element return bend, firebox end#29",
+    "firebox/element return bend, front end#14",
+    "firebox/element return pipe, row 2#6",
+    "firebox/element steam pipe, row 2#6"
+   ],
+   "how": "straight",
+   "tool": "trestles, pipe tongs",
+   "is": "assumed",
+   "why": "On the bench every joint can be reached and tested. We take the bends as screwed on.",
+   "held": "trestles"
+  },
+  {
+   "file": "dense/order/boiler.json",
+   "index": 26,
+   "id": "dry_pipe.elbow",
+   "shop": "machine shop",
+   "title": "Bring the elbow to the dry pipe",
+   "do": "A ground ring between the flanges.",
+   "after": [
+    "dry_pipe.rivets"
+   ],
+   "bench": "dry pipe",
+   "add": [
+    "boiler/dry pipe joint ring",
+    "boiler/standpipe and elbow"
+   ],
+   "how": "straight",
+   "tool": "crane, trestles",
+   "is": "assumed",
+   "why": "On the bench a spanner goes round every bolt. Inside the boiler the lower ones could hardly be reached.",
+   "held": "trestles"
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 46,
+   "id": "superheat.unit_09",
+   "shop": "boiler mounting gang",
+   "title": "Put together superheater unit 9",
+   "do": "Four pipes through four supports, two return bends at the fire end and one in front, and the two bent ends that go up to the header.",
+   "after": [],
+   "bench": "superheater unit 9",
+   "add": [
+    "firebox/element pipe#32",
+    "firebox/element pipe#33",
+    "firebox/element pipe#34",
+    "firebox/element pipe#35",
+    "firebox/element support#32",
+    "firebox/element support#33",
+    "firebox/element support#34",
+    "firebox/element support#35",
+    "firebox/element return bend, firebox end#16",
+    "firebox/element return bend, firebox end#17",
+    "firebox/element return bend, front end#8",
+    "firebox/element return pipe, row 2#0",
+    "firebox/element steam pipe, row 2#0"
+   ],
+   "how": "straight",
+   "tool": "trestles, pipe tongs",
+   "is": "assumed",
+   "why": "On the bench every joint can be reached and tested. We take the bends as screwed on.",
+   "held": "trestles"
+  },
+  {
+   "file": "dense/order/boiler.json",
+   "index": 39,
+   "id": "bm_fit.throttle_bolts",
+   "shop": "boiler mounting gang",
+   "title": "Bolt the throttle down",
+   "do": "Six tap bolts from above.",
+   "after": [
+    "bm_fit.throttle"
+   ],
+   "bench": "boiler",
+   "add": [
+    "boiler/standpipe joint tap bolt x>-35"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "how": "straight",
+   "tool": "spanner",
+   "is": "assumed",
+   "why": "They draw the joint tight."
+  },
+  {
+   "file": "dense/order/boiler.json",
+   "index": 59,
+   "id": "lag.dome",
+   "shop": "jacket gang",
+   "title": "Lag and case the dome",
+   "do": "Staves and crown segments, wire, then the casing in two parts.",
+   "after": [
+    "lag.outer"
+   ],
+   "bench": "boiler",
+   "add": [
+    "boiler/dome lagging stave",
+    "boiler/dome lagging crown segment",
+    "boiler/dome lagging wire",
+    "boiler/dome casing skirt",
+    "boiler/dome casing foot screw",
+    "boiler/dome casing top",
+    "boiler/dome casing bead",
+    "boiler/dome casing screw"
+   ],
+   "how": "bent",
+   "tool": "pliers, screwdriver",
+   "is": "assumed",
+   "why": "The dome cap has been proved tight.",
+   "why_not_tested": "Soft staves and wire; the casing is sprung over them."
+  },
+  {
+   "file": "dense/order/smokebox.json",
+   "index": 27,
+   "id": "er_mount.front",
+   "shop": "erecting gang",
+   "title": "Close the smokebox front",
+   "do": "The whole front goes on the ring and is bolted all round.",
+   "after": [
+    "front.door",
+    "er_mount.netting",
+    "er_pipe.stack_pipe"
+   ],
+   "bench": "",
+   "add": [
+    "bench:smokebox front",
+    "smokebox/stay to running board",
+    "smokebox/stay foot bolt",
+    "smokebox/stay foot bolt nut",
+    "smokebox/front rim bolt",
+    "smokebox/front rim bolt nut",
+    "smokebox/front rim bolt through the stay",
+    "smokebox/front rim bolt through the stay nut"
+   ],
+   "how": "straight",
+   "tool": "crane, spanner",
+   "is": "assumed",
+   "why": "Inside, everything is hung and tight."
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 59,
+   "id": "superheat.unit_22",
+   "shop": "boiler mounting gang",
+   "title": "Put together superheater unit 22",
+   "do": "Four pipes through four supports, two return bends at the fire end and one in front, and the two bent ends that go up to the header.",
+   "after": [],
+   "bench": "superheater unit 22",
+   "add": [
+    "firebox/element pipe#84",
+    "firebox/element pipe#85",
+    "firebox/element pipe#86",
+    "firebox/element pipe#87",
+    "firebox/element support#84",
+    "firebox/element support#85",
+    "firebox/element support#86",
+    "firebox/element support#87",
+    "firebox/element return bend, firebox end#42",
+    "firebox/element return bend, firebox end#43",
+    "firebox/element return bend, front end#21",
+    "firebox/element return pipe, row 3#5",
+    "firebox/element steam pipe, row 3#5"
+   ],
+   "how": "straight",
+   "tool": "trestles, pipe tongs",
+   "is": "assumed",
+   "why": "On the bench every joint can be reached and tested. We take the bends as screwed on.",
+   "held": "trestles"
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 65,
+   "id": "superheat.unit_28",
+   "shop": "boiler mounting gang",
+   "title": "Put together superheater unit 28",
+   "do": "Four pipes through four supports, two return bends at the fire end and one in front, and the two bent ends that go up to the header.",
+   "after": [],
+   "bench": "superheater unit 28",
+   "add": [
+    "firebox/element pipe#108",
+    "firebox/element pipe#109",
+    "firebox/element pipe#110",
+    "firebox/element pipe#111",
+    "firebox/element support#108",
+    "firebox/element support#109",
+    "firebox/element support#110",
+    "firebox/element support#111",
+    "firebox/element return bend, firebox end#54",
+    "firebox/element return bend, firebox end#55",
+    "firebox/element return bend, front end#27",
+    "firebox/element return pipe, row 4#3",
+    "firebox/element steam pipe, row 4#3"
+   ],
+   "how": "straight",
+   "tool": "trestles, pipe tongs",
+   "is": "assumed",
+   "why": "On the bench every joint can be reached and tested. We take the bends as screwed on.",
+   "held": "trestles"
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 49,
+   "id": "superheat.unit_12",
+   "shop": "boiler mounting gang",
+   "title": "Put together superheater unit 12",
+   "do": "Four pipes through four supports, two return bends at the fire end and one in front, and the two bent ends that go up to the header.",
+   "after": [],
+   "bench": "superheater unit 12",
+   "add": [
+    "firebox/element pipe#44",
+    "firebox/element pipe#45",
+    "firebox/element pipe#46",
+    "firebox/element pipe#47",
+    "firebox/element support#44",
+    "firebox/element support#45",
+    "firebox/element support#46",
+    "firebox/element support#47",
+    "firebox/element return bend, firebox end#22",
+    "firebox/element return bend, firebox end#23",
+    "firebox/element return bend, front end#11",
+    "firebox/element return pipe, row 2#3",
+    "firebox/element steam pipe, row 2#3"
+   ],
+   "how": "straight",
+   "tool": "trestles, pipe tongs",
+   "is": "assumed",
+   "why": "On the bench every joint can be reached and tested. We take the bends as screwed on.",
+   "held": "trestles"
+  },
+  {
+   "file": "dense/order/cylinders.json",
+   "index": 2,
+   "id": "cylinders.left_bush",
+   "shop": "cylinder shop",
+   "title": "Press the bushings into the cylinder, left side",
+   "do": "The casting lies on blocks. One long sleeve goes into the cylinder, two short ones into the valve chest.",
+   "after": [],
+   "bench": "cylinder, left",
+   "add": [
+    "cylinders/half-saddle cylinder casting y>0",
+    "cylinders/cylinder bushing y>0",
+    "cylinders/valve chest bushing y>0 x>184",
+    "cylinders/valve chest bushing y>0 x<184"
+   ],
+   "how": "press",
+   "is": "assumed",
+   "held": "blocks",
+   "src": "Machinery No. 81 p. 36, leaf n121, tells of the valve chest sleeves only: forced in tight from both ends. The long sleeve of the cylinder is ours",
+   "why": "Our reasoning, not tested: a worn sleeve can be changed, a worn casting cannot."
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 12,
+   "id": "firebox.braces_back_foot_rivets",
+   "shop": "boiler shop",
+   "title": "Drive the rivets of the feet",
+   "do": "Hot, from outside, the bar inside.",
+   "after": [
+    "firebox.braces_back"
+   ],
+   "bench": "boiler",
+   "add": [
+    "firebox/long stay crowfoot rivet",
+    "firebox/side brace crowfoot rivet"
+   ],
+   "how": "hot rivet",
+   "tool": "air hammer, holding-on bar",
+   "is": "assumed",
+   "why": "The rods come after, so that each foot is free."
+  },
+  {
+   "file": "dense/order/drivers.json",
+   "index": 64,
+   "id": "boxes.main_right_brass",
+   "shop": "machine shop",
+   "title": "Force the crown brass into the main box, right",
+   "do": "Under the press, before anything is planed.",
+   "after": [],
+   "bench": "main box, right",
+   "add": [
+    "drivers/driving box, cast steel x>-25 x<25 y<0",
+    "drivers/crown brass x>-25 x<25 y<0"
+   ],
+   "how": "press",
+   "held": "blocks",
+   "no_tool": "hydraulic press",
+   "is": "borrowed",
+   "src": "Machinery No. 80 p. 37, leaf n74",
+   "why": "The page gives the reason: the pressure springs the box, so it would not be safe to machine it before."
+  },
+  {
+   "file": "dense/order/smokebox.json",
+   "index": 20,
+   "id": "er_mount.stack",
+   "shop": "erecting gang",
+   "title": "Set the stack",
+   "do": "Petticoat from below, cast stack from above, bolted through the shell and lined up over the nozzle.",
+   "after": [
+    "er_mount.nozzle",
+    "er_mount.table"
+   ],
+   "bench": "",
+   "add": [
+    "smokebox/stack extension (petticoat)",
+    "smokebox/petticoat seam strap",
+    "smokebox/petticoat hanger",
+    "smokebox/stack casting",
+    "smokebox/stack base bolt",
+    "smokebox/stack base bolt nut",
+    "smokebox/stack base bolt, long",
+    "smokebox/stack base bolt, long nut",
+    "smokebox/stack base tap bolt"
+   ],
+   "how": "bent",
+   "tool": "crane, plumb line, spanner",
+   "is": "borrowed",
+   "src": "Machinery Reference Series, collected as Locomotive Building, archive.org/details/locomotivebuildi00flanrich, No. 84, leaf n229, a Consolidation: the stack has been put in place while the erecting gang finishes the engine. The petticoat and how both are lifted are ours. Text of the leaf read 25 December 2026.",
+   "why": "It must stand true over the nozzle.",
+   "why_not_tested": "The petticoat is held up from inside while the stack is lowered; its bead is rolled on."
+  },
+  {
+   "file": "dense/order/boiler.json",
+   "index": 54,
+   "id": "lag.posts",
+   "shop": "jacket gang",
+   "title": "Set what must stand through the jacket",
+   "do": "Sockets of the hand rail, feet of the steps, roof post, angle for the foot of the jacket.",
+   "after": [
+    "lag.outer"
+   ],
+   "bench": "boiler",
+   "add": [
+    "boiler/hand rail post socket",
+    "boiler/hand rail socket screw",
+    "boiler/step bracket foot",
+    "boiler/step bracket stud",
+    "boiler/roof post stem",
+    "boiler/roof post",
+    "boiler/jacket foot angle",
+    "boiler/jacket foot angle stud"
+   ],
+   "how": "straight",
+   "tool": "stud driver, spanner",
+   "is": "assumed",
+   "why": "The sheets are cut to fit round them."
+  },
+  {
+   "file": "dense/order/smokebox.json",
+   "index": 13,
+   "id": "superheat.damper",
+   "shop": "boiler mounting gang",
+   "title": "Fit the superheater damper",
+   "do": "Table, side plates, shaft and flap; the gear and its steam cylinder outside.",
+   "after": [
+    "superheat.diaphragm"
+   ],
+   "bench": "boiler",
+   "add": [
+    "smokebox/damper table foot angle",
+    "smokebox/damper table plate",
+    "smokebox/damper opening stop bar",
+    "smokebox/damper stop bar bolt",
+    "smokebox/damper stop bar bolt nut",
+    "smokebox/damper box foot angle",
+    "smokebox/damper box corner angle",
+    "smokebox/damper box side plate",
+    "smokebox/damper box side bolt",
+    "smokebox/damper box side bolt nut",
+    "smokebox/damper shaft bushing",
+    "smokebox/damper bushing bolt",
+    "smokebox/damper bushing bolt nut",
+    "smokebox/damper shaft bearing",
+    "smokebox/damper bearing bolt",
+    "smokebox/damper bearing bolt nut",
+    "smokebox/superheater damper flap",
+    "smokebox/damper flap arm",
+    "smokebox/damper shaft",
+    "smokebox/damper flap bolt",
+    "smokebox/damper flap bolt nut",
+    "smokebox/damper arm set screw",
+    "smokebox/damper shaft gland",
+    "smokebox/damper lever, three-cornered",
+    "smokebox/damper lever key",
+    "smokebox/damper shaft nut",
+    "smokebox/damper shaft end",
+    "smokebox/damper balance weight",
+    "smokebox/balance weight bolt",
+    "smokebox/balance weight bolt nut"
+   ],
+   "how": "bent",
+   "tool": "spanner, drift",
+   "is": "assumed",
+   "why": "It hangs from the diaphragm.",
+   "why_not_tested": "Plates are tilted in; the shaft is pushed through from the right side."
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 5,
+   "id": "firebox.ring_on",
+   "shop": "boiler shop",
+   "title": "Set the fire door ring",
+   "do": "The ring is hung in the hole of the door sheet.",
+   "after": [
+    "firebox.box_rivets"
+   ],
+   "bench": "firebox box",
+   "add": [
+    "firebox/fire door ring"
+   ],
+   "how": "straight",
+   "tool": "crane, jacks",
+   "is": "assumed",
+   "why": "It goes in with the box.",
+   "held": "jacks"
+  },
+  {
+   "file": "dense/order/valvegear.json",
+   "index": 7,
+   "id": "fg_motion.left_link_bracket_1",
+   "shop": "frame gang",
+   "title": "Bolt the link bracket on the frame, left side: link bracket casting",
+   "do": "A hollow casting that reaches out over frame and rods.",
+   "after": [
+    "fg_frames.cab_brackets"
+   ],
+   "bench": "",
+   "add": [
+    "valvegear/link bracket casting#1"
+   ],
+   "how": "straight",
+   "is": "assumed",
+   "held": "crane",
+   "why": "Our order: the frame is still bare here. We found no description of it."
+  },
+  {
+   "file": "dense/order/smokebox.json",
+   "index": 17,
+   "id": "er_mount.exhaust",
+   "shop": "erecting gang",
+   "title": "Set the exhaust stand",
+   "do": "On the saddle, on a ground ring.",
+   "after": [
+    "er_boiler.down"
+   ],
+   "bench": "",
+   "add": [
+    "smokebox/exhaust pipe joint ring",
+    "smokebox/exhaust pipe"
+   ],
+   "how": "straight",
+   "tool": "bar, spanner",
+   "is": "assumed",
+   "src": "Machinery Reference Series, collected as Locomotive Building, archive.org/details/locomotivebuildi00flanrich, No. 84, leaf n229 names stack, bell, cab, brakes and air pump as put on at this time. Exhaust stand and nozzle are not named; their place is ours. Text of the leaf read 25 December 2026.",
+   "why": "The stack is lined up from it."
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 99,
+   "id": "ash_pan.rivets",
+   "shop": "sheet iron shop",
+   "title": "Rivet the ash pan",
+   "do": "Everywhere, hot.",
+   "after": [
+    "ash_pan.pan"
+   ],
+   "bench": "ash pan",
+   "add": [
+    "firebox/ash pan rivet",
+    "firebox/ash pan door pivot stud"
+   ],
+   "how": "hot rivet",
+   "tool": "air hammer, holding-on bar",
+   "is": "assumed",
+   "why": "All plates are drawn together."
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 36,
+   "id": "bm_fit.header",
+   "shop": "boiler mounting gang",
+   "title": "Lift in the superheater header",
+   "do": "In through the open smokebox 1 1/2 in low, under the rivet heads, back to the ring, and up.",
+   "after": [
+    "bm_fit.dry_pipe_bolts",
+    "smokebox.rivets"
+   ],
+   "bench": "boiler",
+   "add": [
+    "firebox/superheater header"
+   ],
+   "way": [
+    [
+     -1,
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     1,
+     1.5
+    ]
+   ],
+   "how": "legs",
+   "tool": "chain hoist",
+   "is": "assumed",
+   "why": "It closes the dry pipe for the steam test.",
+   "held": "jacks"
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 90,
+   "id": "superheat.units_4",
+   "shop": "boiler mounting gang",
+   "title": "Slide in the superheater units, row 4",
+   "do": "Eight finished units go into their flues from the smokebox.",
+   "after": [
+    "superheat.clamps_3",
+    "superheat.unit_25",
+    "superheat.unit_26",
+    "superheat.unit_27",
+    "superheat.unit_28",
+    "superheat.unit_29",
+    "superheat.unit_30",
+    "superheat.unit_31",
+    "superheat.unit_32"
+   ],
+   "bench": "boiler",
+   "add": [
+    "bench:superheater unit 25",
+    "bench:superheater unit 26",
+    "bench:superheater unit 27",
+    "bench:superheater unit 28",
+    "bench:superheater unit 29",
+    "bench:superheater unit 30",
+    "bench:superheater unit 31",
+    "bench:superheater unit 32"
+   ],
+   "way": [
+    [
+     -1,
+     0,
+     0,
+     250
+    ],
+    [
+     0,
+     0,
+     1,
+     0.35
+    ]
+   ],
+   "how": "legs",
+   "tool": "trolley, plank",
+   "is": "assumed",
+   "why": "The ball ends pass just under the header and are then lifted into their seats. From the top row down: each row is clamped while there is still room below it."
+  },
+  {
+   "file": "dense/order/boiler.json",
+   "index": 51,
+   "id": "steam_test.valves",
+   "shop": "boiler mounting gang",
+   "title": "Set the safety valves",
+   "do": "Under steam from the shop line the springs are screwed down until both valves lift where they should.",
+   "after": [
+    "bm_fit.dome_cap",
+    "bm_fit.washout_plugs",
+    "bm_fit.plugs_low",
+    "bm_fit.blow_off",
+    "bm_fit.header_hangers",
+    "tubes.arch",
+    "tubes.plugs"
+   ],
+   "bench": "boiler",
+   "add": [
+    "boiler/safety valve joint",
+    "boiler/safety valve casting",
+    "boiler/safety valve nut",
+    "boiler/safety valve seat",
+    "boiler/safety valve disc",
+    "boiler/safety valve spring",
+    "boiler/safety valve spring button",
+    "boiler/safety valve spindle",
+    "boiler/safety valve cap",
+    "boiler/safety valve cap screw",
+    "boiler/safety valve adjusting bolt",
+    "boiler/safety valve lock nut",
+    "boiler/safety valve easing lever"
+   ],
+   "how": "straight",
+   "tool": "test pump, test gauge, steam hose, spanner",
+   "is": "assumed",
+   "src": "Machinery Reference Series, collected as Locomotive Building, archive.org/details/locomotivebuildi00flanrich, No. 84, leaf n214: water at 256 lb, then steam at 205 lb, the two together 10 to 12 hours. Nothing is said there of safety valves; that they are set in this test is ours. Text of the leaf read 25 December 2026.",
+   "why": "A leak must show before the lagging hides it. The test with cold water before this one brings no piece and is no step here."
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 63,
+   "id": "superheat.unit_26",
+   "shop": "boiler mounting gang",
+   "title": "Put together superheater unit 26",
+   "do": "Four pipes through four supports, two return bends at the fire end and one in front, and the two bent ends that go up to the header.",
+   "after": [],
+   "bench": "superheater unit 26",
+   "add": [
+    "firebox/element pipe#100",
+    "firebox/element pipe#101",
+    "firebox/element pipe#102",
+    "firebox/element pipe#103",
+    "firebox/element support#100",
+    "firebox/element support#101",
+    "firebox/element support#102",
+    "firebox/element support#103",
+    "firebox/element return bend, firebox end#50",
+    "firebox/element return bend, firebox end#51",
+    "firebox/element return bend, front end#25",
+    "firebox/element return pipe, row 4#1",
+    "firebox/element steam pipe, row 4#1"
+   ],
+   "how": "straight",
+   "tool": "trestles, pipe tongs",
+   "is": "assumed",
+   "why": "On the bench every joint can be reached and tested. We take the bends as screwed on.",
+   "held": "trestles"
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 78,
+   "id": "superheat.units_1",
+   "shop": "boiler mounting gang",
+   "title": "Slide in the superheater units, row 1",
+   "do": "Eight finished units go into their flues from the smokebox.",
+   "after": [
+    "bm_fit.header_hangers",
+    "steam_test.valves",
+    "superheat.unit_01",
+    "superheat.unit_02",
+    "superheat.unit_03",
+    "superheat.unit_04",
+    "superheat.unit_05",
+    "superheat.unit_06",
+    "superheat.unit_07",
+    "superheat.unit_08"
+   ],
+   "bench": "boiler",
+   "add": [
+    "bench:superheater unit 1",
+    "bench:superheater unit 2",
+    "bench:superheater unit 3",
+    "bench:superheater unit 4",
+    "bench:superheater unit 5",
+    "bench:superheater unit 6",
+    "bench:superheater unit 7",
+    "bench:superheater unit 8"
+   ],
+   "way": [
+    [
+     -1,
+     0,
+     0,
+     250
+    ],
+    [
+     0,
+     0,
+     1,
+     0.35
+    ]
+   ],
+   "how": "legs",
+   "tool": "trolley, plank",
+   "is": "assumed",
+   "why": "The ball ends pass just under the header and are then lifted into their seats. From the top row down: each row is clamped while there is still room below it."
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 39,
+   "id": "superheat.unit_02",
+   "shop": "boiler mounting gang",
+   "title": "Put together superheater unit 2",
+   "do": "Four pipes through four supports, two return bends at the fire end and one in front, and the two bent ends that go up to the header.",
+   "after": [],
+   "bench": "superheater unit 2",
+   "add": [
+    "firebox/element pipe#4",
+    "firebox/element pipe#5",
+    "firebox/element pipe#6",
+    "firebox/element pipe#7",
+    "firebox/element support#4",
+    "firebox/element support#5",
+    "firebox/element support#6",
+    "firebox/element support#7",
+    "firebox/element return bend, firebox end#2",
+    "firebox/element return bend, firebox end#3",
+    "firebox/element return bend, front end#1",
+    "firebox/element return pipe, row 1#1",
+    "firebox/element steam pipe, row 1#1"
+   ],
+   "how": "straight",
+   "tool": "trestles, pipe tongs",
+   "is": "assumed",
+   "why": "On the bench every joint can be reached and tested. We take the bends as screwed on.",
+   "held": "trestles"
+  },
+  {
+   "file": "dense/order/frame.json",
+   "index": 29,
+   "id": "fg_frames.pads_up",
+   "shop": "frame gang",
+   "title": "Bolt on the bearers of the firebox",
+   "do": "Pad first, then the bronze plate in its recess. The shoe of the mud ring waits for the boiler.",
+   "after": [
+    "fg_frames.deck"
+   ],
+   "bench": "",
+   "add": [
+    "frame/expansion pad",
+    "frame/expansion pad bolt",
+    "frame/expansion pad nut",
+    "frame/expansion pad wearing plate"
+   ],
+   "how": "straight",
+   "is": "recorded",
+   "src": "Machinery No. 84 p. 18, leaf n219",
+   "why": "They are planed to height when the boiler has been tried in place."
+  },
+  {
+   "file": "dense/order/smokebox.json",
+   "index": 9,
+   "id": "superheat.pipe_right",
+   "shop": "boiler mounting gang",
+   "title": "Hold up ring and flange for the steam pipe, right",
+   "do": "The ball ring and the loose flange are carried in through the front and held on blocks at the end of the branch. The pipe itself comes in the next step.",
+   "after": [
+    "superheat.steam_pipes"
+   ],
+   "bench": "boiler",
+   "add": [
+    "smokebox/steam pipe ball ring y<0",
+    "smokebox/steam pipe loose flange y<0"
+   ],
+   "way": [
+    [
+     -1,
+     0,
+     0,
+     80
+    ],
+    [
+     0,
+     0,
+     1,
+     5
+    ],
+    [
+     -1,
+     0,
+     0,
+     4.5
+    ]
+   ],
+   "how": "legs",
+   "tool": "chain hoist",
+   "is": "assumed",
+   "src": "not read again yet: Machinery Reference Series, collected as Locomotive Building, archive.org/details/locomotivebuildi00flanrich, No. 84, leaf n213, fig. 10",
+   "why": "In our order the pipe comes after them; whether it could come first was not tried.",
+   "held": "blocks"
+  },
+  {
+   "file": "dense/order/cylinders.json",
+   "index": 79,
+   "id": "fg_cylinders.right_chest_back_1",
+   "shop": "frame gang",
+   "title": "Bolt on the ring with the guides, right side: guide of the valve crosshead, back valve chest cover bolt",
+   "do": "The ring goes on with seven of its eight bolts.",
+   "after": [
+    "fg_cylinders.right_chest_head",
+    "valve_guide.right",
+    "er_rods.right_comb_lever"
+   ],
+   "bench": "",
+   "add": [
+    "bench:guide of the valve crosshead, right",
+    "cylinders/back valve chest cover bolt#0-2",
+    "cylinders/back valve chest cover bolt#4-7"
+   ],
+   "how": "legs",
+   "is": "assumed",
+   "held": "crane",
+   "why": "Our test moves things straight, so the ring comes after the crosshead that slides in it. A shop may have put the guides up first and swung the lever in.",
+   "way": [
+    [
+     0,
+     1,
+     0,
+     60
+    ],
+    [
+     1,
+     0,
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 25,
+   "id": "stays.cross_washers",
+   "shop": "boiler shop",
+   "title": "Lay on the outer washers",
+   "do": "Each is a wedge, filed to the lean of the sheet.",
+   "after": [
+    "stays.cross"
+   ],
+   "bench": "boiler",
+   "add": [
+    "firebox/cross stay washer#0",
+    "firebox/cross stay washer#1",
+    "firebox/cross stay washer#4",
+    "firebox/cross stay washer#5",
+    "firebox/cross stay washer#8",
+    "firebox/cross stay washer#9",
+    "firebox/cross stay washer#12",
+    "firebox/cross stay washer#13",
+    "firebox/cross stay washer#16",
+    "firebox/cross stay washer#17",
+    "firebox/cross stay washer#20",
+    "firebox/cross stay washer#21",
+    "firebox/cross stay washer#24",
+    "firebox/cross stay washer#25",
+    "firebox/cross stay washer#28",
+    "firebox/cross stay washer#29",
+    "firebox/cross stay washer#32",
+    "firebox/cross stay washer#33",
+    "firebox/cross stay washer#36",
+    "firebox/cross stay washer#37",
+    "firebox/cross stay washer#40",
+    "firebox/cross stay washer#41",
+    "firebox/cross stay washer#44",
+    "firebox/cross stay washer#45",
+    "firebox/cross stay washer#48",
+    "firebox/cross stay washer#49",
+    "firebox/cross stay washer#52",
+    "firebox/cross stay washer#53",
+    "firebox/cross stay washer#56",
+    "firebox/cross stay washer#57",
+    "firebox/cross stay washer#60",
+    "firebox/cross stay washer#61",
+    "firebox/cross stay washer#64",
+    "firebox/cross stay washer#65",
+    "firebox/cross stay washer#68",
+    "firebox/cross stay washer#69",
+    "firebox/cross stay washer#72",
+    "firebox/cross stay washer#73",
+    "firebox/cross stay washer#76",
+    "firebox/cross stay washer#77",
+    "firebox/cross stay washer#80",
+    "firebox/cross stay washer#81",
+    "firebox/cross stay washer#84",
+    "firebox/cross stay washer#85",
+    "firebox/cross stay washer#88",
+    "firebox/cross stay washer#89",
+    "firebox/cross stay washer#92",
+    "firebox/cross stay washer#93",
+    "firebox/cross stay washer#96",
+    "firebox/cross stay washer#97",
+    "firebox/cross stay washer#100",
+    "firebox/cross stay washer#101",
+    "firebox/cross stay washer#104",
+    "firebox/cross stay washer#105",
+    "firebox/cross stay washer#108",
+    "firebox/cross stay washer#109",
+    "firebox/cross stay washer#112",
+    "firebox/cross stay washer#113",
+    "firebox/cross stay washer#116",
+    "firebox/cross stay washer#117",
+    "firebox/cross stay washer#120",
+    "firebox/cross stay washer#121",
+    "firebox/cross stay washer#124",
+    "firebox/cross stay washer#125",
+    "firebox/cross stay washer#128",
+    "firebox/cross stay washer#129",
+    "firebox/cross stay washer#132",
+    "firebox/cross stay washer#133",
+    "firebox/cross stay washer#136",
+    "firebox/cross stay washer#137",
+    "firebox/cross stay washer#140",
+    "firebox/cross stay washer#141",
+    "firebox/cross stay washer#144",
+    "firebox/cross stay washer#145",
+    "firebox/cross stay washer#148",
+    "firebox/cross stay washer#149",
+    "firebox/cross stay washer#152",
+    "firebox/cross stay washer#153",
+    "firebox/cross stay washer#156",
+    "firebox/cross stay washer#157",
+    "firebox/cross stay washer#160",
+    "firebox/cross stay washer#161",
+    "firebox/cross stay washer#164",
+    "firebox/cross stay washer#165",
+    "firebox/cross stay washer#168",
+    "firebox/cross stay washer#169",
+    "firebox/cross stay washer#172",
+    "firebox/cross stay washer#173",
+    "firebox/cross stay washer#176",
+    "firebox/cross stay washer#177",
+    "firebox/cross stay washer#180",
+    "firebox/cross stay washer#181",
+    "firebox/cross stay washer#184",
+    "firebox/cross stay washer#185",
+    "firebox/cross stay washer#188",
+    "firebox/cross stay washer#189",
+    "firebox/cross stay washer#192",
+    "firebox/cross stay washer#193",
+    "firebox/cross stay washer#196",
+    "firebox/cross stay washer#197",
+    "firebox/cross stay washer#200",
+    "firebox/cross stay washer#201",
+    "firebox/cross stay washer#204",
+    "firebox/cross stay washer#205",
+    "firebox/cross stay washer#208",
+    "firebox/cross stay washer#209",
+    "firebox/cross stay washer#212",
+    "firebox/cross stay washer#213",
+    "firebox/cross stay washer#216",
+    "firebox/cross stay washer#217",
+    "firebox/cross stay washer#220",
+    "firebox/cross stay washer#221",
+    "firebox/cross stay washer#224",
+    "firebox/cross stay washer#225",
+    "firebox/cross stay washer#228",
+    "firebox/cross stay washer#229",
+    "firebox/cross stay washer#232",
+    "firebox/cross stay washer#233",
+    "firebox/cross stay washer#236",
+    "firebox/cross stay washer#237",
+    "firebox/cross stay washer#240",
+    "firebox/cross stay washer#241",
+    "firebox/cross stay washer#244",
+    "firebox/cross stay washer#245",
+    "firebox/cross stay washer#248",
+    "firebox/cross stay washer#249",
+    "firebox/cross stay washer#252",
+    "firebox/cross stay washer#253",
+    "firebox/cross stay washer#256",
+    "firebox/cross stay washer#257"
+   ],
+   "how": "straight",
+   "tool": "by hand",
+   "is": "assumed",
+   "why": "The nut needs a square seat."
+  },
+  {
+   "file": "dense/order/boiler.json",
+   "index": 1,
+   "id": "barrel.dome_top",
+   "shop": "boiler shop",
+   "title": "Close the dome course",
+   "do": "The upper half, with the hips flanged on it in one piece, is lowered on the lower half and held with a few bolts through the seam.",
+   "after": [
+    "barrel.throat"
+   ],
+   "bench": "boiler",
+   "add": [
+    "boiler/dome course, upper sheet"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "how": "straight",
+   "tool": "crane, drift pins",
+   "is": "assumed",
+   "why": "The seam lies high on the flank, so the upper half can simply be lowered.",
+   "held": "crane"
+  },
+  {
+   "file": "dense/order/boiler.json",
+   "index": 8,
+   "id": "barrel.third_straps",
+   "shop": "boiler shop",
+   "title": "Strap the seam of the third course",
+   "do": "One wide strap inside, one narrow outside.",
+   "after": [
+    "barrel.third"
+   ],
+   "bench": "boiler",
+   "add": [
+    "boiler/third course inside butt strap",
+    "boiler/third course outside butt strap"
+   ],
+   "way": [
+    [
+     -1,
+     0,
+     0,
+     140
+    ],
+    [
+     0,
+     0,
+     0,
+     5
+    ]
+   ],
+   "how": "legs",
+   "tool": "chain hoist, drift pins",
+   "is": "assumed",
+   "why": "The front is still open."
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 43,
+   "id": "superheat.unit_06",
+   "shop": "boiler mounting gang",
+   "title": "Put together superheater unit 6",
+   "do": "Four pipes through four supports, two return bends at the fire end and one in front, and the two bent ends that go up to the header.",
+   "after": [],
+   "bench": "superheater unit 6",
+   "add": [
+    "firebox/element pipe#20",
+    "firebox/element pipe#21",
+    "firebox/element pipe#22",
+    "firebox/element pipe#23",
+    "firebox/element support#20",
+    "firebox/element support#21",
+    "firebox/element support#22",
+    "firebox/element support#23",
+    "firebox/element return bend, firebox end#10",
+    "firebox/element return bend, firebox end#11",
+    "firebox/element return bend, front end#5",
+    "firebox/element return pipe, row 1#5",
+    "firebox/element steam pipe, row 1#5"
+   ],
+   "how": "straight",
+   "tool": "trestles, pipe tongs",
+   "is": "assumed",
+   "why": "On the bench every joint can be reached and tested. We take the bends as screwed on.",
+   "held": "trestles"
+  },
+  {
+   "file": "dense/order/boiler.json",
+   "index": 49,
+   "id": "bm_fit.washout_plugs",
+   "shop": "boiler mounting gang",
+   "title": "Screw in the washout plugs and close the hand holes",
+   "do": "Sleeves and plugs in barrel, shoulders and sides; the two hand hole plates go in slantwise and are drawn up from outside.",
+   "after": [
+    "barrel.pad_rivets",
+    "stays.seats"
+   ],
+   "bench": "boiler",
+   "add": [
+    "boiler/washout sleeve body",
+    "boiler/washout sleeve",
+    "boiler/washout plug",
+    "boiler/hand hole casing ring",
+    "boiler/hand hole ring",
+    "boiler/hand hole plate",
+    "boiler/hand hole yoke",
+    "boiler/hand hole bolt",
+    "boiler/hand hole nut"
+   ],
+   "how": "screw",
+   "tool": "square socket spanner",
+   "is": "assumed",
+   "why": "Every opening must be closed for the water test."
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 14,
+   "id": "firebox.braces_back_pins",
+   "shop": "boiler shop",
+   "title": "Pin the long stays and side braces",
+   "do": "Pins and cotters at both ends.",
+   "after": [
+    "firebox.long_stays"
+   ],
+   "bench": "boiler",
+   "add": [
+    "firebox/long stay pin",
+    "firebox/long stay gusset pin",
+    "firebox/long stay gusset pin cotter",
+    "firebox/side brace pin",
+    "firebox/brace pin cotter x<0"
+   ],
+   "how": "bent",
+   "tool": "hammer, pliers",
+   "is": "assumed",
+   "why": "Before the crown stays fill the room.",
+   "why_not_tested": "Small pieces put in by hand; the reach of the hand is not worked out."
+  },
+  {
+   "file": "dense/order/firebox.json",
+   "index": 61,
+   "id": "superheat.unit_24",
+   "shop": "boiler mounting gang",
+   "title": "Put together superheater unit 24",
+   "do": "Four pipes through four supports, two return bends at the fire end and one in front, and the two bent ends that go up to the header.",
+   "after": [],
+   "bench": "superheater unit 24",
+   "add": [
+    "firebox/element pipe#92",
+    "firebox/element pipe#93",
+    "firebox/element pipe#94",
+    "firebox/element pipe#95",
+    "firebox/element support#92",
+    "firebox/element support#93",
+    "firebox/element support#94",
+    "firebox/element support#95",
+    "firebox/element return bend, firebox end#46",
+    "firebox/element return bend, firebox end#47",
+    "firebox/element return bend, front end#23",
+    "firebox/element return pipe, row 3#7",
+    "firebox/element steam pipe, row 3#7"
+   ],
+   "how": "straight",
+   "tool": "trestles, pipe tongs",
+   "is": "assumed",
+   "why": "On the bench every joint can be reached and tested. We take the bends as screwed on.",
+   "held": "trestles"
+  }
+ ]
+}

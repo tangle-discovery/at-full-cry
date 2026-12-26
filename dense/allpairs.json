@@ -1,0 +1,5363 @@
+{
+ "about": "Made by dense/allpairs.py. Not built in metal.",
+ "pieces": 39308,
+ "moving": 1393,
+ "positions": 30,
+ "pairs": 11231,
+ "near": 0.125,
+ "ok": false,
+ "alone": {
+  "drivers/cover plate screw": 8,
+  "drivers/lead hole plug": 4,
+  "drivers/hub step ring, turned": 3,
+  "drivers/hub ring, painted line": 3,
+  "drivers/crank pin retaining plate": 2,
+  "drivers/retaining plate cap screw": 13,
+  "drivers/crank pin dowel": 10,
+  "drivers/collar screw locking wire": 2,
+  "drivers/axle key": 4,
+  "drivers/hub bearing ring": 2,
+  "drivers/hub ring screw": 48,
+  "drivers/axle end, blackened with oil": 4,
+  "drivers/axle bore plug, driven in": 4,
+  "rods/stub bolt washer": 2,
+  "rods/stub bolt nut": 2,
+  "rods/stub bolt lock nut": 2,
+  "rods/stub bolt cotter": 2,
+  "rods/wrist pin split pin": 2,
+  "rods/wrist pin retaining bolt": 4,
+  "rods/oil drop": 8,
+  "tendertrucks/raised mark on wheel rim": 57,
+  "trucks/painted end of the truck axle": 4,
+  "trucks/hub face ring, engine truck wheel": 2,
+  "trucks/hub liner screw": 8,
+  "valvegear/eccentric pin cotter": 2,
+  "valvegear/eccentric pin oil plug": 2,
+  "valvegear/link foot pin washer": 2,
+  "valvegear/link foot pin castle nut": 2,
+  "valvegear/link foot pin cotter": 2,
+  "valvegear/link foot pin oil plug": 2,
+  "valvegear/link foot pin key": 2,
+  "valvegear/link through bolt castle nut": 2,
+  "valvegear/link through bolt cotter": 2,
+  "valvegear/die pin keeper taper pin": 1,
+  "valvegear/lifting pin castle nut": 2,
+  "valvegear/lifting pin cotter": 2,
+  "valvegear/lifting pin oil plug": 2,
+  "valvegear/radius bar fork distance bolt cotter": 2,
+  "valvegear/lifting arm pin castle nut": 2,
+  "valvegear/lifting arm pin cotter": 2,
+  "valvegear/lifting arm pin oil plug": 2,
+  "valvegear/union link pin washer": 1,
+  "valvegear/union link pin castle nut": 1,
+  "valvegear/union link pin cotter": 1,
+  "valvegear/lifting arm bolt": 2,
+  "valvegear/lifting arm bolt nut": 2,
+  "valvegear/lifting arm key": 1,
+  "valvegear/reverse shaft end cotter": 2,
+  "valvegear/spring rod jaw jam nut": 1
+ },
+ "rows": [
+  {
+   "a": "backhead/reverse gear crosshead",
+   "b": "valvegear/reach rod rear bushing",
+   "side": "right",
+   "fault": "TOO NEAR, 0.018 must be left",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.00882747256795818,
+   "deep": 0.0,
+   "n": 5,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "backhead/reverse gear crosshead#0",
+    "valvegear/reach rod rear bushing#0"
+   ]
+  },
+  {
+   "a": "drivers/driving axle",
+   "b": "drivers/driving box, cast steel",
+   "side": "left",
+   "fault": "TOO NEAR, 0.066 must be left",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.0,
+   "deep": 0.0007637127576770366,
+   "n": 72,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/driving axle#0",
+    "drivers/driving box, cast steel#0"
+   ],
+   "deep_at": [
+    -0.377,
+    180
+   ],
+   "deep_ids": [
+    "drivers/driving axle#1",
+    "drivers/driving box, cast steel#2"
+   ],
+   "place": [
+    -0.0,
+    -18.1,
+    39.6
+   ]
+  },
+  {
+   "a": "drivers/wheel centre, cast steel",
+   "b": "rods/main bush of side rod",
+   "side": "left",
+   "fault": "NOT DECLARED",
+   "rule": null,
+   "gap": 0.11986796993652173,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/wheel centre, cast steel#1",
+    "rods/main bush of side rod#1"
+   ]
+  },
+  {
+   "a": "drivers/wheel centre, cast steel",
+   "b": "rods/main bush of side rod",
+   "side": "right",
+   "fault": "NOT DECLARED",
+   "rule": null,
+   "gap": 0.11986796999206434,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    300
+   ],
+   "gap_ids": [
+    "drivers/wheel centre, cast steel#0",
+    "rods/main bush of side rod#0"
+   ]
+  },
+  {
+   "a": "rods/crosshead body",
+   "b": "rods/main rod",
+   "side": "left",
+   "fault": "TOO NEAR, 0.018 must be left",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015625,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main rod#1",
+    "rods/crosshead body#1"
+   ]
+  },
+  {
+   "a": "rods/crosshead body",
+   "b": "rods/main rod",
+   "side": "right",
+   "fault": "TOO NEAR, 0.018 must be left",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015625,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main rod#0",
+    "rods/crosshead body#0"
+   ]
+  },
+  {
+   "a": "rods/front side rod",
+   "b": "rods/rear side rod",
+   "side": "left",
+   "fault": "TOO NEAR, 0.019 must be left",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.009999990469631279,
+   "deep": 0.0,
+   "n": 2,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/front side rod#1",
+    "rods/rear side rod#1"
+   ]
+  },
+  {
+   "a": "rods/front side rod",
+   "b": "rods/rear side rod",
+   "side": "right",
+   "fault": "TOO NEAR, 0.019 must be left",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.009999990463256836,
+   "deep": 0.0,
+   "n": 2,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/front side rod#0",
+    "rods/rear side rod#0"
+   ]
+  },
+  {
+   "a": "backhead/bottom slide screw",
+   "b": "backhead/reverse gear crosshead",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.03999972343444824,
+   "deep": 0.0,
+   "n": 4,
+   "gap_at": [
+    -0.19,
+    0
+   ],
+   "gap_ids": [
+    "backhead/reverse gear crosshead#0",
+    "backhead/bottom slide screw#1"
+   ]
+  },
+  {
+   "a": "backhead/indicator pointer",
+   "b": "backhead/reverse gear top slide",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.049999237060546875,
+   "deep": 0.0,
+   "n": 5,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "backhead/indicator pointer#0",
+    "backhead/reverse gear top slide#0"
+   ]
+  },
+  {
+   "a": "backhead/reach rod pin washer",
+   "b": "valvegear/reach rod rear bushing",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.05000007152557373,
+   "deep": 0.0,
+   "n": 5,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "backhead/reach rod pin washer#0",
+    "valvegear/reach rod rear bushing#0"
+   ]
+  },
+  {
+   "a": "backhead/reach rod pin washer",
+   "b": "valvegear/reach rod rear end, bent up to the screw",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.05000007152557373,
+   "deep": 0.0,
+   "n": 5,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "backhead/reach rod pin washer#0",
+    "valvegear/reach rod rear end, bent up to the screw#0"
+   ]
+  },
+  {
+   "a": "backhead/reverse gear bottom slide",
+   "b": "backhead/reverse gear crosshead",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.019998550415039062,
+   "deep": 0.0,
+   "n": 5,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "backhead/reverse gear crosshead#0",
+    "backhead/reverse gear bottom slide#0"
+   ]
+  },
+  {
+   "a": "backhead/reverse gear bracket bolt",
+   "b": "valvegear/reach rod rear end, bent up to the screw",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.10228420040320821,
+   "deep": 0.0,
+   "n": 1,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/reach rod rear end, bent up to the screw#0",
+    "backhead/reverse gear bracket bolt#1"
+   ]
+  },
+  {
+   "a": "backhead/reverse gear crosshead",
+   "b": "backhead/reverse gear top slide",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.019999265670776367,
+   "deep": 0.0,
+   "n": 5,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "backhead/reverse gear crosshead#0",
+    "backhead/reverse gear top slide#0"
+   ]
+  },
+  {
+   "a": "backhead/reverse screw",
+   "b": "backhead/reverse screw nut",
+   "side": "right",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.03254372143176457,
+   "deep": 0.0,
+   "n": 5,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "backhead/reverse screw nut#0",
+    "backhead/reverse screw#0"
+   ]
+  },
+  {
+   "a": "backhead/reverse screw",
+   "b": "backhead/screw nut key",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.0500030517578125,
+   "deep": 0.0,
+   "n": 5,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "backhead/screw nut key#0",
+    "backhead/reverse screw#0"
+   ]
+  },
+  {
+   "a": "cylinders/cylinder bushing",
+   "b": "cylinders/piston head",
+   "side": "left",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.0898436164468155,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/piston head#1",
+    "cylinders/cylinder bushing#1"
+   ]
+  },
+  {
+   "a": "cylinders/cylinder bushing",
+   "b": "cylinders/piston head",
+   "side": "right",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.0898436164468155,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/piston head#0",
+    "cylinders/cylinder bushing#0"
+   ]
+  },
+  {
+   "a": "cylinders/cylinder bushing",
+   "b": "cylinders/piston packing ring",
+   "side": "left",
+   "fault": "",
+   "rule": "packing ring sprung out against its bore",
+   "gap": 0.006094589694170721,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/piston packing ring#1",
+    "cylinders/cylinder bushing#1"
+   ]
+  },
+  {
+   "a": "cylinders/cylinder bushing",
+   "b": "cylinders/piston packing ring",
+   "side": "right",
+   "fault": "",
+   "rule": "packing ring sprung out against its bore",
+   "gap": 0.006094589694170721,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/piston packing ring#0",
+    "cylinders/cylinder bushing#0"
+   ]
+  },
+  {
+   "a": "cylinders/front valve stem gland",
+   "b": "cylinders/valve spindle",
+   "side": "left",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.02494323533568864,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/valve spindle#1",
+    "cylinders/front valve stem gland#1"
+   ]
+  },
+  {
+   "a": "cylinders/front valve stem gland",
+   "b": "cylinders/valve spindle",
+   "side": "right",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.02494323533568864,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/valve spindle#0",
+    "cylinders/front valve stem gland#0"
+   ]
+  },
+  {
+   "a": "cylinders/front valve stem packing",
+   "b": "cylinders/valve spindle",
+   "side": "left",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.009976711962367296,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/valve spindle#1",
+    "cylinders/front valve stem packing#2"
+   ]
+  },
+  {
+   "a": "cylinders/front valve stem packing",
+   "b": "cylinders/valve spindle",
+   "side": "right",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.009976711962367296,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/valve spindle#0",
+    "cylinders/front valve stem packing#0"
+   ]
+  },
+  {
+   "a": "cylinders/front valve stem packing collar",
+   "b": "cylinders/valve spindle",
+   "side": "left",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.01995388587746934,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/valve spindle#1",
+    "cylinders/front valve stem packing collar#1"
+   ]
+  },
+  {
+   "a": "cylinders/front valve stem packing collar",
+   "b": "cylinders/valve spindle",
+   "side": "right",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.01995388587746934,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/valve spindle#0",
+    "cylinders/front valve stem packing collar#0"
+   ]
+  },
+  {
+   "a": "cylinders/liner of the valve crosshead guide",
+   "b": "valvegear/valve crosshead",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.014998197555541992,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/valve crosshead#1",
+    "cylinders/liner of the valve crosshead guide#1"
+   ]
+  },
+  {
+   "a": "cylinders/liner of the valve crosshead guide",
+   "b": "valvegear/valve crosshead",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.014998197555541992,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/valve crosshead#0",
+    "cylinders/liner of the valve crosshead guide#0"
+   ]
+  },
+  {
+   "a": "cylinders/liner of the valve crosshead guide",
+   "b": "valvegear/valve crosshead bushing",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.03500008583068848,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/valve crosshead bushing#2",
+    "cylinders/liner of the valve crosshead guide#1"
+   ]
+  },
+  {
+   "a": "cylinders/liner of the valve crosshead guide",
+   "b": "valvegear/valve crosshead bushing",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.03500008583068848,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/valve crosshead bushing#0",
+    "cylinders/liner of the valve crosshead guide#0"
+   ]
+  },
+  {
+   "a": "cylinders/liner of the valve crosshead guide",
+   "b": "valvegear/valve crosshead pin",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.09999990463256836,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/valve crosshead pin#1",
+    "cylinders/liner of the valve crosshead guide#1"
+   ]
+  },
+  {
+   "a": "cylinders/liner of the valve crosshead guide",
+   "b": "valvegear/valve crosshead pin",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.09999990463256836,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/valve crosshead pin#0",
+    "cylinders/liner of the valve crosshead guide#0"
+   ]
+  },
+  {
+   "a": "cylinders/packing ring",
+   "b": "cylinders/piston rod",
+   "side": "left",
+   "fault": "",
+   "rule": "packing ring sprung out against its bore",
+   "gap": 0.009310398664341631,
+   "deep": 0.0,
+   "n": 72,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/piston rod#1",
+    "cylinders/packing ring#1"
+   ]
+  },
+  {
+   "a": "cylinders/packing ring",
+   "b": "cylinders/piston rod",
+   "side": "right",
+   "fault": "",
+   "rule": "packing ring sprung out against its bore",
+   "gap": 0.009310398664341631,
+   "deep": 0.0,
+   "n": 72,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/piston rod#0",
+    "cylinders/packing ring#0"
+   ]
+  },
+  {
+   "a": "cylinders/piston rod",
+   "b": "cylinders/swab",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0031170856433690277,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/piston rod#1",
+    "cylinders/swab#1"
+   ]
+  },
+  {
+   "a": "cylinders/piston rod",
+   "b": "cylinders/swab",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.007712961229617434,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/piston rod#0",
+    "cylinders/swab#0"
+   ],
+   "deep_at": [
+    -0.377,
+    0
+   ],
+   "deep_ids": [
+    "cylinders/piston rod#0",
+    "cylinders/swab#0"
+   ],
+   "place": [
+    160.7,
+    -44.5,
+    41.0
+   ]
+  },
+  {
+   "a": "cylinders/tail rod guide tube",
+   "b": "cylinders/tail rod shoe",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.007968466037759041,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/tail rod shoe#1",
+    "cylinders/tail rod guide tube#1"
+   ]
+  },
+  {
+   "a": "cylinders/tail rod guide tube",
+   "b": "cylinders/tail rod shoe",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.007968466037759041,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/tail rod shoe#0",
+    "cylinders/tail rod guide tube#0"
+   ]
+  },
+  {
+   "a": "cylinders/valve bull ring",
+   "b": "cylinders/valve chest bushing",
+   "side": "left",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.04996993179566781,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "cylinders/valve bull ring#3",
+    "cylinders/valve chest bushing#3"
+   ]
+  },
+  {
+   "a": "cylinders/valve bull ring",
+   "b": "cylinders/valve chest bushing",
+   "side": "right",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.049969903336665844,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    240
+   ],
+   "gap_ids": [
+    "cylinders/valve bull ring#2",
+    "cylinders/valve chest bushing#2"
+   ]
+  },
+  {
+   "a": "cylinders/valve chest bushing",
+   "b": "cylinders/valve packing ring",
+   "side": "left",
+   "fault": "",
+   "rule": "packing ring sprung out against its bore",
+   "gap": 0.005130941545539881,
+   "deep": 0.0,
+   "n": 120,
+   "gap_at": [
+    -0.377,
+    120
+   ],
+   "gap_ids": [
+    "cylinders/valve packing ring#7",
+    "cylinders/valve chest bushing#3"
+   ]
+  },
+  {
+   "a": "cylinders/valve chest bushing",
+   "b": "cylinders/valve packing ring",
+   "side": "right",
+   "fault": "",
+   "rule": "packing ring sprung out against its bore",
+   "gap": 0.005130941545539881,
+   "deep": 0.0,
+   "n": 120,
+   "gap_at": [
+    0.307,
+    120
+   ],
+   "gap_ids": [
+    "cylinders/valve packing ring#6",
+    "cylinders/valve chest bushing#2"
+   ]
+  },
+  {
+   "a": "cylinders/valve spindle",
+   "b": "cylinders/valve spindle bushing",
+   "side": "left",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.016856165752401123,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/valve spindle#1",
+    "cylinders/valve spindle bushing#1"
+   ]
+  },
+  {
+   "a": "cylinders/valve spindle",
+   "b": "cylinders/valve spindle bushing",
+   "side": "right",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.016856165752401123,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/valve spindle#0",
+    "cylinders/valve spindle bushing#0"
+   ]
+  },
+  {
+   "a": "cylinders/valve spindle",
+   "b": "cylinders/valve stem gland",
+   "side": "left",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.02494323533568864,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/valve spindle#1",
+    "cylinders/valve stem gland#1"
+   ]
+  },
+  {
+   "a": "cylinders/valve spindle",
+   "b": "cylinders/valve stem gland",
+   "side": "right",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.02494323533568864,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/valve spindle#0",
+    "cylinders/valve stem gland#0"
+   ]
+  },
+  {
+   "a": "cylinders/valve spindle",
+   "b": "cylinders/valve stem packing",
+   "side": "left",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.009976711962367296,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/valve spindle#1",
+    "cylinders/valve stem packing#2"
+   ]
+  },
+  {
+   "a": "cylinders/valve spindle",
+   "b": "cylinders/valve stem packing",
+   "side": "right",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.009976711962367296,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/valve spindle#0",
+    "cylinders/valve stem packing#0"
+   ]
+  },
+  {
+   "a": "cylinders/valve spindle",
+   "b": "cylinders/valve stem packing collar",
+   "side": "left",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.01995388587746934,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/valve spindle#1",
+    "cylinders/valve stem packing collar#1"
+   ]
+  },
+  {
+   "a": "cylinders/valve spindle",
+   "b": "cylinders/valve stem packing collar",
+   "side": "right",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.01995388587746934,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "cylinders/valve spindle#0",
+    "cylinders/valve stem packing collar#0"
+   ]
+  },
+  {
+   "a": "drivers/babbitt strip of the crown brass",
+   "b": "drivers/driving axle",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.01302953414414117,
+   "deep": 0.0,
+   "n": 288,
+   "gap_at": [
+    -0.377,
+    240
+   ],
+   "gap_ids": [
+    "drivers/driving axle#0",
+    "drivers/babbitt strip of the crown brass#12"
+   ]
+  },
+  {
+   "a": "drivers/cellar hand-hole lid",
+   "b": "drivers/driving axle",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.049999237060546875,
+   "deep": 0.0,
+   "n": 72,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "drivers/driving axle#0",
+    "drivers/cellar hand-hole lid#0"
+   ]
+  },
+  {
+   "a": "drivers/crank boss face, machined",
+   "b": "rods/end bush of side rod",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.08562469482421875,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/crank boss face, machined#3",
+    "rods/end bush of side rod#1"
+   ]
+  },
+  {
+   "a": "drivers/crank boss face, machined",
+   "b": "rods/end bush of side rod",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.08562469482421875,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/crank boss face, machined#2",
+    "rods/end bush of side rod#0"
+   ]
+  },
+  {
+   "a": "drivers/crank boss face, machined",
+   "b": "rods/main bush of side rod",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.06999969482421875,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/crank boss face, machined#1",
+    "rods/main bush of side rod#1"
+   ]
+  },
+  {
+   "a": "drivers/crank boss face, machined",
+   "b": "rods/main bush of side rod",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.06999969482421875,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/crank boss face, machined#0",
+    "rods/main bush of side rod#0"
+   ]
+  },
+  {
+   "a": "drivers/crank pin collar",
+   "b": "rods/end bush of side rod",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015625,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/crank pin collar#1",
+    "rods/end bush of side rod#1"
+   ]
+  },
+  {
+   "a": "drivers/crank pin collar",
+   "b": "rods/end bush of side rod",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015625,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/crank pin collar#0",
+    "rods/end bush of side rod#0"
+   ]
+  },
+  {
+   "a": "drivers/crown brass",
+   "b": "drivers/driving axle",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.02266149644741863,
+   "deep": 0.0,
+   "n": 72,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "drivers/driving axle#0",
+    "drivers/crown brass#3"
+   ]
+  },
+  {
+   "a": "drivers/driving axle",
+   "b": "drivers/dust guard felt ring",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.004754582749801071,
+   "deep": 0.0,
+   "n": 72,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "drivers/driving axle#0",
+    "drivers/dust guard felt ring#0"
+   ]
+  },
+  {
+   "a": "drivers/driving axle",
+   "b": "drivers/dust guard, lower half",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.0576472026077613,
+   "deep": 0.0,
+   "n": 72,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/driving axle#0",
+    "drivers/dust guard, lower half#3"
+   ]
+  },
+  {
+   "a": "drivers/driving axle",
+   "b": "drivers/dust guard, upper half",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.0576472026077613,
+   "deep": 0.0,
+   "n": 72,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/driving axle#0",
+    "drivers/dust guard, upper half#3"
+   ]
+  },
+  {
+   "a": "drivers/driving axle",
+   "b": "drivers/hand-hole gasket",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.09999847412109375,
+   "deep": 0.0,
+   "n": 72,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "drivers/driving axle#0",
+    "drivers/hand-hole gasket#0"
+   ]
+  },
+  {
+   "a": "drivers/driving axle",
+   "b": "drivers/hub liner, bronze",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.11762069030312466,
+   "deep": 0.0,
+   "n": 72,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "drivers/driving axle#0",
+    "drivers/hub liner, bronze#3"
+   ]
+  },
+  {
+   "a": "drivers/driving axle",
+   "b": "drivers/perforated plate under the journal",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.014583587646484375,
+   "deep": 0.0,
+   "n": 72,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "drivers/driving axle#0",
+    "drivers/perforated plate under the journal#0"
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "rods/grease stick in main brass",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.020370557809582055,
+   "deep": 0.0,
+   "n": 48,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#1",
+    "rods/grease stick in main brass#7"
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "rods/grease stick in main brass",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.01999997296050848,
+   "deep": 0.0,
+   "n": 48,
+   "gap_at": [
+    -0.377,
+    300
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#0",
+    "rods/grease stick in main brass#3"
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "rods/grease stick in side rod bush",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.05620983095860957,
+   "deep": 0.0,
+   "n": 72,
+   "gap_at": [
+    -0.377,
+    300
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#1",
+    "rods/grease stick in side rod bush#11"
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "rods/grease stick in side rod bush",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.056210341194336155,
+   "deep": 0.0,
+   "n": 72,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#0",
+    "rods/grease stick in side rod bush#5"
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "rods/main brass liner",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.06205468862240392,
+   "deep": 0.0,
+   "n": 48,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#1",
+    "rods/main brass liner#2"
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "rods/main brass liner",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.06201227453521394,
+   "deep": 0.0,
+   "n": 48,
+   "gap_at": [
+    -0.377,
+    300
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#0",
+    "rods/main brass liner#1"
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "rods/main bush of side rod",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.05020176457512633,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#1",
+    "rods/main bush of side rod#1"
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "rods/main bush of side rod",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.05020248415332805,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#0",
+    "rods/main bush of side rod#0"
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "rods/main rod back brass",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0014296915540187572,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#1",
+    "rods/main rod back brass#1"
+   ],
+   "deep_at": [
+    -0.377,
+    120
+   ],
+   "deep_ids": [
+    "drivers/main crank pin#1",
+    "rods/main rod back brass#1"
+   ],
+   "place": [
+    -14.2,
+    41.0,
+    47.1
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "rods/main rod back brass",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0009422005663979358,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#0",
+    "rods/main rod back brass#0"
+   ],
+   "deep_at": [
+    -0.377,
+    60
+   ],
+   "deep_ids": [
+    "drivers/main crank pin#0",
+    "rods/main rod back brass#0"
+   ],
+   "place": [
+    5.0,
+    -41.0,
+    27.7
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "rods/main rod front brass",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.00142987502673331,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#1",
+    "rods/main rod front brass#1"
+   ],
+   "deep_at": [
+    -0.377,
+    240
+   ],
+   "deep_ids": [
+    "drivers/main crank pin#1",
+    "rods/main rod front brass#1"
+   ],
+   "place": [
+    14.2,
+    41.0,
+    46.9
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "rods/main rod front brass",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0009427061759975235,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#0",
+    "rods/main rod front brass#0"
+   ],
+   "deep_at": [
+    -0.377,
+    120
+   ],
+   "deep_ids": [
+    "drivers/main crank pin#0",
+    "rods/main rod front brass#0"
+   ],
+   "place": [
+    -5.0,
+    -41.0,
+    28.1
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "valvegear/return crank",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0037329330423791275,
+   "deep": 0.0,
+   "n": 4,
+   "gap_at": [
+    -0.377,
+    240
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#1",
+    "valvegear/return crank#1"
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "valvegear/return crank",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.00373278074652597,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    300
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#0",
+    "valvegear/return crank#0"
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "valvegear/return crank clamp bolt",
+   "side": "left",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.029267332726298143,
+   "deep": 0.0,
+   "n": 4,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#1",
+    "valvegear/return crank clamp bolt#1"
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "valvegear/return crank clamp bolt",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.02926709803121388,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    120
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#0",
+    "valvegear/return crank clamp bolt#0"
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "valvegear/return crank key",
+   "side": "left",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.012999415397644098,
+   "deep": 0.0,
+   "n": 4,
+   "gap_at": [
+    -0.377,
+    240
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#1",
+    "valvegear/return crank key#1"
+   ]
+  },
+  {
+   "a": "drivers/main crank pin",
+   "b": "valvegear/return crank key",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.01299956440925526,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    300
+   ],
+   "gap_ids": [
+    "drivers/main crank pin#0",
+    "valvegear/return crank key#0"
+   ]
+  },
+  {
+   "a": "drivers/side rod crank pin",
+   "b": "rods/end bush of side rod",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.01712132537991682,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/side rod crank pin#1",
+    "rods/end bush of side rod#1"
+   ]
+  },
+  {
+   "a": "drivers/side rod crank pin",
+   "b": "rods/end bush of side rod",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.017121067318084073,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/side rod crank pin#0",
+    "rods/end bush of side rod#0"
+   ]
+  },
+  {
+   "a": "drivers/side rod crank pin",
+   "b": "rods/grease stick in side rod bush",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.01999640464782715,
+   "deep": 0.0,
+   "n": 96,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "drivers/side rod crank pin#1",
+    "rods/grease stick in side rod bush#17"
+   ]
+  },
+  {
+   "a": "drivers/side rod crank pin",
+   "b": "rods/grease stick in side rod bush",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.019998311996458185,
+   "deep": 0.0,
+   "n": 96,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "drivers/side rod crank pin#0",
+    "rods/grease stick in side rod bush#8"
+   ]
+  },
+  {
+   "a": "rods/crosshead body",
+   "b": "rods/lower guide bar",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.08428790195201484,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/crosshead body#1",
+    "rods/lower guide bar#2"
+   ]
+  },
+  {
+   "a": "rods/crosshead body",
+   "b": "rods/lower guide bar",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.08428790195201484,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/crosshead body#0",
+    "rods/lower guide bar#0"
+   ]
+  },
+  {
+   "a": "rods/crosshead body",
+   "b": "rods/wrist brass liner",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.10356692513407767,
+   "deep": 0.0,
+   "n": 16,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist brass liner#2",
+    "rods/crosshead body#1"
+   ]
+  },
+  {
+   "a": "rods/crosshead body",
+   "b": "rods/wrist brass liner",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.10367944993552698,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "rods/wrist brass liner#1",
+    "rods/crosshead body#0"
+   ]
+  },
+  {
+   "a": "rods/crosshead body",
+   "b": "rods/wrist pin back brass",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.030625104904174805,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist pin back brass#1",
+    "rods/crosshead body#1"
+   ]
+  },
+  {
+   "a": "rods/crosshead body",
+   "b": "rods/wrist pin back brass",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.030625104904174805,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist pin back brass#0",
+    "rods/crosshead body#0"
+   ]
+  },
+  {
+   "a": "rods/crosshead body",
+   "b": "rods/wrist pin front brass",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.030625104904174805,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist pin front brass#1",
+    "rods/crosshead body#1"
+   ]
+  },
+  {
+   "a": "rods/crosshead body",
+   "b": "rods/wrist pin front brass",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.030625104904174805,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist pin front brass#0",
+    "rods/crosshead body#0"
+   ]
+  },
+  {
+   "a": "rods/crosshead body",
+   "b": "rods/wrist pin wedge block",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.025624990463256836,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist pin wedge block#1",
+    "rods/crosshead body#1"
+   ]
+  },
+  {
+   "a": "rods/crosshead body",
+   "b": "rods/wrist pin wedge block",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.025624990463256836,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist pin wedge block#0",
+    "rods/crosshead body#0"
+   ]
+  },
+  {
+   "a": "rods/crosshead shoe tin, lower face",
+   "b": "rods/lower guide bar",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015499114990234375,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/crosshead shoe tin, lower face#2",
+    "rods/lower guide bar#3"
+   ]
+  },
+  {
+   "a": "rods/crosshead shoe tin, lower face",
+   "b": "rods/lower guide bar",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015499114990234375,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/crosshead shoe tin, lower face#0",
+    "rods/lower guide bar#1"
+   ]
+  },
+  {
+   "a": "rods/crosshead shoe tin, top face",
+   "b": "rods/guide bolt",
+   "side": "left",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.11499786376953125,
+   "deep": 0.0,
+   "n": 16,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/crosshead shoe tin, top face#1",
+    "rods/guide bolt#2"
+   ]
+  },
+  {
+   "a": "rods/crosshead shoe tin, top face",
+   "b": "rods/guide bolt",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.11499786376953125,
+   "deep": 0.0,
+   "n": 20,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "rods/crosshead shoe tin, top face#0",
+    "rods/guide bolt#0"
+   ]
+  },
+  {
+   "a": "rods/crosshead shoe tin, top face",
+   "b": "rods/stirrup bolt",
+   "side": "left",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.06499862670898438,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "rods/crosshead shoe tin, top face#1",
+    "rods/stirrup bolt#2"
+   ]
+  },
+  {
+   "a": "rods/crosshead shoe tin, top face",
+   "b": "rods/stirrup bolt",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.06499862670898438,
+   "deep": 0.0,
+   "n": 4,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "rods/crosshead shoe tin, top face#0",
+    "rods/stirrup bolt#0"
+   ]
+  },
+  {
+   "a": "rods/crosshead shoe tin, top face",
+   "b": "rods/upper guide bar",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.0149993896484375,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/crosshead shoe tin, top face#1",
+    "rods/upper guide bar#1"
+   ]
+  },
+  {
+   "a": "rods/crosshead shoe tin, top face",
+   "b": "rods/upper guide bar",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.0149993896484375,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/crosshead shoe tin, top face#0",
+    "rods/upper guide bar#0"
+   ]
+  },
+  {
+   "a": "rods/crosshead web tin",
+   "b": "rods/lower guide bar",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.0579991340637207,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/crosshead web tin#2",
+    "rods/lower guide bar#3"
+   ]
+  },
+  {
+   "a": "rods/crosshead web tin",
+   "b": "rods/lower guide bar",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.0579991340637207,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/crosshead web tin#0",
+    "rods/lower guide bar#1"
+   ]
+  },
+  {
+   "a": "rods/knuckle bush",
+   "b": "rods/knuckle pin",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.008990907448471416,
+   "deep": 0.0,
+   "n": 2,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/knuckle bush#1",
+    "rods/knuckle pin#1"
+   ]
+  },
+  {
+   "a": "rods/knuckle bush",
+   "b": "rods/knuckle pin",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.008990784098712897,
+   "deep": 0.0,
+   "n": 2,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/knuckle bush#0",
+    "rods/knuckle pin#0"
+   ]
+  },
+  {
+   "a": "rods/knuckle bush",
+   "b": "rods/rear side rod",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.02499997615814209,
+   "deep": 0.0,
+   "n": 2,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/knuckle bush#1",
+    "rods/rear side rod#1"
+   ]
+  },
+  {
+   "a": "rods/knuckle bush",
+   "b": "rods/rear side rod",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.02499997615814209,
+   "deep": 0.0,
+   "n": 2,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/knuckle bush#0",
+    "rods/rear side rod#0"
+   ]
+  },
+  {
+   "a": "rods/knuckle oil cup",
+   "b": "rods/rear side rod",
+   "side": "left",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.07778173497190627,
+   "deep": 0.0,
+   "n": 2,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/rear side rod#1",
+    "rods/knuckle oil cup#1"
+   ]
+  },
+  {
+   "a": "rods/knuckle oil cup",
+   "b": "rods/rear side rod",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.07778173497190627,
+   "deep": 0.0,
+   "n": 2,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/rear side rod#0",
+    "rods/knuckle oil cup#0"
+   ]
+  },
+  {
+   "a": "rods/lower guide bar",
+   "b": "rods/oil hole plug in crosshead neck",
+   "side": "left",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.08999919891357422,
+   "deep": 0.0,
+   "n": 168,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/oil hole plug in crosshead neck#14",
+    "rods/lower guide bar#3"
+   ]
+  },
+  {
+   "a": "rods/lower guide bar",
+   "b": "rods/oil hole plug in crosshead neck",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.08999919891357422,
+   "deep": 0.0,
+   "n": 168,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/oil hole plug in crosshead neck#0",
+    "rods/lower guide bar#1"
+   ]
+  },
+  {
+   "a": "rods/main brass liner",
+   "b": "rods/main bush of side rod",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.046875,
+   "deep": 0.0,
+   "n": 32,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main brass liner#2",
+    "rods/main bush of side rod#1"
+   ]
+  },
+  {
+   "a": "rods/main brass liner",
+   "b": "rods/main bush of side rod",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.046875,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main brass liner#0",
+    "rods/main bush of side rod#0"
+   ]
+  },
+  {
+   "a": "rods/main brass liner",
+   "b": "valvegear/return crank",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015625,
+   "deep": 0.0,
+   "n": 48,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main brass liner#2",
+    "valvegear/return crank#1"
+   ]
+  },
+  {
+   "a": "rods/main brass liner",
+   "b": "valvegear/return crank",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015625,
+   "deep": 0.0,
+   "n": 48,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main brass liner#0",
+    "valvegear/return crank#0"
+   ]
+  },
+  {
+   "a": "rods/main bush of side rod",
+   "b": "rods/main rod back brass",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.046875,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main rod back brass#1",
+    "rods/main bush of side rod#1"
+   ]
+  },
+  {
+   "a": "rods/main bush of side rod",
+   "b": "rods/main rod back brass",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.046875,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main rod back brass#0",
+    "rods/main bush of side rod#0"
+   ]
+  },
+  {
+   "a": "rods/main bush of side rod",
+   "b": "rods/main rod front brass",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.046875,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main rod front brass#1",
+    "rods/main bush of side rod#1"
+   ]
+  },
+  {
+   "a": "rods/main bush of side rod",
+   "b": "rods/main rod front brass",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.046875,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main rod front brass#0",
+    "rods/main bush of side rod#0"
+   ]
+  },
+  {
+   "a": "rods/main rod",
+   "b": "rods/wrist pin",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.047582178838024985,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "rods/main rod#1",
+    "rods/wrist pin#1"
+   ]
+  },
+  {
+   "a": "rods/main rod",
+   "b": "rods/wrist pin",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.04732100173747849,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    -0.377,
+    240
+   ],
+   "gap_ids": [
+    "rods/main rod#0",
+    "rods/wrist pin#0"
+   ]
+  },
+  {
+   "a": "rods/main rod",
+   "b": "rods/wrist pin key fast in crosshead",
+   "side": "left",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.10562491416931152,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main rod#1",
+    "rods/wrist pin key fast in crosshead#1"
+   ]
+  },
+  {
+   "a": "rods/main rod",
+   "b": "rods/wrist pin key fast in crosshead",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.10562491416931152,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main rod#0",
+    "rods/wrist pin key fast in crosshead#0"
+   ]
+  },
+  {
+   "a": "rods/main rod back brass",
+   "b": "valvegear/return crank",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015625,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main rod back brass#1",
+    "valvegear/return crank#1"
+   ]
+  },
+  {
+   "a": "rods/main rod back brass",
+   "b": "valvegear/return crank",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015625,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main rod back brass#0",
+    "valvegear/return crank#0"
+   ]
+  },
+  {
+   "a": "rods/main rod front brass",
+   "b": "valvegear/return crank",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015625,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main rod front brass#1",
+    "valvegear/return crank#1"
+   ]
+  },
+  {
+   "a": "rods/main rod front brass",
+   "b": "valvegear/return crank",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015625,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/main rod front brass#0",
+    "valvegear/return crank#0"
+   ]
+  },
+  {
+   "a": "rods/oil film on main brass",
+   "b": "valvegear/return crank",
+   "side": "left",
+   "fault": "",
+   "rule": "drawn in contact, end faces of one joint",
+   "gap": 0.001999378204345703,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/oil film on main brass#1",
+    "valvegear/return crank#1"
+   ]
+  },
+  {
+   "a": "rods/oil film on main brass",
+   "b": "valvegear/return crank",
+   "side": "right",
+   "fault": "",
+   "rule": "drawn in contact, end faces of one joint",
+   "gap": 0.001999378204345703,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/oil film on main brass#0",
+    "valvegear/return crank#0"
+   ]
+  },
+  {
+   "a": "rods/union link sleeve on wrist pin",
+   "b": "valvegear/union link",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.11999988555908203,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/union link sleeve on wrist pin#1",
+    "valvegear/union link#1"
+   ]
+  },
+  {
+   "a": "rods/union link sleeve on wrist pin",
+   "b": "valvegear/union link",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.11999988555908203,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/union link sleeve on wrist pin#0",
+    "valvegear/union link#0"
+   ]
+  },
+  {
+   "a": "rods/union link sleeve on wrist pin",
+   "b": "valvegear/union link eye bushing",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.013201703046014219,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.19,
+    300
+   ],
+   "gap_ids": [
+    "rods/union link sleeve on wrist pin#1",
+    "valvegear/union link eye bushing#1"
+   ]
+  },
+  {
+   "a": "rods/union link sleeve on wrist pin",
+   "b": "valvegear/union link eye bushing",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.013202513845864239,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    0.0,
+    60
+   ],
+   "gap_ids": [
+    "rods/union link sleeve on wrist pin#0",
+    "valvegear/union link eye bushing#0"
+   ]
+  },
+  {
+   "a": "rods/wrist brass liner",
+   "b": "rods/wrist pin",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.03032322934187716,
+   "deep": 0.0,
+   "n": 16,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "rods/wrist brass liner#2",
+    "rods/wrist pin#1"
+   ]
+  },
+  {
+   "a": "rods/wrist brass liner",
+   "b": "rods/wrist pin",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.030002031594315907,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    240
+   ],
+   "gap_ids": [
+    "rods/wrist brass liner#1",
+    "rods/wrist pin#0"
+   ]
+  },
+  {
+   "a": "rods/wrist pin",
+   "b": "rods/wrist pin back brass",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.006236941560481403,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "rods/wrist pin back brass#1",
+    "rods/wrist pin#1"
+   ]
+  },
+  {
+   "a": "rods/wrist pin",
+   "b": "rods/wrist pin back brass",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.006218012423274923,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    -0.377,
+    240
+   ],
+   "gap_ids": [
+    "rods/wrist pin back brass#0",
+    "rods/wrist pin#0"
+   ]
+  },
+  {
+   "a": "rods/wrist pin",
+   "b": "rods/wrist pin front brass",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.006236943167739909,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "rods/wrist pin front brass#1",
+    "rods/wrist pin#1"
+   ]
+  },
+  {
+   "a": "rods/wrist pin",
+   "b": "rods/wrist pin front brass",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.00621782960793121,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    -0.377,
+    240
+   ],
+   "gap_ids": [
+    "rods/wrist pin front brass#0",
+    "rods/wrist pin#0"
+   ]
+  },
+  {
+   "a": "rods/wrist pin back brass",
+   "b": "rods/wrist pin key fast in crosshead",
+   "side": "left",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.12062501907348633,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist pin back brass#1",
+    "rods/wrist pin key fast in crosshead#1"
+   ]
+  },
+  {
+   "a": "rods/wrist pin back brass",
+   "b": "rods/wrist pin key fast in crosshead",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.12062501907348633,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist pin back brass#0",
+    "rods/wrist pin key fast in crosshead#0"
+   ]
+  },
+  {
+   "a": "rods/wrist pin front brass",
+   "b": "rods/wrist pin key fast in crosshead",
+   "side": "left",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.12062501907348633,
+   "deep": 0.0,
+   "n": 8,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist pin front brass#1",
+    "rods/wrist pin key fast in crosshead#1"
+   ]
+  },
+  {
+   "a": "rods/wrist pin front brass",
+   "b": "rods/wrist pin key fast in crosshead",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.12062501907348633,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist pin front brass#0",
+    "rods/wrist pin key fast in crosshead#0"
+   ]
+  },
+  {
+   "a": "rods/wrist pin washer",
+   "b": "valvegear/union link",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.04500007629394531,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist pin washer#1",
+    "valvegear/union link#1"
+   ]
+  },
+  {
+   "a": "rods/wrist pin washer",
+   "b": "valvegear/union link",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.04500007629394531,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist pin washer#0",
+    "valvegear/union link#0"
+   ]
+  },
+  {
+   "a": "rods/wrist pin washer",
+   "b": "valvegear/union link eye bushing",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.04500007629394531,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist pin washer#1",
+    "valvegear/union link eye bushing#1"
+   ]
+  },
+  {
+   "a": "rods/wrist pin washer",
+   "b": "valvegear/union link eye bushing",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.04500007629394531,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "rods/wrist pin washer#0",
+    "valvegear/union link eye bushing#0"
+   ]
+  },
+  {
+   "a": "tendertrucks/brake shoe",
+   "b": "tendertrucks/rolled steel tender wheel",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.04980046152009382,
+   "deep": 0.0,
+   "n": 48,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "tendertrucks/rolled steel tender wheel#0",
+    "tendertrucks/brake shoe#1"
+   ]
+  },
+  {
+   "a": "tendertrucks/brake shoe",
+   "b": "tendertrucks/rolled steel tender wheel",
+   "side": "right",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.04980046152009382,
+   "deep": 0.0,
+   "n": 48,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "tendertrucks/rolled steel tender wheel#1",
+    "tendertrucks/brake shoe#0"
+   ]
+  },
+  {
+   "a": "tendertrucks/journal brass",
+   "b": "tendertrucks/tender axle",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.07099585908345658,
+   "deep": 0.0,
+   "n": 96,
+   "gap_at": [
+    -0.377,
+    120
+   ],
+   "gap_ids": [
+    "tendertrucks/tender axle#0",
+    "tendertrucks/journal brass#1"
+   ]
+  },
+  {
+   "a": "tendertrucks/journal brass lining",
+   "b": "tendertrucks/tender axle",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.0,
+   "deep": 0.0032655536532783034,
+   "n": 96,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "tendertrucks/tender axle#0",
+    "tendertrucks/journal brass lining#1"
+   ],
+   "deep_at": [
+    -0.377,
+    120
+   ],
+   "deep_ids": [
+    "tendertrucks/tender axle#0",
+    "tendertrucks/journal brass lining#1"
+   ],
+   "place": [
+    -348.5,
+    38.8,
+    20.2
+   ]
+  },
+  {
+   "a": "trucks/brake shoe, trailing wheel",
+   "b": "trucks/trailing wheel tyre, 50 in",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.0714935116681393,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    300
+   ],
+   "gap_ids": [
+    "trucks/trailing wheel tyre, 50 in#1",
+    "trucks/brake shoe, trailing wheel#1"
+   ]
+  },
+  {
+   "a": "trucks/brake shoe, trailing wheel",
+   "b": "trucks/trailing wheel tyre, 50 in",
+   "side": "right",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.0714935116681393,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    300
+   ],
+   "gap_ids": [
+    "trucks/trailing wheel tyre, 50 in#0",
+    "trucks/brake shoe, trailing wheel#0"
+   ]
+  },
+  {
+   "a": "trucks/brake shoe, trailing wheel",
+   "b": "trucks/tread of the trailing tyre, run bright",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.07199090835694924,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    120
+   ],
+   "gap_ids": [
+    "trucks/tread of the trailing tyre, run bright#1",
+    "trucks/brake shoe, trailing wheel#1"
+   ]
+  },
+  {
+   "a": "trucks/brake shoe, trailing wheel",
+   "b": "trucks/tread of the trailing tyre, run bright",
+   "side": "right",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.07199090835694924,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    120
+   ],
+   "gap_ids": [
+    "trucks/tread of the trailing tyre, run bright#0",
+    "trucks/brake shoe, trailing wheel#0"
+   ]
+  },
+  {
+   "a": "trucks/cellar of the trailing box",
+   "b": "trucks/trailing truck axle",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.0061982628594558,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    240
+   ],
+   "gap_ids": [
+    "trucks/trailing truck axle#0",
+    "trucks/cellar of the trailing box#0"
+   ]
+  },
+  {
+   "a": "trucks/dust guard",
+   "b": "trucks/trailing truck axle",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.0625762939453125,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "trucks/trailing truck axle#0",
+    "trucks/dust guard#0"
+   ]
+  },
+  {
+   "a": "trucks/engine truck axle",
+   "b": "trucks/engine truck brass",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.041628863063970394,
+   "deep": 0.0,
+   "n": 48,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "trucks/engine truck axle#1",
+    "trucks/engine truck brass#1"
+   ]
+  },
+  {
+   "a": "trucks/engine truck axle",
+   "b": "trucks/oil cellar",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.06258657778391134,
+   "deep": 0.0,
+   "n": 48,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "trucks/engine truck axle#1",
+    "trucks/oil cellar#1"
+   ]
+  },
+  {
+   "a": "trucks/engine truck axle",
+   "b": "trucks/oily waste in the cellar",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.06157788326992043,
+   "deep": 0.0,
+   "n": 48,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "trucks/engine truck axle#1",
+    "trucks/oily waste in the cellar#1"
+   ]
+  },
+  {
+   "a": "trucks/engine truck axle",
+   "b": "trucks/white metal strip in the brass",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.02168240197776898,
+   "deep": 0.0,
+   "n": 48,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "trucks/engine truck axle#1",
+    "trucks/white metal strip in the brass#1"
+   ]
+  },
+  {
+   "a": "trucks/engine truck box",
+   "b": "trucks/hub liner, engine truck wheel",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.092498779296875,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "trucks/hub liner, engine truck wheel#1",
+    "trucks/engine truck box#2"
+   ]
+  },
+  {
+   "a": "trucks/engine truck box",
+   "b": "trucks/hub liner, engine truck wheel",
+   "side": "right",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.092498779296875,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "trucks/hub liner, engine truck wheel#0",
+    "trucks/engine truck box#0"
+   ]
+  },
+  {
+   "a": "trucks/engine truck brass",
+   "b": "trucks/hub liner, engine truck wheel",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.042499542236328125,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "trucks/hub liner, engine truck wheel#1",
+    "trucks/engine truck brass#2"
+   ]
+  },
+  {
+   "a": "trucks/engine truck brass",
+   "b": "trucks/hub liner, engine truck wheel",
+   "side": "right",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.042499542236328125,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "trucks/hub liner, engine truck wheel#0",
+    "trucks/engine truck brass#0"
+   ]
+  },
+  {
+   "a": "trucks/oily waste packing",
+   "b": "trucks/trailing truck axle",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.011670914856426387,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "trucks/trailing truck axle#0",
+    "trucks/oily waste packing#0"
+   ]
+  },
+  {
+   "a": "trucks/scraper bolt",
+   "b": "trucks/tread and flange of the rolled wheel",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.062238448614220704,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    120
+   ],
+   "gap_ids": [
+    "trucks/tread and flange of the rolled wheel#1",
+    "trucks/scraper bolt#3"
+   ]
+  },
+  {
+   "a": "trucks/scraper bolt",
+   "b": "trucks/tread and flange of the rolled wheel",
+   "side": "right",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.062238448614220704,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    120
+   ],
+   "gap_ids": [
+    "trucks/tread and flange of the rolled wheel#0",
+    "trucks/scraper bolt#1"
+   ]
+  },
+  {
+   "a": "trucks/trailing truck axle",
+   "b": "trucks/white metal lining of the brass",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.009670642817303718,
+   "deep": 0.0,
+   "n": 24,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "trucks/trailing truck axle#0",
+    "trucks/white metal lining of the brass#0"
+   ]
+  },
+  {
+   "a": "trucks/tread and flange of the rolled wheel",
+   "b": "trucks/wheel cleaner scraper",
+   "side": "left",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.08410961869494056,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    120
+   ],
+   "gap_ids": [
+    "trucks/tread and flange of the rolled wheel#1",
+    "trucks/wheel cleaner scraper#1"
+   ]
+  },
+  {
+   "a": "trucks/tread and flange of the rolled wheel",
+   "b": "trucks/wheel cleaner scraper",
+   "side": "right",
+   "fault": "",
+   "rule": "wheel, axle or shoe of another owner",
+   "gap": 0.08410961869494056,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    120
+   ],
+   "gap_ids": [
+    "trucks/tread and flange of the rolled wheel#0",
+    "trucks/wheel cleaner scraper#0"
+   ]
+  },
+  {
+   "a": "valvegear/back wear plate countersunk screw",
+   "b": "valvegear/link body",
+   "side": "left",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.04425007084762129,
+   "deep": 0.0,
+   "n": 120,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "valvegear/link body#1",
+    "valvegear/back wear plate countersunk screw#4"
+   ]
+  },
+  {
+   "a": "valvegear/back wear plate countersunk screw",
+   "b": "valvegear/link body",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.044275657643893275,
+   "deep": 0.0,
+   "n": 120,
+   "gap_at": [
+    -0.377,
+    240
+   ],
+   "gap_ids": [
+    "valvegear/link body#0",
+    "valvegear/back wear plate countersunk screw#0"
+   ]
+  },
+  {
+   "a": "valvegear/combination lever",
+   "b": "valvegear/radius bar",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015999972820281982,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/radius bar#1",
+    "valvegear/combination lever#1"
+   ]
+  },
+  {
+   "a": "valvegear/combination lever",
+   "b": "valvegear/radius bar",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015999972820281982,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/radius bar#0",
+    "valvegear/combination lever#0"
+   ]
+  },
+  {
+   "a": "valvegear/combination lever",
+   "b": "valvegear/radius bar front bushing",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.025998294353485107,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/radius bar front bushing#1",
+    "valvegear/combination lever#1"
+   ]
+  },
+  {
+   "a": "valvegear/combination lever",
+   "b": "valvegear/radius bar front bushing",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.025998294353485107,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/radius bar front bushing#0",
+    "valvegear/combination lever#0"
+   ]
+  },
+  {
+   "a": "valvegear/combination lever",
+   "b": "valvegear/union link",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015598297119140625,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/combination lever#1",
+    "valvegear/union link#1"
+   ]
+  },
+  {
+   "a": "valvegear/combination lever",
+   "b": "valvegear/union link",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.015598297119140625,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/combination lever#0",
+    "valvegear/union link#0"
+   ]
+  },
+  {
+   "a": "valvegear/combination lever",
+   "b": "valvegear/valve crosshead",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.029999971389770508,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/combination lever#1",
+    "valvegear/valve crosshead#1"
+   ]
+  },
+  {
+   "a": "valvegear/combination lever",
+   "b": "valvegear/valve crosshead",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.029999971389770508,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/combination lever#0",
+    "valvegear/valve crosshead#0"
+   ]
+  },
+  {
+   "a": "valvegear/combination lever",
+   "b": "valvegear/valve crosshead bushing",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.03500008583068848,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/combination lever#1",
+    "valvegear/valve crosshead bushing#2"
+   ]
+  },
+  {
+   "a": "valvegear/combination lever",
+   "b": "valvegear/valve crosshead bushing",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.03500008583068848,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/combination lever#0",
+    "valvegear/valve crosshead bushing#0"
+   ]
+  },
+  {
+   "a": "valvegear/combination lever foot bushing",
+   "b": "valvegear/union link",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.02559661865234375,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/combination lever foot bushing#1",
+    "valvegear/union link#1"
+   ]
+  },
+  {
+   "a": "valvegear/combination lever foot bushing",
+   "b": "valvegear/union link",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.02559661865234375,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/combination lever foot bushing#0",
+    "valvegear/union link#0"
+   ]
+  },
+  {
+   "a": "valvegear/combination lever foot bushing",
+   "b": "valvegear/union link pin",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.004398750954655314,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    0.15,
+    180
+   ],
+   "gap_ids": [
+    "valvegear/combination lever foot bushing#1",
+    "valvegear/union link pin#1"
+   ]
+  },
+  {
+   "a": "valvegear/combination lever foot bushing",
+   "b": "valvegear/union link pin",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.004403320225998939,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "valvegear/combination lever foot bushing#0",
+    "valvegear/union link pin#0"
+   ]
+  },
+  {
+   "a": "valvegear/counterbalance spring",
+   "b": "valvegear/spring seat under the deck",
+   "side": "left",
+   "fault": "",
+   "rule": "drawn in contact, end faces of one joint",
+   "gap": 0.028497269499808908,
+   "deep": 0.0,
+   "n": 5,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/counterbalance spring#0",
+    "valvegear/spring seat under the deck#0"
+   ]
+  },
+  {
+   "a": "valvegear/die pin",
+   "b": "valvegear/link block",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.12132581180282385,
+   "deep": 0.0,
+   "n": 20,
+   "gap_at": [
+    -0.377,
+    120
+   ],
+   "gap_ids": [
+    "valvegear/link block#1",
+    "valvegear/die pin#1"
+   ]
+  },
+  {
+   "a": "valvegear/die pin",
+   "b": "valvegear/link block",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.1214072372147201,
+   "deep": 0.0,
+   "n": 19,
+   "gap_at": [
+    -0.377,
+    300
+   ],
+   "gap_ids": [
+    "valvegear/link block#0",
+    "valvegear/die pin#0"
+   ]
+  },
+  {
+   "a": "valvegear/die pin",
+   "b": "valvegear/link block bushing",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.001523328500312712,
+   "n": 29,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "valvegear/link block bushing#1",
+    "valvegear/die pin#1"
+   ],
+   "deep_at": [
+    -0.377,
+    120
+   ],
+   "deep_ids": [
+    "valvegear/link block bushing#1",
+    "valvegear/die pin#1"
+   ],
+   "place": [
+    54.7,
+    51.8,
+    50.1
+   ]
+  },
+  {
+   "a": "valvegear/die pin",
+   "b": "valvegear/link block bushing",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0014686460923505323,
+   "n": 27,
+   "gap_at": [
+    -0.377,
+    60
+   ],
+   "gap_ids": [
+    "valvegear/link block bushing#0",
+    "valvegear/die pin#0"
+   ],
+   "deep_at": [
+    -0.377,
+    300
+   ],
+   "deep_ids": [
+    "valvegear/link block bushing#0",
+    "valvegear/die pin#0"
+   ],
+   "place": [
+    53.6,
+    -51.8,
+    50.0
+   ]
+  },
+  {
+   "a": "valvegear/die pin oil plug",
+   "b": "valvegear/link outer side plate with trunnion",
+   "side": "left",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.0800008773803711,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    0.0,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link outer side plate with trunnion#1",
+    "valvegear/die pin oil plug#1"
+   ]
+  },
+  {
+   "a": "valvegear/die pin oil plug",
+   "b": "valvegear/link outer side plate with trunnion",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.0800008773803711,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    0.0,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link outer side plate with trunnion#0",
+    "valvegear/die pin oil plug#0"
+   ]
+  },
+  {
+   "a": "valvegear/eccentric pin",
+   "b": "valvegear/eccentric rod big end bushing",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.01641597377922524,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "valvegear/eccentric pin#1",
+    "valvegear/eccentric rod big end bushing#1"
+   ]
+  },
+  {
+   "a": "valvegear/eccentric pin",
+   "b": "valvegear/eccentric rod big end bushing",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.01640033693263012,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    120
+   ],
+   "gap_ids": [
+    "valvegear/eccentric pin#0",
+    "valvegear/eccentric rod big end bushing#0"
+   ]
+  },
+  {
+   "a": "valvegear/eccentric rod",
+   "b": "valvegear/link body",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.0149993896484375,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/eccentric rod#1",
+    "valvegear/link body#1"
+   ]
+  },
+  {
+   "a": "valvegear/eccentric rod",
+   "b": "valvegear/link body",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.0149993896484375,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/eccentric rod#0",
+    "valvegear/link body#0"
+   ]
+  },
+  {
+   "a": "valvegear/eccentric rod",
+   "b": "valvegear/link foot bushing",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.024997711181640625,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/eccentric rod#1",
+    "valvegear/link foot bushing#1"
+   ]
+  },
+  {
+   "a": "valvegear/eccentric rod",
+   "b": "valvegear/link foot bushing",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.024997711181640625,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/eccentric rod#0",
+    "valvegear/link foot bushing#0"
+   ]
+  },
+  {
+   "a": "valvegear/eccentric rod",
+   "b": "valvegear/return crank",
+   "side": "left",
+   "fault": "",
+   "rule": "drawn in contact, end faces of one joint",
+   "gap": 0.0,
+   "deep": 0.0,
+   "n": 4,
+   "gap_at": [
+    -0.377,
+    120
+   ],
+   "gap_ids": [
+    "valvegear/return crank#1",
+    "valvegear/eccentric rod#1"
+   ]
+  },
+  {
+   "a": "valvegear/eccentric rod",
+   "b": "valvegear/return crank",
+   "side": "right",
+   "fault": "",
+   "rule": "drawn in contact, end faces of one joint",
+   "gap": 0.0,
+   "deep": 0.0,
+   "n": 6,
+   "gap_at": [
+    -0.377,
+    180
+   ],
+   "gap_ids": [
+    "valvegear/return crank#0",
+    "valvegear/eccentric rod#0"
+   ]
+  },
+  {
+   "a": "valvegear/eccentric rod big end bushing",
+   "b": "valvegear/return crank",
+   "side": "left",
+   "fault": "",
+   "rule": "drawn in contact, end faces of one joint",
+   "gap": 0.0,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/return crank#1",
+    "valvegear/eccentric rod big end bushing#1"
+   ]
+  },
+  {
+   "a": "valvegear/eccentric rod big end bushing",
+   "b": "valvegear/return crank",
+   "side": "right",
+   "fault": "",
+   "rule": "drawn in contact, end faces of one joint",
+   "gap": 0.0,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/return crank#0",
+    "valvegear/eccentric rod big end bushing#0"
+   ]
+  },
+  {
+   "a": "valvegear/front wear plate countersunk screw",
+   "b": "valvegear/link body",
+   "side": "left",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.04995259278210142,
+   "deep": 0.0,
+   "n": 120,
+   "gap_at": [
+    0.0,
+    180
+   ],
+   "gap_ids": [
+    "valvegear/link body#1",
+    "valvegear/front wear plate countersunk screw#6"
+   ]
+  },
+  {
+   "a": "valvegear/front wear plate countersunk screw",
+   "b": "valvegear/link body",
+   "side": "right",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.049966732504084295,
+   "deep": 0.0,
+   "n": 120,
+   "gap_at": [
+    0.0,
+    60
+   ],
+   "gap_ids": [
+    "valvegear/link body#0",
+    "valvegear/front wear plate countersunk screw#2"
+   ]
+  },
+  {
+   "a": "valvegear/lifting arm",
+   "b": "valvegear/lifting arm pin",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.11474785223613793,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    0.307,
+    240
+   ],
+   "gap_ids": [
+    "valvegear/lifting arm pin#1",
+    "valvegear/lifting arm#0"
+   ]
+  },
+  {
+   "a": "valvegear/lifting arm",
+   "b": "valvegear/lifting link",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.024997711181640625,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/lifting link#1",
+    "valvegear/lifting arm#0"
+   ]
+  },
+  {
+   "a": "valvegear/lifting arm end bushing",
+   "b": "valvegear/lifting arm pin",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.00255149329580321,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/lifting arm pin#1",
+    "valvegear/lifting arm end bushing#1"
+   ],
+   "deep_at": [
+    0.15,
+    60
+   ],
+   "deep_ids": [
+    "valvegear/lifting arm pin#1",
+    "valvegear/lifting arm end bushing#1"
+   ],
+   "place": [
+    68.4,
+    51.7,
+    76.1
+   ]
+  },
+  {
+   "a": "valvegear/lifting arm end bushing",
+   "b": "valvegear/lifting arm pin",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0025537013322340907,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/lifting arm pin#0",
+    "valvegear/lifting arm end bushing#0"
+   ],
+   "deep_at": [
+    -0.19,
+    300
+   ],
+   "deep_ids": [
+    "valvegear/lifting arm pin#0",
+    "valvegear/lifting arm end bushing#0"
+   ],
+   "place": [
+    68.3,
+    -51.8,
+    69.2
+   ]
+  },
+  {
+   "a": "valvegear/lifting arm end bushing",
+   "b": "valvegear/lifting link",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.0449981689453125,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/lifting link#1",
+    "valvegear/lifting arm end bushing#1"
+   ]
+  },
+  {
+   "a": "valvegear/lifting arm end bushing",
+   "b": "valvegear/lifting link",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.0449981689453125,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/lifting link#0",
+    "valvegear/lifting arm end bushing#0"
+   ]
+  },
+  {
+   "a": "valvegear/lifting arm pin",
+   "b": "valvegear/reverse shaft arm, lifting and reach arm in one",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.11474848252736088,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    300
+   ],
+   "gap_ids": [
+    "valvegear/lifting arm pin#0",
+    "valvegear/reverse shaft arm, lifting and reach arm in one#0"
+   ]
+  },
+  {
+   "a": "valvegear/lifting link",
+   "b": "valvegear/radius bar",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.0149993896484375,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/radius bar#1",
+    "valvegear/lifting link#1"
+   ]
+  },
+  {
+   "a": "valvegear/lifting link",
+   "b": "valvegear/radius bar",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.0149993896484375,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/radius bar#0",
+    "valvegear/lifting link#0"
+   ]
+  },
+  {
+   "a": "valvegear/lifting link",
+   "b": "valvegear/reverse shaft arm, lifting and reach arm in one",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.024997711181640625,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/lifting link#0",
+    "valvegear/reverse shaft arm, lifting and reach arm in one#0"
+   ]
+  },
+  {
+   "a": "valvegear/lifting link lower bushing",
+   "b": "valvegear/lifting pin",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0002947739531251515,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/lifting pin#1",
+    "valvegear/lifting link lower bushing#1"
+   ],
+   "deep_at": [
+    0.0,
+    60
+   ],
+   "deep_ids": [
+    "valvegear/lifting pin#1",
+    "valvegear/lifting link lower bushing#1"
+   ],
+   "place": [
+    68.9,
+    51.8,
+    60.0
+   ]
+  },
+  {
+   "a": "valvegear/lifting link lower bushing",
+   "b": "valvegear/lifting pin",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.00029448103998173095,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/lifting pin#0",
+    "valvegear/lifting link lower bushing#0"
+   ],
+   "deep_at": [
+    0.0,
+    60
+   ],
+   "deep_ids": [
+    "valvegear/lifting pin#0",
+    "valvegear/lifting link lower bushing#0"
+   ],
+   "place": [
+    69.0,
+    -51.8,
+    60.0
+   ]
+  },
+  {
+   "a": "valvegear/lifting link lower bushing",
+   "b": "valvegear/radius bar",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.024997711181640625,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/radius bar#1",
+    "valvegear/lifting link lower bushing#1"
+   ]
+  },
+  {
+   "a": "valvegear/lifting link lower bushing",
+   "b": "valvegear/radius bar",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.024997711181640625,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/radius bar#0",
+    "valvegear/lifting link lower bushing#0"
+   ]
+  },
+  {
+   "a": "valvegear/link bearing arm, outer",
+   "b": "valvegear/trunnion end washer",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.07499980926513672,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/trunnion end washer#1",
+    "valvegear/link bearing arm, outer#1"
+   ]
+  },
+  {
+   "a": "valvegear/link bearing arm, outer",
+   "b": "valvegear/trunnion end washer",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.07499980926513672,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/trunnion end washer#0",
+    "valvegear/link bearing arm, outer#0"
+   ]
+  },
+  {
+   "a": "valvegear/link bearing bottom brass, inner",
+   "b": "valvegear/link inner side plate with trunnion",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0009285852865816528,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link inner side plate with trunnion#1",
+    "valvegear/link bearing bottom brass, inner#1"
+   ],
+   "deep_at": [
+    -0.377,
+    180
+   ],
+   "deep_ids": [
+    "valvegear/link inner side plate with trunnion#1",
+    "valvegear/link bearing bottom brass, inner#1"
+   ],
+   "place": [
+    55.8,
+    46.0,
+    57.3
+   ]
+  },
+  {
+   "a": "valvegear/link bearing bottom brass, inner",
+   "b": "valvegear/link inner side plate with trunnion",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0008926550769407676,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link inner side plate with trunnion#0",
+    "valvegear/link bearing bottom brass, inner#0"
+   ],
+   "deep_at": [
+    -0.377,
+    120
+   ],
+   "deep_ids": [
+    "valvegear/link inner side plate with trunnion#0",
+    "valvegear/link bearing bottom brass, inner#0"
+   ],
+   "place": [
+    56.1,
+    -46.0,
+    57.7
+   ]
+  },
+  {
+   "a": "valvegear/link bearing bottom brass, outer",
+   "b": "valvegear/link outer side plate with trunnion",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0009285852865827002,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link outer side plate with trunnion#1",
+    "valvegear/link bearing bottom brass, outer#1"
+   ],
+   "deep_at": [
+    -0.377,
+    180
+   ],
+   "deep_ids": [
+    "valvegear/link outer side plate with trunnion#1",
+    "valvegear/link bearing bottom brass, outer#1"
+   ],
+   "place": [
+    55.8,
+    57.5,
+    57.3
+   ]
+  },
+  {
+   "a": "valvegear/link bearing bottom brass, outer",
+   "b": "valvegear/link outer side plate with trunnion",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0008926550823292532,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link outer side plate with trunnion#0",
+    "valvegear/link bearing bottom brass, outer#0"
+   ],
+   "deep_at": [
+    -0.377,
+    120
+   ],
+   "deep_ids": [
+    "valvegear/link outer side plate with trunnion#0",
+    "valvegear/link bearing bottom brass, outer#0"
+   ],
+   "place": [
+    56.1,
+    -57.5,
+    57.7
+   ]
+  },
+  {
+   "a": "valvegear/link bearing bottom brass, outer",
+   "b": "valvegear/trunnion end washer",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.08499813079833984,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/trunnion end washer#1",
+    "valvegear/link bearing bottom brass, outer#1"
+   ]
+  },
+  {
+   "a": "valvegear/link bearing bottom brass, outer",
+   "b": "valvegear/trunnion end washer",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.08499813079833984,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/trunnion end washer#0",
+    "valvegear/link bearing bottom brass, outer#0"
+   ]
+  },
+  {
+   "a": "valvegear/link bearing cap, outer",
+   "b": "valvegear/trunnion end washer",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.07499980926513672,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/trunnion end washer#1",
+    "valvegear/link bearing cap, outer#1"
+   ]
+  },
+  {
+   "a": "valvegear/link bearing cap, outer",
+   "b": "valvegear/trunnion end washer",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.07499980926513672,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/trunnion end washer#0",
+    "valvegear/link bearing cap, outer#0"
+   ]
+  },
+  {
+   "a": "valvegear/link bearing top brass, inner",
+   "b": "valvegear/link inner side plate with trunnion",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0009677570012237919,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link inner side plate with trunnion#1",
+    "valvegear/link bearing top brass, inner#1"
+   ],
+   "deep_at": [
+    -0.377,
+    60
+   ],
+   "deep_ids": [
+    "valvegear/link inner side plate with trunnion#1",
+    "valvegear/link bearing top brass, inner#1"
+   ],
+   "place": [
+    55.3,
+    46.0,
+    59.4
+   ]
+  },
+  {
+   "a": "valvegear/link bearing top brass, inner",
+   "b": "valvegear/link inner side plate with trunnion",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0008926550769413549,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link inner side plate with trunnion#0",
+    "valvegear/link bearing top brass, inner#0"
+   ],
+   "deep_at": [
+    -0.377,
+    120
+   ],
+   "deep_ids": [
+    "valvegear/link inner side plate with trunnion#0",
+    "valvegear/link bearing top brass, inner#0"
+   ],
+   "place": [
+    53.9,
+    -46.0,
+    58.8
+   ]
+  },
+  {
+   "a": "valvegear/link bearing top brass, outer",
+   "b": "valvegear/link outer side plate with trunnion",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0009677034804793389,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link outer side plate with trunnion#1",
+    "valvegear/link bearing top brass, outer#1"
+   ],
+   "deep_at": [
+    -0.377,
+    60
+   ],
+   "deep_ids": [
+    "valvegear/link outer side plate with trunnion#1",
+    "valvegear/link bearing top brass, outer#1"
+   ],
+   "place": [
+    55.3,
+    57.5,
+    59.4
+   ]
+  },
+  {
+   "a": "valvegear/link bearing top brass, outer",
+   "b": "valvegear/link outer side plate with trunnion",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0008926550823301987,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link outer side plate with trunnion#0",
+    "valvegear/link bearing top brass, outer#0"
+   ],
+   "deep_at": [
+    -0.377,
+    120
+   ],
+   "deep_ids": [
+    "valvegear/link outer side plate with trunnion#0",
+    "valvegear/link bearing top brass, outer#0"
+   ],
+   "place": [
+    53.9,
+    -57.5,
+    58.8
+   ]
+  },
+  {
+   "a": "valvegear/link bearing top brass, outer",
+   "b": "valvegear/trunnion end washer",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.08499813079833984,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/trunnion end washer#1",
+    "valvegear/link bearing top brass, outer#1"
+   ]
+  },
+  {
+   "a": "valvegear/link bearing top brass, outer",
+   "b": "valvegear/trunnion end washer",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.08499813079833984,
+   "deep": 0.0,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/trunnion end washer#0",
+    "valvegear/link bearing top brass, outer#0"
+   ]
+  },
+  {
+   "a": "valvegear/link block",
+   "b": "valvegear/link body",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.03627105170033633,
+   "deep": 0.0,
+   "n": 1,
+   "gap_at": [
+    0.307,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link body#1",
+    "valvegear/link block#1"
+   ]
+  },
+  {
+   "a": "valvegear/link block",
+   "b": "valvegear/radius bar",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.024999380111694336,
+   "deep": 0.0,
+   "n": 29,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link block#1",
+    "valvegear/radius bar#1"
+   ]
+  },
+  {
+   "a": "valvegear/link block",
+   "b": "valvegear/radius bar",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.024999380111694336,
+   "deep": 0.0,
+   "n": 27,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link block#0",
+    "valvegear/radius bar#0"
+   ]
+  },
+  {
+   "a": "valvegear/link block back wear plate",
+   "b": "valvegear/link body",
+   "side": "left",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.015319839540005759,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    0.307,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link body#1",
+    "valvegear/link block back wear plate#1"
+   ]
+  },
+  {
+   "a": "valvegear/link block back wear plate",
+   "b": "valvegear/link body",
+   "side": "right",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.02006227655284236,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link body#0",
+    "valvegear/link block back wear plate#0"
+   ]
+  },
+  {
+   "a": "valvegear/link block back wear plate",
+   "b": "valvegear/radius bar",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.024999380111694336,
+   "deep": 0.0,
+   "n": 29,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link block back wear plate#1",
+    "valvegear/radius bar#1"
+   ]
+  },
+  {
+   "a": "valvegear/link block back wear plate",
+   "b": "valvegear/radius bar",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.024999380111694336,
+   "deep": 0.0,
+   "n": 27,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link block back wear plate#0",
+    "valvegear/radius bar#0"
+   ]
+  },
+  {
+   "a": "valvegear/link block bushing",
+   "b": "valvegear/radius bar",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.024999380111694336,
+   "deep": 0.0,
+   "n": 29,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link block bushing#1",
+    "valvegear/radius bar#1"
+   ]
+  },
+  {
+   "a": "valvegear/link block bushing",
+   "b": "valvegear/radius bar",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.024999380111694336,
+   "deep": 0.0,
+   "n": 27,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link block bushing#0",
+    "valvegear/radius bar#0"
+   ]
+  },
+  {
+   "a": "valvegear/link block front wear plate",
+   "b": "valvegear/link body",
+   "side": "left",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.02374595443658357,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    120
+   ],
+   "gap_ids": [
+    "valvegear/link body#1",
+    "valvegear/link block front wear plate#1"
+   ]
+  },
+  {
+   "a": "valvegear/link block front wear plate",
+   "b": "valvegear/link body",
+   "side": "right",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.023767516702039818,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    300
+   ],
+   "gap_ids": [
+    "valvegear/link body#0",
+    "valvegear/link block front wear plate#0"
+   ]
+  },
+  {
+   "a": "valvegear/link block front wear plate",
+   "b": "valvegear/radius bar",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.024999380111694336,
+   "deep": 0.0,
+   "n": 29,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link block front wear plate#1",
+    "valvegear/radius bar#1"
+   ]
+  },
+  {
+   "a": "valvegear/link block front wear plate",
+   "b": "valvegear/radius bar",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.024999380111694336,
+   "deep": 0.0,
+   "n": 27,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link block front wear plate#0",
+    "valvegear/radius bar#0"
+   ]
+  },
+  {
+   "a": "valvegear/link body",
+   "b": "valvegear/radius bar",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.0149993896484375,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link body#1",
+    "valvegear/radius bar#1"
+   ]
+  },
+  {
+   "a": "valvegear/link body",
+   "b": "valvegear/radius bar",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.0149993896484375,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link body#0",
+    "valvegear/radius bar#0"
+   ]
+  },
+  {
+   "a": "valvegear/link foot bushing",
+   "b": "valvegear/link foot pin",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0002927847594806901,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link foot pin#1",
+    "valvegear/link foot bushing#1"
+   ],
+   "deep_at": [
+    -0.377,
+    120
+   ],
+   "deep_ids": [
+    "valvegear/link foot pin#1",
+    "valvegear/link foot bushing#1"
+   ],
+   "place": [
+    48.7,
+    51.8,
+    41.1
+   ]
+  },
+  {
+   "a": "valvegear/link foot bushing",
+   "b": "valvegear/link foot pin",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0002930858956763863,
+   "n": 12,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/link foot pin#0",
+    "valvegear/link foot bushing#0"
+   ],
+   "deep_at": [
+    -0.377,
+    300
+   ],
+   "deep_ids": [
+    "valvegear/link foot pin#0",
+    "valvegear/link foot bushing#0"
+   ],
+   "place": [
+    46.5,
+    -51.8,
+    42.1
+   ]
+  },
+  {
+   "a": "valvegear/radius bar front bushing",
+   "b": "valvegear/radius bar front pin",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.00029051896288355314,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/radius bar front bushing#1",
+    "valvegear/radius bar front pin#1"
+   ],
+   "deep_at": [
+    -0.377,
+    300
+   ],
+   "deep_ids": [
+    "valvegear/radius bar front bushing#1",
+    "valvegear/radius bar front pin#1"
+   ],
+   "place": [
+    144.7,
+    50.5,
+    70.3
+   ]
+  },
+  {
+   "a": "valvegear/radius bar front bushing",
+   "b": "valvegear/radius bar front pin",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.0002927978119846977,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/radius bar front bushing#0",
+    "valvegear/radius bar front pin#0"
+   ],
+   "deep_at": [
+    0.307,
+    240
+   ],
+   "deep_ids": [
+    "valvegear/radius bar front bushing#0",
+    "valvegear/radius bar front pin#0"
+   ],
+   "place": [
+    145.7,
+    -50.5,
+    70.3
+   ]
+  },
+  {
+   "a": "valvegear/reach arm bushing",
+   "b": "valvegear/reach arm pin sleeve",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.005094468593597079,
+   "deep": 0.0,
+   "n": 5,
+   "gap_at": [
+    0.0,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/reach arm bushing#0",
+    "valvegear/reach arm pin sleeve#0"
+   ]
+  },
+  {
+   "a": "valvegear/reach arm bushing",
+   "b": "valvegear/reach rod front jaw, forged with its offset",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.0600011944770813,
+   "deep": 0.0,
+   "n": 5,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/reach arm bushing#0",
+    "valvegear/reach rod front jaw, forged with its offset#0"
+   ]
+  },
+  {
+   "a": "valvegear/reach rod front jaw, forged with its offset",
+   "b": "valvegear/reverse shaft arm, lifting and reach arm in one",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.0600011944770813,
+   "deep": 0.0,
+   "n": 5,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/reverse shaft arm, lifting and reach arm in one#0",
+    "valvegear/reach rod front jaw, forged with its offset#0"
+   ]
+  },
+  {
+   "a": "valvegear/reach rod pipe, cab length",
+   "b": "valvegear/reach rod rest pad",
+   "side": "right",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.09991216724383792,
+   "deep": 0.0,
+   "n": 3,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/reach rod pipe, cab length#0",
+    "valvegear/reach rod rest pad#2"
+   ]
+  },
+  {
+   "a": "valvegear/reach rod pipe, middle length",
+   "b": "valvegear/reach rod rest pad",
+   "side": "right",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.10122337925450448,
+   "deep": 0.0,
+   "n": 1,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/reach rod pipe, middle length#0",
+    "valvegear/reach rod rest pad#0"
+   ]
+  },
+  {
+   "a": "valvegear/reverse shaft",
+   "b": "valvegear/reverse shaft bearing liner",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.01959655083995475,
+   "deep": 0.0,
+   "n": 40,
+   "gap_at": [
+    0.307,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/reverse shaft#0",
+    "valvegear/reverse shaft bearing liner#4"
+   ]
+  },
+  {
+   "a": "valvegear/reverse shaft",
+   "b": "valvegear/spring arm pin",
+   "side": "left",
+   "fault": "",
+   "rule": "a key, plug or bolt head stands beside what moves, inside the same joint",
+   "gap": 0.11706865843670128,
+   "deep": 0.0,
+   "n": 5,
+   "gap_at": [
+    -0.19,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/reverse shaft#0",
+    "valvegear/spring arm pin#0"
+   ]
+  },
+  {
+   "a": "valvegear/reverse shaft",
+   "b": "valvegear/spring rod jaw",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.04000002145767212,
+   "deep": 0.0,
+   "n": 5,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/reverse shaft#0",
+    "valvegear/spring rod jaw#0"
+   ]
+  },
+  {
+   "a": "valvegear/reverse shaft bearing liner",
+   "b": "valvegear/shaft journal",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.004903711117373531,
+   "n": 20,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/shaft journal#1",
+    "valvegear/reverse shaft bearing liner#1"
+   ],
+   "deep_at": [
+    0.0,
+    0
+   ],
+   "deep_ids": [
+    "valvegear/shaft journal#1",
+    "valvegear/reverse shaft bearing liner#1"
+   ],
+   "place": [
+    49.2,
+    21.0,
+    73.0
+   ]
+  },
+  {
+   "a": "valvegear/reverse shaft bearing liner",
+   "b": "valvegear/shaft journal",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part bears in its seat",
+   "gap": 0.0,
+   "deep": 0.004903711117373518,
+   "n": 20,
+   "gap_at": [
+    -0.377,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/shaft journal#0",
+    "valvegear/reverse shaft bearing liner#0"
+   ],
+   "deep_at": [
+    0.0,
+    0
+   ],
+   "deep_ids": [
+    "valvegear/shaft journal#0",
+    "valvegear/reverse shaft bearing liner#0"
+   ],
+   "place": [
+    49.2,
+    -21.0,
+    73.0
+   ]
+  },
+  {
+   "a": "valvegear/spring rod",
+   "b": "valvegear/spring seat under the deck",
+   "side": "left",
+   "fault": "",
+   "rule": "a ring, packing or guide closes round what slides through it",
+   "gap": 0.1220915197918202,
+   "deep": 0.0,
+   "n": 1,
+   "gap_at": [
+    0.307,
+    0
+   ],
+   "gap_ids": [
+    "valvegear/spring rod#0",
+    "valvegear/spring seat under the deck#0"
+   ]
+  },
+  {
+   "a": "valvegear/valve crosshead",
+   "b": "valvegear/valve crosshead pin",
+   "side": "left",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.10413794229282115,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    -0.377,
+    300
+   ],
+   "gap_ids": [
+    "valvegear/valve crosshead pin#1",
+    "valvegear/valve crosshead#1"
+   ]
+  },
+  {
+   "a": "valvegear/valve crosshead",
+   "b": "valvegear/valve crosshead pin",
+   "side": "right",
+   "fault": "",
+   "rule": "two flat faces pass each other with side play",
+   "gap": 0.1041378127587134,
+   "deep": 0.0,
+   "n": 30,
+   "gap_at": [
+    0.307,
+    240
+   ],
+   "gap_ids": [
+    "valvegear/valve crosshead pin#0",
+    "valvegear/valve crosshead#0"
+   ]
+  },
+  {
+   "a": "valvegear/valve crosshead bushing",
+   "b": "valvegear/valve crosshead pin",
+   "side": "left",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.013357232049980244,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    -0.19,
+    240
+   ],
+   "gap_ids": [
+    "valvegear/valve crosshead pin#1",
+    "valvegear/valve crosshead bushing#2"
+   ]
+  },
+  {
+   "a": "valvegear/valve crosshead bushing",
+   "b": "valvegear/valve crosshead pin",
+   "side": "right",
+   "fault": "",
+   "rule": "a round part turns in its bearing with running room",
+   "gap": 0.013357828874215676,
+   "deep": 0.0,
+   "n": 60,
+   "gap_at": [
+    0.307,
+    60
+   ],
+   "gap_ids": [
+    "valvegear/valve crosshead pin#0",
+    "valvegear/valve crosshead bushing#0"
+   ]
+  }
+ ]
+}

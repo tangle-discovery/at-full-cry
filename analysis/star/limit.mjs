@@ -1,0 +1,9 @@
+// How good could one jet in one chimney ever be?   node analysis/star/limit.mjs
+// Push of the jet J spread over the chimney A, less what the mixture carries off. With a perfect flare: pull = J/A - M^2/(2 rho A^2).
+// Best A = M^2/(rho J), and there the pull is rho J^2/(2 M^2). With no flare at all: best A twice that, pull half that.
+import {rows} from '../../validation/vincent.mjs'; import * as S from '../../physics/steam.mjs'; import {read,CHIM} from './split.mjs'; import {writeFileSync} from 'fs';
+const inW=249.09, out={}, f=(v,d=1)=>v.toFixed(d), mean=a=>a.reduce((s,v)=>s+v,0)/a.length, NAME={B3:'lugs, 17 1/2 in, damper',B4:'the L1s, same front end',B:'lugs, 17 1/2 in',B1:'star, 19 in',B2:'star, 25 1/4 in, open'};
+for(const g of ['B4','B3','B','B1','B2']){ const q=rows.filter(r=>r.group==g&&r.gas_lb_ft2_h&&r.draft_front_in&&r.exhaust_steam_lb_h>40000).map(r=>{ const x=read(r,CHIM[g],.96), k=1.3, p=x.p*S.psi, v=S.vOf(p,x.T), J=x.ms*Math.sqrt(2*k/(k-1)*p*v*(1-Math.pow(S.ATM/p,(k-1)/k))), M=x.ms+x.mg, Tm=(x.ms*2000*x.T+x.mg*1080*550)/(x.ms*2000+x.mg*1080), rho=S.ATM/((x.ms*461.5+x.mg*288)/M*Tm);
+    const A=M*M/(rho*J), d=q=>Math.sqrt(4*q/Math.PI)/.0254, best=J/(2*A)/inW; return {run:r.run,steam:r.exhaust_steam_lb_h,had:r.draft_front_in,best,share:r.draft_front_in/best,flared:d(A),plain:d(2*A),plainBest:best/2}; });
+  out[g]=q; console.log(`${g.padEnd(3)} ${NAME[g].padEnd(26)} pull made ${f(mean(q.map(x=>x.had)))} in, best possible ${f(mean(q.map(x=>x.best)))}: ${f(100*mean(q.map(x=>x.share)),0)} % (${f(100*Math.min(...q.map(x=>x.share)),0)} to ${f(100*Math.max(...q.map(x=>x.share)),0)}, ${q.length} runs). Best waist ${f(mean(q.map(x=>x.flared)))} in with a perfect flare, ${f(mean(q.map(x=>x.plain)))} in with none (${f(100*mean(q.map(x=>x.had/x.plainBest)),0)} % of that best)`); }
+writeFileSync(new URL('limit.json',import.meta.url).pathname,JSON.stringify(out,null,1));

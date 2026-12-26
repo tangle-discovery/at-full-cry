@@ -1,0 +1,133 @@
+{
+ "body": "guide",
+ "points": 37259,
+ "tets": 166334,
+ "dof": 771957,
+ "volume": 2182.3,
+ "cases": {
+  "shoe pressing up, crank upright": {
+   "zones": {
+    "bar over the shoe": {
+     "pull": 1129,
+     "at": [
+      120.2,
+      -47.0,
+      54.4
+     ],
+     "pull_beyond": 298,
+     "squeeze": -2754,
+     "squeeze_at": [
+      121.0,
+      -47.0,
+      54.4
+     ],
+     "mises": 2225
+    },
+    "at the yoke": {
+     "pull": 4052,
+     "at": [
+      126.4,
+      -47.0,
+      54.4
+     ],
+     "pull_beyond": 1106,
+     "squeeze": -6926,
+     "squeeze_at": [
+      127.3,
+      -41.9,
+      54.4
+     ],
+     "mises": 5168
+    },
+    "to the cylinder cover": {
+     "pull": 2896,
+     "at": [
+      138.1,
+      -44.3,
+      55.5
+     ],
+     "pull_beyond": 1010,
+     "squeeze": -3544,
+     "squeeze_at": [
+      130.1,
+      -47.0,
+      54.4
+     ],
+     "mises": 3368
+    }
+   },
+   "moves_in": 0.0019,
+   "soft_spring_lb": [
+    0,
+    0,
+    1
+   ],
+   "rests": {
+    "yoke z": -12443,
+    "cylinder cover z": -1066
+   }
+  },
+  "shoe pressing up, crosshead at its back end": {
+   "zones": {
+    "bar over the shoe": {
+     "pull": 3128,
+     "at": [
+      120.4,
+      -47.2,
+      51.5
+     ],
+     "pull_beyond": 3017,
+     "squeeze": -8857,
+     "squeeze_at": [
+      121.0,
+      -47.0,
+      54.4
+     ],
+     "mises": 7509
+    },
+    "at the yoke": {
+     "pull": 8588,
+     "at": [
+      123.8,
+      -45.9,
+      51.5
+     ],
+     "pull_beyond": 7363,
+     "squeeze": -16028,
+     "squeeze_at": [
+      122.7,
+      -42.0,
+      54.4
+     ],
+     "mises": 11496
+    },
+    "to the cylinder cover": {
+     "pull": 9563,
+     "at": [
+      137.9,
+      -44.7,
+      51.6
+     ],
+     "pull_beyond": 3530,
+     "squeeze": -7300,
+     "squeeze_at": [
+      132.4,
+      -44.3,
+      55.7
+     ],
+     "mises": 7790
+    }
+   },
+   "moves_in": 0.0253,
+   "soft_spring_lb": [
+    0,
+    0,
+    3
+   ],
+   "rests": {
+    "yoke z": -15769,
+    "cylinder cover z": 2261
+   }
+  }
+ }
+}

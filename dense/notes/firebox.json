@@ -1,0 +1,1514 @@
+[
+ {
+  "names": [
+   "staybolt",
+   "staybolt, painted head"
+  ],
+  "title": "Staybolt",
+  "surprise": "There is a small hole up its middle, and it is there to tell you the bolt has broken.",
+  "does": "It ties the hot inner sheet to the outer one. Each holds about 3,300 pounds, by our sum.",
+  "fails": "The hotter inner sheet grows more than the outer, so the bolt is bent again and again until it breaks near the outer one. Our reasoning: then the hole spits steam.",
+  "learned": "Tapped, a sound one sounds solid, a cracked one hollow. With two broken side by side the engine had to stop work.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "p. 12",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n16"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "pp. 121-122",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n126"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 122",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n127"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 264, figs. 228 to 230, Pennsylvania Railroad",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n271"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   },
+   {
+    "t": "Kleinhans, Locomotive Boiler Construction",
+    "p": "p. 162",
+    "u": "https://archive.org/details/locomotiveboiler00klei/page/n163"
+   },
+   {
+    "t": "Kleinhans, Locomotive Boiler Construction",
+    "p": "p. 198",
+    "u": "https://archive.org/details/locomotiveboiler00klei/page/n199"
+   },
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "pp. 7-8",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n11"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   }
+  ],
+  "made": "Round bar, threaded, screwed through both sheets, cut off and riveted over by hand; then the small hole is drilled. So one book tells it. It relies on the thread and gives the hammered end little credit.",
+  "size_from": "Printed for this boiler: 7/8 in iron, about 4 in apart, with a 3/16 in hole 1 1/4 in deep, Engineering 1916, p. 147. That 7/8 is measured over the thread is our reading. The thin middle, .77 in, is ours: the root of 12 threads to the inch, as on the road's own drawing of a 1 in stay, 1916 Dictionary, fig. 230, whose middle is 57/64. Load at 205 lb on 4 by 4 in: 3,280 lb, about 7,100 lb per sq in there; our sum. The iron had to stand 48,000, Engineering 1916, p. 149; so the common stay holds 6.8 times its load. In the bend from throat to chamber, at the foot of the throat and over the arch tubes 156 stays stand where we put them, closer than 4 in where they hold much sheet. The print, plate XIV, figs. 12 and 13, shows stays in the bend and over the arch tubes. In three places of the crown, under the safety valves and under the turret, the sheet lies up to 6.5 in from the nearest stay; the print marks none there. The federal limit of 7,500 is for engines built from 1915 on and so not for her; for hers, built after 1911, the rules asked a factor of 4 (rules 2 and 3, pp. 7 and 8). The hammered end is left out of the sum. Our sum on the thread, in the thinnest sheet, 5/16 in: about 5,000 lb per sq in of shear at the root of the thread, 8,100 if only half its width holds."
+ },
+ {
+  "names": [
+   "flexible stay body",
+   "flexible stay sleeve",
+   "flexible stay sleeve, painted",
+   "flexible stay cap",
+   "flexible stay cap, painted",
+   "flexible stay washer",
+   "flexible stay washer, painted"
+  ],
+  "title": "Flexible staybolt",
+  "surprise": "A round head in a socket, under a cap.",
+  "does": "It holds like any staybolt. Our reasoning: its outer end can rock.",
+  "why": "Plain bolts broke most often in the upper rows at the front, where the two sheets move most against each other. Our reasoning: so ours stand there and at the corners.",
+  "learned": "The rules had every cap off at least once in 18 months, to look at the stay beneath.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "p. 11",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n15"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 121",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n126"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 264, figs. 228 to 230, Pennsylvania Railroad",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n271"
+   },
+   {
+    "t": "Kleinhans, Locomotive Boiler Construction",
+    "p": "p. 162",
+    "u": "https://archive.org/details/locomotiveboiler00klei/page/n163"
+   }
+  ],
+  "fails": "A stiff stay in this place is bent again and again, and in the end it breaks.",
+  "made": "Turned with a ball head; the seat is screwed into the outer sheet and closed by a cap. Assumed.",
+  "size_from": "Form after the flexible staybolt of this road, 1916 Dictionary, fig. 229: thread 1 in, body 7/8 in, printed there for the road and for no engine by name; its outside scaled. Where they stand is assumed. The hammered end is left out of the sum. Our sum on the thread: 12 to the inch (assumed), in the thinnest sheet, 5/16 in: about 4,300 lb per sq in of shear at the root of the thread, 7,100 if only half its width holds."
+ },
+ {
+  "names": [
+   "crown sheet",
+   "left inner side sheet",
+   "right inner side sheet",
+   "crown seam rivet"
+  ],
+  "title": "Crown sheet and sides",
+  "surprise": "The roof over the fire is steel only 3/8 inch thick. Only the water on top keeps it from softening.",
+  "does": "The crown sheet, 3/8 inch, is the roof. A side sheet, 5/16 inch, stands on each side.",
+  "fails": "Bare of water it soon goes red hot. Bright red steel has about a quarter of its strength. It bulges between the stays, is stripped off them, and the boiler explodes.",
+  "learned": "After the federal boiler inspection began, crown failures from low water fell from 92 in 1912 to 48 in 1914. By our sum hers, once dry, would let go in about 80 seconds at full fire.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "pp. 121-123",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n126"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, April 1915",
+    "p": "p. 190",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n35"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 123",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n128"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "pp. 344-345",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+   }
+  ],
+  "made": "Flat plates bent over a former, drilled together and riveted along both corners, the crown lapped over the sides. Assumed.",
+  "size_from": "Printed July 1914: 3/8 in crown, p. 344; 5/16 in side at the foot, p. 345. Engineering 1916, p. 147, calls the whole inside box 3/8, but its fig. 12 marks 5/16 at the foot. We follow the drawings. Laps scaled from fig. 12; size and spacing of the rivets assumed."
+ },
+ {
+  "names": [
+   "crown stay"
+  ],
+  "title": "Crown stays",
+  "surprise": "They do not hold the roof up. The steam stands above it, and they keep it from being blown down: our reasoning.",
+  "does": "450 of them in our model, with the expansion stays in front, hang the crown from the outer roof. Each carries about 4,500 pounds, by our sum.",
+  "why": "Our reasoning: in a Belpaire box both sheets are nearly flat, so each stay meets both of them square, and its thread gets a full hold.",
+  "fails": "When the crown is overheated the sheet softens and is stripped off their ends.",
+  "basis": "computed",
+  "src": [
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "p. 8",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n12"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 345",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n6"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, figs. 9, 11, 12 and 14",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   },
+   {
+    "t": "A.S.M.E., Rules for the Construction of Stationary Boilers, edition of 1918",
+    "p": "pars. 199 and 212",
+    "u": "https://archive.org/details/rulesforconstru00engigoog"
+   },
+   {
+    "t": "Kleinhans, Locomotive Boiler Construction",
+    "p": "p. 162",
+    "u": "https://archive.org/details/locomotiveboiler00klei/page/n163"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 123",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n128"
+   }
+  ],
+  "made": "Round bar, a head forged on, threaded at both ends. Screwed in from outside and hammered over in the firebox; assumed.",
+  "size_from": "33 rows from front to back, counted on the plan, fig. 11, and the photograph, fig. 9, of plate XIV. The photograph shows outside heads about 2 in over; head or nut cannot be told, and we draw a forged hexagon. Load: 4.45 by 4.9 in at 205 lb, 5,700 lb per sq in on 1 in of body; the federal limit of 7,500 does not bind an engine of 1914. By the 1918 rule 3/8 in plate at 4.9 in pitch may carry 225 lb with formed heads (C 150), 202 lb with nuts (C 135); that rule was for stationary boilers. The hammered end is left out of the sum. Our sum on the thread: 12 to the inch (assumed), in the thinnest sheet, 3/8 in: about 4,300 lb per sq in of shear at the root of the thread, 7,100 if only half its width holds; in front, where a stay carries more, 4,900 and 8,100."
+ },
+ {
+  "names": [
+   "expansion crown stay",
+   "expansion stay nut",
+   "expansion stay sleeve",
+   "expansion stay cap"
+  ],
+  "title": "Expansion stays",
+  "surprise": "These front rows can lift, but they cannot drop, as we read their form.",
+  "does": "They hold the crown against the steam, but let its front edge rise: our reading of their form.",
+  "why": "Our reasoning: on firing up, the tube sheet grows upward and lifts the crown with it.",
+  "basis": "measured",
+  "fails": "Our reasoning: if they are too stiff, the tube sheet pushes the crown up against them and it cracks at the bend.",
+  "made": "Turned, with a nut on a loose seat under a screwed cap. Assumed.",
+  "size_from": "Diameters from the expansion stay nut of this road, 1916 Dictionary, fig. 228: thread 1 3/4, body 2 3/4, cap 2 15/16 in. The print is 2.4 in high; ours is lower, to pass under the jacket. The two front rows stand on the plan, fig. 11 of plate XIV, 5.6 and 9.6 in behind the edge of the roof sheet, and the photograph, fig. 9, shows their large caps. The section, fig. 10, leaves the first row out. That these are flexible stays is a judgement from the size of the caps.",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 264, figs. 228 to 230, Pennsylvania Railroad",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n271"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, figs. 9 and 11",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   }
+  ]
+ },
+ {
+  "names": [
+   "fusible plug"
+  ],
+  "title": "Fusible plug",
+  "surprise": "It is meant to melt and save the crown. The dictionary of the trade called such plugs unreliable.",
+  "does": "A core of soft metal in the crown. It should melt if the water is low, and let the steam escape.",
+  "fails": "Long heat often raises the melting point, and scale can form over the plug even while it melts.",
+  "learned": "If an engine had them, the rules wanted them out and cleaned every month. Whether this engine had them is our guess.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 57",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n66"
+   },
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "p. 10",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n14"
+   }
+  ],
+  "made": "Brass, turned, the hole filled with an alloy of lead, tin and bismuth. Assumed for ours.",
+  "size_from": "Assumed. We found no print that shows it on this class."
+ },
+ {
+  "names": [
+   "cross stay",
+   "cross stay nut",
+   "cross stay washer"
+  ],
+  "title": "Cross stays",
+  "does": "Rods straight across, above the crown, from one side of the boiler to the other. Our reasoning: they keep the flat sides from bulging where no fire sheet lies behind to hang on to.",
+  "why": "Our reasoning: a round shell needs none. Flat sides are the price of the flat roof.",
+  "basis": "published",
+  "fails": "Our reasoning: the flat sides above the crown bulge outward.",
+  "made": "Long bars threaded at the ends; the washers are filed to a wedge, because the sheet leans. Assumed.",
+  "size_from": "Printed: two rows, 1 1/8 in thick between the screwed ends, Engineering 1916, p. 147. Heights and spacing scaled; nuts and washers assumed.",
+  "src": [
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, figs. 10 and 13",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   }
+  ]
+ },
+ {
+  "names": [
+   "throat sheet"
+  ],
+  "title": "Throat sheet and lower half of the dome course",
+  "surprise": "At Juniata such a piece was first made in miniature, out of sheet lead.",
+  "does": "It joins the bottom of the round barrel to the front of the square firebox.",
+  "why": "Pressed in one with the lower half of the barrel behind the dome line, it let the boiler be set lower and still clear the rear driving wheels.",
+  "made": "The lead was scribed with squares and pressed between small dies of hard wood. The squares showed where the steel would thin. Told of an older class.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "pp. 19-21",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n20"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   }
+  ],
+  "fails": "Our reasoning: a crack here opens at the foot of the boiler, close to the fire.",
+  "size_from": "Published: one flanged piece with the lower half of the dome course, July 1914, p. 343, and Engineering 1916, p. 147; the form after July 1914, p. 344."
+ },
+ {
+  "names": [
+   "mud ring",
+   "mud ring rivet"
+  ],
+  "title": "Mud ring",
+  "surprise": "All the dirt in the water sinks toward it: our reasoning.",
+  "does": "One solid frame, five inches wide, closes the bottom of the water space right round the fire.",
+  "made": "At Juniata such a ring was forged of wrought iron and machined all round, inside and out, so that the sheets would fit well against it.",
+  "fails": "Our reasoning: a leaking ring lets water into the ash pan and eats the sheets thin.",
+  "learned": "That is why washout plugs sit just above it. Our reasoning.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "p. 32",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n33"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 345",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n6"
+   }
+  ],
+  "size_from": "Published outline, July 1914, p. 345; the rivets are scaled; eight a side are moved by up to .7 in to clear the studs from below, assumed."
+ },
+ {
+  "names": [
+   "mud and scale on the ring"
+  ],
+  "title": "Mud on the ring",
+  "does": "What the water leaves behind. It settles here because this is the lowest and stillest place: our reasoning.",
+  "fails": "Our reasoning: baked on, it keeps the water from the steel.",
+  "learned": "A government inspector put more boiler failures down to poor washing than to any other one cause.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, January 1914",
+    "p": "p. 15",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-01_88_1/page/n14"
+   }
+  ],
+  "made": "Nobody makes it. Lime and mud settle out of the water between two washings. Our reasoning.",
+  "size_from": "Assumed."
+ },
+ {
+  "names": [
+   "back head sheet",
+   "back head flange rivet"
+  ],
+  "title": "Back head",
+  "does": "The wall in front of the fireman. On the other side are five inches of water, then the sheet round the fire door.",
+  "made": "At Juniata it was pressed between dies, the rim and the door hole flanged in the same sheet.",
+  "fails": "On one engine two braces broke and the sheet bent out two inches. What gave it away was leaking rivets and a water glass that broke.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "p. 14",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n15"
+   },
+   {
+    "t": "Sinclair, Locomotive Engine Running and Management, 1908",
+    "p": "p. 31",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n81"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, figs. 10, 12 and 13",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   }
+  ],
+  "size_from": "Outline after figs. 10, 12 and 13 of plate XIV, Engineering 1916, which also gives 3/8 in plate (p. 147); rivets assumed."
+ },
+ {
+  "names": [
+   "door sheet",
+   "door sheet flange rivet"
+  ],
+  "title": "Door sheet",
+  "does": "The back wall of the fire. The door hole goes through it, the water, and the back head.",
+  "made": "At Juniata it was pressed between dies, and afterwards annealed at a light red.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "p. 14",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n15"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 344",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+   }
+  ],
+  "fails": "Our reasoning: it is the first sheet the cold air strikes, and it cracks from hole to hole round the door.",
+  "size_from": "Outline after July 1914, p. 344, where it is marked 3/8 in; rivets assumed."
+ },
+ {
+  "names": [
+   "fire door ring",
+   "fire door ring rivet"
+  ],
+  "title": "Fire door ring",
+  "does": "It closes the water space around the door hole and holds both sheets apart. The water beside it is at 390 degrees, by the steam tables. The ring is our assumption.",
+  "basis": "assumed",
+  "fails": "Our reasoning: the rivets leak, for the door is slammed and the fire irons strike here.",
+  "made": "Forged bar bent to an oval and machined on both faces. Assumed.",
+  "size_from": "Width from the water space in our drawing, after July 1914, p. 344; section assumed."
+ },
+ {
+  "names": [
+   "inner throat sheet",
+   "combustion chamber sheet",
+   "inner throat flange rivet"
+  ],
+  "title": "Combustion chamber",
+  "surprise": "Here is a yard of firebox with no fire under it.",
+  "does": "It gives the flame room to finish burning before it goes into the tubes.",
+  "why": "Over a wide, shallow fire the tubes leak unless they are kept away from the direct heat of the coal.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 33",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n42"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, June 1914",
+    "p": "p. 317",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-06_88_6/page/n40"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 344",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+   }
+  ],
+  "fails": "One road with 605 such engines had little trouble from leaking seams if the work was done well at first. Braces under the chamber broke.",
+  "made": "Pressed and bent plate, flanged where the sheets meet, hot riveted. Assumed.",
+  "size_from": "July 1914, p. 344, draws it: 2 ft 5 in from the bend of the throat to the tube sheet, plate 1/2 in below. The rest is scaled from the print, rivets assumed."
+ },
+ {
+  "names": [
+   "back tube sheet",
+   "tube sheet flange rivet"
+  ],
+  "title": "Back tube sheet",
+  "surprise": "It holds 277 tubes: hardly any plate is left between them.",
+  "does": "It holds the fire ends of all the tubes, half an inch of steel with fire on one side and water on the other.",
+  "fails": "Tubes rolled again and again leave the metal so thin that it will not stay tight. They warn you by leaking.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "p. 122",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n127"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 345",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n6"
+   }
+  ],
+  "made": "Flanged hot, drilled for 277 tubes and flues, then annealed. Assumed.",
+  "size_from": "Published: 1/2 in thick, and the places of the tubes, July 1914, pp. 344 and 345; rivets assumed."
+ },
+ {
+  "names": [
+   "front tube sheet",
+   "front tube sheet rivet"
+  ],
+  "title": "Front tube sheet",
+  "does": "The smokebox ends of the tubes are set here, 19 feet from the fire end.",
+  "made": "At Juniata its rim was turned on a boring mill to a bevel, so that the edge could be caulked tight.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+    "p": "p. 32",
+    "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n33"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 345",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n6"
+   }
+  ],
+  "fails": "Our reasoning: a leak here puts water in the smokebox and spoils the draught.",
+  "size_from": "Published: 1/2 in thick, and the places of the tubes, July 1914, pp. 344 and 345; rivets assumed."
+ },
+ {
+  "names": [
+   "fire tube"
+  ],
+  "title": "Fire tubes",
+  "surprise": "Laid end to end, the 237 of them reach 4,500 feet, by our sum.",
+  "does": "The hot gases of the fire run through them, and the water lies outside.",
+  "why": "The road's tests on an earlier engine showed that longer tubes take out more heat, but make the boiler harder to force.",
+  "fails": "If one leaked badly, a man could cut the end of a pole to a plug, drive it in, break it off, and go on.",
+  "learned": "All came out at least every three years, so that the boiler could be looked over and cleaned of scale.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, February 1914",
+    "p": "p. 65",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n8"
+   },
+   {
+    "t": "Fowler, Locomotive Breakdowns, 1903",
+    "p": "pp. 110-111",
+    "u": "https://archive.org/details/locomotivebreakd00fowl/page/n115"
+   },
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "p. 9",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n13"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 347",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n8"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   }
+  ],
+  "made": "Steel tube, one end drawn in to leave room for a copper ring. Rolled tight at both ends, and beaded over in the firebox.",
+  "size_from": "Published: 237 tubes, 2 1/4 in outside, 19 ft long, July 1914, p. 343; walls .125 in on p. 347, for the freight engine with the same boiler. Engineering 1916 prints 236 tubes; we keep to 1914."
+ },
+ {
+  "names": [
+   "superheater flue"
+  ],
+  "title": "Superheater flues",
+  "does": "Forty big tubes, 5 1/2 inches across, each with a loop of steam pipe inside.",
+  "why": "Our reasoning: a pipe needs hot gas right round it. So these are big, and sit in the upper rows, under the header.",
+  "fails": "To the men on the engine, one of these letting go was said to be about as bad as a crown sheet failure.",
+  "learned": "In 1917 an association for saving fuel wanted the flues bored and blown out every trip, these above all.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, January 1914",
+    "p": "p. 14",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-01_88_1/page/n13"
+   },
+   {
+    "t": "Railway Mechanical Engineer, June 1917",
+    "p": "p. 302",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1917-06_91_6/page/n21"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 347",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n8"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII, fig. 55",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   }
+  ],
+  "made": "Steel tube, drawn down at the firebox end, set with a copper ring, rolled, and beaded at both ends.",
+  "size_from": "Published: 40 flues, 5 1/2 in outside, 19 ft long, July 1914, p. 343; wall .148 in on p. 347, for the freight engine with the same boiler."
+ },
+ {
+  "names": [
+   "tube ferrule",
+   "flue ferrule"
+  ],
+  "title": "Copper ferrules",
+  "surprise": "A ring of copper you will hardly see again, once the tube is in.",
+  "does": "It goes between the tube end and the hole in the back sheet, to make the joint tight against water.",
+  "why": "Our reasoning: copper is soft, so rolled hard it fills every scratch between tube and hole.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 52",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n61"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 148, figs. 21 to 33",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n7"
+   }
+  ],
+  "fails": "Our reasoning: without it the joint would not stay tight here, and the tube would start to weep.",
+  "made": "Set in the hole and rolled tight first; then the tube goes in. How the ring itself was made is not known.",
+  "size_from": "Printed for the small tubes: .075 in thick, as wide outside as the hole, 1/32 in longer than the plate is thick, Engineering 1916, p. 147. For the big flues the same thickness is assumed."
+ },
+ {
+  "names": [
+   "element pipe",
+   "element steam pipe, row 1",
+   "element steam pipe, row 2",
+   "element steam pipe, row 3",
+   "element steam pipe, row 4",
+   "element steam pipe, row 5",
+   "element return pipe, row 1",
+   "element return pipe, row 2",
+   "element return pipe, row 3",
+   "element return pipe, row 4",
+   "element return pipe, row 5"
+  ],
+  "title": "Superheater pipes",
+  "surprise": "The steam goes back toward the fire twice before it is let out to work.",
+  "does": "Down the flue, back, down again and back: 68 feet of pipe in ours, by our sum. On the test plant a K4s made steam 215 degrees hotter than it left the water.",
+  "why": "Hot dry steam loses nothing by turning to water in the cylinders.",
+  "fails": "Steam is what cools them. With the throttle shut, the blower on and the damper open, they are apt to burn out.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, April 1915",
+    "p": "p. 199",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n44"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 120",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n129"
+   },
+   {
+    "t": "Master Mechanics' Association, Proceedings, 1915",
+    "p": "p. 282",
+    "u": "https://archive.org/details/reportproceedin32unkngoog/page/n328"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII, fig. 55",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   }
+  ],
+  "made": "Drawn steel tube, bent cold or hot at the front, tried with water. Assumed.",
+  "size_from": "Printed: 40 loops, each of four 1 1/2 in tubes, Engineering 1916, p. 149; the loops reach 17 ft 4 1/2 in back from the front sheet, plate XVII, fig. 55. Bends and walls scaled or assumed."
+ },
+ {
+  "names": [
+   "element return bend, firebox end",
+   "element return bend, front end"
+  ],
+  "title": "Return bends",
+  "does": "Caps that turn the steam round at each end of the loop.",
+  "why": "The loop stops short of the fire end of the flue. The Dictionary of 1916 says 24 inches for such superheaters.",
+  "fails": "Our reasoning: the end nearest the fire is the hottest corner of the pipe and goes first.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 120",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n129"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII, fig. 55",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   }
+  ],
+  "made": "Cast or forged steel, screwed or welded on. Assumed.",
+  "size_from": "Scaled from prints of Schmidt superheaters, and from plate XVII, fig. 55."
+ },
+ {
+  "names": [
+   "element clamp",
+   "element clamp stud",
+   "element clamp nut"
+  ],
+  "title": "Element clamps",
+  "does": "One stud draws each loop up against the header, with a ground joint and no packing. Assumed.",
+  "fails": "Our reasoning: a loose one blows steam into the smokebox and spoils the draught.",
+  "basis": "assumed",
+  "made": "Forged and drilled. Assumed.",
+  "size_from": "Assumed; the place follows from the header. The slots are open to the back so that a clamp can be put on after the pipes are bent."
+ },
+ {
+  "names": [
+   "element support"
+  ],
+  "title": "Element supports",
+  "does": "Small feet that keep the pipes off the bottom of the flue. Our reasoning: so gas passes all round and cinders blow through.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 121",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n130"
+   }
+  ],
+  "fails": "Our reasoning: the pipes would lie on the bottom of the flue, choke it with cinders and wear through.",
+  "made": "Small castings slipped on the pipes. Assumed.",
+  "size_from": "Assumed."
+ },
+ {
+  "names": [
+   "superheater header",
+   "header hanger stud",
+   "header hanger nut",
+   "header finger plug",
+   "dry pipe joint ring",
+   "header hanger washer"
+  ],
+  "title": "Superheater header",
+  "surprise": "Two rooms in one casting. Steam straight from the boiler comes into one, and hotter, dry steam leaves by the other.",
+  "does": "The dry pipe feeds it, 40 loops hang from it, and two steam pipes leave for the cylinders.",
+  "fails": "Our reasoning: a crack in the wall between the rooms lets steam slip by without being heated.",
+  "basis": "measured",
+  "src": [
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "pp. 120-121",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n129"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVII, figs. 55 and 56",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n19"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   }
+  ],
+  "made": "Cast iron with cores for two chambers, tried with water. Assumed.",
+  "size_from": "Outside scaled from fig. 55 of plate XVII, Engineering 1916; studs and plugs assumed."
+ },
+ {
+  "names": [
+   "arch tube",
+   "arch tube bead"
+  ],
+  "title": "Arch tubes",
+  "surprise": "Water runs inside these, right through the fire.",
+  "does": "Four of them carry the brick arch.",
+  "fails": "In the year to June 1913 such tubes failed 20 times and hurt people: three killed, 27 hurt. Fifteen of the 20 came of bad fitting or neglect.",
+  "learned": "The rules asked for special care that no scale stays inside. One railroad ran a turbine cleaner through them at every washing.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, January 1914",
+    "p": "p. 13",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-01_88_1/page/n12"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, January 1914",
+    "p": "p. 15",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-01_88_1/page/n14"
+   },
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "p. 15",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n19"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 278, figs. 275 to 277",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n285"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 934, American Arch Company",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n941"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 148",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n7"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   }
+  ],
+  "made": "Steel tube, bent, set with copper rings, rolled into both sheets and flared over on the water side.",
+  "size_from": "Printed on figs. 38 to 40, Engineering 1916, p. 149: 3 in outside, .18 thick, 14 in apart in front, 21, 10 1/2, 0 and 21 in off the middle behind, bends of 3 ft radius. The bends between are scaled there. Three tubes lie on one side of the middle and one on the other; which side is read from the plan as seen from above. Beads assumed."
+ },
+ {
+  "names": [
+   "arch tube plug, throat"
+  ],
+  "title": "Arch tube plug",
+  "does": "It stands opposite the end of the tube. Taken out, it lets the tube be scraped from end to end. Our reading.",
+  "learned": "At every washing the rules wanted these plugs out as well.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "p. 15",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n19"
+   }
+  ],
+  "fails": "Our reasoning: a tube that is not cleaned chokes with scale and burns through.",
+  "made": "Turned from bar with a taper thread. Assumed.",
+  "size_from": "Assumed."
+ },
+ {
+  "names": [
+   "arch brick, middle",
+   "arch brick, intermediate",
+   "arch brick, side"
+  ],
+  "title": "Brick arch",
+  "surprise": "It is there to be in the way.",
+  "does": "Security brick, laid on four water tubes. The flame has to go back over the fire and round it before it finds the tubes.",
+  "why": "That gives gas and air a longer way in which to mix and burn. It also holds back sparks and shields the tubes.",
+  "fails": "Report it when bricks are bad, for a sound arch saves coal and smoke.",
+  "learned": "With the fire cleaned, the hot brick still shields the tubes.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 345",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n6"
+   },
+   {
+    "t": "Master Mechanics' Association, Proceedings, 1915",
+    "p": "p. 279",
+    "u": "https://archive.org/details/reportproceedin32unkngoog/page/n325"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 278, figs. 275 to 277",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n285"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 934, American Arch Company",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n941"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 26",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n35"
+   }
+  ],
+  "made": "Fire brick in sections that one man could handle, laid on the tubes.",
+  "size_from": "Form and lean of the bricks from the maker's pages, 1916 Dictionary: from tube to tube, the side bricks up to the sheet at 60 degrees. Lengths and number assumed."
+ },
+ {
+  "names": [
+   "grate lever pin",
+   "grate lever cotter",
+   "rocking grate bar",
+   "rocking grate bar, first of a section",
+   "rocking grate bar, front",
+   "grate journal cap",
+   "grate cap tap bolt",
+   "fixed grate with the fingers of place 9"
+  ],
+  "title": "Rocking grates",
+  "does": "Seventy square feet of iron fingers hold the fire up and let the air through. The fingers of each bar reach between those of the next.",
+  "why": "Rocked, the bars clear the fire of ash and clinker, so that air can come through.",
+  "fails": "Leave a bar tilted and its fingers stand up in the fire and can burn.",
+  "learned": "On the test plant a K4s burned 170 pounds of coal an hour on every square foot.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 343",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+   },
+   {
+    "t": "Master Mechanics' Association, Proceedings, 1915",
+    "p": "pp. 277-278",
+    "u": "https://archive.org/details/reportproceedin32unkngoog/page/n323"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, April 1915",
+    "p": "p. 199",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n44"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVI, figs. 47 to 50",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n18"
+   }
+  ],
+  "made": "Cast iron, left rough. Assumed.",
+  "size_from": "Printed: 70 sq ft, July 1914, p. 343; bars 7 in apart over 10 ft 6 in, plate XVI, fig. 48. Form of the bars scaled there; journals, caps and bolts assumed. Every bar passes the fire door by its cross-section; the way itself is not yet tried."
+ },
+ {
+  "names": [
+   "shaker rod",
+   "shaker rod pin",
+   "shaker rod cotter",
+   "grate connecting bar, back",
+   "grate connecting bar, front",
+   "shaker rod, front section"
+  ],
+  "title": "Shaker rods",
+  "does": "They join the bars in four sets, two front and two back, each to its own lever in the cab.",
+  "why": "Our reasoning: so a man can shake one corner and leave the rest of the fire alone.",
+  "basis": "measured",
+  "fails": "Our reasoning: the fire cannot be shaken, and it chokes with clinker.",
+  "made": "Flat and round bar, forged ends, turned pins. Assumed.",
+  "size_from": "The four sections are printed, Engineering 1916, p. 149; rods and levers scaled on plate XVI, figs. 47 and 48. Height set by the cab floor of our drawing; sections of the rods assumed.",
+  "src": [
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVI, figs. 47 to 50",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n18"
+   }
+  ]
+ },
+ {
+  "names": [
+   "grate side bearer",
+   "grate centre bearer, back",
+   "grate centre bearer, middle",
+   "grate centre bearer, front",
+   "grate carrier, side",
+   "grate carrier, back",
+   "grate carrier, front",
+   "grate carrier stud",
+   "grate cross bar",
+   "grate cross bar stud"
+  ],
+  "title": "Grate bearers",
+  "does": "They carry the bars and the fire on them, and stand on the mud ring and on cross bars under it.",
+  "why": "Our reasoning: the bars lie loose in notches, because hot iron needs room to grow.",
+  "basis": "published",
+  "fails": "Our reasoning: a grate that drops at one side dumps the fire in the pan.",
+  "made": "Iron castings on studs through the mud ring. Assumed.",
+  "size_from": "Centre bearer 5 in wide, printed, Engineering 1916, p. 149. The frame round the ring scaled on plate XVI; studs assumed.",
+  "src": [
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVI, figs. 47 to 50",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n18"
+   }
+  ]
+ },
+ {
+  "names": [
+   "drop grate catch pin",
+   "drop grate pin",
+   "drop grate",
+   "drop grate shaft",
+   "drop grate arm",
+   "drop grate arm taper pin",
+   "drop grate link",
+   "drop grate cotter",
+   "drop grate shaft hanger, inner",
+   "drop grate hanger bolt",
+   "drop grate shaft hanger, outer",
+   "drop grate shaft collar",
+   "drop grate hand lever",
+   "drop grate lever catch",
+   "drop grate catch stud"
+  ],
+  "title": "Drop grate",
+  "does": "A section on each side of the middle, about four feet from the front, swings down. Our reasoning: the fire is raked through it into the pan.",
+  "why": "Our reasoning: it is for the ash pit, where the fire is dropped at the end of the run.",
+  "basis": "published",
+  "fails": "Our reasoning: the clinker must then go out through the fire door, by shovel.",
+  "made": "Iron casting, forged rod, turned pins. Assumed.",
+  "size_from": "Printed: 13 1/4 in wide, about 4 ft from the front, Engineering 1916, p. 149; ours is 13 1/2 in. Arm, shaft and hand lever scaled or assumed after plate XVI; the lever is bent to pass below the expansion pad.",
+  "src": [
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVI, figs. 47 to 49",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n18"
+   }
+  ]
+ },
+ {
+  "names": [
+   "ash pan front plate",
+   "ash pan rivet",
+   "ash pan slope plate",
+   "ash pan wing",
+   "ash pan side plate, upper",
+   "ash pan side plate, hopper",
+   "ash pan hopper plate, back",
+   "ash pan ridge plate",
+   "ash pan hopper plate, front",
+   "ash pan corner angle, front",
+   "ash pan corner angle, slope",
+   "ash pan wing angle",
+   "ash pan front flange",
+   "ash pan front angle",
+   "ash pan lip tap bolt",
+   "ash pan hook",
+   "ash pan hook stud",
+   "ash pan wing bolt",
+   "ash pan wing bolt nut",
+   "ash pan lip bolt",
+   "ash pan lip bolt nut"
+  ],
+  "title": "Ash pan",
+  "does": "It catches the ash, and the air for the fire comes in through its openings.",
+  "why": "The firebox is far wider than the frames, so the pan spreads out below it and then passes down between them. Along the top of each side a slot six inches wide lets the air in.",
+  "fails": "On her freight sister, with the same boiler, the openings came to 11 per cent of the grate. The test men wanted 15.",
+  "basis": "measured",
+  "src": [
+   {
+    "t": "Railway Mechanical Engineer, June 1917",
+    "p": "p. 329",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1917-06_91_6/page/n48"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVI, figs. 49 to 53",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n18"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   }
+  ],
+  "made": "Sheet cut, bent and hot riveted in the sheet iron shop. Assumed.",
+  "size_from": "Shape scaled on plate XVI, which draws both classes; everything is measured from the mud ring, not the rail. Slot 6 in printed, p. 149; 5.4 in clear in ours, 7.6 sq ft in all. Plate 1/4 in assumed."
+ },
+ {
+  "names": [
+   "ash",
+   "ash in the hopper"
+  ],
+  "title": "Ash",
+  "does": "What is left when the coal is burnt. It waits here for the ash pit. Our reasoning: it must not pile up to the grate.",
+  "basis": "assumed",
+  "fails": "Our reasoning: a full pan shuts off the air, and the grate bars overheat.",
+  "made": "Nobody makes it. It is what the coal leaves: our reasoning.",
+  "size_from": "Assumed heap."
+ },
+ {
+  "names": [
+   "glowing coal"
+  ],
+  "title": "The fire",
+  "surprise": "On the test plant a K4s burned 11,800 pounds of coal in an hour: 197 a minute, by our sum.",
+  "does": "Driven hard, the fire of the freight sister, with the same boiler, went above 2,400 degrees.",
+  "why": "It was kept thin and level, a little heavier at the walls, because more air slips up along the sheets.",
+  "learned": "One shovel at a time, perhaps two, and the door on the latch between them.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, April 1915",
+    "p": "p. 199",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n44"
+   },
+   {
+    "t": "Railway Mechanical Engineer, June 1917",
+    "p": "p. 329",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1917-06_91_6/page/n48"
+   },
+   {
+    "t": "Master Mechanics' Association, Proceedings, 1915",
+    "p": "p. 273",
+    "u": "https://archive.org/details/reportproceedin32unkngoog/page/n319"
+   }
+  ],
+  "fails": "Holes in it let cold air in and chill the firebox.",
+  "made": "Shovelled in a little at a time, so that thin spots are kept covered.",
+  "size_from": "Depth assumed; the coal burnt in an hour is published."
+ },
+ {
+  "names": [
+   "coal, dull red"
+  ],
+  "title": "Dull coal",
+  "does": "It is coming alight, or going out: our reasoning.",
+  "why": "A dark place in a bright fire can mean that a clinker lies under it.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Course in Locomotive Firing, New York State, 1944",
+    "p": "pp. 106-107",
+    "u": "https://www.railarchive.net/firing/p107.htm"
+   }
+  ],
+  "fails": "Our reasoning: too much of it means that the fire is dying.",
+  "made": "Coal on its way to burning: our reasoning.",
+  "size_from": "Assumed."
+ },
+ {
+  "names": [
+   "paint on the left side sheet",
+   "paint on the right side sheet"
+  ],
+  "title": "Bare side of the firebox",
+  "surprise": "No jacket here. You are looking at the boiler itself.",
+  "does": "At Juniata lagging and jacket covered the whole boiler except the smokebox and the lower part of the firebox.",
+  "why": "Our reasoning: the ends of the staybolts lie open to view, and one that spits steam is seen at once.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Flanders, Erecting Practice (Juniata shops), Machinery's Reference No. 84",
+    "p": "p. 16",
+    "u": "https://archive.org/details/machinerysreferenceseriesno84locomotivebuildingpart6erectingpractice/page/n17"
+   }
+  ],
+  "fails": "Our reasoning: bare steel rusts from the wash water.",
+  "made": "Brushed on, black. Assumed.",
+  "size_from": "Assumed skin."
+ },
+ {
+  "names": [
+   "coal, dark"
+  ],
+  "title": "Fresh coal",
+  "does": "It has not lit yet. At first it cools the fire a little.",
+  "why": "Scatter it. Clinker forms under a heap, and beside it cold air runs straight for the tubes.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Master Mechanics' Association, Proceedings, 1915",
+    "p": "p. 273",
+    "u": "https://archive.org/details/reportproceedin32unkngoog/page/n319"
+   },
+   {
+    "t": "Sinclair, Locomotive Engine Running and Management, 1908",
+    "p": "pp. 50-51",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n100"
+   }
+  ],
+  "fails": "A heavy bed lets too little air through. Part of the gas goes away unburnt, and she smokes.",
+  "made": "Broken up moderately fine and shovelled in.",
+  "size_from": "Assumed lumps."
+ },
+ {
+  "names": [
+   "clinker"
+  ],
+  "title": "Clinker",
+  "does": "Ash that has melted and run together. Our reasoning: no air comes up through it, so a dark patch lies on top.",
+  "why": "Too little air was named as the root of it. Many bad cases were cured by opening up the ash pan.",
+  "learned": "Rock the grate and watch. The part of the fire that moves with it shows the size of the clinker.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Course in Locomotive Firing, New York State, 1944",
+    "p": "pp. 106-107",
+    "u": "https://www.railarchive.net/firing/p107.htm"
+   },
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, June 1914",
+    "p": "p. 284",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-06_88_6/page/n7"
+   }
+  ],
+  "fails": "Our reasoning: it runs over the grate and shuts out the air.",
+  "made": "Nobody makes it. It is ash that has melted: our reasoning.",
+  "size_from": "Assumed lumps."
+ },
+ {
+  "names": [
+   "feed pipe inside",
+   "feed pipe flange in the back head",
+   "feed pipe flange stud",
+   "feed pipe union nut",
+   "feed pipe hanger, roof"
+  ],
+  "title": "Feed pipe through the steam space",
+  "does": "From the back head it runs forward over the crown, 13 feet and more, inside the boiler. The print does not name it; that it is the feed pipe is our reading.",
+  "why": "Our reasoning: the water is warm before it meets any plate.",
+  "basis": "measured",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "p. 344",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, fig. 10",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   }
+  ],
+  "fails": "Our reasoning: if it splits here, the cold water falls on the crown sheet.",
+  "made": "Copper pipe bent to pass the stays, with screwed unions; hangers of flat iron. Assumed.",
+  "size_from": "Scaled after July 1914, p. 344, and Engineering 1916, plate XIV, figs. 10 and 11; bore and thickness assumed."
+ },
+ {
+  "names": [
+   "brace crowfoot",
+   "brace crowfoot rivet",
+   "brace pin",
+   "brace pin cotter",
+   "brace rod",
+   "brace palm rivet"
+  ],
+  "title": "Back head braces",
+  "does": "Long rods from the back head to the shell. Our reasoning: they hold the flat part above the crown, where there are no staybolts.",
+  "fails": "On one engine two broken ones let the back head bend out two inches.",
+  "learned": "Our reasoning: a slack brace carries nothing, and its neighbours carry its share.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Sinclair, Locomotive Engine Running and Management, 1908",
+    "p": "p. 31",
+    "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n81"
+   },
+   {
+    "t": "Locomotive Dictionary, 1916",
+    "p": "p. 261, fig. 218, class E6",
+    "u": "https://archive.org/details/locomotivedictio00amer/page/n268"
+   }
+  ],
+  "made": "Round bar with forged ends, pinned to crowfeet that are hot riveted. Assumed.",
+  "size_from": "Rods 1 1/2 in thick, borrowed from the E6 boiler, 1916 Dictionary, fig. 218. Number, place and feet assumed."
+ },
+ {
+  "names": [
+   "roof sheet",
+   "left side sheet",
+   "right side sheet",
+   "roof seam rivet",
+   "side seam inside strap",
+   "side seam outside strap",
+   "roof seam strap edge rivet"
+  ],
+  "title": "Outer firebox sheets",
+  "does": "The outside of the box: roof and sides of 3/8 inch. Our reasoning: that is thin for 205 pounds.",
+  "why": "Our reasoning: the plate does not have to be strong between the stays, for they stand 4 inches apart and do the holding.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+    "p": "pp. 344-345",
+    "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, figs. 12 and 13",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   }
+  ],
+  "fails": "Our reasoning: a bulge or a crack here stands right beside the men in the cab.",
+  "made": "Three plates, bent to the square corner. Straps inside and outside join roof and side. Riveted hot: assumed.",
+  "size_from": "Printed: 3/8 in for roof and sides, July 1914, pp. 344 and 345, and Engineering 1916, p. 147. Straps 3/8 in printed on fig. 12, width scaled; the line of the seam between them is assumed."
+ },
+ {
+  "names": [
+   "throat flange rivet"
+  ],
+  "title": "Throat rivets",
+  "does": "They join the throat sheet to the side sheets and the barrel, low down in front of the fire: our assumption.",
+  "fails": "Our reasoning: this corner bends each time she heats, and a leak that has dried leaves a white streak.",
+  "basis": "assumed",
+  "made": "Driven hot by the hydraulic riveter. Assumed.",
+  "size_from": "Assumed."
+ },
+ {
+  "names": [
+   "washout sleeve",
+   "washout plug",
+   "washout seat bushing, painted"
+  ],
+  "title": "Washout plugs",
+  "does": "Holes through which hose and scraper reach the water space. Our reasoning.",
+  "learned": "At every washing the rules wanted all of them out.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "p. 15",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n19"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, figs. 11 and 13",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   }
+  ],
+  "fails": "Our reasoning: without them the mud stays in, bakes on, and the sheet behind it burns.",
+  "made": "Brass plugs with a taper thread in steel sleeves. Assumed.",
+  "size_from": "Nine on the firebox, as plate XIV draws them without naming them: five along the roof corners, three on one side and two on the other, and one at each corner of the ring. Which side has three is read from the plan as seen from above. Size assumed."
+ },
+ {
+  "names": [
+   "hip seam rivet"
+  ],
+  "title": "Rivets of the hip",
+  "does": "Two rows join the firebox roof and sides to the one-inch ring in front.",
+  "why": "The steam pulls on this seam with up to 1,970 pounds per inch, by our sum. The rivets would hold about eight times that.",
+  "fails": "Our reasoning: it leaks first where the square box and the round barrel work against each other.",
+  "made": "Drilled together in place, driven hot. Assumed.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, fig. 13",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   },
+   {
+    "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+    "p": "pp. 7-8",
+    "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n11"
+   }
+  ],
+  "size_from": "Lap 4.1 in, 4.3 scaled on fig. 13. Two rows scaled; 3/4 in rivets, 2.5 in apart, assumed. Factor of safety by our sum: net plate 6.4, iron rivets 8.0; the federal rules ask 4. The pull is reckoned from areas cut out of our solids, all of it put on the shell."
+ },
+ {
+  "names": [
+   "back head liner sheet",
+   "back head liner rivet",
+   "safety valve liner sheet",
+   "turret liner sheet"
+  ],
+  "title": "Liner plates",
+  "does": "A second plate inside the back sheet, where the long stays are fastened. Two more lie under the safety valves and the cab turret.",
+  "why": "Our reasoning: a hole or a pulling stay asks more of a sheet than steam alone.",
+  "fails": "Our reasoning: the sheet would crack round the hole or be pulled out of flat.",
+  "made": "Cut from boiler plate and riveted to the sheet. Assumed for the two in the roof.",
+  "basis": "published",
+  "src": [
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, figs. 10 and 11",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   }
+  ],
+  "size_from": "Back head liner 3/8 in published, p. 147. Outlines scaled on fig. 11; thickness of the two roof liners assumed."
+ },
+ {
+  "names": [
+   "long stay",
+   "long stay crowfoot",
+   "long stay crowfoot rivet",
+   "long stay pin",
+   "long stay gusset pin",
+   "long stay gusset pin cotter"
+  ],
+  "title": "Long stays",
+  "surprise": "Rods run the whole length of the firebox, thirteen feet, just under its roof. Ours has ten.",
+  "does": "They tie the top of the back head to brackets on the first ring of the barrel.",
+  "why": "Our reasoning: up there no fire sheet lies behind to take a staybolt.",
+  "fails": "Our reasoning: the top of the back head would bulge toward the cab. A slack rod leaves its load to the others.",
+  "made": "Round bar with forged eyes, pinned to feet that are riveted on. Assumed.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, figs. 10 and 14",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   }
+  ],
+  "size_from": "Course published in words, p. 147, and scaled on fig. 10. Their number, 1 1/2 in thickness, feet and pins are ours."
+ },
+ {
+  "names": [
+   "side brace",
+   "side brace crowfoot",
+   "side brace crowfoot rivet",
+   "side brace pin",
+   "side brace palm rivet"
+  ],
+  "title": "Side braces",
+  "does": "Five on a side tie the back head to the side sheets.",
+  "why": "Our reasoning: they slant, so they need no room over the crown.",
+  "fails": "Our reasoning: the edge of the back head would work, and crack at its bend.",
+  "made": "Round bar, one end flattened to a palm, the other pinned to a riveted foot. Assumed.",
+  "basis": "assumed",
+  "src": [
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 147",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n6"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, fig. 13",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   }
+  ],
+  "size_from": "Dotted on fig. 13; places scaled there. Thickness, pins and rivets assumed."
+ },
+ {
+  "names": [
+   "roof angle beside the safety valves",
+   "roof angle rivet"
+  ],
+  "title": "Angles under the roof",
+  "does": "Our reasoning: they stiffen the roof beside the safety valves, where no crown stay can stand.",
+  "fails": "Our reasoning: the roof would lift a little round the valves and their joint would leak.",
+  "made": "Rolled angle, riveted to the sheet. Assumed.",
+  "basis": "measured",
+  "src": [
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XIV, figs. 10 and 11",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+   }
+  ],
+  "size_from": "Length scaled on figs. 10 and 11; section and rivets assumed. The print does not name them; that they are angles is our reading."
+ },
+ {
+  "names": [
+   "ash pan rod hole frame",
+   "ash pan door, front",
+   "ash pan door arm, front",
+   "ash pan door arm bolt",
+   "ash pan door pivot stud",
+   "ash pan door pivot nut",
+   "ash pan door, back",
+   "ash pan door arm, back",
+   "ash pan door link, front",
+   "ash pan door link, long",
+   "ash pan door link, back",
+   "ash pan door lever, hanging",
+   "ash pan lever stud",
+   "ash pan lever washer",
+   "ash pan door shaft arm",
+   "ash pan link pin",
+   "ash pan link pin, long",
+   "ash pan door pin",
+   "ash pan door pin, back",
+   "ash pan pin cotter",
+   "ash pan door shaft",
+   "ash pan shaft arm taper pin",
+   "ash pan shaft bracket",
+   "ash pan shaft bracket bolt",
+   "ash pan shaft collar",
+   "ash pan door hand lever",
+   "ash pan lever lock pin"
+  ],
+  "title": "Ash pan doors",
+  "surprise": "These two swinging doors are the only dampers the print shows.",
+  "does": "They hang in the deep part of the pan. Our reasoning: open, they let ash out and more air in.",
+  "why": "The side slots have no shutter on the print. Our reasoning: so the draught was ruled mostly by blast, blower and fire door.",
+  "fails": "Our reasoning: in winter wet ash could freeze them shut.",
+  "made": "Plate doors on forged arms and a turned shaft, worked by hand levers. Assumed.",
+  "basis": "measured",
+  "src": [
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "plate XVI, figs. 49 to 53",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n18"
+   },
+   {
+    "t": "Engineering, 18 August 1916",
+    "p": "p. 149",
+    "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n8"
+   }
+  ],
+  "size_from": "Doors and shafts scaled on plate XVI. By that scale the shafts come to z 31.8, where her own frame has its bottom rail at 29.4; the plate fits the freight engine, whose boiler stands lower over its frame. Ours run under the rail, at 28.3."
+ }
+]

@@ -1,0 +1,2 @@
+# the page's file from the two settled .4 in runs (their folders of pictures stay on the farm); refuses a turn that does not repeat; prints the turns and the counts
+python turns.py $BIG/t7_40_w/series.npz $BIG/t7_40_r/series.npz 2>&1 | grep -v Warp; python to_page.py results/page $BIG/t7_40_w $BIG/t7_40_r said.json $(cat $BIG/t7_40_w/turn.n),$(cat $BIG/t7_40_r/turn.n) 2>&1 | grep -v Warp; ls -la results/page; test -s results/page/flow.bin -a -s results/page/flow.json

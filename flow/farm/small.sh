@@ -1,0 +1,3 @@
+# the smallest version of the long runs, through their own script and readers: the plant's speed on .8 in cells to its end; then .28 in from the .4 in state for a hundredth of a turn, for the change of grid and the time a turn takes
+. ./eng.sh; export TRY=1; H=.8 S=r RPM=240 TURNS="1 2 3 4 5 6" RULE=second O=try_80_r240 FROM=; run_engine; a=$?; python plant.py 240 results/try_80_r240.npz $BIG/try_80_r240 2>&1 | grep -v Warp; b=$?
+for S in r w; do rm -rf $BIG/try_28_$S; H=.28 RPM=60 TURNS=".01" RULE=repeats O=try_28_$S FROM=t7_40_$S CF=$BIG/c40_t7_$S.npz; run_engine; echo "ended $?"; ls -la $BIG/try_28_$S/save.npz || b=9; done; [ $a = 0 -a $b = 0 ]

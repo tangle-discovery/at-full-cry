@@ -1,0 +1,13 @@
+node_modules
+__pycache__
+*.pyc
+page/assets/page.json
+# built part files: made again by `python dense/<subsystem>.py`; the fitter commits one finished set at the end
+dense/out/
+dense/out_cut/
+dense/frozen/
+dense/__pycache__/
+page/assets/notes.json
+dense/order.json
+dense/raw/
+dense/fit.json

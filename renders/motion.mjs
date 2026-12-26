@@ -1,0 +1,14 @@
+// The engine starting from rest: how far she has gone and how her wheels stand, picture by picture, from the page's own steam and motion physics; and where every moving part stands at 240 positions of one turn, from dense/turn.mjs.
+//   node renders/motion.mjs SECONDS FPS TONS > renders/motion.json
+// The reverse stays where the solids have it (dense/pose.json, reverse shaft), so that nothing in the cab need move. Assumed: how the driver opens the throttle, and the weight behind her.
+import {Loco, ASSUME} from '../physics/loco.mjs'; import {ENGINE, CAL, K4S} from '../physics/params.mjs'; import {Gear} from '../physics/valvegear.mjs'; import {execFileSync} from 'child_process'; import {readFileSync} from 'fs';
+const [sec = 20, fps = 60, tons = 0] = process.argv.slice(2).map(Number), here = new URL('.', import.meta.url).pathname, POSE = JSON.parse(readFileSync(here + '../dense/pose.json')), ARM = POSE.reverse_shaft.photo[3], N = 240, G = new Gear(K4S.gear);
+let lo = 20, hi = 82; for (let i = 0; i < 20; i++) { const m = (lo + hi) / 2; if (G.armForCutoff(m) > ARM) lo = m; else hi = m; } const cut = (lo + hi) / 2;
+const photo = -POSE.wheels_drv2.photo[3];       // the crank angle the solids stand at
+const l = new Loco(ENGINE, CAL, {...ASSUME, trainT: tons * 907.2}); l.mode = 'road'; l.stand(); l.setCut(cut); l.e.th = photo; const run = [], steam = []; let way = 0;
+for (let i = 0; i <= sec * fps; i++) { const t = i / fps; let out = 0; l.throttle = t < 1.5 ? 0 : Math.min(.22, (t - 1.5) * .04); for (let k = 0; k < 4 && i; k++) { l.advance(1 / fps / 4); way += l.v / fps / 4; out += l.e.md / 4; } run.push([l.e.th, way, l.v * 2.23694, l.slip].map(x => +x.toFixed(6))); steam.push([out, ...l.e.c.map(q => (q.p - 101325) / 1e5), l.e.cocks ? 1 : 0].map(x => +x.toFixed(3))); }
+const args = []; for (let i = 0; i < N; i++) args.push(String(i * 360 / N), 'a' + ARM); const turn = JSON.parse(execFileSync('node', [here + '../dense/turn.mjs', ...args], {maxBuffer: 1e8}));
+{ // the linkage must stand at the photograph's crank angle where the solids stand: no jump in the first picture
+  const u = (photo / 2 / Math.PI % 1) * N, i = Math.floor(u), f = u - i; let worst = 0, who = ''; for (const k in turn[i]) if (Array.isArray(turn[i][k]) && POSE[k]?.photo) { const a = turn[i][k], b = turn[(i + 1) % N][k], q = POSE[k].photo, e = Math.hypot(a[0] + (b[0] - a[0]) * f - q[0], a[1] + (b[1] - a[1]) * f - q[2]); if (e > worst) { worst = e; who = k; } }
+  console.error(`linkage against dense/pose.json: worst ${worst.toFixed(3)} in (${who}); cutoff ${cut.toFixed(1)}`); if (worst > .1) process.exit(1); }
+console.log(JSON.stringify({fps, cutoff: cut, tons, photo, columns: ['crank angle, rad', 'way gone, m', 'miles an hour', 'slip, m/s'], run, steam_columns: ['exhaust, kg/s', 'right front, bar', 'right back, bar', 'left front, bar', 'left back, bar', 'cylinder cocks open'], steam, turn}));

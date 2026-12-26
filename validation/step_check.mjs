@@ -1,0 +1,6 @@
+// The engine model's time step: halving Engine.STEP must move power and steam by less than .3 % at every speed from 60 to 320 rpm, long and short cut-off. Both runs take the same number of turns, so only the step differs.   node validation/step_check.mjs
+import {Engine} from '../physics/engine.mjs'; import {K4S,CAL} from '../physics/params.mjs'; import * as S from '../physics/steam.mjs';
+const LIMIT=.3, step=Engine.STEP, p=(203+14.4)*S.psi, sup={p,T:S.Tsat(p)+95,K:CAL.kPipe,open:1}; let worst=[0,''], bad=0;
+const run=(rpm,cut,dt)=>{ Engine.STEP=dt; const e=new Engine(K4S,CAL); e.setCutoff(cut); return e.cycle(rpm,sup,S.ATM-2500,12); };
+for(const rpm of [60,90,120,180,240,320]) for(const cut of [25,38,60]){ const a=run(rpm,cut,step), b=run(rpm,cut,step/2); const d=['ihp','steamLbh','J'].map(k=>(a[k]/b[k]-1)*100); const m=Math.max(Math.abs(d[0]),Math.abs(d[1])); if(!(m<LIMIT)) bad++; if(!(m<=worst[0])) worst=[m,`${rpm} rpm, ${cut} %`]; console.log(`${rpm} rpm, cut-off ${cut} %: power ${d[0].toFixed(3)} %, steam ${d[1].toFixed(3)} %, jet ${d[2].toFixed(3)} % (the jet has no limit)`); }
+console.log(`${bad?'FAIL':'ok'}: step ${step*1e6} us against half of it, worst ${worst[0].toFixed(2)} % at ${worst[1]}, limit ${LIMIT} %`); process.exit(bad?1:0);

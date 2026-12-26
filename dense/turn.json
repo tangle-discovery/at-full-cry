@@ -1,0 +1,355 @@
+{
+ "files": {
+  "backhead": "18:59:11",
+  "boiler": "19:08:28",
+  "brakes": "18:55:56",
+  "cab": "18:51:43",
+  "cylinders": "19:18:14",
+  "drivers": "18:14:04",
+  "firebox": "19:07:19",
+  "frame": "18:58:25",
+  "frontend": "19:12:42",
+  "mountings": "18:51:14",
+  "rods": "19:17:13",
+  "smokebox": "19:08:43",
+  "tender": "18:42:18",
+  "tendertrucks": "19:14:13",
+  "trucks": "16:17:27",
+  "valvegear": "19:17:19"
+ },
+ "wheels": [
+  {
+   "wheel": "wheels_trk1",
+   "piece": "trucks/wheel cleaner scraper",
+   "n": 2,
+   "depth": 0.4,
+   "at": [
+    245.5,
+    -27.3,
+    21.0
+   ],
+   "radius": 18.8
+  },
+  {
+   "wheel": "wheels_trl",
+   "piece": "trucks/oily waste packing",
+   "n": 2,
+   "depth": 0.2,
+   "at": [
+    -205.4,
+    -35.8,
+    21.5
+   ],
+   "radius": 3.9
+  }
+ ],
+ "swing": [],
+ "gear": [
+  {
+   "a": "cylinders/piston rod",
+   "b": "cylinders/swab",
+   "side": "right",
+   "at_deg": [
+    0
+   ],
+   "volume": 0.022,
+   "thick": 0.23,
+   "at": [
+    160.7,
+    -44.0,
+    41.0
+   ],
+   "worst": 0,
+   "positions": 1,
+   "steady": false
+  },
+  {
+   "a": "cylinders/piston rod",
+   "b": "cylinders/swab",
+   "side": "left",
+   "at_deg": [
+    270
+   ],
+   "volume": 0.022,
+   "thick": 0.23,
+   "at": [
+    160.7,
+    44.0,
+    41.0
+   ],
+   "worst": 270,
+   "positions": 1,
+   "steady": false
+  },
+  {
+   "a": "valvegear/spring follower",
+   "b": "valvegear/counterbalance spring, outer coil",
+   "side": "right",
+   "at_deg": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180,
+    195,
+    210,
+    225,
+    240,
+    255,
+    270,
+    300,
+    330
+   ],
+   "volume": 5.152,
+   "thick": 0.7,
+   "at": [
+    25.6,
+    -7.5,
+    63.1
+   ],
+   "worst": 0,
+   "positions": 21,
+   "steady": true
+  },
+  {
+   "a": "valvegear/spring follower",
+   "b": "valvegear/counterbalance spring, inner coil",
+   "side": "right",
+   "at_deg": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180,
+    195,
+    210,
+    225,
+    240,
+    255,
+    270,
+    300,
+    330
+   ],
+   "volume": 2.024,
+   "thick": 1.02,
+   "at": [
+    25.7,
+    -7.5,
+    63.1
+   ],
+   "worst": 0,
+   "positions": 21,
+   "steady": true
+  },
+  {
+   "a": "backhead/reverse screw nut",
+   "b": "backhead/reverse screw",
+   "side": "right",
+   "at_deg": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180,
+    195,
+    210,
+    225,
+    240,
+    255,
+    270,
+    300,
+    330
+   ],
+   "volume": 0.188,
+   "thick": 1.73,
+   "at": [
+    -247.9,
+    -49.0,
+    121.5
+   ],
+   "worst": 0,
+   "positions": 21,
+   "steady": true
+  },
+  {
+   "a": "cylinders/valve spindle",
+   "b": "cylinders/valve stem gland nut",
+   "side": "right",
+   "at_deg": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180,
+    195,
+    210,
+    225,
+    240,
+    255,
+    270,
+    300,
+    330
+   ],
+   "volume": 0.044,
+   "thick": 0.75,
+   "at": [
+    159.4,
+    -49.7,
+    67.0
+   ],
+   "worst": 255,
+   "positions": 21,
+   "steady": true
+  },
+  {
+   "a": "cylinders/valve spindle",
+   "b": "cylinders/valve stem gland nut",
+   "side": "left",
+   "at_deg": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180,
+    195,
+    210,
+    225,
+    240,
+    255,
+    270,
+    300,
+    330
+   ],
+   "volume": 0.044,
+   "thick": 0.75,
+   "at": [
+    159.4,
+    49.7,
+    67.0
+   ],
+   "worst": 255,
+   "positions": 21,
+   "steady": true
+  },
+  {
+   "a": "rods/end bush of side rod",
+   "b": "drivers/side rod crank pin",
+   "side": "right",
+   "at_deg": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180,
+    195,
+    210,
+    225,
+    240,
+    255,
+    270,
+    300,
+    330
+   ],
+   "volume": 0.056,
+   "thick": 0.05,
+   "at": [
+    -86.6,
+    -35.6,
+    53.5
+   ],
+   "worst": 255,
+   "positions": 21,
+   "steady": true
+  },
+  {
+   "a": "rods/end bush of side rod",
+   "b": "drivers/side rod crank pin",
+   "side": "left",
+   "at_deg": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180,
+    195,
+    210,
+    225,
+    240,
+    255,
+    270,
+    300,
+    330
+   ],
+   "volume": 0.056,
+   "thick": 0.05,
+   "at": [
+    -69.5,
+    35.6,
+    43.6
+   ],
+   "worst": 255,
+   "positions": 21,
+   "steady": true
+  }
+ ],
+ "pairs": 28937,
+ "n": 21,
+ "arm": -0.317,
+ "swing_selftest": true
+}

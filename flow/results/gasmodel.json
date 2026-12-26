@@ -1,0 +1,62 @@
+[
+{
+"case": "admission, 200 to 190 lb",
+"p_psia": 200,
+"T_F": 590,
+"v_real": 0.18890418294701383,
+"callendar_v_error": 0.007005696382210491,
+"flux_real": 829.3460017821621,
+"cfd_flux_error": 0.00010047757536724156,
+"callendar_flux_error": -0.0007545144545303417
+},
+{
+"case": "admission, 200 to 150 lb",
+"p_psia": 200,
+"T_F": 590,
+"v_real": 0.18890418294701383,
+"callendar_v_error": 0.007005696382210491,
+"flux_real": 1615.1153566295266,
+"cfd_flux_error": 0.00033783394524422583,
+"callendar_flux_error": -0.0005173610020693387
+},
+{
+"case": "release, 70 to 20 lb",
+"p_psia": 70,
+"T_F": 400,
+"v_real": 0.445380641440131,
+"callendar_v_error": 0.0016799471606669947,
+"flux_real": 696.3190158900412,
+"cfd_flux_error": -0.0024579773324958643,
+"callendar_flux_error": -0.002175890847976647
+},
+{
+"case": "release, 40 to 20 lb",
+"p_psia": 40,
+"T_F": 330,
+"v_real": 0.7193602925512967,
+"callendar_v_error": 0.0005889664465223987,
+"flux_real": 412.7644716526491,
+"cfd_flux_error": 0.0009457956805292156,
+"callendar_flux_error": 0.0013469944014874446
+},
+{
+"case": "nozzle, test 4054",
+"p_psia": 33.8,
+"T_F": 343,
+"v_real": 0.869241714845119,
+"callendar_v_error": 0.0003653680553394878,
+"flux_real": 346.7697353273724,
+"cfd_flux_error": -0.0009812193182405782,
+"callendar_flux_error": -0.003279186140796142
+},
+{
+"case": "nozzle, test 4059",
+"p_psia": 21.6,
+"T_F": 246,
+"v_real": 1.1930081136684407,
+"callendar_v_error": 0.0004599591324814245,
+"flux_real": 221.94188756056238,
+"cfd_flux_error": 0.027216519854892818,
+"callendar_flux_error": 0.025568237001484695
+}
+]

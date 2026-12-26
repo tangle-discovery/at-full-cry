@@ -1,0 +1,33 @@
+{
+"_": "made by check_motion.py; cubic inches; a pin in its bush or a wheel on its axle may stand here if both were drawn solid",
+"pairs": [
+[
+"link_L/steel#0",
+"die_L/steel#0",
+1.7,
+"back, 180 deg",
+[
+56.8,
+49.8,
+67.7,
+59.2,
+52.2,
+68.7
+]
+],
+[
+"link_R/steel#0",
+"die_R/steel#0",
+1.7,
+"back, 270 deg",
+[
+56.8,
+-52.2,
+67.7,
+59.2,
+-49.8,
+68.7
+]
+]
+]
+}

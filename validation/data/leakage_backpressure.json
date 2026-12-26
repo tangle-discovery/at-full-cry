@@ -1,0 +1,60 @@
+{
+ "about": "What the PRR bulletins say about leaking valves and back pressure. Nothing here comes from a held-back E3sd run.",
+ "leakage": [
+  {
+   "finding": "A badly leaking piston valve wastes most steam at low speed.",
+   "numbers": "No. 2860, Stayman valve against American valve in old condition, same nominal setting: steam per ihp-hour 59.8 against 31.2 lb at 40 rpm, 47.5 against 27.8 at 60, 33.0 against 25.6 at 80, 30.1 against 23.6 at 160.",
+   "tag": "published",
+   "source": "Bulletin 7 Tables 1 and 2, pp 19-20 (n198, n199)",
+   "data": "B7_H6b_valve_leakage_runs.csv"
+  },
+  {
+   "finding": "The extra leak is of the order of 5,000 lb/h with both valves of an H6b, 12 in valves, 205 psig.",
+   "numbers": "Steam to engines 14,566 against 9,014 lb/h at 40 rpm (+5,552) and 16,694 against 11,756 at 60 rpm (+4,938), nearly the same cut-off. At longer cut-offs the powers differ too much for a plain subtraction.",
+   "tag": "computed",
+   "caution": "This is the extra leak of a bad valve over an ordinary one. The ordinary valve's own leak is not measured anywhere in these bulletins."
+  },
+  {
+   "finding": "It also costs pull.",
+   "numbers": "9,114 against 13,283 lb at 6.6 mph (31 % less; the paragraph's 13,283 is 13,273 in Table 1), about 29 % less at 26.5 mph.",
+   "tag": "published",
+   "source": "Bulletin 7 par 25"
+  },
+  {
+   "finding": "The crew could not hear it running. Standing with the lever in centre notch and the throttle opened, there was a heavy blow.",
+   "tag": "published",
+   "source": "Bulletin 7 par 26"
+  },
+  {
+   "finding": "Two sound ring designs, L-ring and American, were judged equal in service: the L-ring used about 4 to 12 % more steam per ihp-hour in the paired tests.",
+   "tag": "published; range computed from Tables 4 and 5, pp 22-23 (n201, n202)"
+  },
+  {
+   "finding": "The plant planned a machine to measure leakage of 12 to 18 in valves alone. Its results are not in the volumes found.",
+   "tag": "published",
+   "source": "Bulletin 7 par 36"
+  },
+  {
+   "finding": "Condition of the valve matters more than its diameter; a diameter of at least 0.016 x bore squared is enough.",
+   "tag": "published",
+   "source": "Bulletin 23"
+  }
+ ],
+ "back_pressure": [
+  {
+   "finding": "E3sd exhaust passages change direction at least four times between valve and nozzle, and the plant blamed them for back pressure above that of the E6s.",
+   "tag": "published",
+   "source": "Bulletin 11 pars 152-156"
+  },
+  {
+   "finding": "Least back pressure is given per cylinder end; the ends of one run differ by several psi, so compare the mean.",
+   "tag": "published",
+   "source": "Bulletin 11 cols 330-333; E3sd_runs.csv"
+  },
+  {
+   "finding": "Pressure in the exhaust passage is also given for every E3sd run: use it with the nozzle area to check the nozzle model separately from the port model.",
+   "tag": "published",
+   "source": "Bulletin 11 Table I p19; column exhaust_passage_psig"
+  }
+ ]
+}

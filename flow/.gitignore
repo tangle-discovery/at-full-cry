@@ -1,0 +1,7 @@
+__pycache__/
+lib/
+geom/
+jobs/
+home/
+eng.sh
+plant_data/

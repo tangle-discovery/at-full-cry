@@ -1,0 +1,41 @@
+nr,file,line,title,verdict,field_failed,fails_field,remark
+1,dense/notes/smokebox.json,873,Cleaning hole,part,size,N,"Size ""published in fig. 369"": link opens p. 305, figs 376-382. Fig. 369 is on p. 302, leaf n309, and shows the hole only as a circle; no flange, cover or chain"
+2,dense/notes/cylinders.json,175,Valve chest lining,says,,N,"Allowance .002-.004, screw and air motor, second measurement: pp. 36-37. Ports 2 1/8 and 2 1/16: Engineering p. 99"
+3,dense/notes/trucks.json,18,Safety chains of the leading truck,part,does,N,"Rule (one chain at each front corner) is there; that they stop the truck slewing, and must hang slack, is not"
+4,dense/notes/drivers.json,12,Side rod pins,says,,N,7.7 minutes and 1/32 in: p. 348. 75-100 tons is printed for an 8 in pin
+5,dense/notes/tender.json,35,Marker brackets,part,"does, size",N,p. 90 says a marker lamp tells the CLASS of the train; no bracket and no form on that page. Lamps are in figs 1708-1718
+6,dense/notes/boiler.json,782,Spring that sets the pressure,says,,N,"2 lb and 3 lb steps and caps for the water test: p. 108. It is the Master Mechanics' standard of 1912, not a ""builders' rule"""
+7,dense/notes/valvegear.json,678,Bearings of the reversing shaft,part,does,N,"Plate gives shape only. ""Jerks at it twice in each turn"" stands nowhere there"
+8,dense/notes/brakes.json,20,Reversing gear of the pump,says,,S,
+9,dense/notes/trucks.json,32,Where the engine sits on the truck,part,made,N,"Ball, cup, 6 in radius, flat slide are printed; bronze is not (p. 701, plate XLIV)"
+10,dense/notes/tendertrucks.json,78,Safety chains to the engine,says,,N,
+11,dense/notes/cab.json,32,Water bottle,says,,N,
+12,dense/notes/backhead.json,21,The red mark at 205,says,,N,
+13,dense/notes/drivers.json,16,Driving axle,says,,S,"Engine No. 1056 was a ten-wheeler and its failure was put down to bad machining, p. 650; the note does not say that"
+14,dense/notes/backhead.json,57,Injector,says,,N,
+15,dense/notes/firebox.json,731,Brick arch,part,does,N,"Four tubes: true (Engineering, 18 Aug. 1916, p. 147) but not on any page cited"
+16,dense/notes/backhead.json,42,Oil pipes from the lubricator,part,does,N,"Fall and ""oil floats up"" are there; five pipes and where they go are not"
+17,dense/notes/brakes.json,32,Rivets of the reservoir,part,"does, size",N,"Hammer test is there; nothing printed about the size, which the note itself calls computed"
+18,dense/notes/boiler.json,37,Barrel courses,part,size,S,"FALSE: ""outside sizes; the print does not say so"". July 1914 p. 343 says 78 1/2 in is the INSIDE diameter; Engineering p. 147 says 6 ft 6 1/2 in OUTSIDE and p. 99 gives 6 ft 4 5/8 in least inside, which is 78 1/2 less two plates of 15/16. The prints speak, and disagree; the outside reading is the right one"
+19,dense/notes/trucks.json,28,Lid of the trailing box,says,,N,
+20,dense/notes/brakes.json,6,Pin and bracket of the hanger,part,learned,N,"71 of 350 and the lost pin are there, but the writer was assistant superintendent of shops of the C.B.&Q., not ""one inspector"", and the list was one western railroad's, not his"
+21,dense/notes/tendertrucks.json,45,Chafing block of the tender,says,,N,
+22,dense/notes/mountings.json,27,Sand nozzle,says,,S,
+23,dense/notes/backhead.json,40,Lubricator steam valve,says,,S,
+24,dense/notes/valvegear.json,532,Reversing shaft,part,why,N,"Size printed. The reason is our own logic, not marked"
+25,dense/notes/frame.json,4,Splice of the frame,says,,N,"24 bolts, six countersunk: plate XXII, fig. 97"
+26,dense/notes/brakes.json,22,Middle of the pump,says,,S,
+27,dense/notes/valvegear.json,701,Reach rod,part,why,N,"A reason (""tube because it has to push"") for a tube the note itself says is assumed. Fig. 2 shows a line, not a section"
+28,dense/notes/tender.json,26,Tank valve strainer,says,,N,The Dictionary p. 123 says perforated brass; note assumes copper and marks it
+29,dense/notes/brakes.json,62,Two small pipes to the governor,part,does,N,Fig. 1 is a piping diagram; what the two heads weigh is not at the place cited
+30,dense/notes/backhead.json,53,Injector steam pipe,says,,S,
+31,dense/notes/mountings.json,34,Blower pipe,says,,N,
+32,dense/notes/frame.json,22,Spring hanger,says,,S,
+33,dense/notes/frame.json,6,Binder bolts,part,"does, why, learned",N,"Studs are printed. Two nuts are assumed, then given a reason; ringing and thudding has no source"
+34,dense/notes/valvegear.json,389,Valve crosshead,part,size,N,"""Printed for this road"": figs 143-146 are marked ""For L1S Class""; the April 1915 table shows the two patterns differ"
+35,dense/notes/tender.json,49,Spilled coal,says,,N,
+36,dense/notes/tendertrucks.json,58,Pipes through the tender,says,,N,
+37,dense/notes/tendertrucks.json,6,Spring yoke,says,,N,
+38,dense/notes/frame.json,10,Bolts of the waist sheets,says,,N,
+39,dense/notes/backhead.json,66,Sander valve,says,,N,
+40,dense/notes/smokebox.json,513,Superheater damper,says,,S,

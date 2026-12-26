@@ -1,0 +1,17 @@
+// What the beats do to the coal and to the burning gas, from the traces in out/. node analysis/even_beat/lift.mjs
+import {readFileSync} from 'fs'; import {K4S,CAL} from '../../physics/params.mjs'; import {V} from '../breath.mjs';
+const G=9.81,ATM=101325,Rg=288,Ag=K4S.grate*.0929, F=m=>JSON.parse(readFileSync(new URL(`out/${m}.json`,import.meta.url)));
+// 1. one piece of coal over the bed: weight against drag of the gas as it really varies. Carried if it climbs H from any start in the turn
+const T=1700,mu=6.0e-5,rg=ATM/(Rg*T);
+function carried(d,u,dt,H,rho){ const m=rho*Math.PI/6*d**3,A=Math.PI/4*d*d,n=u.length,sub=Math.max(1,Math.ceil(dt/2e-3)),h=dt/sub; for(let s=0;s<n;s+=Math.ceil(n/18)){ let z=0,v=0; for(let i=0;i<n*4+3/dt;i++) for(let q=0;q<sub;q++){ const w=u[(s+i)%n]-v,a=Math.abs(w),Re=Math.max(1e-6,rg*a*d/mu),Cd=Re<1000?24/Re*(1+.15*Re**.687):.44; const k=.5*rg*Cd*A*a/m; v=(v+h*(k*u[(s+i)%n]-G))/(1+h*k); z+=h*v; if(z<=0){ z=0; if(v<0) v=0; } if(z>H) return true; } } return false; }
+const dstar=(u,dt,H=1.2,rho=1300)=>{ let lo=1e-5,hi=.08; for(let i=0;i<16;i++){ const d=Math.sqrt(lo*hi); carried(d,u,dt,H,rho)?lo=d:hi=d; } return lo; };
+// share of coal fine enough: Altoona's coal of 1925, 3 % through 1/16 in round holes, 70 % through 4 in (Railway Mechanical Engineer, July 1925, p. 464); Rosin and Rammler's curve through both
+const nR=Math.log(Math.log(1/.3)/Math.log(1/.97))/Math.log(64), fine=d=>100*(1-Math.exp(-Math.log(1/.97)*(d*1e3/1.5875)**nR));
+// 2. gas from fresh coal comes off evenly; air comes with the beat. One stirred room: share of that gas that finds no air
+const unburnt=(x,fv)=>{ const a=x.tr.mg.map(v=>Math.max(0,v-x.coalGas)),n=a.length,dt=x.tr.dt,m=a.reduce((s,v)=>s+v,0)/n,D=fv*m/x.lam,s=(1-fv)/x.lam,M=V.fire*ATM/(Rg*x.Tg); let y=0,miss=0,all=0; for(let i=0;i<n*8;i++){ const j=i%n, need=D*dt; y+=a[j]*(1-s)*dt; const b=Math.min(need,y); y-=b; y*=Math.exp(-Math.max(0,x.tr.mt[j])*dt/M); if(i>=n*7){ miss+=need-b; all+=need; } } return 100*fv*miss/all; };
+// the other extreme: no mixing at all, each moment's gas has only that moment's air
+const plug=(x,fv)=>{ const a=x.tr.mg.map(v=>Math.max(0,v-x.coalGas)),n=a.length,m=a.reduce((s,v)=>s+v,0)/n,D=fv*m/x.lam,s=(1-fv)/x.lam; return 100*fv*a.reduce((q,v)=>q+Math.max(0,D-v*(1-s)),0)/n/D; };
+const pick=(R,mode)=>R.filter(x=>x.mode==mode||x.name=='four'); const f=(x,n=2)=>x.toFixed(n);
+for(const mph of [3,20,47.3,80]){ const R=F(mph); for(const mode of ['nozzle','pressure']){ const Q=pick(R,mode), s=Q.find(x=>x.name=='steady'), U=x=>x.tr.mg.map(v=>v*Rg*T/ATM/Ag), d0=dstar(U(s),s.tr.dt), ds=(H,r)=>dstar(U(s),s.tr.dt,H,r), lo0=ds(2,1300),hi0=ds(.6,1300),l0=ds(1.2,800);
+  for(const x of Q){ const d=dstar(U(x),x.tr.dt), dl=dstar(U(x),x.tr.dt,2), dh=dstar(U(x),x.tr.dt,.6), dc=dstar(U(x),x.tr.dt,1.2,800), r=d/d0; const kB=CAL.kGrate*52*(1/Ag)**1.8, bed=v=>kB*Math.max(0,v-x.coalGas)**1.8, mean=x.tr.mg.reduce((s,v)=>s+bed(v),0)/x.tr.mg.length, pk=Math.max(...x.tr.mg.map(bed));
+   console.log(`${mph} ${mode.padEnd(8)} ${x.name.padEnd(6)} gas over bed ${f(U(x).reduce((a,b)=>a+b)/U(x).length,1)} m/s, peak ${f(Math.max(...U(x)),1)} | biggest piece carried ${f(d*1e3)} mm = x${f(r)} (climb 2 m x${f(dl/lo0)}, 0.6 m x${f(dh/hi0)}, coke x${f(dc/l0)}) | coal that fine ${f(fine(d))} % = x${f(fine(d)/fine(d0))} (climb 0.6 m x${f(fine(dh)/fine(hi0))}) | bed drop mean ${f(mean/249.09)} peak ${f(pk/249.09)} in, floats ${f(pk/(750*G)/.0254,1)} in of coal | unburnt, mixed ${f(unburnt(x,.35),1)} %, unmixed ${f(plug(x,.35),1)} % air ${f(x.lam)}`); } } }

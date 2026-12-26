@@ -1,0 +1,4 @@
+// the other half of pack/text7.mjs. It may give one byte too many at the end: what is packed carries its own length
+export function bytesOf(s){ const u=new Uint8Array(s.length*2), B=[0,13,60,64,47,126,58,61]; let q=0,k=0,p=0; for(let i=0;i<s.length;i++){ let v=s.charCodeAt(i), w=-1; if(v>127){ v-=128; w=v&127; v=B[v>>7]; } q|=v<<k; k+=7; if(k>7){ u[p++]=q; q>>>=8; k-=8; } if(w>=0){ q|=w<<k; k+=7; if(k>7){ u[p++]=q; q>>>=8; k-=8; } } } return u.slice(0,p); }
+// give it exactly the deflated bytes: one byte too many and Chromium refuses the whole of it, with the words "Failed to fetch"
+export const inflate=async b=>{ const d=new DecompressionStream('deflate-raw'), w=d.writable.getWriter(); w.write(b).catch(()=>{}); w.close().catch(()=>{}); return new Uint8Array(await new Response(d.readable).arrayBuffer()); };

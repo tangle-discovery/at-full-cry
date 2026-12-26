@@ -1,0 +1,17 @@
+# PUBLISHED. Railway Age Gazette, Mechanical Edition, April 1915, p199; https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n44
+# Maximum-output runs, wide open throttle, Altoona plant. Row labels and values read by eye from the page image and agree with the OCR.
+# *_proj = nozzle with four internal projections; *_circ = plain circular nozzle (E6s 6.25 in, K4s and L1s 7 in).
+# The paired runs differ in speed and cut-off as well as nozzle, so they are not a like-for-like nozzle test.
+quantity,unit,E6s_proj,E6s_circ,K4s_proj,K4s_circ,L1s_proj,L1s_circ
+nozzle_area,in2,30.86,30.68,38.19,38.45,38.08,38.45
+speed,mph,46.9,47.0,47.3,37.8,28.3,29.3
+actual_cutoff,% stroke,52.0,46.0,60.3,46.4,60.8,51.1
+boiler_pressure_avg,psi gauge,204.9,184.8,201.3,202.2,204.7,204.4
+draft_smokebox,in water,15.1,8.3,18.8,5.7,14.9,8.6
+draft_ashpan,in water,0.4,0.41,0.71,0.51,0.6,0.64
+dry_coal_fired,lb/h,8271,6942,11813,5146,9312,6621
+dry_coal_per_grate,lb/ft2/h,148.3,124.4,170.6,74.3,133.0,94.6
+water_evaporated,lb/h,44628,35928,65400,39977,59508,46170
+equivalent_evaporation,lb/h from and at 212F,58641,46771,87414,51842,79675,58539
+superheat,degF,204.2,175.9,215.2,157.2,183.5,122.2
+indicated_horsepower,ihp,2304.8,1901.1,3183.9,2241.5,2835.5,2366.7

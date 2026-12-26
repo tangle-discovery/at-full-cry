@@ -1,0 +1,112 @@
+{
+ "Band round the spring": {
+  "learned": {
+   "at": "Dictionary p. 73, leaf n82, rule 42: springs with leaves working in band shall be renewed or properly repaired",
+   "is": "yes",
+   "of": "002bd70d6bf7"
+  }
+ },
+ "Binder bolts": {
+  "does": {
+   "at": "Engineering 1 Sept. 1916 p. 195, leaf n8: secured to the horns by 1 1/4 in. collar studs; ours is said",
+   "is": "yes",
+   "of": "02681651d42d"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "6059febced39"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "8bbf71e11fa4"
+  },
+  "size_from": {
+   "at": "plate XXII, leaf n17, fig. 97; the nuts are said to be assumed",
+   "is": "ours",
+   "of": "32f3f1cb8ea7"
+  }
+ },
+ "Bolts of the waist sheets": {
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "bd661674beec"
+  }
+ },
+ "Cross-ties between the frames": {
+  "surprise": {
+   "at": "No. 84 p. 9, leaf n210: impossible with the Stephenson gear, which filled the space between the frames",
+   "is": "yes",
+   "of": "d6a3fc940265"
+  },
+  "why": {
+   "at": "No. 84 p. 9, leaf n210: rigid cross bracing was impossible with the Stephenson gear, which filled the space between the frames",
+   "is": "yes",
+   "of": "38e304cc4e15"
+  }
+ },
+ "Driving spring": {
+  "fails": {
+   "at": "April 1915 p. 163, leaf n8: a driving spring about two years unsheltered; reset, oiled and graphited it gave 23.7 per cent more",
+   "is": "yes",
+   "of": "f1cd9ab12bd5"
+  },
+  "learned": {
+   "at": "Fowler p. 91, leaf n96: with a cracked leaf a nut or block on the frame catches the equaliser at an excessive jar",
+   "is": "yes",
+   "of": "06a72bffff42"
+  }
+ },
+ "Main frame": {
+  "fails": {
+   "at": "Sept. 1914 p. 485, leaf n36: J. S. Sullivan drills the end of cracks in the fillets at the head of the jaws, heats, drives the metal in, hammers it back; a dutchman when the crack goes through",
+   "is": "yes",
+   "of": "e7e14099b555"
+  },
+  "learned": {
+   "at": "March 1918 p. 145, leaf n20: Meadows shop, 30 December to 31 January, 20 engines with broken frames, more than ordinarily in a whole year",
+   "is": "yes",
+   "of": "6c5af5fcb902"
+  },
+  "made": {
+   "at": "No. 81 p. 5, leaf n90: cast frames come warped from the foundry, are heated and straightened under a large steam hammer",
+   "is": "yes",
+   "of": "f912ff1f99a2"
+  }
+ },
+ "Pedestal binder": {
+  "learned": {
+   "at": "March 1915 p. 146, leaf n35: E. Becker, master mechanic, C. & N. W., Escanaba, on keeping binder bolts tight",
+   "is": "yes",
+   "of": "78d0810bf617"
+  }
+ },
+ "Pivot of the equaliser": {
+  "fails": {
+   "at": "Fowler p. 107, leaf n112: defects rarely in the body, usually at the centre and ends, where slots weaken it",
+   "is": "yes",
+   "of": "a90a7817a6ba"
+  }
+ },
+ "Splice of the frame": {
+  "made": {
+   "at": "No. 82 p. 14, leaf n143, and No. 81 p. 21, leaf n106: taper 3/32 in to the foot, standard for all frame bolts; each bolt serves as a well-fitted dowel",
+   "is": "yes",
+   "of": "be50f5068471"
+  }
+ },
+ "Spring hanger": {
+  "fails": {
+   "at": "April 1916 p. 178, leaf n15: broken spring hangers have caused two deaths and six injuries, up to March 1",
+   "is": "yes",
+   "of": "dfe5532b5e0d"
+  },
+  "learned": {
+   "at": "Fowler p. 97, leaf n102: examine springs, hangers, equalisers for incipient cracks; p. 93, leaf n98: a broken hanger may be replaced with a chain",
+   "is": "yes",
+   "of": "bb55ec494fc6"
+  }
+ }
+}

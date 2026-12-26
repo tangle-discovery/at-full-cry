@@ -1,0 +1,1711 @@
+{
+ "Air for the train signal": {
+  "does": {
+   "at": "E-T book p. 25, leaf n28, and p. 26, leaf n29",
+   "is": "yes",
+   "of": "4cdfa411bab6"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "e45b82725b2f"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "85ac2da268e1"
+  },
+  "size_from": {
+   "at": "E-T book fig. 46, leaf n223: 3/8 pipe at both ends; the way says assumed",
+   "is": "yes",
+   "of": "864a4c0e1f2b"
+  },
+  "why": {
+   "at": "Dictionary p. 112, leaf n121, signal valve",
+   "is": "yes",
+   "of": "93c592c4ea75"
+  }
+ },
+ "Air hoses": {
+  "does": {
+   "at": "Dictionary p. 62, leaf n71, hose and coupling",
+   "is": "yes",
+   "of": "b1fa1a0e57d6"
+  },
+  "fails": {
+   "at": "Aug. 1917 p. 443, leaf n24: the greater portion due to pulling them apart; all companies have a rule against it",
+   "is": "yes",
+   "of": "2bcbf283dd04"
+  },
+  "learned": {
+   "at": "Aug. 1917 p. 443, leaf n24",
+   "is": "yes",
+   "of": "d375d7fe50d9"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "90a54a1d77b4"
+  },
+  "size_from": {
+   "at": "Handbook p. 386, leaf n409, points 5 and 6: 22 in lengths, inside not less than 1 3/8",
+   "is": "yes",
+   "of": "db790c88535e"
+  },
+  "surprise": {
+   "at": "Aug. 1917 p. 443, leaf n24",
+   "is": "yes",
+   "of": "e6f7ac4c4844"
+  }
+ },
+ "Air pump, air end": {
+  "does": {
+   "at": "Handbook p. 32, leaf n55: free air into the larger, forced into the smaller, then into the reservoir",
+   "is": "yes",
+   "of": "d765b1a5c230"
+  },
+  "fails": {
+   "at": "Sinclair p. 398, leaf n450, questions 8 and 9",
+   "is": "yes",
+   "of": "e858d5e1a5db"
+  },
+  "learned": {
+   "at": "Sinclair p. 399, leaf n451, question 12",
+   "is": "yes",
+   "of": "5ff601f6dbe1"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "7901e492747b"
+  },
+  "size_from": {
+   "at": "Handbook p. 31, leaf n54: 14 1/2 and 9 in; the rest says scaled",
+   "is": "yes",
+   "of": "ba1508232db6"
+  },
+  "surprise": {
+   "at": "Handbook p. 32, leaf n55",
+   "is": "yes",
+   "of": "eaa13f0b808a"
+  }
+ },
+ "Air pump, steam end": {
+  "does": {
+   "at": "Handbook p. 32, leaf n55: after doing its work it is delivered to the low-pressure cylinder",
+   "is": "yes",
+   "of": "c26916c038f0"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "1fea1ab33ed2"
+  },
+  "learned": {
+   "at": "Sinclair p. 346, leaf n398, and p. 396, leaf n448: slowly until 35 or 40 lbs., to cushion the pistons",
+   "is": "yes",
+   "of": "b1aa561df66c"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "8112390fcc5a"
+  },
+  "size_from": {
+   "at": "Handbook p. 31, leaf n54; Engineering p. 98, leaf n5, fig. 2, dotted; the rest says assumed and scaled",
+   "is": "yes",
+   "of": "744f1e365e0b"
+  },
+  "surprise": {
+   "at": "p. 574, leaf n581, fig. 1412: steam pistons and air pistons on common rods",
+   "is": "yes",
+   "of": "1e6604ff014e"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "eda520337bfc"
+  }
+ },
+ "Air to the cylinder cocks": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "c81707480cf8"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "840c5acc2692"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "8781d700890e"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Air to the governor": {
+  "does": {
+   "at": "Sinclair p. 400, leaf n452",
+   "is": "yes",
+   "of": "39be5edc85c5"
+  },
+  "fails": {
+   "at": "Sinclair p. 401, leaf n453, question 18: stoppage in the pipe",
+   "is": "yes",
+   "of": "bd21de7e0f9b"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "c9109aad980e"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Air to the sanders": {
+  "does": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "bc03bc7c377d"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "715eaf9a1532"
+  },
+  "learned": {
+   "at": "Fowler p. 168, leaf n173",
+   "is": "yes",
+   "of": "25e5250f51f3"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "5f4681097b40"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Angle cock": {
+  "does": {
+   "at": "as drawn here",
+   "is": "ours",
+   "of": "01fde5deed15"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "fd198a605cae"
+  },
+  "learned": {
+   "at": "Sinclair p. 360, leaf n412, questions 9 and 10; Catechism p. 133, leaf n134",
+   "is": "yes",
+   "of": "1fd53bb422f8"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "9096cfdb6749"
+  },
+  "size_from": {
+   "at": "scaled; how ours differs from the plan is said",
+   "is": "ours",
+   "of": "7f95992f03ea"
+  },
+  "surprise": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "3a7ae02a6efb"
+  }
+ },
+ "Bracket of the distributing valve": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "a6d0db0b290f"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "381648bee244"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "ada247afb705"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Brake cylinder of the rear truck": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "98fc64428ae9"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "713162ddcd27"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "de595cd6f3f8"
+  },
+  "size_from": {
+   "at": "borrowed, 12 x 10 in: leaf n480, fig. 1022; it says assumed",
+   "is": "ours",
+   "of": "8d3e9b6f2ad1"
+  },
+  "why": {
+   "at": "the sentence itself says: By our sum",
+   "is": "ours",
+   "of": "5bade62255fb"
+  }
+ },
+ "Brake hanger": {
+  "does": {
+   "at": "hanger: leaf n5, figs 193 and 195; the drag says ours",
+   "is": "ours",
+   "of": "7ef43603316f"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "7b4b5db98a4a"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "53177f2b8376"
+  },
+  "size_from": {
+   "at": "from our wheel; it says assumed",
+   "is": "ours",
+   "of": "531d48fa5c7f"
+  }
+ },
+ "Brake head": {
+  "does": {
+   "at": "the holding: Dictionary p. 25, leaf n34; the spring as we drew it",
+   "is": "ours",
+   "of": "6b70732a444b"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "6168f339ba6c"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "176e32022d7e"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Brake pipe": {
+  "does": {
+   "at": "Sinclair p. 359, leaf n411",
+   "is": "yes",
+   "of": "71445af4a8dd"
+  },
+  "fails": {
+   "at": "Sinclair p. 359, leaf n411: anything that reduces the train-pipe pressure applies the brake",
+   "is": "yes",
+   "of": "deaeec6cd958"
+  },
+  "learned": {
+   "at": "Dictionary p. 71, leaf n80, rule 14",
+   "is": "yes",
+   "of": "1beaa9896036"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "ce6386c47a86"
+  },
+  "size_from": {
+   "at": "Dictionary p. 663, leaf n670, fig. 1767: 1 1/4 train pipe",
+   "is": "yes",
+   "of": "c246e1218376"
+  },
+  "surprise": {
+   "at": "Sinclair p. 359, leaf n411",
+   "is": "yes",
+   "of": "07e197c2ec64"
+  },
+  "why": {
+   "at": "Catechism p. 133, leaf n134, question 71",
+   "is": "yes",
+   "of": "bb3bf7eff03b"
+  }
+ },
+ "Brake shaft": {
+  "does": {
+   "at": "p. 296, leaf n5, figs 193 and 197: both pistons act on the same shaft",
+   "is": "yes",
+   "of": "535ed7ad8c4a"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "4d9e28e617ed"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "e7e7e4b88bad"
+  },
+  "size_from": {
+   "at": "it says we take it and set so; the limit: Dictionary p. 1, leaf n10, 60 per cent with No. 6 ET",
+   "is": "ours",
+   "of": "6a0546c600b9"
+  }
+ },
+ "Brake shoe": {
+  "does": {
+   "at": "Sinclair p. 359, leaf n411: levers bring the shoes up against the wheels and supply braking power",
+   "is": "yes",
+   "of": "d386a6dba95c"
+  },
+  "fails": {
+   "at": "the sentence itself says: By our sum",
+   "is": "ours",
+   "of": "195103f62004"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "7f48f48047e8"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Curve from the 80",
+   "is": "ours",
+   "of": "95966a0c836f"
+  },
+  "surprise": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "d8f44e8f0f7a"
+  },
+  "why": {
+   "at": "March 1914 p. 137, leaf n26: efficiency in stops from 60 m.p.h. in the neighbourhood of 10 per cent; Pennsylvania Railroad tests of 1913",
+   "is": "yes",
+   "of": "a50c7f4db3b1"
+  }
+ },
+ "Cock and choke for the rear truck's brake": {
+  "does": {
+   "at": "E-T book p. 28, leaf n31, and p. 187, leaf n242",
+   "is": "yes",
+   "of": "3e96fd12082b"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "cac87bc55baa"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "ca50f9b6402e"
+  },
+  "size_from": {
+   "at": "leaf n580, fig. 1410: 1/2 in cock and choke fitting, figure not legible; the rest says assumed",
+   "is": "yes",
+   "of": "2d552576a157"
+  },
+  "why": {
+   "at": "E-T book p. 28, leaf n31: to prevent the release of the other locomotive brakes in case of burst hose",
+   "is": "yes",
+   "of": "37cfa0f40018"
+  }
+ },
+ "Cut-out cock": {
+  "does": {
+   "at": "Sinclair p. 360, leaf n412, question 8: how a brake is cut out",
+   "is": "yes",
+   "of": "e4dbb73e72d2"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "c5a45024d517"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "bdae707fcf4f"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "why": {
+   "at": "Catechism p. 133, leaf n134, question 70; Sinclair p. 360, leaf n412",
+   "is": "yes",
+   "of": "4694d1bd311e"
+  }
+ },
+ "Cut-out cock of the drivers' brake": {
+  "does": {
+   "at": "E-T book p. 28, leaf n31: one cock to cut out both driver-brake cylinders at once",
+   "is": "yes",
+   "of": "231237b5af34"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "42dd4a613db5"
+  },
+  "learned": {
+   "at": "E-T book fig. 1, leaf n21: position such as to prevent the handle being jarred into a closed position; leaf n22: drawn hanging; the rest is about ours",
+   "is": "yes",
+   "of": "bfc7a4a0792d"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "bdae707fcf4f"
+  },
+  "size_from": {
+   "at": "E-T book fig. 1, leaf n22: 3/4 cut-out cock before the branch; the rest says assumed",
+   "is": "yes",
+   "of": "750cda2de9f0"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "98d45c5b5f6c"
+  }
+ },
+ "Dead engine fixture": {
+  "does": {
+   "at": "E-T book p. 169, leaf n224, and p. 170, leaf n225",
+   "is": "yes",
+   "of": "d8427ec969d7"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "873d1e76c356"
+  },
+  "learned": {
+   "at": "E-T book p. 170, leaf n225",
+   "is": "yes",
+   "of": "3b5258db25e2"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "3b139501baa1"
+  },
+  "size_from": {
+   "at": "E-T book fig. 1, leaf n21: 3/8 pipe, cut-out cock, strainer and check; the rest says assumed",
+   "is": "yes",
+   "of": "55eef8787453"
+  },
+  "surprise": {
+   "at": "E-T book p. 169, leaf n224",
+   "is": "yes",
+   "of": "02d36d0ed092"
+  },
+  "why": {
+   "at": "E-T book p. 171, leaf n226",
+   "is": "yes",
+   "of": "4b40e98e215b"
+  }
+ },
+ "Dirt collector": {
+  "does": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "d2dd4bae0b73"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "a1db7a01a38d"
+  },
+  "learned": {
+   "at": "June 1915 p. 296, leaf n29",
+   "is": "yes",
+   "of": "b51e5d6ad0d3"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "35d366e38c96"
+  },
+  "size_from": {
+   "at": "it says scaled and assumed",
+   "is": "ours",
+   "of": "eda360bd5d94"
+  }
+ },
+ "Distributing valve": {
+  "does": {
+   "at": "E-T book p. 25, leaf n28, and p. 51, leaf n60",
+   "is": "yes",
+   "of": "d1ad959ba5fe"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "96a2f0886f8b"
+  },
+  "learned": {
+   "at": "June 1915 p. 296, leaf n29",
+   "is": "yes",
+   "of": "7b0fb82856b5"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "7d36bac44067"
+  },
+  "size_from": {
+   "at": "it says scaled and assumed; the E6: leaf n630, fig. 1605",
+   "is": "ours",
+   "of": "f9e581ce7e36"
+  },
+  "surprise": {
+   "at": "E-T book p. 20, leaf n19, point 4; Sinclair p. 359, leaf n411",
+   "is": "yes",
+   "of": "35aa1dda103e"
+  },
+  "why": {
+   "at": "E-T book p. 51, leaf n60: maintained regardless of almost any leakage",
+   "is": "yes",
+   "of": "a8a07288a350"
+  }
+ },
+ "Drain cock of the pump": {
+  "does": {
+   "at": "Sinclair p. 346, leaf n398: start with drain cocks wide open, close them after the water has drained away",
+   "is": "yes",
+   "of": "8c490b7e2cac"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "ff58789249b3"
+  },
+  "learned": {
+   "at": "Sinclair p. 398, leaf n450, question 10",
+   "is": "yes",
+   "of": "af00bc50a2ce"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "5c23c3b5448f"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "22b8c6677181"
+  }
+ },
+ "Drain cock of the reservoir": {
+  "does": {
+   "at": "Dictionary p. 101, leaf n110, reservoir drain cock",
+   "is": "yes",
+   "of": "67f64b9423a7"
+  },
+  "fails": {
+   "at": "Jan. 1915 p. 20, leaf n19: water in triple valve too often the cause of defective brakes",
+   "is": "yes",
+   "of": "921712cf42c9"
+  },
+  "learned": {
+   "at": "Oct. 1914 p. 508, leaf n7",
+   "is": "yes",
+   "of": "3b469817e9b3"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "b75985088da4"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Driver brake cylinder": {
+  "does": {
+   "at": "p. 296, leaf n5: pistons connected to levers on the same shaft",
+   "is": "yes",
+   "of": "0803efa23b2d"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "3402b66a76b9"
+  },
+  "learned": {
+   "at": "Dictionary p. 71, leaf n80, rule 12",
+   "is": "yes",
+   "of": "c4721f706dc8"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "ca9c8be20334"
+  },
+  "size_from": {
+   "at": "July 1914 p. 345, leaf n6: two 16 in. cylinders; the rest says assumed",
+   "is": "yes",
+   "of": "f948b9944a7b"
+  },
+  "surprise": {
+   "at": "p. 296, leaf n5: could not be placed side by side, one horizontally and the other vertically",
+   "is": "yes",
+   "of": "1fa09b378b45"
+  },
+  "why": {
+   "at": "p. 296, leaf n5; July 1914 p. 345, leaf n6: because of space limitations; the K4s says assumed",
+   "is": "yes",
+   "of": "b06087a3eed9"
+  }
+ },
+ "Governor of the pump": {
+  "does": {
+   "at": "Sinclair p. 400, leaf n452",
+   "is": "yes",
+   "of": "4f868173bb02"
+  },
+  "fails": {
+   "at": "Sinclair p. 401, leaf n453, question 18: drip pipe stopped up or frozen, very high pressure in winter",
+   "is": "yes",
+   "of": "101e9eddda1a"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "25b332fb9697"
+  },
+  "size_from": {
+   "at": "it says scaled, assumed and not drawn",
+   "is": "ours",
+   "of": "235b796459bc"
+  },
+  "surprise": {
+   "at": "Sinclair p. 400, leaf n452: an automatic arrangement",
+   "is": "yes",
+   "of": "a85438275e6c"
+  }
+ },
+ "Hangers of the reservoir": {
+  "does": {
+   "at": "leaf n630, sections A-A and B-B: tanks hung under the board on the E6; Dictionary p. 101, leaf n110",
+   "is": "yes",
+   "of": "fbc50274e1f5"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "65f1ea91d9a3"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "f0d449a3d584"
+  },
+  "size_from": {
+   "at": "as we read the photograph",
+   "is": "ours",
+   "of": "22b9683406b1"
+  },
+  "why": {
+   "at": "our count and our guess",
+   "is": "ours",
+   "of": "15ede5842902"
+  }
+ },
+ "Hose coupling": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "595b396208a0"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "cead35f39aa5"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "56739b6dfafa"
+  },
+  "size_from": {
+   "at": "it says scaled by us",
+   "is": "ours",
+   "of": "d04ccbbaab5f"
+  }
+ },
+ "Hose to the rear truck": {
+  "does": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "e36f93eaad5b"
+  },
+  "fails": {
+   "at": "E-T book p. 28, leaf n31, and p. 187, leaf n242",
+   "is": "yes",
+   "of": "87dd3480dcbe"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "b18ba74fc8bf"
+  },
+  "size_from": {
+   "at": "leaf n580, fig. 1410: 1 1/8 x 22 truck hose connection",
+   "is": "yes",
+   "of": "a8105969b70a"
+  }
+ },
+ "Jacket of the pump": {
+  "does": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "99faba017145"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "1b07788df2f2"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "ca1b50a5541c"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Key that holds the shoe": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "3de55c685400"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "dfd8f547fbbf"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "30e687e7e5b6"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Leather on the brake piston": {
+  "does": {
+   "at": "Dictionary p. 93, leaf n102; the lip says ours",
+   "is": "yes",
+   "of": "002f64fe69d4"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "01b47316e23a"
+  },
+  "learned": {
+   "at": "Jan. 1915 p. 20, leaf n19: fully 50 per cent of our defective brakes, packing leathers worn out",
+   "is": "yes",
+   "of": "93b98d5d5185"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "271757add8f6"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "4238d1ee4721"
+  },
+  "surprise": {
+   "at": "Dictionary p. 93, leaf n102: a ring of leather to make an air-tight joint",
+   "is": "yes",
+   "of": "d714392cac92"
+  }
+ },
+ "Levers that share the pull": {
+  "does": {
+   "at": "leaf n5, fig. 194: equalising levers at the hangers",
+   "is": "yes",
+   "of": "d5ccbca22d2f"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "c9ad2a0d9690"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "7ebd5facf61c"
+  },
+  "size_from": {
+   "at": "worked out by us",
+   "is": "ours",
+   "of": "8ee6aa342b34"
+  },
+  "surprise": {
+   "at": "March 1914 p. 140, leaf n29: uniform distribution of brake force on all wheels; ours has six shoes",
+   "is": "yes",
+   "of": "169d0f5b5d5d"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "8f7ecc853513"
+  }
+ },
+ "Main reservoir": {
+  "does": {
+   "at": "Sinclair p. 345, leaf n397",
+   "is": "yes",
+   "of": "19f0face5c45"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "1f4d3f4efdd5"
+  },
+  "learned": {
+   "at": "June 1915 p. 296, leaf n29",
+   "is": "yes",
+   "of": "40d0046daea3"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "130a8992635e"
+  },
+  "size_from": {
+   "at": "it says scaled and assumed; 22 1/2 by 84, 30,800: Handbook p. 94, leaf n117",
+   "is": "ours",
+   "of": "80017e8188cf"
+  },
+  "surprise": {
+   "at": "Sinclair p. 345, leaf n397: secondarily, to catch the moisture, dirt and oil",
+   "is": "yes",
+   "of": "e1cbf34da3d7"
+  },
+  "why": {
+   "at": "Handbook p. 95, leaf n118: not less than 40,000 for passenger; the sum says ours",
+   "is": "yes",
+   "of": "efa26e683a6a"
+  }
+ },
+ "Main valve of the pump": {
+  "does": {
+   "at": "p. 574, leaf n581, fig. 1412: ports to top and bottom of both cylinders; Sinclair p. 397, leaf n449: steam behind the large head forces it over",
+   "is": "yes",
+   "of": "ab12f7ca0ebb"
+  },
+  "fails": {
+   "at": "Sinclair p. 399, leaf n451, question 11, sixth cause",
+   "is": "yes",
+   "of": "9434cf93f357"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "0ca42d4ace1e"
+  },
+  "size_from": {
+   "at": "p. 574, leaf n581, fig. 1412: valve chest at the left; the note says scaled",
+   "is": "yes",
+   "of": "a4b2e359eaef"
+  }
+ },
+ "Middle of the pump": {
+  "does": {
+   "at": "p. 574, leaf n581, fig. 1412: two stuffing boxes on the rod, 53 to 55 and 86",
+   "is": "yes",
+   "of": "739073bb26e1"
+  },
+  "fails": {
+   "at": "Oct. 1914 p. 508, leaf n7: moisture hastened by steam leaks around the compressor, particularly from piston rod packing",
+   "is": "yes",
+   "of": "1132eb636048"
+  },
+  "learned": {
+   "at": "Oct. 1914 p. 508, leaf n7",
+   "is": "yes",
+   "of": "92fd1643eeb0"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "2f9d6ed06c75"
+  },
+  "size_from": {
+   "at": "p. 574, leaf n581, fig. 1412: the note says scaled",
+   "is": "yes",
+   "of": "a4b2e359eaef"
+  },
+  "surprise": {
+   "at": "p. 574, leaf n581, fig. 1412: steam cylinders over air cylinders",
+   "is": "yes",
+   "of": "5aed90595b30"
+  }
+ },
+ "Oil cups on the pump": {
+  "does": {
+   "at": "Sinclair p. 396, leaf n448: on the down stroke, through the little cup",
+   "is": "yes",
+   "of": "b70ae66da6a4"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "f6cdbbac24e0"
+  },
+  "learned": {
+   "at": "Sinclair p. 396, leaf n448: not through the air-suction valves",
+   "is": "yes",
+   "of": "c6d34d4728d3"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "9b3973e802fa"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "surprise": {
+   "at": "Sinclair p. 396, leaf n448: sparingly but continuously",
+   "is": "yes",
+   "of": "4e21cf72ce78"
+  }
+ },
+ "Pin and bracket of the hanger": {
+  "does": {
+   "at": "leaf n5, fig. 195: shoe and hanger on their pin",
+   "is": "yes",
+   "of": "59786f780bef"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "0260bfd46122"
+  },
+  "learned": {
+   "at": "p. 251, leaf n26: one of the western railroads, 350 in 21 months, 71 from brake beams, hanger pins",
+   "is": "yes",
+   "of": "09b16ee1e303"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "d7365b756cce"
+  },
+  "size_from": {
+   "at": "plate XXII, leaf n17, fig. 97: hole with total taper 1/2 in 9; the rest says scaled and assumed",
+   "is": "yes",
+   "of": "705b25b993d7"
+  },
+  "surprise": {
+   "at": "p. 251, leaf n26: loss of brake hanger pins the most frequent cause of dropped beams, 71 derailments",
+   "is": "yes",
+   "of": "8115ffdb3b7b"
+  }
+ },
+ "Pins of the push rods": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "d596d3258c79"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "b99f23381761"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "4ae1bd5a251e"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Pipe from the pump that cools the air": {
+  "does": {
+   "at": "June 1915 p. 296, leaf n29: radiating surface against moisture; cool sufficiently to precipitate the moisture",
+   "is": "yes",
+   "of": "7ea39e046492"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "3a6298219035"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "0eb5cfbe8135"
+  },
+  "size_from": {
+   "at": "p. 574, leaf n581, fig. 1412: air discharge 1 1/2 pipe; the rest says assumed",
+   "is": "yes",
+   "of": "6af88097b6c7"
+  },
+  "surprise": {
+   "at": "p. 573, leaf n580, fig. 1410: radiating pipe, not less than 25 ft, bent back on itself",
+   "is": "yes",
+   "of": "8bc341ffc1a9"
+  },
+  "why": {
+   "at": "June 1915 p. 296, leaf n29: from 18 to 40 ft of pipe, to drain into the main reservoir",
+   "is": "yes",
+   "of": "644e23b782e4"
+  }
+ },
+ "Pipe racks": {
+  "does": {
+   "at": "E-T book fig. 1, leaf n21: clamp all pipes so they cannot vibrate",
+   "is": "yes",
+   "of": "c4640936644c"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "873b6de6807d"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "e2e84952f825"
+  },
+  "size_from": {
+   "at": "places assumed, clearances measured on our solids",
+   "is": "ours",
+   "of": "e0e4fce36c10"
+  }
+ },
+ "Pipe to the brake cylinders": {
+  "does": {
+   "at": "E-T book p. 23, leaf n26: connects the distributing valve with the brake cylinders",
+   "is": "yes",
+   "of": "af1be751bca6"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "561f5971fe49"
+  },
+  "learned": {
+   "at": "Dictionary p. 71, leaf n80, rule 14",
+   "is": "yes",
+   "of": "d58f647f3adc"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "369cc3f6ed53"
+  },
+  "size_from": {
+   "at": "leaf n580, fig. 1410, and E-T book fig. 1, leaf n22: 3/4 and 1/2 in; the rest says assumed",
+   "is": "yes",
+   "of": "b1518badd360"
+  }
+ },
+ "Pipe to the brake valve": {
+  "does": {
+   "at": "E-T book p. 23, leaf n26: the brake pipe joins the brake valve",
+   "is": "yes",
+   "of": "65230b901f46"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "08fb2ea00bcc"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "87b47c1a201a"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Pipes between the reservoirs": {
+  "does": {
+   "at": "leaf n630, fig. 1605: pump, left tank, across, right tank, valves; leaf n580: radiating pipe",
+   "is": "yes",
+   "of": "ad659cf20e08"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "4bfd3921e935"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "52601a821d6a"
+  },
+  "size_from": {
+   "at": "p. 573, leaf n580, fig. 1410: 1 in main reservoir pipe; the rest says assumed",
+   "is": "yes",
+   "of": "86999c4fd213"
+  }
+ },
+ "Pipes of the distributing valve": {
+  "does": {
+   "at": "E-T book p. 28, leaf n31: five pipes",
+   "is": "yes",
+   "of": "8196bfdaeed7"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "c268773ae8f8"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "0d0e47ddc836"
+  },
+  "size_from": {
+   "at": "the sentence itself says: As we read",
+   "is": "ours",
+   "of": "c659c6a3a3fc"
+  }
+ },
+ "Pull rods of the brake": {
+  "does": {
+   "at": "leaf n5, figs 193 and 194: rods from hanger to hanger",
+   "is": "yes",
+   "of": "537b6b02e941"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "ea21d212432f"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "bd33c6a12a40"
+  },
+  "size_from": {
+   "at": "it says from our levers and assumed",
+   "is": "ours",
+   "of": "7145a3ddb12e"
+  },
+  "why": {
+   "at": "leaf n5: brake gear fitted to the L1s type; the second sentence is what we found",
+   "is": "yes",
+   "of": "9d5344eeeac8"
+  }
+ },
+ "Pump bracket": {
+  "does": {
+   "at": "Handbook p. 32, leaf n55: weight 1,500 lb; left side: Engineering 15 Sept. 1916 p. 256, leaf n17, photograph",
+   "is": "yes",
+   "of": "1337e8353ae3"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "ad785bc05d55"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "25f41e0c60a2"
+  },
+  "size_from": {
+   "at": "it says scaled and assumed",
+   "is": "ours",
+   "of": "bb94adc74d80"
+  },
+  "why": {
+   "at": "Engineering p. 98, leaf n5, fig. 2: C.L. of pump, no bracket",
+   "is": "yes",
+   "of": "58c1d44dff5b"
+  }
+ },
+ "Reversing gear of the pump": {
+  "does": {
+   "at": "Sinclair p. 397, leaf n449: the reversing plate catches the shoulder on the rod",
+   "is": "yes",
+   "of": "5988621597ec"
+  },
+  "fails": {
+   "at": "Sinclair p. 399, leaf n451, question 11, fourth cause",
+   "is": "yes",
+   "of": "52c3d6d568e8"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "cb24feb6d575"
+  },
+  "size_from": {
+   "at": "p. 574, leaf n581, fig. 1412: rod 21, plate 18; the note says scaled",
+   "is": "yes",
+   "of": "a4b2e359eaef"
+  },
+  "surprise": {
+   "at": "Handbook p. 31, leaf n54: hollow rod contains the reversing-valve rod that operates the reversing valve",
+   "is": "yes",
+   "of": "fa9707694486"
+  }
+ },
+ "Rivets of the reservoir": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "a09c840795ff"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "90eea1dc19f3"
+  },
+  "learned": {
+   "at": "Dictionary p. 71, leaf n80, rule 8: hammer tested not less than once each 18 months",
+   "is": "yes",
+   "of": "fe7405afd2ea"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "d478ab728d35"
+  },
+  "size_from": {
+   "at": "worked out by us",
+   "is": "ours",
+   "of": "3872d4ec079c"
+  }
+ },
+ "Safety valve of the engine's brake": {
+  "does": {
+   "at": "E-T book p. 99, leaf n142: adjusted for 68 pounds",
+   "is": "yes",
+   "of": "62479e5a50e1"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "f4aa68343494"
+  },
+  "made": {
+   "at": "the material is assumed; the setting: E-T book p. 99, leaf n142",
+   "is": "ours",
+   "of": "9866985dbed3"
+  },
+  "size_from": {
+   "at": "scaled by us on the print, fig. 1435, leaf n589",
+   "is": "ours",
+   "of": "6b4298ebe34d"
+  },
+  "why": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "e091ae6a4d7f"
+  }
+ },
+ "Seat of the brake cylinders": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "e5c849630753"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "0786cc7d1242"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "731bfeb40d2e"
+  },
+  "size_from": {
+   "at": "it says assumed, we compute, by hand sum; 68 lb: p. 99, leaf n142; Hess p. 7, leaf n16: steel castings in bending 7,000 to 10,000",
+   "is": "ours",
+   "of": "32769f1fba7f"
+  }
+ },
+ "Second head of the governor": {
+  "does": {
+   "at": "E-T book pp. 161 to 165, leaves n214 to n218",
+   "is": "yes",
+   "of": "4365212350ee"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "adccbfd1d666"
+  },
+  "made": {
+   "at": "E-T book p. 162, leaf n215: thin discs of brass; the rest says assumed",
+   "is": "yes",
+   "of": "a3153f6c812a"
+  },
+  "size_from": {
+   "at": "E-T book p. 161, leaf n214, and fig. 1, leaf n22: double top; the rest says assumed",
+   "is": "yes",
+   "of": "32a901b161d9"
+  },
+  "surprise": {
+   "at": "E-T book p. 161, leaf n214",
+   "is": "yes",
+   "of": "2c230d5b2e59"
+  },
+  "why": {
+   "at": "E-T book p. 166, leaf n219: moderate pressure regularly, less wear of the pump",
+   "is": "yes",
+   "of": "135a9bbbdc0d"
+  }
+ },
+ "Signal pipe": {
+  "does": {
+   "at": "Dictionary p. 112, leaf n121, signal valve and signal pipe cut-out cock",
+   "is": "yes",
+   "of": "c73c64b9a7e9"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "19b909b616ad"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "91efa15c654b"
+  },
+  "size_from": {
+   "at": "Dictionary p. 663, leaf n670, fig. 1767: 3/4 signal pipe",
+   "is": "yes",
+   "of": "e7181851acb3"
+  },
+  "surprise": {
+   "at": "June 1915 p. 296, leaf n29: trainmen make a reduction at the car discharge valve",
+   "is": "yes",
+   "of": "15ba0d7e4e72"
+  }
+ },
+ "Springs that pull the shoes off": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "4772f022f551"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "0252e207d10b"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "0dbaeb72e63f"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Steam and exhaust unions of the pump": {
+  "does": {
+   "at": "p. 574, leaf n581, fig. 1412: inlet at the small cylinder, exhaust at the large one",
+   "is": "yes",
+   "of": "b6643e7a745d"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "4fa5f4521455"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "fe54d152bb9f"
+  },
+  "size_from": {
+   "at": "p. 574, leaf n581, fig. 1412: steam inlet 1 1/4, exhaust 1 1/2 pipe",
+   "is": "yes",
+   "of": "56d176ab7670"
+  }
+ },
+ "Steam heat pipe": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "76c38bf90fb6"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "3fe3fe7fe7be"
+  },
+  "learned": {
+   "at": "Aug. 1914 pp. 409 and 410, leaves n16 and n17",
+   "is": "yes",
+   "of": "0ffb230ccbfe"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "ddffabe3255d"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "surprise": {
+   "at": "Aug. 1914 p. 410, leaf n17: steam heat pipes between engine and tender; Dictionary p. 663, leaf n670: steam pipe under the tender",
+   "is": "yes",
+   "of": "e7effecf24b4"
+  }
+ },
+ "Strainer of the pump": {
+  "does": {
+   "at": "p. 574, leaf n581, fig. 1412: AIR INLET above and below, with a mesh; the second sentence says ours",
+   "is": "yes",
+   "of": "0bc73a2ae593"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "26a1b55b6d59"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "a5f4c7305ce2"
+  },
+  "size_from": {
+   "at": "p. 574, leaf n581, fig. 1412: two air inlets, 2 in pipe; the note says scaled",
+   "is": "yes",
+   "of": "a4b2e359eaef"
+  }
+ },
+ "Strainer, check valve and choke": {
+  "does": {
+   "at": "E-T book p. 26, leaf n29",
+   "is": "yes",
+   "of": "69e0c9ac061a"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "f3acd44af918"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "bf98c959e9c2"
+  },
+  "size_from": {
+   "at": "fig. 46, leaf n223; June 1915 p. 296, leaf n29: choke increased on some roads from 3/32 to 1/8",
+   "is": "yes",
+   "of": "20083984af2d"
+  },
+  "surprise": {
+   "at": "fig. 46, leaf n223: pulled curled hair between two discs, p. 170, leaf n225",
+   "is": "yes",
+   "of": "41e0c68a7c79"
+  },
+  "why": {
+   "at": "E-T book p. 26, leaf n29: choke to reduce the rapidity of supply so that a car valve can lower the pressure and blow the whistle",
+   "is": "yes",
+   "of": "bd4d91affce3"
+  }
+ },
+ "Straps under the brake rods": {
+  "does": {
+   "at": "leaf n5, figs 193 and 194: straps under the rods; Dictionary p. 26, leaf n35: prevent it from falling on the track",
+   "is": "yes",
+   "of": "41a3161b577c"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "601c1f45298e"
+  },
+  "learned": {
+   "at": "March 1914 p. 140, leaf n29, point (a)",
+   "is": "yes",
+   "of": "c08b4a244558"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "486c8d82e0b5"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  },
+  "surprise": {
+   "at": "Dictionary p. 26, leaf n35, brake safety strap: intended to catch and hold",
+   "is": "yes",
+   "of": "4b805ee6ca62"
+  }
+ },
+ "Third pipe to the tender": {
+  "does": {
+   "at": "E-T book p. 23, leaf n26",
+   "is": "yes",
+   "of": "456fc7a53b40"
+  },
+  "fails": {
+   "at": "E-T book p. 28, leaf n31",
+   "is": "yes",
+   "of": "56029ab4bac4"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "cd9d4653bfc9"
+  },
+  "size_from": {
+   "at": "leaf n670: 3/4 pipe for ET equipment; leaf n580: 3/4 cock and choke; the rest says assumed",
+   "is": "yes",
+   "of": "4c7d15a37058"
+  },
+  "surprise": {
+   "at": "E-T book p. 20, leaf n19: independent valve for the locomotive brakes; p. 23, leaf n26: tender cylinder on the same pipe",
+   "is": "yes",
+   "of": "c3b40c99a122"
+  },
+  "why": {
+   "at": "Dictionary p. 663, leaf n670; the rest says ours",
+   "is": "yes",
+   "of": "e4e4160fa6ed"
+  }
+ },
+ "Turnbuckle in the brake rod": {
+  "does": {
+   "at": "the sentence itself says: As we drew it",
+   "is": "ours",
+   "of": "e177ddd842e5"
+  },
+  "fails": {
+   "at": "the sentence itself says: Our reasoning",
+   "is": "ours",
+   "of": "43a134ee87fd"
+  },
+  "learned": {
+   "at": "Aug. 1914 p. 410, leaf n17, with p. 409: the man underneath notes the piston travel; practice at some division points of the Pennsylvania",
+   "is": "yes",
+   "of": "31bbb0913f2c"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "f4dc167815d4"
+  },
+  "size_from": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "1ebc7fd951dc"
+  }
+ },
+ "Two small pipes to the governor": {
+  "does": {
+   "at": "E-T book p. 165, leaf n218",
+   "is": "yes",
+   "of": "46cdceb1ca4a"
+  },
+  "fails": {
+   "at": "E-T book p. 188, leaf n243: will not permit the pump to work when the pressure is as high as 45 pounds",
+   "is": "yes",
+   "of": "8658263d3cc4"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "d86736684aad"
+  },
+  "size_from": {
+   "at": "E-T book fig. 1, leaf n22: 1/4 iron pipe or copper pipe 3/8 O.D.",
+   "is": "yes",
+   "of": "a2cea35dc010"
+  }
+ },
+ "Valves of the air end": {
+  "does": {
+   "at": "p. 574, leaf n581, fig. 1412: eight valves; lift of all air valves 3/32; Handbook p. 32, leaf n55",
+   "is": "yes",
+   "of": "9f1fdf808c2c"
+  },
+  "fails": {
+   "at": "Sinclair p. 399, leaf n451, questions 12 and 13",
+   "is": "yes",
+   "of": "b0f63c3c0e8c"
+  },
+  "made": {
+   "at": "the sentence itself says: Assumed",
+   "is": "ours",
+   "of": "703274329779"
+  },
+  "size_from": {
+   "at": "p. 574, leaf n581, fig. 1412: the section; the note says scaled",
+   "is": "yes",
+   "of": "a4b2e359eaef"
+  },
+  "surprise": {
+   "at": "Sinclair p. 397, leaf n449: the air raises and shuts them",
+   "is": "yes",
+   "of": "cb19b7010c72"
+  }
+ }
+}

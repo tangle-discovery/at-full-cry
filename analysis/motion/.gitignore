@@ -1,0 +1,4 @@
+py/
+tet/
+out/*.log
+out/list

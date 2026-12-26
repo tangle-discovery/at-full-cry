@@ -1,0 +1,16 @@
+# PUBLISHED. PRR Bulletin 30, L1s No. 1165, brick arch tests, September 1916, all full throttle. Tables II-VII pp 31-36; https://archive.org/details/locomotivetestin00penn_1/page/n438 to /n443
+# Individual runs, not curves. Coal 13,088 Btu/lb dry, 14.08 % ash: poorer than the coal of Bulletins 27 and 28. The K4s has the same boiler and cylinder bore. Dimensions of this engine as measured by the plant: L1s_1165_dimensions.json
+# Test 5015 lost pressure to 178 lb: beyond what the boiler could hold without the arch.
+# dry_coal_lb_ihp_h is after the plant deducted coal for steam lost (safety valves, blower), so it is below dry_coal_lb_h / ihp by up to 12 % on light runs.
+test,brick_arch,rpm,mph,cutoff_pct,boiler_psig,draft_front_diaphragm_inH2O,draft_back_diaphragm_inH2O,draft_firebox_inH2O,draft_ashpan_inH2O,smokebox_temp_F,firebox_temp_F,dry_coal_lb_h,dry_coal_lb_ft2_h,water_lb_h,equiv_evap_lb_h,equiv_evap_lb_per_lb_coal,boiler_eff_pct,branch_pipe_psig,superheat_F,steam_to_engines_lb_h,ihp,dry_coal_lb_ihp_h,steam_lb_ihp_h,drawbar_pull_lb,dhp,machine_eff_pct,loco_thermal_eff_pct
+5006,with,80,14.5,30.0,204.6,2.2,1.5,0.5,0.17,456,2363,2179,31.0,19493,24922,11.4,84.8,200.8,132.5,17513,925.5,2.11,18.93,21602,833.7,90.0,8.3
+5007,with,80,14.5,47.0,205.2,4.9,3.4,1.9,0.28,470,2445,3391,48.3,29661,38360,11.3,83.9,197.8,165.2,27861,1486.1,2.14,18.74,35907,1385.7,93.2,8.5
+5008,with,120,21.7,47.2,205.3,7.5,5.2,2.3,0.58,523,2530,4309,61.3,35138,45715,10.6,78.7,194.3,183.5,34976,1918.3,2.25,18.23,31004,1795.2,93.6,8.1
+5009,with,120,21.7,58.3,204.6,10.9,7.4,2.9,0.67,556,2610,5999,85.4,46370,60981,10.2,75.4,189.4,209.3,46260,2364.4,2.53,19.56,39362,2279.0,96.4,7.4
+5010,with,160,28.9,63.5,204.3,16.6,11.0,3.4,1.00,609,2820,9332,132.8,58227,76820,8.2,61.0,180.1,221.2,58163,2790.3,3.34,20.84,34284,2646.4,94.8,5.5
+5017,without,80,14.4,29.6,205.2,2.1,1.5,0.6,0.15,426,2050,2304,32.8,18991,24535,10.7,79.0,200.8,155.5,16931,937.6,2.19,18.06,20936,803.0,85.6,7.6
+5012,without,80,14.5,47.9,205.0,4.9,3.3,1.1,0.48,462,2390,3758,53.5,30150,39102,10.4,77.1,197.1,172.7,27360,1491.1,2.29,18.35,36120,1393.9,93.5,7.9
+5013,without,120,21.7,47.3,205.4,7.2,4.8,1.4,0.59,502,2490,4922,70.0,36676,47728,9.7,71.9,195.0,178.6,34516,1866.4,2.48,18.50,30193,1748.0,93.7,7.3
+5014,without,120,21.7,57.6,204.4,10.5,6.7,2.0,0.76,525,2500,7175,102.1,47570,62733,8.7,64.8,186.1,212.0,45598,2333.0,2.95,19.55,37586,2175.8,93.4,6.2
+5016,without,160,28.9,60.1,202.5,12.3,7.8,2.6,0.93,529,2610,8624,122.7,50395,66795,7.8,57.5,181.7,227.2,49701,2602.8,3.27,19.10,32218,2486.6,95.5,5.7
+5015,without,160,28.9,64.2,185.0,13.9,5.1,3.2,0.76,528,2320,13018,185.3,53898,71142,5.5,40.6,160.3,226.9,53898,2551.1,5.10,21.13,31070,2398.0,94.0,3.6

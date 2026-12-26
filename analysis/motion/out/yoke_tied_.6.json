@@ -1,0 +1,173 @@
+{
+ "body": "yoke",
+ "points": 126709,
+ "tets": 507945,
+ "dof": 2508336,
+ "volume": 2879.0,
+ "cases": {
+  "right guide pressing up": {
+   "zones": {
+    "arm, outer part": {
+     "pull": 17304,
+     "at": [
+      125.5,
+      -39.0,
+      59.9
+     ],
+     "pull_beyond": 12201,
+     "squeeze": -20717,
+     "squeeze_at": [
+      125.5,
+      -38.9,
+      61.6
+     ],
+     "mises": 18268
+    },
+    "arm at the foot": {
+     "pull": 40786,
+     "at": [
+      123.5,
+      -25.3,
+      51.4
+     ],
+     "pull_beyond": 10689,
+     "squeeze": -17154,
+     "squeeze_at": [
+      123.5,
+      -25.5,
+      51.5
+     ],
+     "mises": 30925
+    },
+    "foot": {
+     "pull": 321717,
+     "at": [
+      125.9,
+      -24.0,
+      51.9
+     ],
+     "pull_beyond": 13338,
+     "squeeze": -64414,
+     "squeeze_at": [
+      125.1,
+      -24.0,
+      51.9
+     ],
+     "mises": 230005
+    },
+    "between the frames": {
+     "pull": 92483,
+     "at": [
+      125.0,
+      0.0,
+      51.5
+     ],
+     "pull_beyond": 10642,
+     "squeeze": -25647,
+     "squeeze_at": [
+      126.0,
+      -5.4,
+      64.8
+     ],
+     "mises": 62275
+    }
+   },
+   "moves_in": 0.0192,
+   "soft_spring_lb": [
+    0,
+    1,
+    2
+   ],
+   "rests": {
+    "foot bolts x": 24,
+    "foot bolts y": 2412,
+    "foot bolts z": -16775,
+    "bolts of the cross casting x": -24,
+    "bolts of the cross casting y": -2412,
+    "bolts of the cross casting z": 4310
+   }
+  },
+  "both guides, .7 of it each": {
+   "zones": {
+    "arm, outer part": {
+     "pull": 12139,
+     "at": [
+      125.5,
+      -39.0,
+      59.9
+     ],
+     "pull_beyond": 10002,
+     "squeeze": -14477,
+     "squeeze_at": [
+      125.5,
+      -38.9,
+      61.6
+     ],
+     "mises": 13052
+    },
+    "arm at the foot": {
+     "pull": 34449,
+     "at": [
+      123.5,
+      25.3,
+      51.4
+     ],
+     "pull_beyond": 8496,
+     "squeeze": -12651,
+     "squeeze_at": [
+      123.5,
+      -25.5,
+      51.5
+     ],
+     "mises": 26609
+    },
+    "foot": {
+     "pull": 220195,
+     "at": [
+      125.9,
+      -24.0,
+      51.9
+     ],
+     "pull_beyond": 11313,
+     "squeeze": -106124,
+     "squeeze_at": [
+      125.0,
+      24.0,
+      52.0
+     ],
+     "mises": 155348
+    },
+    "between the frames": {
+     "pull": 132741,
+     "at": [
+      125.0,
+      0.0,
+      51.5
+     ],
+     "pull_beyond": 8586,
+     "squeeze": -27292,
+     "squeeze_at": [
+      126.0,
+      -5.4,
+      64.8
+     ],
+     "mises": 89357
+    }
+   },
+   "moves_in": 0.0131,
+   "soft_spring_lb": [
+    0,
+    0,
+    3
+   ],
+   "rests": {
+    "foot bolts x": 24,
+    "foot bolts y": 7,
+    "foot bolts z": -23490,
+    "bolts of the cross casting x": -23,
+    "bolts of the cross casting y": -7,
+    "bolts of the cross casting z": 6039
+   }
+  }
+ }
+}

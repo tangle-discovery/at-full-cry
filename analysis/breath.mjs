@@ -1,0 +1,30 @@
+// One turn of the wheels as the fire feels it. The live model feeds the fire an averaged blast; this one keeps every beat.
+// Three gas volumes in line: smokebox, tubes (inertia), firebox. Air comes in through ashpan and bed. The jet pulls on the smokebox with the blast computed at each crank angle.
+// node analysis/breath.mjs [mph cutoff] -> analysis/breath.json
+// Mended 24 December 2026 for analysis/even_beat: (0) 25 turns before the measured one, not 7: at 80 mph the steam was still 11 % too high. (1) the steam in the stack is the steam that left the nozzle, angle by angle; it was guessed from the jet and lost 29 % at 5 mph. (2) ashpan resistance goes as flow squared and the bed as flow to the 1.8, each on its own. (3) the stack column is steam and gas together, its full length. (4) the jet blows into the smokebox pressure of that moment, not into a fixed 10 in of vacuum.
+import {Engine,rpmOf} from '../physics/engine.mjs'; import {geometry,steady,losses} from '../physics/boiler.mjs'; import {K4S,CAL} from '../physics/params.mjs'; import * as S from '../physics/steam.mjs'; import {writeFileSync} from 'fs';
+const inch=.0254, g=1.33, Rg=288;
+export const V={ smoke:Math.PI/4*(78*inch)**2*(82*inch)*.80, fire:8.6 }; // m3. smokebox: inside length and diameter scaled from the July 1914 print, a fifth taken by pipes; firebox and combustion space: grate area x mean height, scaled. Both +-15 %, assumed.
+// what leaves the nozzle over one turn: steam kg/s, jet impulse N, pressure at the foot of the nozzle Pa. pOut: smokebox pressure, one number or one for each step of the turn
+export function trace(e,rpm,sup,{pOut=S.ATM-2500,revs=25,N=1440}={}){ const om=rpm*2*Math.PI/60, dt=2*Math.PI/om/N; const at=Array.isArray(pOut)?k=>pOut[k%N]:()=>pOut; for(let k=0;k<(revs-1)*N;k++) e.step(dt,om,sup,at(k)); e.zero();
+  const ms=[],J=[],pe=[],th=[]; let HT=0,H=0; for(let k=0;k<N;k++){ const x=e.e,h=x.U/x.m+x.p*x.v,T=x.T,p=x.p; e.step(dt,om,sup,at(k)); ms.push(e.md); J.push(e.J); pe.push(p); th.push(e.th); HT+=e.md*T; H+=e.md*h; } const m=a=>a.reduce((s,v)=>s+v,0)/N;
+  return {N,rpm,dt,ms,J,pe,th,Ms:m(ms),Jm:m(J),pem:m(pe),Tex:HT/N/m(ms),hex:H/N/m(ms),ihp:e.W/(N*dt)/745.7,boil:e.mBoil/(N*dt)}; }
+// resistances taken from the steady boiler at the same steam: dp = k m^2, bed k m^1.8
+export function resist(P,C,b,Ms,Tex){ const X=geometry(P), r=b.r, Lo=losses(C,X,r,b.ma), m0=r.mg, At=X.At+X.Af, Rm=(Ms*461.5+m0*Rg)/(Ms+m0), T=(Ms*2000*Tex+m0*1080*r.Tsb)/(Ms*2000+m0*1080), rhoC=S.ATM/(Rm*T), d=1-C.diffEff*.5*(1-(X.Ac/X.Ae)**2);
+  return {m0,Lo,coal:r.burn*.93,kF:Lo.front/m0**2,kT:Lo.tube/m0**2,kA:Lo.ash/b.ma**2,kB:Lo.grate/b.ma**1.8,In:X.L/At,Vt:X.L*At,Tg:r.Tg,Tsb:r.Tsb,a:C.jetEff/X.Ac,kS:d/(rhoC*X.Ac**2),Is:P.stackLen*inch/X.Ac}; }
+// gas path driven by a trace. vs, vf: smokebox and firebox volume; cells>1 gives the tubes their own spring (sound takes time to pass them)
+export function path(t,k,{vs=1,vf=1,cells=1,h0=1.5e-4,turns=0,inert=1,stack=1}={}){ const sub=Math.max(1,Math.ceil(t.dt/h0)),h=t.dt/sub, n=cells, Cs=V.smoke*vs/(g*Rg*k.Tsb), Cf=V.fire*vf/(g*Rg*k.Tg), Ct=n>1?k.Vt/n/(g*Rg*(k.Tg+k.Tsb)/2):0, Li=k.In*inert/n, Is=k.Is*stack, R=(k.kF+k.kT)/n;
+  const T=turns||Math.max(3,Math.ceil(2.5/(t.dt*t.N))); let ps=-k.Lo.total, pf=-(k.Lo.ash+k.Lo.grate), q=k.m0+t.ms[0], air=k.m0-k.coal; const m=new Float64Array(n).fill(k.m0), p=new Float64Array(n); for(let j=0;j<n-1;j++) p[j]=pf+(ps-pf)*(j+1)/n;
+  const o={ps:[],pf:[],mst:[],mt:[],mg:[],air:[]}; let mg=0;
+  for(let c=0;c<T;c++) for(let i=0;i<t.N;i++){ const J=t.J[i], ms=t.ms[i]; for(let z=0;z<sub;z++){
+      q+=h/Is*(ps+k.a*J-k.kS*q*Math.abs(q)); for(let j=0;j<n;j++){ const up=j?p[j-1]:pf, dn=j<n-1?p[j]:ps; m[j]+=h/Li*(up-dn-R*m[j]*Math.abs(m[j])); }
+      const D=Math.abs(pf), s=pf<0?1:-1; let x=Math.max(1e-6,Math.abs(air)); for(let w=0;w<6;w++){ const f=k.kA*x*x+k.kB*x**1.8-D, d=2*k.kA*x+1.8*k.kB*x**.8; const y=Math.max(x*.2,x-f/d); if(Math.abs(y-x)<1e-7*x){ x=y; break; } x=y; } air=s*x; mg=air+k.coal;
+      ps+=h*(m[n-1]-(q-ms))/Cs; pf+=h*(mg-m[0])/Cf; for(let j=0;j<n-1;j++) p[j]+=h*(m[j]-m[j+1])/Ct; }
+    if(c==T-1){ o.ps.push(ps); o.pf.push(pf); o.mst.push(q-ms); o.mt.push(m[0]); o.mg.push(mg); o.air.push(air); } }
+  return o; }
+export const stat=(a,s=1)=>{ let m=0,l=1e99,u=-1e99; for(const v of a){ m+=v*s; l=Math.min(l,v*s); u=Math.max(u,v*s); } m/=a.length; let q=0; for(const v of a) q+=(v*s-m)**2; return {mean:m,lo:l,hi:u,swing:(u-l)/m*100,rms:Math.sqrt(q/a.length)/m*100}; };
+export function breath(mph=47.3,cut=45,vs=1,vf=1){ const C=CAL,P=K4S,pB=(203+14.4)*S.psi,e=new Engine(P,C); e.setCutoff(cut); const rpm=rpmOf(mph,P.driver), sup={p:pB,T:S.Tsat(pB)+95,K:C.kPipe+C.kChest,open:1}, w=-1/249.09; let t=trace(e,rpm,sup),b,k,o; for(let i=0;i<3;i++){ if(i) t=trace(e,rpm,sup,{revs:5,pOut:o.ps.map(x=>S.ATM+x)}); b=steady(P,C,{J:t.Jm,ms:t.Ms,Tex:t.Tex,pB}); k=resist(P,C,b,t.Ms,t.Tex); o=path(t,k,{vs,vf}); }
+  const r=(a,s)=>{const v=stat(a,s); return {mean:+v.mean.toFixed(3),lo:+v.lo.toFixed(3),hi:+v.hi.toFixed(3),swing:+v.swing.toFixed(1)};}, out=[]; for(let i=0;i<t.N;i+=4) out.push([i/t.N*360,t.J[i],o.ps[i]*w,o.pf[i]*w,o.mst[i],o.mt[i],o.mg[i]]);
+  return {mph,cut,rpm,beatHz:rpm/15,steadyDraft:b.draft,blast:r(t.J),smokebox:r(o.ps,w),firebox:r(o.pf,w),stackFlow:r(o.mst),tubeFlow:r(o.mt),airIn:r(o.mg),steamIn:+t.boil.toFixed(3),steamOut:+t.Ms.toFixed(3),out}; }
+if(process.argv[1]?.endsWith('breath.mjs')){ const show=r=>console.log(`${r.mph} mph ${r.cut}% ${r.beatHz.toFixed(1)} beats/s steady ${r.steadyDraft.toFixed(1)} | swing % blast ${r.blast.swing} smokebox ${r.smokebox.swing} (${r.smokebox.lo}-${r.smokebox.hi} in) tubes ${r.tubeFlow.swing} firebox ${r.firebox.swing} air ${r.airIn.swing} | gas in ${r.airIn.mean} out ${r.stackFlow.mean} steam ${r.steamIn} ${r.steamOut}`);
+  for(const [m,c] of [[5,75],[10,70],[20,60],[47.3,45],[80,25]]) show(breath(m,c)); console.log('volumes +-15 %'); show(breath(47.3,45,1.15,1.15)); show(breath(47.3,45,.85,.85)); writeFileSync(new URL('breath.json',import.meta.url).pathname,JSON.stringify([breath(47.3,45),breath(10,70)])); }

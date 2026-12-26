@@ -1,0 +1,2684 @@
+{
+ "_note": "Every number: value, unit, tag, script, inputs. error_pct is ours against the published figure. Rebuild: python analysis/collect.py",
+ "results": [
+  {
+   "id": "piston.load_back_face",
+   "value": 114113.444403128,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "205 psi, 27 in bore, 4.5 in rod",
+   "note": "The published 114,000 lb is the back face, rod area taken off; the front face carries more.",
+   "published": 114000.0,
+   "script": "analysis/rods.py",
+   "error_pct": 0.1
+  },
+  {
+   "id": "piston.load_front_face",
+   "value": 115401.49739109981,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "tail rod 3.75 in",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.shank_stress_front",
+   "value": 10577.982998436448,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "7.75 x 3.625 I, web 7/16, R 1/2",
+   "note": "smallest section",
+   "published": 10500,
+   "script": "analysis/rods.py",
+   "error_pct": 0.74
+  },
+  {
+   "id": "main_rod.shank_stress_back",
+   "value": 9055.091771731855,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "piston_rod.shank_stress",
+   "value": 10367.807721414896,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "4.5 od, 2.5 bore",
+   "note": "",
+   "published": 10400,
+   "script": "analysis/rods.py",
+   "error_pct": -0.31
+  },
+  {
+   "id": "main_pin.bearing_pressure",
+   "value": 1781.25,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "8 x 8 in",
+   "note": "",
+   "published": 1780,
+   "script": "analysis/rods.py",
+   "error_pct": 0.07
+  },
+  {
+   "id": "crosshead_pin.bearing_pressure",
+   "value": 3768.595041322314,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "5.5 x 5.5 in",
+   "note": "",
+   "published": 3700,
+   "script": "analysis/rods.py",
+   "error_pct": 1.85
+  },
+  {
+   "id": "knuckle_pin.bearing_pressure",
+   "value": 5700.0,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "7 x 2 in, 70 % of piston load",
+   "note": "",
+   "published": 5710,
+   "script": "analysis/rods.py",
+   "error_pct": -0.18
+  },
+  {
+   "id": "coupled_pin.bearing_pressure",
+   "value": 1333.3333333333333,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "6 x 4.75 in, one third of piston load",
+   "note": "",
+   "published": 1330,
+   "script": "analysis/rods.py",
+   "error_pct": 0.25
+  },
+  {
+   "id": "main_pin_side.bearing_pressure",
+   "value": 1407.4074074074074,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "9 x 6 in, two thirds of piston load",
+   "note": "",
+   "published": 1400,
+   "script": "analysis/rods.py",
+   "error_pct": 0.53
+  },
+  {
+   "id": "side_rod.shank_stress",
+   "value": 10601.689964117542,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "7 x 3.5 I, flange 3/4, web 3/8",
+   "note": "",
+   "published": 10600,
+   "script": "analysis/rods.py",
+   "error_pct": 0.02
+  },
+  {
+   "id": "side_rod.eye_bending_prr_method",
+   "value": 31666.666666666668,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "P*D/16/Z, mean dia 9.5, section 4 x 1.5",
+   "note": "Reproduces the PRR 31,700: a curved bar with no bushing. RAG May 1915 p209 letter says the method is wrong; rods_fe.py settles it.",
+   "published": 31700,
+   "script": "analysis/rods.py",
+   "error_pct": -0.11
+  },
+  {
+   "id": "side_rod.eye_tension",
+   "value": 6666.666666666667,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "gross section 2 x 1.5 x 4 in",
+   "note": "MISS. The published 9,400 needs 8.5 in2; the oil hole at the top of the eye would have to take out 3.5 in2. Not explained.",
+   "published": 9400,
+   "script": "analysis/rods.py",
+   "error_pct": -29.08
+  },
+  {
+   "id": "main_rod.whip_70mph",
+   "value": 4357.6960001181415,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "30.80 rad/s",
+   "note": "at 72 in from the wrist pin",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.whip_70mph",
+   "value": 3802.0714965105667,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "83 in back span",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.combined_static_plus_whip_70mph",
+   "value": 13994.764480545151,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "conservative: full piston load at the instant of greatest whip",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.combined_70mph",
+   "value": 14403.76146062811,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "conservative, as above",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "recip.inertia_force_70mph",
+   "value": 52469.349080956956,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "1,376 lb a side, front dead centre",
+   "note": "what the rod must hold with the throttle shut",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.whip_90mph",
+   "value": 7203.538285909595,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "39.60 rad/s",
+   "note": "at 72 in from the wrist pin",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.whip_90mph",
+   "value": 6285.05696361951,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "83 in back span",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.combined_static_plus_whip_90mph",
+   "value": 16840.606766336605,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "conservative: full piston load at the instant of greatest whip",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.combined_90mph",
+   "value": 16886.74692773705,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "conservative, as above",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "recip.inertia_force_90mph",
+   "value": 86735.04643994929,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "1,376 lb a side, front dead centre",
+   "note": "what the rod must hold with the throttle shut",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.whip_100mph",
+   "value": 8893.257143098257,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "44.00 rad/s",
+   "note": "at 72 in from the wrist pin",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.whip_100mph",
+   "value": 7759.329584715443,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "83 in back span",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.combined_static_plus_whip_100mph",
+   "value": 18530.325623525267,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "conservative: full piston load at the instant of greatest whip",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.combined_100mph",
+   "value": 18361.019548832985,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "conservative, as above",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "recip.inertia_force_100mph",
+   "value": 107080.30424685095,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "1,376 lb a side, front dead centre",
+   "note": "what the rod must hold with the throttle shut",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "recip.speed_inertia_equals_design_load",
+   "value": 103.18049984564855,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.speed_to_elastic_limit",
+   "value": 213.03988824654897,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "elastic limit 50,000 psi (published, p111)",
+   "note": "on combined stress",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.speed_to_elastic_limit",
+   "value": 225.33398492835698,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.buckling_strong",
+   "value": 17.234883890221713,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "",
+   "note": "Euler, pinned, in the plane of motion",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.buckling_weak_pinned",
+   "value": 1.5324300833251017,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "",
+   "note": "sideways, brasses slack: the thin margin",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "main_rod.buckling_weak_fixed",
+   "value": 6.129720333300407,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "",
+   "note": "sideways, brasses snug on long pins",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "side_rod.buckling_weak_pinned",
+   "value": 2.851221955136049,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods.py"
+  },
+  {
+   "id": "recip.weight_per_side",
+   "value": 1376.0,
+   "unit": "lb",
+   "tag": "published",
+   "inputs": "Table VI: 520+480+11+365",
+   "note": "",
+   "published": 1376,
+   "script": "analysis/hammer.py",
+   "error_pct": 0.0
+  },
+  {
+   "id": "wheel.static_load",
+   "value": 33638.333333333336,
+   "unit": "lb",
+   "tag": "published",
+   "inputs": "200,000/6",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.overbalance_per_wheel",
+   "value": 275.2,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "60 % of 1,376 over three wheels",
+   "note": "equal split assumed; the print says 60 % only",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_50mph",
+   "value": 4829.845890854465,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "210 rpm",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_60mph",
+   "value": 6954.978082830427,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "252 rpm",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_70mph",
+   "value": 9466.49794607475,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "294 rpm",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_80mph",
+   "value": 12364.40548058743,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "336 rpm",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_90mph",
+   "value": 15648.700686368473,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "378 rpm",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_100mph",
+   "value": 19319.38356341786,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "420 rpm",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_pct_70mph",
+   "value": 28.14199458774637,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "",
+   "note": "PRR limit is 30 % (RAG July 1914 p343, Mar 1915 p110). A limit, not a measurement.",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.lift_speed",
+   "value": 131.95340528692788,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "augment equals static load, wheel and rail rigid",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.speed_at_30pct",
+   "value": 72.27385661527185,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.if_all_recip_on_main_pct",
+   "value": 84.42598376323912,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "",
+   "note": "the whole 60 % in the main wheel alone, for comparison",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.static_balance_only_main_pct",
+   "value": 22.77322125489823,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "rod planes from machine.json, tread plane 29.75 in assumed",
+   "note": "counterweight in the wheel plane, no cross balance",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.static_balance_only_front_pct",
+   "value": 26.284490799389022,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "rod planes from machine.json, tread plane 29.75 in assumed",
+   "note": "counterweight in the wheel plane, no cross balance",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.static_balance_only_back_pct",
+   "value": 25.940447273920885,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "rod planes from machine.json, tread plane 29.75 in assumed",
+   "note": "counterweight in the wheel plane, no cross balance",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_main_70mph_particles",
+   "value": 11819.401695550929,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "60-mass rod on the true linkage",
+   "note": "second code",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.particle_vs_hand_pct",
+   "value": 24.85506005366853,
+   "unit": "%",
+   "tag": "computed",
+   "inputs": "",
+   "note": "Real, not numerical. Weighing the rod ends says 565 lb revolves; what the pin feels vertically is the rod inertia about the wrist pin over L squared, printed next. A counterweight cut to the scale weight is too heavy by the difference.",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "main_rod.effective_revolving_weight",
+   "value": 496.5988461360257,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "shank section, end weights",
+   "note": "published back end weight is 565 lb by the scales",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_main_pct_70mph_true_rod",
+   "value": 35.13670424283088,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "",
+   "note": "if the shop balanced the main wheel for the weighed 565 lb",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "shake.fore_aft_peak_70mph",
+   "value": 26811.136109181956,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand, first harmonic only: 26775",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "nosing.couple_peak_70mph",
+   "value": 120294.31297336535,
+   "unit": "lb-ft",
+   "tag": "computed",
+   "inputs": "cylinder centres 88 in apart",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "shake.fore_aft_peak_100mph",
+   "value": 54716.60430445307,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand, first harmonic only: 54643",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "nosing.couple_peak_100mph",
+   "value": 245498.59790482713,
+   "unit": "lb-ft",
+   "tag": "computed",
+   "inputs": "cylinder centres 88 in apart",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "shake.fore_aft_amplitude",
+   "value": 0.035279109152844455,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "engine free of the tender; the same at every speed",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "nosing.amplitude_at_pilot",
+   "value": 0.020441671319030966,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "engine as a 40 ft uniform bar, assumed",
+   "note": "from balance alone. Real nosing is mostly lateral slack in boxes and truck, which is not modelled.",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "rail.piston_thrust_vertical",
+   "value": 12457.988082676278,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "full pressure at mid stroke",
+   "note": "always downward on the main wheel running forward, and lifted off the guide: at starting it is larger than the hammer blow at 70 mph",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.wheel_gap_125mph",
+   "value": 0.06008085302410923,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "unsprung 5,500 lb a wheel, rail 2e5 lb/in, 15 % damping: assumed",
+   "note": "tread clear of the rail; grows fast and becomes irregular above this",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.wheel_gap_125mph_fine",
+   "value": 0.06001793579524283,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "unsprung 5,500 lb a wheel, rail 2e5 lb/in, 15 % damping: assumed",
+   "note": "tread clear of the rail; grows fast and becomes irregular above this",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.lift_speed_dynamic",
+   "value": 118.48876953125,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "as above",
+   "note": "rail spring and wheel mass included; below the rigid value because the wheel resonates on the rail",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "axle.bounce_frequency_on_rail",
+   "value": 18.858105513754843,
+   "unit": "Hz",
+   "tag": "computed",
+   "inputs": "as above",
+   "note": "driver turns 4.9 per s at 70 mph",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.lift_speed_dynamic_main_true_rod",
+   "value": 108.26171875,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "as above, main wheel balanced for the weighed rod end",
+   "note": "the first wheel to leave the rail",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "traction.mean_start",
+   "value": 47114.58733885963,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "physics/engine.mjs",
+   "note": "indicated, full gear, regulator wide open",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "traction.mean_start_ideal_card",
+   "value": 46385.20287374872,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "82 % cutoff",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "traction.prr_formula_80pct",
+   "value": 41844.6,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "0.8 P d2 s/D",
+   "note": "The July 1914 table prints 41,845 lb, which is 0.80 of 205 psi on this formula",
+   "published": 41845,
+   "script": "analysis/adhesion.py",
+   "error_pct": -0.0
+  },
+  {
+   "id": "traction.peak_over_mean",
+   "value": 1.2643952087412735,
+   "unit": "ratio",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at 307 deg of the right crank",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "traction.min_over_mean",
+   "value": 0.7443731303414344,
+   "unit": "ratio",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at 165 deg",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "traction.peak_over_mean_ideal",
+   "value": 1.3039717763957253,
+   "unit": "ratio",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at 312 deg of the right crank",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "traction.min_over_mean_ideal",
+   "value": 0.6630775590757285,
+   "unit": "ratio",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at 146 deg",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "adhesion.demand_peak",
+   "value": 0.2718943290316835,
+   "unit": "mu",
+   "tag": "computed",
+   "inputs": "",
+   "note": "adhesion needed wide open at starting, worst at 307 deg",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "adhesion.demand_mean",
+   "value": 0.23343698825179424,
+   "unit": "mu",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "adhesion.factor",
+   "value": 4.823322483665754,
+   "unit": "ratio",
+   "tag": "computed",
+   "inputs": "",
+   "note": "published 4.78",
+   "published": 4.78,
+   "script": "analysis/adhesion.py",
+   "error_pct": 0.91
+  },
+  {
+   "id": "adhesion.slip_pressure_dry",
+   "value": 228.20398821667368,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "mu 0.3, assumed",
+   "note": "steam chest gauge pressure at which the wheels let go, full gear",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "adhesion.angle_dry",
+   "value": 307.125,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "adhesion.mean_pull_at_slip_dry",
+   "value": 52447.49626297837,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "",
+   "note": "all the pull this rail allows",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "adhesion.slip_pressure_wet",
+   "value": 147.46768963153727,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "mu 0.2, assumed",
+   "note": "steam chest gauge pressure at which the wheels let go, full gear",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "adhesion.angle_wet",
+   "value": 307.125,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "adhesion.mean_pull_at_slip_wet",
+   "value": 33892.09435514589,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "",
+   "note": "all the pull this rail allows",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "adhesion.slip_pressure_oily",
+   "value": 71.54424088271298,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "mu 0.1, assumed",
+   "note": "steam chest gauge pressure at which the wheels let go, full gear",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "adhesion.angle_oily",
+   "value": 307.125,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "adhesion.mean_pull_at_slip_oily",
+   "value": 16442.816515419476,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "",
+   "note": "all the pull this rail allows",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "wheelspin.time_to_30mph_wet",
+   "value": 1.2212710817773738,
+   "unit": "s",
+   "tag": "computed",
+   "inputs": "from 3 mph, regulator left wide open; 9,500 lb a pair assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "wheelspin.speed_after_2s_wet",
+   "value": 44.68960920723509,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "wheelspin.speed_after_2s_wet_half_step",
+   "value": 44.68937147991206,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "wheelspin.top_speed_wet",
+   "value": 69.66461058297062,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "wheelspin.turns_to_30mph_wet",
+   "value": 1.3202490729419791,
+   "unit": "turns",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "wheelspin.time_to_30mph_oily",
+   "value": 0.7310693052433674,
+   "unit": "s",
+   "tag": "computed",
+   "inputs": "from 3 mph, regulator left wide open; 9,500 lb a pair assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "wheelspin.speed_after_2s_oily",
+   "value": 57.091453166207764,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "wheelspin.speed_after_2s_oily_half_step",
+   "value": 57.089398368983744,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "wheelspin.top_speed_oily",
+   "value": 83.30372201132661,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "wheelspin.turns_to_30mph_oily",
+   "value": 0.9030486109704359,
+   "unit": "turns",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "wheelspin.hand_accel_oily",
+   "value": 47.08688523877813,
+   "unit": "mph/s",
+   "tag": "computed",
+   "inputs": "",
+   "note": "mean pull less sliding friction at 0.06, over the wheel inertia",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "wheelspin.rotating_mass_equiv",
+   "value": 16308.1,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the rim",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "traction.mean_70mph",
+   "value": 11415.693735182036,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "30 % cutoff",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "traction.peak_over_mean_70mph",
+   "value": 1.5078227707580023,
+   "unit": "ratio",
+   "tag": "computed",
+   "inputs": "",
+   "note": "with inertia",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "traction.peak_over_mean_70mph_no_inertia",
+   "value": 1.6170465106168435,
+   "unit": "ratio",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "adhesion.demand_peak_70mph",
+   "value": 0.09934729055340044,
+   "unit": "mu",
+   "tag": "computed",
+   "inputs": "",
+   "note": "slips here only on a bad rail",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "traction.closure_70mph",
+   "value": 0.0013842617663906154,
+   "unit": "%",
+   "tag": "computed",
+   "inputs": "",
+   "note": "work at the rim against the indicated power it came from",
+   "published": null,
+   "script": "analysis/adhesion.py"
+  },
+  {
+   "id": "boiler.hoop_dome_course",
+   "value": 8917.5,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "89 od, 1 plate",
+   "note": "thick wall exact 9021 at the bore",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "boiler.hoop_second_course",
+   "value": 9088.333333333334,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "85 od, 0.9375 plate",
+   "note": "thick wall exact 9192 at the bore; mid-taper diameter",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "boiler.hoop_front_course",
+   "value": 8753.5,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "81.9375 od, 0.9375 plate",
+   "note": "thick wall exact 8857 at the bore; at its large end, where the stress is highest; 8,378 at the small one",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "boiler.seam_efficiency_needed_fs4",
+   "value": 66.0969696969697,
+   "unit": "%",
+   "tag": "computed",
+   "inputs": "55,000 psi plate, factor 4 (the 1914 federal inspection practice)",
+   "note": "longitudinal seam is not dimensioned in any print we have",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "boiler.safety_factor_solid_plate",
+   "value": 6.05171465248487,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "boiler.safety_factor_seam_85",
+   "value": 5.143957454612139,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "butt seam, double welt, 85 %: assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "boiler.burst_pressure_seam_85",
+   "value": 1054.5112781954886,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "boiler.longitudinal_stress",
+   "value": 4458.75,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "ends pull on the shell alone",
+   "note": "",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "stay.load_side",
+   "value": 3036.993376503523,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "15.6 in2 a stay, pitch measured from print",
+   "note": "",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "stay.stress_side",
+   "value": 5281.347396826591,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "1 in stay, 12 thread, root .856, no tell-tale hole: assumed",
+   "note": "Common 1914 limit 7,500 psi for screwed stays",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "stay.load_crown",
+   "value": 3851.868376503523,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "19.6 in2 a stay, pitch measured from print",
+   "note": "",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "stay.stress_crown",
+   "value": 6698.419292104752,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "1 in stay, 12 thread, root .856, no tell-tale hole: assumed",
+   "note": "Common 1914 limit 7,500 psi for screwed stays",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.total_load",
+   "value": 1033.2,
+   "unit": "tons",
+   "tag": "computed",
+   "inputs": "",
+   "note": "what the stays hold up, in short tons",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.plate_rule_pressure",
+   "value": 205.97701149425288,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "P = 112 t^2 / p^2, t in sixteenths (ASME 1914 rule for plates to 7/16 in)",
+   "note": "allowed pressure cold and wet; must be 205 or more",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.fold_pressure_cold",
+   "value": 1201.9984403405085,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand, plastic hinge between stays, at 21 C",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.temp_fold",
+   "value": 722.5664526368571,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "",
+   "note": "plate starts to fold between stays; 1333 F",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.temp_strip",
+   "value": 700.5947944977975,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "",
+   "note": "threads strip and the sheet leaves the stays; 1293 F",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.heat_flux_full_fire",
+   "value": 325.6706030421462,
+   "unit": "kW/m2",
+   "tag": "computed",
+   "inputs": "11,813 lb/h dry coal (Apr 1915 run), 35 % of the duty in the box: assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.wet_metal_fire_side",
+   "value": 285.8574403327724,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "",
+   "note": "sheet clean and covered",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.heating_rate_at_start",
+   "value": 7.343286507407977,
+   "unit": "C/s",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand: q/(rho cp t) = 8.33",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.steady_dry_temperature",
+   "value": 1128.3402228102145,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.time_to_fold_full_fire",
+   "value": 91.34276958484395,
+   "unit": "s",
+   "tag": "computed",
+   "inputs": "",
+   "note": "from bare metal, no splash",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.time_to_strip_full_fire",
+   "value": 81.52807647116238,
+   "unit": "s",
+   "tag": "computed",
+   "inputs": "",
+   "note": "from bare metal, no splash",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.time_to_strip_full_fire_fine",
+   "value": 81.63079545514395,
+   "unit": "s",
+   "tag": "computed",
+   "inputs": "",
+   "note": "twice the layers, a quarter of the step",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.time_to_dull_red",
+   "value": 45.815421418947906,
+   "unit": "s",
+   "tag": "computed",
+   "inputs": "",
+   "note": "first red a man could see in the dark, about 550 C",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.time_to_strip_full_hot_spot",
+   "value": 55.64865700765909,
+   "unit": "s",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.time_to_strip_full_cool_steam",
+   "value": 87.45513511149954,
+   "unit": "s",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.time_to_strip_half",
+   "value": 113.2759217386999,
+   "unit": "s",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.creep_2pct_time_full_fire",
+   "value": 200.00000000001123,
+   "unit": "s",
+   "tag": "computed",
+   "inputs": "folding stress 4920 psi",
+   "note": "2 % bending creep reached at 995 C: the bulge a shopman could feel (creep law stretched past its 650 C data)",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.creep_hours_to_2pct_500C",
+   "value": 166666.66666666666,
+   "unit": "h",
+   "tag": "computed",
+   "inputs": "4920 psi bending",
+   "note": "held there by splash or scale; NCSTAR 1-3D law, stretched past its test times",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.creep_hours_to_2pct_550C",
+   "value": 18198.987496627342,
+   "unit": "h",
+   "tag": "computed",
+   "inputs": "4920 psi bending",
+   "note": "held there by splash or scale; NCSTAR 1-3D law, stretched past its test times",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.creep_hours_to_2pct_600C",
+   "value": 360.10060028305156,
+   "unit": "h",
+   "tag": "computed",
+   "inputs": "4920 psi bending",
+   "note": "held there by splash or scale; NCSTAR 1-3D law, stretched past its test times",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.creep_hours_to_2pct_650C",
+   "value": 22.922540453315023,
+   "unit": "h",
+   "tag": "computed",
+   "inputs": "4920 psi bending",
+   "note": "held there by splash or scale; NCSTAR 1-3D law",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.slope_front_high",
+   "value": 6.125,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "front of the crown, against the tube sheet, comes bare first",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.fall_rate_full_steam",
+   "value": 1.107903724182794,
+   "unit": "in/min",
+   "tag": "computed",
+   "inputs": "65,400 lb/h, water surface 220 ft2",
+   "note": "injectors shut off, whole surface",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crown.glass_to_bare",
+   "value": 2.707816513761468,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "",
+   "note": "from 3 in over the crown, the legal bottom of the glass",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "check.coatesville_strip_temp",
+   "value": 685.4294946185857,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "230 psi, 3/8 plate, our stay pitch (theirs not recovered from the scan)",
+   "note": "the test sheet failed by pulling off its stays, uncracked, as this mode says",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "check.coatesville_time_dry_to_failure",
+   "value": 2.2243391143646902,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "26,000-30,000 lb/h firing",
+   "note": "A floor, and a MISS if read as a forecast: the sheet let go 17.5 min after the glass read crown level, with the glass then 14.5 in low. The glass reads solid water; the crown is wetted by swell and splash above it. Our clock starts at dry metal.",
+   "published": 17.5,
+   "script": "analysis/boiler.py",
+   "error_pct": -87.29
+  },
+  {
+   "id": "check.coatesville_implied_swell",
+   "value": 12.656976162383543,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "how far the boiling water must have stood above the glass to square the two",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "check.coatesville_implied_void",
+   "value": 17.42018018214251,
+   "unit": "%",
+   "tag": "computed",
+   "inputs": "about 60 in of water leg, assumed",
+   "note": "steam share by volume: a plausible figure for hard boiling, so the two can both be right. When the regulator shuts, the swell drops and the crown goes bare at once.",
+   "published": null,
+   "script": "analysis/boiler.py"
+  },
+  {
+   "id": "crank_pin.stress_main_journal",
+   "value": 9676.620539987238,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "8 in dia, 4 in bore (bore from the E6s pin print), load at mid length",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.stress_at_wheel",
+   "value": 13674.65329282891,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "side rods take two thirds of the load back at mid length",
+   "note": "wide open at starting, wheels coupled",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.stress_at_wheel_side_rods_off",
+   "value": 16989.72075775713,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "engine moved under steam with side rods down",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.safety_on_elastic_limit",
+   "value": 3.656399831812948,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "elastic limit 50,000 psi, published p111",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "axle.bending_stress",
+   "value": 10911.209790907438,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "11 in, 3 in bore; frame, cylinder and rod planes from machine.json",
+   "note": "rail load and piston thrust together, at the box centre",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "axle.torsion_stress",
+   "value": 1023.4887109601885,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "half of one side main wheel share crossing the axle",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "axle.equivalent_stress",
+   "value": 11054.279104744151,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "axle.bending_rolling_only",
+   "value": 2265.0298961962158,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "coasting: the reversed stress seen every turn",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "axle.safety_on_elastic_limit",
+   "value": 4.523135296859074,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "journal.pressure_static",
+   "value": 170.53535353535355,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "11 x 15 in, 5,500 lb unsprung a wheel assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "journal.pressure_piston_thrust",
+   "value": 430.4473304473306,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "main box, fore and aft, starting; side rods carry two thirds away",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.mean_load_70mph",
+   "value": 31643.269874980677,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "70 mph, 30 % cutoff card",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.peak_load_70mph",
+   "value": 49432.43284358908,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.pv_70mph",
+   "value": 5076.107875778151,
+   "unit": "psi ft/s",
+   "tag": "computed",
+   "inputs": "10.3 ft/s",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "journal.pv_70mph",
+   "value": 2407.390740740741,
+   "unit": "psi ft/s",
+   "tag": "computed",
+   "inputs": "14.1 ft/s",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.friction_heat_mu02_70mph",
+   "value": 8.809329382576042,
+   "unit": "kW",
+   "tag": "computed",
+   "inputs": "friction 0.02, assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.rise_mu01_70mph",
+   "value": 88.98312507652565,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "cooling 50 W/K, assumed, +/-50 %",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.friction_limit_70mph",
+   "value": 0.01966665026087808,
+   "unit": "mu",
+   "tag": "computed",
+   "inputs": "",
+   "note": "mean friction above which it settles hotter than 200 C: hard grease runs, then the babbitt (240 C) goes",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.minutes_to_200C_dry",
+   "value": 6.825570074839466,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "grease gone, friction 0.08, assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "journal.friction_heat_mu02_70mph",
+   "value": 10.771162096566668,
+   "unit": "kW",
+   "tag": "computed",
+   "inputs": "friction 0.02, assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "journal.rise_mu01_70mph",
+   "value": 79.78638590049384,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "cooling 68 W/K, assumed, +/-50 %",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "journal.friction_limit_70mph",
+   "value": 0.021933566488179138,
+   "unit": "mu",
+   "tag": "computed",
+   "inputs": "",
+   "note": "mean friction above which it settles hotter than 200 C: hard grease runs, then the babbitt (240 C) goes",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "journal.minutes_to_200C_dry",
+   "value": 15.504114490623465,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "grease gone, friction 0.08, assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "crank_pin.minutes_to_babbitt_melt_dry",
+   "value": 8.698715671582494,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "friction 0.08, 330 lb of pin and stub: assumed",
+   "note": "about 10 miles",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "spring.rate_per_wheel",
+   "value": 12505.925925925927,
+   "unit": "lb/in",
+   "tag": "assumed",
+   "inputs": "2.25 in static deflection, assumed; no K4s spring is printed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "spring.bounce_frequency",
+   "value": 2.0848420082019055,
+   "unit": "Hz",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "spring.resonance_speed",
+   "value": 29.771474258465897,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "driver turns in step with the springs: the lope an engineer feels",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "equaliser.load_loss_half_inch_low_joint_no_equaliser",
+   "value": 18.588801356477124,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "published: K4s trailer equalised with the two rear drivers",
+   "note": "share of the wheel load lost over a 1/2 in low joint",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "equaliser.load_loss_half_inch_low_joint_drivers_2_3_trailer",
+   "value": 6.196267118825708,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "published: K4s trailer equalised with the two rear drivers",
+   "note": "share of the wheel load lost over a 1/2 in low joint",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "equaliser.broken_spring_driver_load",
+   "value": 16.350393895852946,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "",
+   "note": "a driver whose hanger breaks carries only itself; its share goes to its two mates",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "equaliser.mates_after_broken_hanger",
+   "value": 141.82480305207352,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.shrink_allowance",
+   "value": 0.075,
+   "unit": "in",
+   "tag": "assumed",
+   "inputs": "1/80 in a foot of diameter, common practice; 4 in tyre is published, July 1914",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.hoop_stress",
+   "value": 17393.867924528302,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "rim and spokes worth 30 in2: assumed",
+   "note": "rigid centre gives 30729",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.contact_pressure",
+   "value": 1932.6519916142558,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.grip_over_wheel_slip_torque",
+   "value": 32.16449678183649,
+   "unit": "factor",
+   "tag": "computed",
+   "inputs": "friction 0.15 steel on steel, 0.30 at the rail",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.loosen_temperature_difference",
+   "value": 86.37368711995576,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "",
+   "note": "tyre hotter than its centre by this and it is free; 155 F",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.heat_hill",
+   "value": 42.1423109504271,
+   "unit": "kW a wheel",
+   "tag": "computed",
+   "inputs": "",
+   "note": "holding its own weight down 1.8 % at 35 mph",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.difference_hill_max",
+   "value": 91.77421805100556,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "contact 3,000 W/m2K, assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.time_to_loosen_hill",
+   "value": 33.28265466621621,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "",
+   "note": "tread 283 C then",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.hill_contact_1000",
+   "value": 13.887014484119954,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "",
+   "note": "time to loosen",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.hill_contact_8000",
+   "value": 57.16436128499045,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "",
+   "note": "time to loosen",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.heat_dragging",
+   "value": 361.21980814651795,
+   "unit": "kW a wheel",
+   "tag": "computed",
+   "inputs": "",
+   "note": "brake stuck on at 60 mph under steam, 60 % brake ratio, shoe friction 0.15: one stuck wheel only, 480 hp; six would stall the engine",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.difference_dragging_max",
+   "value": 625.5630120066241,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "contact 3,000 W/m2K, assumed",
+   "note": "",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.time_to_loosen_dragging",
+   "value": 0.7916587829427082,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "",
+   "note": "tread 370 C then",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.dragging_contact_1000",
+   "value": 0.7916587829427082,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "",
+   "note": "time to loosen",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.dragging_contact_8000",
+   "value": 0.7916587829427082,
+   "unit": "min",
+   "tag": "computed",
+   "inputs": "",
+   "note": "time to loosen",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "tyre.stop_from_80mph_rise",
+   "value": 28.19014808156625,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "",
+   "note": "every wheel stopping its own load; tyre alone takes the heat",
+   "published": null,
+   "script": "analysis/running_gear.py"
+  },
+  {
+   "id": "main_rod.fe_axial_ngsolve",
+   "value": 10388.463490769826,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand at the same section 10386",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "main_rod.fe_axial_ccx",
+   "value": 10390.436811774156,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "main_rod.fe_whip70_ngsolve",
+   "value": 4177.231433003616,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand 4358; peak at 70 in",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "main_rod.fe_whip70_ccx",
+   "value": 4183.8173608282195,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand 4358",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "main_rod.fe_weight_solid",
+   "value": 911.2529067011387,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "",
+   "note": "plain block eyes, so not comparable with the published total",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.fe_axial_ngsolve",
+   "value": 10625.663464627598,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand at the same section 10602",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.fe_axial_ccx",
+   "value": 10645.89575771405,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.fe_whip70_ngsolve",
+   "value": 3726.9821188559426,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand 3802; peak at 42 in",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.fe_whip70_ccx",
+   "value": 3728.464347826087,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand 3802",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.fe_weight_solid",
+   "value": 347.9420283081676,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "",
+   "note": "plain block eyes, so not comparable with the published total",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.eye_bushed_inner_hoop",
+   "value": 9039.465551767258,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "80,000 lb",
+   "note": "bore, at 88 deg from the shank. Published figure: May 1915 letter, bush tight",
+   "published": 8500,
+   "script": "analysis/rods_fe.py",
+   "error_pct": 6.35
+  },
+  {
+   "id": "side_rod.eye_bushed_outer_hoop_side",
+   "value": -4804.7724619075,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "80,000 lb",
+   "note": "outside, square to the pull. The May 1915 letter gives +5,000 for a tight bush, from a bursting formula; the eye really bends and this fibre is squeezed",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.eye_bushed_outer_max",
+   "value": 10586.67230700208,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "80,000 lb",
+   "note": "outside, over the crown of the eye",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.eye_loose_inner_hoop",
+   "value": 33593.725052026086,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "80,000 lb",
+   "note": "bore, at 90 deg from the shank. PRR print says 31,700 by curved-bar formula",
+   "published": 31700,
+   "script": "analysis/rods_fe.py",
+   "error_pct": 5.97
+  },
+  {
+   "id": "side_rod.eye_loose_outer_hoop_side",
+   "value": -15041.158389155169,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "80,000 lb",
+   "note": "outside, square to the pull. The May 1915 letter gives +5,000 for a tight bush, from a bursting formula; the eye really bends and this fibre is squeezed",
+   "published": null,
+   "script": "analysis/rods_fe.py"
+  },
+  {
+   "id": "side_rod.eye_loose_outer_max",
+   "value": 22405.59113086573,
+   "unit": "psi",
+   "tag": "computed",
+   "inputs": "80,000 lb",
+   "note": "outside, over the crown of the eye: the letter says nearly 10,500 for a loose bush, and this says it is wrong",
+   "published": 10500,
+   "script": "analysis/rods_fe.py",
+   "error_pct": 113.39
+  },
+  {
+   "id": "crown_fe.sag_200C",
+   "value": 0.001914654,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "205 psi, 4.5 x 4.35 in bay",
+   "note": "sheet still on its stays",
+   "published": null,
+   "script": "analysis/crown_fe.py"
+  },
+  {
+   "id": "crown_fe.sag_680C",
+   "value": 0.003991414,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "205 psi, 4.5 x 4.35 in bay",
+   "note": "sheet still on its stays",
+   "published": null,
+   "script": "analysis/crown_fe.py"
+  },
+  {
+   "id": "crown_fe.sag_720C",
+   "value": 0.006866965,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "205 psi, 4.5 x 4.35 in bay",
+   "note": "sheet still on its stays",
+   "published": null,
+   "script": "analysis/crown_fe.py"
+  },
+  {
+   "id": "crown_fe.sag_740C",
+   "value": 0.1599013,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "205 psi, 4.5 x 4.35 in bay",
+   "note": "sheet still on its stays",
+   "published": null,
+   "script": "analysis/crown_fe.py"
+  },
+  {
+   "id": "crown_fe.sag_760C",
+   "value": 0.3130878,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "205 psi, 4.5 x 4.35 in bay",
+   "note": "sheet still on its stays",
+   "published": null,
+   "script": "analysis/crown_fe.py"
+  },
+  {
+   "id": "crown_fe.sag_680C_fine",
+   "value": 0.003858629,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "finer mesh",
+   "published": null,
+   "script": "analysis/crown_fe.py"
+  },
+  {
+   "id": "crown_fe.temp_sag_sixteenth",
+   "value": 727.2706605351015,
+   "unit": "C",
+   "tag": "computed",
+   "inputs": "",
+   "note": "mid-bay sag 1/16 in, where the bay has folded; hand folding temperature 723 C",
+   "published": null,
+   "script": "analysis/crown_fe.py"
+  },
+  {
+   "id": "valve.lead_full_gear",
+   "value": 0.3033935217830219,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "combination lever 3.5 and 27, lap 1 5/16: published",
+   "note": "both ends the same; hand 0.2941",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.trunnion_x",
+   "value": 54.82419466082606,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "worked out from the eccentric rod; the print has 55",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.trunnion_x_from_lever",
+   "value": 54.986390940477676,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "worked out from the plumb lever, another condition; the print has 55",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.trunnion_z",
+   "value": 18.097085727546464,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "worked out; the print has 18.25",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.die_at_7in_travel",
+   "value": 8.498461274829902,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "the printed slot allows 11.5 less half the die, about 9.2",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.cutoff_full_front",
+   "value": 83.06315691158368,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.cutoff_full_back",
+   "value": 80.23963771399018,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.cutoff_front_50",
+   "value": 51.85394199184085,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.release_front_50",
+   "value": 74.19639632612815,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.compression_front_50",
+   "value": 13.184525835586532,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.cutoff_back_50",
+   "value": 48.149488703700136,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.release_back_50",
+   "value": 71.22385552954024,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.compression_back_50",
+   "value": 11.25164698252205,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.cutoff_front_25",
+   "value": 25.343347613712147,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.release_front_25",
+   "value": 56.02533703342662,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.compression_front_25",
+   "value": 23.06003472888814,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.cutoff_back_25",
+   "value": 24.660834650345443,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.release_back_25",
+   "value": 55.71834295482869,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.compression_back_25",
+   "value": 21.866646863913434,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "valve.two_code_worst_gap",
+   "value": 0.0013179600463875119,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "compression, back, 60 %",
+   "script": "analysis/valvegear_report.py"
+  },
+  {
+   "id": "tol.nominal_cutoff_split_25",
+   "value": 0.6829395571344321,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "front less back with every part to print: the rods' own angularity",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.nominal_beat_uneven_25",
+   "value": 1.848678587298913,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "loudest beat over softest, every part to print",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.nominal_beat_gap_error_25",
+   "value": 5.837082839265918,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.worst_case_lead_error",
+   "value": 0.057299539381418185,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "every tolerance at its limit the wrong way, valves set, 25 % cutoff",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.worst_case_cutoff_split_added",
+   "value": 3.632538950061919,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "front to back, over the nominal split",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.largest_single_cutoff_split_cold",
+   "value": 2.3280863274209462,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "bar: radius bar length",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_lead_spread_cold_25",
+   "value": 0.12091110652409505,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "95 of 100 engines have less difference among their four leads",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_cutoff_spread_cold_25",
+   "value": 3.9145599198200958,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "same, among the four cutoffs",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_uneven_cold_25",
+   "value": 13.195598878453408,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "loudest beat over softest",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_gap_cold_25",
+   "value": 7.746247383118436,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "worst error in spacing from an even 90 deg",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_power_lost_cold_25",
+   "value": 9.893007362900962,
+   "unit": "hp",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the same steam, of 2131 ihp; ideal card, so differences only",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_lead_spread_cold_50",
+   "value": 0.10487263905779978,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "95 of 100 engines have less difference among their four leads",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_cutoff_spread_cold_50",
+   "value": 5.9003076222932975,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "same, among the four cutoffs",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_uneven_cold_50",
+   "value": 10.39377512983121,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "loudest beat over softest",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_gap_cold_50",
+   "value": 3.369923164155636,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "worst error in spacing from an even 90 deg",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_power_lost_cold_50",
+   "value": 5.235060083031268,
+   "unit": "hp",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the same steam, of 2131 ihp; ideal card, so differences only",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_lead_spread_set_25",
+   "value": 0.08830257449763988,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "95 of 100 engines have less difference among their four leads",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_cutoff_spread_set_25",
+   "value": 2.6302657941313856,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "same, among the four cutoffs",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_uneven_set_25",
+   "value": 8.663041243559496,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "loudest beat over softest",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_gap_set_25",
+   "value": 6.964720340071034,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "worst error in spacing from an even 90 deg",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_power_lost_set_25",
+   "value": 10.201130944301516,
+   "unit": "hp",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the same steam, of 2131 ihp; ideal card, so differences only",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_lead_spread_set_50",
+   "value": 0.065509649803557,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "95 of 100 engines have less difference among their four leads",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_cutoff_spread_set_50",
+   "value": 4.876298378333499,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "same, among the four cutoffs",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_uneven_set_50",
+   "value": 8.631808225017082,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "loudest beat over softest",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_beat_gap_set_50",
+   "value": 2.6907578053906307,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "worst error in spacing from an even 90 deg",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_power_lost_set_50",
+   "value": 5.691089959948368,
+   "unit": "hp",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the same steam, of 2131 ihp; ideal card, so differences only",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.mc_half_sample_check",
+   "value": 7.983176743993531,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "beat figure from half the samples",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_crank_slipped_3deg_beat",
+   "value": 4.488923000692457,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "one side only, 25 % cutoff",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_crank_slipped_3deg_power",
+   "value": 8.738667526269621,
+   "unit": "hp",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the same steam",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_crank_slipped_3deg_cutoffs",
+   "value": 0.9969805430932723,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "front less back on the bad side; good side is 0.7",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_crank_slipped_3deg_gap",
+   "value": 5.9812351724267785,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_rod_eighth_long_beat",
+   "value": 4.959303609208221,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "one side only, 25 % cutoff",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_rod_eighth_long_power",
+   "value": 0.12584280978668055,
+   "unit": "hp",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the same steam",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_rod_eighth_long_cutoffs",
+   "value": 1.636073608634245,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "front less back on the bad side; good side is 0.7",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_ecc_rod_eighth_long_gap",
+   "value": 5.467064076071097,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_valve_eighth_off_spindle_beat",
+   "value": 42.31438675728227,
+   "unit": "% steam",
+   "tag": "computed",
+   "inputs": "",
+   "note": "one side only, 25 % cutoff",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_valve_eighth_off_spindle_power",
+   "value": 6.739778776709773,
+   "unit": "hp",
+   "tag": "computed",
+   "inputs": "",
+   "note": "at the same steam",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_valve_eighth_off_spindle_cutoffs",
+   "value": 11.16197690741144,
+   "unit": "% stroke",
+   "tag": "computed",
+   "inputs": "",
+   "note": "front less back on the bad side; good side is 0.7",
+   "script": "tolerances/stack.py"
+  },
+  {
+   "id": "tol.fault_valve_eighth_off_spindle_gap",
+   "value": 4.331340012871934,
+   "unit": "deg",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "script": "tolerances/stack.py"
+  }
+ ]
+}

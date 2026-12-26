@@ -1,0 +1,6 @@
+// The most steam the K4s boiler can make at one speed, nozzle unaltered, for each pattern of beats. node analysis/even_beat/limit.mjs MPH CASE
+import {solve,stream,fire,lbh} from './cases.mjs'; import {rpmOf} from '../../physics/engine.mjs'; import {K4S,CAL} from '../../physics/params.mjs'; import {steady} from '../../physics/boiler.mjs'; import {resist,path,stat} from '../breath.mjs'; import {pB} from './cases.mjs'; import * as S from '../../physics/steam.mjs';
+const mph=+process.argv[2], name=process.argv[3]; let lo=mph<30?68:45,hi=82,best,ref=null,at=null;
+if(name=='steady'){ ref=solve('four',mph,{cut:mph<30?80:62}).t; lo=.8*ref.Ms; hi=1.4*ref.Ms; }
+for(let i=0;i<8;i++){ const x=(lo+hi)/2; let t; if(name=='steady'){ let po=S.ATM-2800; for(let j=0;j<4;j++){ t=stream(x,ref.hex,ref.Tex,1,ref.rpm,360,po); const b=steady(K4S,CAL,{J:t.Jm,ms:t.Ms,Tex:t.Tex,pB}),k=resist(K4S,CAL,b,t.Ms,t.Tex); po=S.ATM+stat(path(t,k).ps).mean; } } else t=solve(name,mph,{cut:x,first:12,more:4,tries:3}).t; const q=fire(t); if(q.b.ok){ lo=x; best={lbh:lbh(t.Ms),cut:x,coal:q.b.coalLbh,draft:q.b.draft,eff:q.b.eff,pe:(t.pem-S.ATM)/S.psi,ihp:t.ihp}; } else { hi=x; at=lbh(t.Ms); } }
+console.log(mph,name.padEnd(6),best?Object.entries(best).map(([k,v])=>k+' '+v.toFixed(1)).join('  '):'none','fails at',at?.toFixed(0)||`none up to ${hi}`);

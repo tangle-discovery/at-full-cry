@@ -1,0 +1,351 @@
+{
+ "results": [
+  {
+   "id": "recip.weight_per_side",
+   "value": 1376.0,
+   "unit": "lb",
+   "tag": "published",
+   "inputs": "Table VI: 520+480+11+365",
+   "note": "",
+   "published": 1376,
+   "script": "analysis/hammer.py",
+   "error_pct": 0.0
+  },
+  {
+   "id": "wheel.static_load",
+   "value": 33638.333333333336,
+   "unit": "lb",
+   "tag": "published",
+   "inputs": "200,000/6",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.overbalance_per_wheel",
+   "value": 275.2,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "60 % of 1,376 over three wheels",
+   "note": "equal split assumed; the print says 60 % only",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_50mph",
+   "value": 4829.845890854465,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "210 rpm",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_60mph",
+   "value": 6954.978082830427,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "252 rpm",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_70mph",
+   "value": 9466.49794607475,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "294 rpm",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_80mph",
+   "value": 12364.40548058743,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "336 rpm",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_90mph",
+   "value": 15648.700686368473,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "378 rpm",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_100mph",
+   "value": 19319.38356341786,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "420 rpm",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_pct_70mph",
+   "value": 28.14199458774637,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "",
+   "note": "PRR limit is 30 % (RAG July 1914 p343, Mar 1915 p110). A limit, not a measurement.",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.lift_speed",
+   "value": 131.95340528692788,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "augment equals static load, wheel and rail rigid",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.speed_at_30pct",
+   "value": 72.27385661527185,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.if_all_recip_on_main_pct",
+   "value": 84.42598376323912,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "",
+   "note": "the whole 60 % in the main wheel alone, for comparison",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.static_balance_only_main_pct",
+   "value": 22.77322125489823,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "rod planes from machine.json, tread plane 29.75 in assumed",
+   "note": "counterweight in the wheel plane, no cross balance",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.static_balance_only_front_pct",
+   "value": 26.284490799389022,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "rod planes from machine.json, tread plane 29.75 in assumed",
+   "note": "counterweight in the wheel plane, no cross balance",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.static_balance_only_back_pct",
+   "value": 25.940447273920885,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "rod planes from machine.json, tread plane 29.75 in assumed",
+   "note": "counterweight in the wheel plane, no cross balance",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_main_70mph_particles",
+   "value": 11819.401695550929,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "60-mass rod on the true linkage",
+   "note": "second code",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.particle_vs_hand_pct",
+   "value": 24.85506005366853,
+   "unit": "%",
+   "tag": "computed",
+   "inputs": "",
+   "note": "Real, not numerical. Weighing the rod ends says 565 lb revolves; what the pin feels vertically is the rod inertia about the wrist pin over L squared, printed next. A counterweight cut to the scale weight is too heavy by the difference.",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "main_rod.effective_revolving_weight",
+   "value": 496.5988461360257,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "shank section, end weights",
+   "note": "published back end weight is 565 lb by the scales",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.augment_main_pct_70mph_true_rod",
+   "value": 35.13670424283088,
+   "unit": "% static",
+   "tag": "computed",
+   "inputs": "",
+   "note": "if the shop balanced the main wheel for the weighed 565 lb",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "shake.fore_aft_peak_70mph",
+   "value": 26811.136109181956,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand, first harmonic only: 26775",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "nosing.couple_peak_70mph",
+   "value": 120294.31297336535,
+   "unit": "lb-ft",
+   "tag": "computed",
+   "inputs": "cylinder centres 88 in apart",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "shake.fore_aft_peak_100mph",
+   "value": 54716.60430445307,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "",
+   "note": "hand, first harmonic only: 54643",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "nosing.couple_peak_100mph",
+   "value": 245498.59790482713,
+   "unit": "lb-ft",
+   "tag": "computed",
+   "inputs": "cylinder centres 88 in apart",
+   "note": "",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "shake.fore_aft_amplitude",
+   "value": 0.035279109152844455,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "",
+   "note": "engine free of the tender; the same at every speed",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "nosing.amplitude_at_pilot",
+   "value": 0.020441671319030966,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "engine as a 40 ft uniform bar, assumed",
+   "note": "from balance alone. Real nosing is mostly lateral slack in boxes and truck, which is not modelled.",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "rail.piston_thrust_vertical",
+   "value": 12457.988082676278,
+   "unit": "lb",
+   "tag": "computed",
+   "inputs": "full pressure at mid stroke",
+   "note": "always downward on the main wheel running forward, and lifted off the guide: at starting it is larger than the hammer blow at 70 mph",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.wheel_gap_125mph",
+   "value": 0.06008085302410923,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "unsprung 5,500 lb a wheel, rail 2e5 lb/in, 15 % damping: assumed",
+   "note": "tread clear of the rail; grows fast and becomes irregular above this",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.wheel_gap_125mph_fine",
+   "value": 0.06001793579524283,
+   "unit": "in",
+   "tag": "computed",
+   "inputs": "unsprung 5,500 lb a wheel, rail 2e5 lb/in, 15 % damping: assumed",
+   "note": "tread clear of the rail; grows fast and becomes irregular above this",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.lift_speed_dynamic",
+   "value": 118.48876953125,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "as above",
+   "note": "rail spring and wheel mass included; below the rigid value because the wheel resonates on the rail",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "axle.bounce_frequency_on_rail",
+   "value": 18.858105513754843,
+   "unit": "Hz",
+   "tag": "computed",
+   "inputs": "as above",
+   "note": "driver turns 4.9 per s at 70 mph",
+   "published": null,
+   "script": "analysis/hammer.py"
+  },
+  {
+   "id": "hammer.lift_speed_dynamic_main_true_rod",
+   "value": 108.26171875,
+   "unit": "mph",
+   "tag": "computed",
+   "inputs": "as above, main wheel balanced for the weighed rod end",
+   "note": "the first wheel to leave the rail",
+   "published": null,
+   "script": "analysis/hammer.py"
+  }
+ ],
+ "data": {
+  "mph": [
+   120,
+   125,
+   130,
+   135,
+   140,
+   150
+  ],
+  "gap": [
+   0.008045923873535778,
+   0.06008085302410923,
+   0.08865216171711698,
+   0.15710873142840293,
+   4.121436310157886,
+   3.825035415505711
+  ],
+  "minload": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

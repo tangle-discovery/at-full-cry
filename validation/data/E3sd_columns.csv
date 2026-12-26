@@ -1,0 +1,140 @@
+# Printed column number on the plant sheets for each name. Pressures gauge except barometer. cutoff/release in % of stroke from indicator cards. R/L = right/left cylinder, head/crank end.
+# least_back = lowest pressure on the exhaust line of the card. draft_front = between diaphragm and stack; draft_back = between tube sheet and diaphragm.
+name,printed_col
+duration_h,196
+revolutions_total,197
+rpm,198
+mph,199
+piston_speed_ft_min,200
+reverse_notch_from_front,201
+cutoff_actual_pct,202
+smokebox_temp_F,207
+lab_dry_bulb_F,208
+lab_wet_bulb_F,209
+branch_pipe_temp_F,210
+feed_water_temp_F,211
+firebox_temp_F,212
+steam_to_engines_lb_h,214
+fuel_loss_due_to_steam_loss_lb_h,215
+steam_lost_from_boiler_lb_h,216
+boiler_psig,217
+boiler_max_psig,218
+boiler_min_psig,219
+branch_pipe_psig,220
+barometer_psia,221
+draft_front_diaphragm_inH2O,222
+draft_back_diaphragm_inH2O,223
+draft_firebox_inH2O,224
+draft_ashpan_inH2O,225
+dome_steam_quality_pct,228
+superheat_branch_pipe_F,230
+moisture_correction_factor,231
+coal_fired_total_lb,233
+coal_moisture_as_fired_pct,234
+dry_coal_total_lb,235
+combustible_total_lb,236
+ash_total_lb,237
+coal_fixed_carbon_pct,241
+coal_volatile_pct,242
+coal_moisture_analysis_pct,243
+coal_ash_pct,244
+coal_sulphur_pct,245
+water_level_in,246
+coal_dry_Btu_lb,248
+combustible_Btu_lb,249
+gas_O2_pct,253
+gas_CO_pct,254
+gas_CO2_pct,255
+gas_N2_pct,256
+smoke_ringelmann_pct,258
+water_total_lb,259
+drawbar_pull_lb,265
+drawbar_pull_max_lb,266
+drawbar_pull_min_lb,267
+cutoff_R_head_pct,268
+cutoff_R_crank_pct,269
+cutoff_L_head_pct,270
+cutoff_L_crank_pct,271
+release_R_head_pct,276
+release_R_crank_pct,277
+release_L_head_pct,278
+release_L_crank_pct,279
+initial_R_head_psig,292
+initial_R_crank_psig,293
+initial_L_head_psig,294
+initial_L_crank_psig,295
+factor_of_evaporation,300
+steam_chest_L_psig,302
+p_cutoff_R_head_psig,306
+p_cutoff_R_crank_psig,307
+p_cutoff_L_head_psig,308
+p_cutoff_L_crank_psig,309
+p_release_R_head_psig,314
+p_release_R_crank_psig,315
+p_release_L_head_psig,316
+p_release_L_crank_psig,317
+least_back_R_head_psig,330
+least_back_R_crank_psig,331
+least_back_L_head_psig,332
+least_back_L_crank_psig,333
+dry_coal_lb_h,338
+dry_coal_lb_ft2_grate_h,339
+water_evaporated_lb_h,340
+dry_steam_lb_h,341
+dry_steam_lb_ft2_h,342
+evap_lb_per_lb_dry_coal,343
+equiv_evap_lb_h,344
+equiv_evap_lb_ft2_h,345
+equiv_evap_per_lb_coal_as_fired,346
+equiv_evap_per_lb_dry_coal,347
+equiv_evap_per_lb_combustible,348
+boiler_hp,349
+boiler_efficiency_pct,350
+mep_R_head_psi,351
+mep_R_crank_psi,352
+mep_L_head_psi,353
+mep_L_crank_psi,354
+expansions_R_head,361
+expansions_R_crank,362
+expansions_L_head,363
+expansions_L_crank,364
+ihp_R_head,365
+ihp_R_crank,366
+ihp_L_head,367
+ihp_L_crank,368
+ihp_R,377
+ihp_L,378
+ihp,379
+dry_coal_lb_ihp_h,380
+steam_lb_ihp_h,381
+Btu_per_ihp_h,382
+dhp,383
+dry_coal_lb_dhp_h,384
+steam_lb_dhp_h,385
+Btu_per_dhp_h,386
+dry_coal_per_Mftlb,387
+dry_steam_per_Mftlb,388
+Btu_per_Mftlb,389
+tractive_effort_from_mep_lb,394
+friction_hp,395
+friction_mep_psi,396
+friction_pull_lb,397
+machine_efficiency_pct,398
+thermal_efficiency_pct,399
+dry_pipe_psig,Table I p19
+superheater_header_psig,Table I p19
+return_bend_psig,Table I p19
+exhaust_passage_psig,Table I p19
+exhaust_passage_temp_F,Table II p20
+exhaust_superheat_F,Table II p20
+least_back_mean_psig,mean of 330-333; printed as such in Bulletin 23
+water_to_boiler_total_lb,264
+steam_chest_R_psig,301
+compression_R_head_pct,284 (Bulletin 5 only)
+p_compression_R_head_psig,322 (Bulletin 5 only)
+compression_R_crank_pct,285 (Bulletin 5 only)
+p_compression_R_crank_psig,323 (Bulletin 5 only)
+compression_L_head_pct,286 (Bulletin 5 only)
+p_compression_L_head_psig,324 (Bulletin 5 only)
+compression_L_crank_pct,287 (Bulletin 5 only)
+p_compression_L_crank_psig,325 (Bulletin 5 only)

@@ -1,0 +1,16 @@
+frame exit 0:    frame: OpenCascade finds 1,122 pieces (written 1,122) and 143,997.8 cu in (written 143,997.8); bounds within 0.0000 in; every piece within 0.0001 in of its place; agrees; 2 s
+backhead exit 0:    backhead: OpenCascade finds 1,396 pieces (written 1,396) and 8,948.8 cu in (written 8,948.8); bounds within 0.0000 in; every piece within 0.0001 in of its place; agrees; 4 s
+cylinders exit 0:    cylinders: OpenCascade finds 1,330 pieces (written 1,330) and 106,920.0 cu in (written 106,920.0); bounds within 0.0000 in; every piece within 0.0001 in of its place; agrees; 4 s
+brakes exit 0:    brakes: OpenCascade finds 2,039 pieces (written 2,039) and 35,895.2 cu in (written 35,895.2); bounds within 0.0001 in; every piece within 0.0001 in of its place; agrees; 5 s
+frontend exit 0:    frontend: OpenCascade finds 1,782 pieces (written 1,782) and 34,902.9 cu in (written 34,902.8); bounds within 0.0000 in; every piece within 0.0001 in of its place; agrees; 3 s
+drivers exit 0:    drivers: OpenCascade finds 1,189 pieces (written 1,189) and 132,538.6 cu in (written 132,538.6); bounds within 0.0000 in; every piece within 0.0002 in of its place; agrees; 7 s
+rods exit 0:    rods: OpenCascade finds 454 pieces (written 454) and 26,318.7 cu in (written 26,318.6); bounds within 0.0000 in; every piece within 0.0001 in of its place; agrees; 2 s
+cab exit 0:    cab: OpenCascade finds 3,672 pieces (written 3,672) and 44,208.4 cu in (written 44,208.7); bounds within 0.0000 in; every piece within 0.0002 in of its place; agrees; 8 s
+boiler exit 0:    boiler: OpenCascade finds 2,864 pieces (written 2,864) and 237,416.6 cu in (written 237,416.6); bounds within 0.0000 in; every piece within 0.0002 in of its place; agrees; 8 s
+mountings exit 0:    mountings: OpenCascade finds 1,307 pieces (written 1,307) and 6,805.9 cu in (written 6,805.9); bounds within 0.0000 in; every piece within 0.0001 in of its place; agrees; 4 s
+smokebox exit 0:    smokebox: OpenCascade finds 1,839 pieces (written 1,839) and 46,968.1 cu in (written 46,968.1); bounds within 0.0000 in; every piece within 0.0002 in of its place; agrees; 4 s
+trucks exit 0:    trucks: OpenCascade finds 814 pieces (written 814) and 91,102.3 cu in (written 91,102.2); bounds within 0.0000 in; every piece within 0.0001 in of its place; agrees; 3 s
+valvegear exit 0:    valvegear: OpenCascade finds 924 pieces (written 924) and 11,782.7 cu in (written 11,782.6); bounds within 0.0000 in; every piece within 0.0001 in of its place; agrees; 3 s
+tendertrucks exit 0:    tendertrucks: OpenCascade finds 3,255 pieces (written 3,255) and 182,710.8 cu in (written 182,710.6); bounds within 0.0000 in; every piece within 0.0002 in of its place; agrees; 8 s
+tender exit 0:    tender: OpenCascade finds 5,317 pieces (written 5,317) and 553,099.1 cu in (written 553,098.7); bounds within 0.0000 in; every piece within 0.0001 in of its place; agrees; 11 s
+firebox exit 0:    firebox: OpenCascade finds 10,031 pieces (written 10,031) and 259,156.7 cu in (written 259,149.6); bounds within 0.0000 in; every piece within 0.0002 in of its place; agrees; 27 s

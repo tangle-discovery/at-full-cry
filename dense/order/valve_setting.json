@@ -1,0 +1,40 @@
+[
+ {
+  "id": "er_valves.stem",
+  "shop": "valve setting gang",
+  "title": "Set the valve stems",
+  "do": "Roll the drivers and mark the four dead centres with trams. Mark where each port begins to open. Measure the lead at both ends. If one end has more, face the shoulder of the stem off or put a washer behind it. Then pin the key.",
+  "after": [
+   "er_rods.right_bar_front",
+   "er_rods.left_bar_front",
+   "er_rods.right_piston_key",
+   "er_rods.left_piston_key"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/valve spindle cotter key split pin"
+  ],
+  "how": "straight",
+  "is": "borrowed",
+  "tool": "trams, dividers, thin feeler, lamp and mirror, rollers under the main drivers",
+  "src": "Machinery No. 84 p. 22 to 25, leaves n223, n224 and n226. The pin in the key is ours",
+  "why": "The lead can be measured only when rods and gear are all up."
+ },
+ {
+  "id": "er_valves.rod_and_crank",
+  "shop": "valve setting gang",
+  "title": "Set eccentric rods and return cranks",
+  "do": "If the lead changes when the reverse is thrown, change the length of the eccentric rod or swing the return crank on its pin, one at a time. When all four leads agree, put in the split pins.",
+  "after": [
+   "er_valves.stem"
+  ],
+  "bench": "",
+  "add": [
+   "valvegear/return crank clamp bolt cotter",
+   "valvegear/eccentric pin cotter"
+  ],
+  "how": "straight",
+  "is": "borrowed",
+  "src": "Machinery No. 84 p. 25 and 26, leaves n226 and n227. The split pins are ours"
+ }
+]

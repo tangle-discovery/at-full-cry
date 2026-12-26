@@ -1,0 +1,11 @@
+// Where things stand. Every place in the page's own code was written down against one state of the machine, REF. The pack brings the same few marks of the machine it holds (from dense/layout.py of the same commit), and at() moves a written place along with the marks nearest to it. Same marks: nothing moves.
+/* global __WHERE__ */
+export const REF={cyl:[184,-44,41],chest:[184,-49.75,67],stack:[184,180],dome:[-36,175.6],axis:121,smoke:117.6875,sheets:[-80,148],throat:-126,back:-250.35,mud:63,axles:{trl:-207,drv3:-83,drv2:0,drv1:83,truck1:227},frame:55,board:80};
+export const WHERE=typeof __WHERE__!='undefined'&&__WHERE__||REF;
+const lin=(K,v)=>{ if(v<=K[0][0]) return K[0][1]; for(let i=1;i<K.length;i++) if(v<=K[i][0]){ const [a,p]=K[i-1],[b,q]=K[i]; return p+(q-p)*(v-a)/(b-a); } return K[K.length-1][1]; }, sort=K=>K.sort((a,b)=>a[0]-b[0]).filter((k,i,A)=>!i||k[0]>A[i-1][0]);
+export function mover(W,R=REF){ const d=(a,b)=>a-b, same=JSON.stringify(W)===JSON.stringify(R); if(same) return (x,y,z)=>[x,y,z];
+  const back=d(W.back,R.back), X_=[...['trl','drv3','drv2','drv1','truck1'].map(k=>[R.axles[k],d(W.axles[k],R.axles[k])]),[R.cyl[0],d(W.cyl[0],R.cyl[0])]], low=sort([[-290,0],...X_]), high=sort([[-290,0],[R.back,back],[R.throat,d(W.throat,R.throat)],[R.sheets[0],d(W.sheets[0],R.sheets[0])],[R.dome[0],d(W.dome[0],R.dome[0])],[R.sheets[1],d(W.sheets[1],R.sheets[1])],[R.stack[0],d(W.stack[0],R.stack[0])]]);
+  const zc=sort([[0,0],[R.cyl[2],d(W.cyl[2],R.cyl[2])],[R.chest[2],d(W.chest[2],R.chest[2])],[R.board,d(W.board,R.board)]]), up=[R.mud,d(W.mud,R.mud)], zb=sort([[0,0],up,[R.axis,d(W.axis,R.axis)],[R.dome[1],d(W.dome[1],R.dome[1])]]), zs=sort([[0,0],[R.board,d(W.board,R.board)],[R.smoke,d(W.smoke,R.smoke)],[R.stack[1],d(W.stack[1],R.stack[1])]]);
+  const out=sort([[30,0],[-R.cyl[1],d(-W.cyl[1],-R.cyl[1])],[-R.chest[1],d(-W.chest[1],-R.chest[1])]]);
+  return (x,y,z)=>{ const u=Math.max(0,Math.min(1,(z-84)/16)), f=Math.max(0,Math.min(1,(x-120)/30)), ay=Math.abs(y), dy=ay>30?lin(out,ay)*(1-u)*Math.max(0,Math.min(1,(x+20)/60)):0; return [x+lin(low,x)*(1-u)+lin(high,x)*u, y+Math.sign(y)*dy, z+lin(zc,z)*(1-u)*f+u*(f*lin(zs,z)+(1-f)*lin(zb,z))]; }; }
+export const at=mover(WHERE);

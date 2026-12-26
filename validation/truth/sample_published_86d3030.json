@@ -1,0 +1,1250 @@
+{
+ "commit": "86d30300138047360df699f8c778182cb2c175da",
+ "seed": 1737,
+ "pool": 409,
+ "notes": [
+  {
+   "file": "dense/notes/smokebox.json",
+   "index": 36,
+   "names": [
+    "cleaning hole flange",
+    "cleaning hole bolt",
+    "cleaning hole bolt nut",
+    "cleaning hole cover",
+    "cleaning hole cover handle",
+    "cleaning hole handle rivet",
+    "cleaning hole cover chain"
+   ],
+   "title": "Cleaning hole",
+   "does": "A small lid on the side of the smokebox. Through it a man works the cinders down with a rod, and need not open the front.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 32",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n41"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 303",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n312"
+    }
+   ],
+   "fails": "The cinders must then be shovelled out through the front door.",
+   "made": "Cast flange and cover, bolted; the chain is bent from wire. Assumed.",
+   "size_from": "Published in fig. 369."
+  },
+  {
+   "file": "dense/notes/cylinders.json",
+   "index": 9,
+   "names": [
+    "valve chest bushing",
+    "bushing dowel screw"
+   ],
+   "title": "Valve chest lining",
+   "does": "The steam ports are cut in this sleeve. The valve slides over them.",
+   "made": "Turned two to four thousandths of an inch too big, drawn in with a screw and an air motor, and then the distance between the ports was measured again.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+     "p": "No. 81, p. 36",
+     "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n121"
+    },
+    {
+     "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+     "p": "No. 81, p. 37",
+     "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n122"
+    },
+    {
+     "t": "Engineering (London), 4 August 1916",
+     "p": "p. 99",
+     "u": "https://archive.org/details/sim_engineering_1916-08-04_102_2640"
+    }
+   ],
+   "fails": "Worn edges let steam in late and unevenly.",
+   "size_from": "Bore 12 printed. Ports 2 1/8 and 2 1/16 wide printed for the K4s: Engineering, 4 August 1916, p. 99. Which end has which is not printed: we assumed the wider one in front."
+  },
+  {
+   "file": "dense/notes/trucks.json",
+   "index": 16,
+   "names": [
+    "safety chain eye bolt",
+    "safety chain eye bolt nut",
+    "safety chain link",
+    "safety chain staple in the frame"
+   ],
+   "title": "Safety chains of the leading truck",
+   "surprise": "They hang slack, and they should.",
+   "does": "If the truck jumps the rail, they stop it slewing round under the engine.",
+   "learned": "From 1916 the federal rule asked for one at each front corner of every four-wheel engine truck.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 73",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n82"
+    }
+   ],
+   "made": "Links forged and welded one into the next.",
+   "fails": "Without them a derailed truck turns crosswise and digs in.",
+   "size_from": "Assumed; the federal rule asks for a chain at each front corner. Hers hang nearer the middle; there ours would lie across the train pipes."
+  },
+  {
+   "file": "dense/notes/drivers.json",
+   "index": 10,
+   "names": [
+    "side rod crank pin"
+   ],
+   "title": "Side rod pins",
+   "surprise": "An error of 7.7 minutes of arc between the cranks is the most that a bush with 1/32 inch of play can swallow.",
+   "does": "Each takes one wheel's share of the drive.",
+   "made": "Bored to place on both wheels at one setting, a quarter turn apart, then pressed in with 75 to 100 tons. The shop kept every pressure on record.",
+   "learned": "Never file a worn pin round, shop foremen advised. It comes out off centre.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mech. Ed., July 1914",
+     "p": "p. 348",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n9"
+    },
+    {
+     "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+     "p": "No. 80, p. 26",
+     "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n63"
+    },
+    {
+     "t": "Railway Age Gazette, Mech. Ed., Aug. 1915",
+     "p": "p. 421",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-08_89_8/page/n38"
+    }
+   ],
+   "fails": "A hot or scored pin cuts its bushing; a cracked one lets the side rod flail.",
+   "size_from": "Journal size and the throw of 14 inches published."
+  },
+  {
+   "file": "dense/notes/tender.json",
+   "index": 33,
+   "names": [
+    "marker bracket",
+    "marker bracket bolt",
+    "lamp bracket on the back",
+    "lamp bracket bolt"
+   ],
+   "title": "Marker brackets",
+   "does": "Lamps hung here at the back of the tender, to show those behind what she was.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 90",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n99"
+    }
+   ],
+   "fails": "Without a marker nobody can see where the train ends.",
+   "made": "Assumed: forged, drilled, bolted through the sheet.",
+   "size_from": "Form published in Locomotive Dictionary 1916; place assumed. No lamps are drawn: the engine stands as in the day photograph, not as the end of a train."
+  },
+  {
+   "file": "dense/notes/boiler.json",
+   "index": 30,
+   "names": [
+    "safety valve spring",
+    "safety valve spring button",
+    "safety valve spindle",
+    "safety valve adjusting bolt",
+    "safety valve lock nut"
+   ],
+   "title": "Spring that sets the pressure",
+   "does": "The bolt squeezes the spring until the valve lifts at the right pressure. The lock nut keeps it there.",
+   "why": "Two valves should not lift together. The builders' rule set the second 2 pounds above the first.",
+   "learned": "For the cold water test nobody should screw it down. The valves come off, and caps go on.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 108",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n117"
+    },
+    {
+     "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+     "p": "p. 13",
+     "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n17"
+    }
+   ],
+   "fails": "A tired spring lifts too early. One screwed down too far would let the pressure climb past what the shell was built for.",
+   "made": "Coiled hot from round steel, hardened and tempered, then tried on a gauge. Assumed.",
+   "size_from": "Scaled after valves of the time; the pressure is published."
+  },
+  {
+   "file": "dense/notes/valvegear.json",
+   "index": 26,
+   "names": [
+    "reverse shaft bearing, inner",
+    "reverse shaft bearing, outer",
+    "reverse shaft bearing cap, inner",
+    "reverse shaft bearing cap, outer",
+    "reverse shaft bearing liner",
+    "reverse shaft bearing bolt",
+    "reverse shaft bearing bolt washer",
+    "reverse shaft bearing bolt nut",
+    "reverse shaft bearing bolt cotter",
+    "shaft bearing cap screw",
+    "shaft bearing oil cup",
+    "shaft bearing oil cup lid"
+   ],
+   "title": "Bearings of the reversing shaft",
+   "does": "They hold the shaft to the frame while the gear jerks at it twice in each turn.",
+   "fails": "When they wear, the reach rod chatters and the cut-off wanders.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Engineering, London, 29 Sept. 1916",
+     "p": "plate XXVI",
+     "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+    }
+   ],
+   "made": "Assumed: cast, planed where it bears, drilled to a jig. Bronze shells scraped to the shaft.",
+   "size_from": "Printed for the K4s in outline, two of one form on each side. Bolts, shells and cups assumed."
+  },
+  {
+   "file": "dense/notes/brakes.json",
+   "index": 18,
+   "names": [
+    "reversing valve bush",
+    "reversing valve",
+    "reversing rod",
+    "reversing plate",
+    "reversing plate bolt",
+    "reversing chamber cap"
+   ],
+   "title": "Reversing gear of the pump",
+   "surprise": "A thin rod runs down inside the piston rod, and that is all that keeps the pump going.",
+   "does": "Near the end of each stroke a plate on the piston catches a shoulder on the rod and flips the valve.",
+   "fails": "When the shoulder wears, the plate misses it. The pump stops, and so does your air.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Sinclair, Locomotive Engine Running, 1908",
+     "p": "p. 397",
+     "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n449"
+    },
+    {
+     "t": "Sinclair, Locomotive Engine Running, 1908",
+     "p": "p. 399",
+     "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n451"
+    }
+   ],
+   "made": "Bronze bush ground in; rod turned from steel.",
+   "size_from": "Scaled from the maker's section on its printed bores."
+  },
+  {
+   "file": "dense/notes/trucks.json",
+   "index": 30,
+   "names": [
+    "ball cap of the trailer bearing",
+    "cup of the trailer bearing",
+    "cup tap bolt",
+    "wearing plate over the trailer bearing",
+    "wearing plate screw, countersunk"
+   ],
+   "title": "Where the engine sits on the truck",
+   "surprise": "The back of the engine sits on two round caps and slides on them.",
+   "does": "In a curve the plate slides over the cap. When the road dips, the cap turns in its cup. Each carries about 34,000 pounds.",
+   "why": "So one bearing lets the truck swing and rock at the same time.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mech. Ed., Feb. 1914",
+     "p": "p. 66",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n9"
+    },
+    {
+     "t": "Railway Age Gazette, Mech. Ed., July 1914",
+     "p": "p. 344",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+    },
+    {
+     "t": "Engineering, London, 25 June 1915",
+     "p": "plate XLIV",
+     "u": "https://archive.org/details/sim_engineering_january-june-1915_99/page/n821"
+    },
+    {
+     "t": "Engineering, London, 4 Aug. 1916",
+     "p": "p. 99",
+     "u": "https://archive.org/details/sim_engineering_1916-08-04_102_2640/page/n6"
+    }
+   ],
+   "made": "Cap of bronze, flat on top, round below with a radius of 6 inches; the cup is cast steel, bored to match.",
+   "fails": "Dry, it grips, and the truck steers late.",
+   "size_from": "Places and the ball printed for the truck; load computed from the printed axle loads."
+  },
+  {
+   "file": "dense/notes/tendertrucks.json",
+   "index": 76,
+   "names": [
+    "engine safety chain link",
+    "safety chain eye bolt",
+    "safety chain eye nut"
+   ],
+   "title": "Safety chains to the engine",
+   "does": "A second line behind the safety bars. They are kept as short as the curves allow.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 72",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n81"
+    }
+   ],
+   "made": "Links forged and welded.",
+   "fails": "If a link is thin, it goes when it is needed.",
+   "size_from": "Length for the curve; bar assumed."
+  },
+  {
+   "file": "dense/notes/cab.json",
+   "index": 30,
+   "names": [
+    "water bottle",
+    "water bottle stopper",
+    "water bottle strap"
+   ],
+   "title": "Water bottle",
+   "does": "Drinking water, for hot work.",
+   "learned": "The tool lists of the time allowed a cooler or a jug, but not both.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+     "p": "p. 352",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n13"
+    }
+   ],
+   "fails": "In July it is empty before the next stop.",
+   "made": "Assumed: blown glass, held by a leather strap.",
+   "size_from": "Assumed."
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "index": 19,
+   "names": [
+    "steam gauge working pressure mark"
+   ],
+   "title": "The red mark at 205",
+   "does": "Working pressure, 205 pounds. A little more and the safety valves lift.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+     "p": "p. 347",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n8"
+    },
+    {
+     "t": "Interstate Commerce Commission, Rules for Locomotive Boilers, 1915",
+     "p": "p. 13",
+     "u": "https://archive.org/details/rulesandinstruc00statgoog/page/n17"
+    }
+   ],
+   "fails": "In the wrong place it is worse than none.",
+   "made": "Assumed: painted on the dial at the test.",
+   "size_from": "Published: 205 lb working pressure."
+  },
+  {
+   "file": "dense/notes/drivers.json",
+   "index": 14,
+   "names": [
+    "driving axle"
+   ],
+   "title": "Driving axle",
+   "surprise": "A 3 inch hole runs through it from end to end.",
+   "does": "It carries about 66,000 pounds on two journals.",
+   "why": "The hole saves weight and lets the heat treatment reach the middle. A lamp goes in to look for cracks.",
+   "fails": "A federal report of 1916 tells of one that broke at 25 miles an hour. The wheel came off, and a broken side rod killed the engineer.",
+   "learned": "The federal rule of 1916 let the main axle wear half an inch thinner than new, and no more.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Mechanical Engineer, Dec. 1916: a locomotive axle failure",
+     "p": "p. 650",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1916-12_90_12/page/n41"
+    },
+    {
+     "t": "Railway Age Gazette, Mech. Ed., July 1914",
+     "p": "p. 344",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+    },
+    {
+     "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+     "p": "No. 80, p. 3",
+     "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n40"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 72",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n81"
+    },
+    {
+     "t": "Railway Age Gazette, Mech. Ed., Jan. 1915",
+     "p": "p. 14",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-01_89_1/page/n13"
+    }
+   ],
+   "made": "Forged, rough turned, heat treated, turned again; journals rolled smooth.",
+   "size_from": "Journal size and bore published."
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "index": 55,
+   "names": [
+    "injector body",
+    "injector steam nozzle",
+    "injector delivery nozzle",
+    "injector line check valve",
+    "injector inlet valve cap",
+    "injector inlet valve",
+    "injector coupling nut",
+    "injector copper pipe ring",
+    "injector bracket",
+    "injector bracket stud",
+    "injector bracket nut",
+    "injector bracket cap screw",
+    "injector overflow coupling",
+    "injector combining nozzle, first part",
+    "injector combining nozzle, second part"
+   ],
+   "title": "Injector",
+   "surprise": "It pumps with no piston and no wheel.",
+   "does": "A jet of steam gives its speed to cold water, and that drives the water in against the boiler's own 205 pounds.",
+   "learned": "In 1859 a man in Manchester tried the first one he had seen. The overflow stopped, the tank kept emptying, and he knew it could only be going into the boiler. Then he smoked a pipe.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Kneass, Practice and Theory of the Injector, 1910",
+     "p": "pp. 4-5",
+     "u": "https://archive.org/details/practicetheoryof00knearich/page/n15"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 62",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n71"
+    }
+   ],
+   "fails": "Lime in the nozzles, and it throws water out of the overflow, not into the boiler.",
+   "made": "Assumed: bronze body; nozzles turned, reamed and lined up.",
+   "size_from": "Drawn by eye after the Sellers class N, Locomotive Dictionary 1916, fig. 1353. The pictures of the K4s cab show injectors of another pattern."
+  },
+  {
+   "file": "dense/notes/firebox.json",
+   "index": 26,
+   "names": [
+    "arch brick, middle",
+    "arch brick, intermediate",
+    "arch brick, side"
+   ],
+   "title": "Brick arch",
+   "surprise": "It does not hold anything up. It is there to be in the way.",
+   "does": "Security brick, laid loose on four water tubes. The flame has to go back over the fire and round it before it finds the tubes.",
+   "why": "That gives the gas time to burn, and stops cinders and cold air from going straight in.",
+   "fails": "Bricks crack and drop into the fire. Report it, for she burns more coal without them.",
+   "learned": "With the fire cleaned, the hot brick still shields the tubes.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+     "p": "p. 345",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n6"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 26",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n35"
+    },
+    {
+     "t": "Master Mechanics' Association, Proceedings, 1915",
+     "p": "p. 279",
+     "u": "https://archive.org/details/reportproceedin32unkngoog/page/n325"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 278, figs. 275 to 277",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n285"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 934, American Arch Company",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n941"
+    }
+   ],
+   "made": "Fire clay, moulded and burnt, laid loose on the tubes. Assumed.",
+   "size_from": "Form and lean of the bricks from the maker's pages, 1916 Dictionary: from tube to tube, the side bricks up to the sheet at 60 degrees. Lengths and number assumed."
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "index": 40,
+   "names": [
+    "lubricator feed pipe",
+    "lubricator feed pipe coupling nut"
+   ],
+   "title": "Oil pipes from the lubricator",
+   "does": "Five thin pipes go forward along the boiler: two steam chests, two cylinders, one air pump.",
+   "why": "They must fall all the way. Oil floats up through water, but it will not sink through it, and any sag fills with water.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Sinclair, Locomotive Engine Running and Management, 1908",
+     "p": "p. 325",
+     "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n377"
+    }
+   ],
+   "fails": "A split pipe oils the cab, not the cylinder.",
+   "made": "Assumed: cut to length, bent to a wire template, its ends brazed or screwed, blown through before it goes on.",
+   "size_from": "Computed from the ends they join; bore assumed."
+  },
+  {
+   "file": "dense/notes/brakes.json",
+   "index": 30,
+   "names": [
+    "reservoir seam rivet",
+    "head rivet"
+   ],
+   "title": "Rivets of the reservoir",
+   "does": "They hold a drum full of squeezed air. A hiss here costs steam all day long, for the pump has to make it good.",
+   "learned": "From 1916 the whole drum was sounded with a hammer at least every 18 months.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 71",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n80"
+    }
+   ],
+   "made": "Driven hot, then caulked.",
+   "fails": "A rusted row lets go all at once.",
+   "size_from": "Pitch computed for the pressure."
+  },
+  {
+   "file": "dense/notes/boiler.json",
+   "index": 1,
+   "names": [
+    "second course sheet",
+    "third course sheet"
+   ],
+   "title": "Barrel courses",
+   "does": "Each course is one sheet of 15/16-inch steel rolled into a ring. The boiler of the L1s freight engine fits this one, and this one fits the L1s.",
+   "made": "Two test strips from every sheet were pulled at Altoona. In the shop: edges planed, holes made flat, rolled into a ring, riveted, caulked, tried with water. The usual way, assumed for her.",
+   "fails": "A ring out of true struggles to become round when the pressure comes up, and is sure to make trouble.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+     "p": "p. 8",
+     "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n9"
+    },
+    {
+     "t": "Flanders, Boiler Shop Practice (Juniata shops), Machinery's Reference No. 83",
+     "p": "p. 11",
+     "u": "https://archive.org/details/machinerysreferenceseriesno83locomotivebuildingpart5boilershoppractice/page/n12"
+    },
+    {
+     "t": "Railway Age Gazette, Mechanical Edition, July 1914",
+     "p": "p. 343",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+    },
+    {
+     "t": "Engineering, 18 August 1916",
+     "p": "plate XIV, fig. 10",
+     "u": "https://archive.org/details/sim_engineering_1916-08-18_102_2642/page/n16"
+    }
+   ],
+   "size_from": "Published figures 81 15/16 and 78 1/2 in, July 1914, p. 344. We read them as outside sizes; the print does not say so. Plates 15/16 in, Engineering 1916, p. 147. Places of the laps from the printed chain under fig. 10 of plate XIV."
+  },
+  {
+   "file": "dense/notes/trucks.json",
+   "index": 26,
+   "names": [
+    "journal box lid",
+    "strap of the lid spring",
+    "strap rivet",
+    "lid hinge pin",
+    "lid hinge pin cotter",
+    "lid spring"
+   ],
+   "title": "Lid of the trailing box",
+   "does": "It keeps out dust and snow, and it opens for a man with oil can and hook.",
+   "learned": "In the bad winter of 1917 to 1918 the Pennsylvania reported boxes stripped by snow and ice, and hot axles after it.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Mechanical Engineer, March 1918: the Pennsylvania in the winter of 1917-18",
+     "p": "p. 143",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1918-03_92_3/page/n18"
+    }
+   ],
+   "made": "Pressed or cast lid, spring riveted on.",
+   "fails": "Left open, it lets in rain and cinders.",
+   "size_from": "Outline from the photograph of the E6s truck."
+  },
+  {
+   "file": "dense/notes/brakes.json",
+   "index": 4,
+   "names": [
+    "hanger bracket",
+    "hanger pin",
+    "hanger pin washer",
+    "hanger pin nut",
+    "hanger pin split pin",
+    "hanger bracket bolt",
+    "rear hanger pin",
+    "rear hanger pin nut",
+    "rear hanger pin split pin"
+   ],
+   "title": "Pin and bracket of the hanger",
+   "surprise": "Small pin, large wreck.",
+   "does": "The brake hangs from it.",
+   "learned": "On freight cars, one inspector counted 71 derailments from brake beams that fell, more than a fifth of his list. The usual cause was a lost hanger pin.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Mechanical Engineer, May 1917",
+     "p": "p. 251",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1917-05_91_5/page/n26"
+    }
+   ],
+   "made": "Steel casting planed on its foot; turned pin.",
+   "fails": "A worn pin lets the shoe hang low and wear on one end.",
+   "size_from": "The rear hanger's tapered hole is printed in the frame. The other heights are scaled from the 1914 photograph; the brackets' bolts are assumed."
+  },
+  {
+   "file": "dense/notes/tendertrucks.json",
+   "index": 43,
+   "names": [
+    "tender chafing block",
+    "chafing block bolt",
+    "chafing block bolt nut",
+    "chafing block tap bolt",
+    "chafing block back stop",
+    "back stop bolt",
+    "back stop bolt nut"
+   ],
+   "title": "Chafing block of the tender",
+   "does": "The engine's buffer rubs on this block. Its face is round, so the two can turn in a curve.",
+   "fails": "If its bolts work loose, the block hammers the end sill at every start and stop.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 667, figs 1790 and 1791",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n674"
+    }
+   ],
+   "made": "One casting, its face planed to the curve.",
+   "size_from": "Block printed: 28 by 11 3/4 by 4 inches, face rounded to 4 feet 6. The stops behind it follow the print; their place is assumed."
+  },
+  {
+   "file": "dense/notes/mountings.json",
+   "index": 25,
+   "names": [
+    "sand nozzle",
+    "sand nozzle set screw"
+   ],
+   "title": "Sand nozzle",
+   "does": "It points at the spot where wheel meets rail.",
+   "fails": "One engineer found his pipes turned round out of place, with the sand blowing out on the ties.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Mechanical Engineer, January 1916",
+     "p": "p. 10",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1916-01_90_1/page/n11"
+    }
+   ],
+   "made": "Assumed: casting, bored, held by a set screw.",
+   "size_from": "Assumed, after Locomotive Dictionary 1916, p. 636."
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "index": 38,
+   "names": [
+    "lubricator steam valve body",
+    "lubricator steam valve seat ring",
+    "lubricator steam valve disc",
+    "lubricator steam valve bonnet",
+    "lubricator steam valve packing",
+    "lubricator steam packing gland",
+    "lubricator steam packing nut",
+    "lubricator steam valve stem",
+    "lubricator steam handwheel",
+    "lubricator steam handwheel nut",
+    "lubricator steam pipe",
+    "lubricator steam pipe coupling nut"
+   ],
+   "title": "Lubricator steam valve",
+   "does": "Steam comes in here to press on the oil.",
+   "why": "It has to stand wide open. Half shut, the feed goes uneven.",
+   "fails": "Leave it shut when she moves off, and the glasses are drawn empty.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Sinclair, Locomotive Engine Running and Management, 1908",
+     "p": "p. 325",
+     "u": "https://archive.org/details/locomotiveengin03sincgoog/page/n377"
+    },
+    {
+     "t": "Fowler, Locomotive Breakdowns, 1903",
+     "p": "p. 148",
+     "u": "https://archive.org/details/locomotivebreakd00fowl/page/n153"
+    }
+   ],
+   "made": "Assumed: brass body, seat screwed in, disc ground on it, stem packed; tried with water, then steam.",
+   "size_from": "Assumed."
+  },
+  {
+   "file": "dense/notes/valvegear.json",
+   "index": 21,
+   "names": [
+    "reverse shaft",
+    "shaft journal",
+    "shaft collar",
+    "shaft collar set screw",
+    "reverse shaft end washer",
+    "reverse shaft end nut",
+    "reverse shaft end cotter"
+   ],
+   "title": "Reversing shaft",
+   "does": "It lies across the engine and moves both sides' valve gear together.",
+   "why": "One shaft, two arms: the left and right cylinders cannot be given different orders.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Engineering, London, 29 Sept. 1916",
+     "p": "plate XXVI",
+     "u": "https://archive.org/details/sim_engineering_1916-09-29_102_2648/page/n16"
+    }
+   ],
+   "fails": "Twisted, it gives the two sides different cut-offs.",
+   "made": "Assumed: forged, turned at the bearings, keyways milled.",
+   "size_from": "Printed for the K4s: 50 inches ahead of the main axle, 73 above the rail, and its outline. Collars and end nuts assumed."
+  },
+  {
+   "file": "dense/notes/frame.json",
+   "index": 2,
+   "names": [
+    "splice bolt, head sunk",
+    "splice nut",
+    "splice cotter"
+   ],
+   "title": "Splice of the frame",
+   "surprise": "Twenty-four bolts a side, and no key.",
+   "does": "It makes one frame out of two lengths. The six lower heads are sunk flush; the other eighteen go through the bearing bracket of the trailing truck as well.",
+   "made": "At Altoona every such bolt went into a hole reamed to a slight taper, so that it fitted like a dowel.",
+   "fails": "Loosen one and the joint starts to work, and it knocks like a bad axle box.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+     "p": "No. 82, p. 14",
+     "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n143"
+    },
+    {
+     "t": "Machinery: Locomotive Building, Juniata shops, Altoona, 1911-12",
+     "p": "No. 81, p. 21",
+     "u": "https://archive.org/details/locomotivebuildi00flanrich/page/n106"
+    },
+    {
+     "t": "Engineering, London, 1 Sept. 1916",
+     "p": "plate XXII",
+     "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n17"
+    }
+   ],
+   "size_from": "Number, pitch and diameter of the bolts printed for this class. The taper of 3/32 inch a foot is printed for the shop."
+  },
+  {
+   "file": "dense/notes/brakes.json",
+   "index": 20,
+   "names": [
+    "centre piece",
+    "centre piece bolt",
+    "centre piece bolt nut",
+    "air stuffing box",
+    "air packing ring",
+    "air gland nut",
+    "steam stuffing box",
+    "steam packing ring",
+    "steam gland nut"
+   ],
+   "title": "Middle of the pump",
+   "surprise": "Hot, wet steam on one side, clean air on the other, and one rod through both.",
+   "does": "The packing keeps them apart.",
+   "learned": "A leak here does harm far off. The pump breathes the steam in, it turns to water in the tanks, and in frost it stops the brakes.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 574, fig. 1412",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n581"
+    },
+    {
+     "t": "Railway Age Gazette, Mech. Ed., Oct. 1914",
+     "p": "p. 508",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-10_88_10/page/n7"
+    }
+   ],
+   "made": "Iron casting faced on both sides; brass glands.",
+   "fails": "A leaking gland blows steam into the air end and water into the brakes.",
+   "size_from": "Scaled from the maker's section on its printed bores."
+  },
+  {
+   "file": "dense/notes/valvegear.json",
+   "index": 27,
+   "names": [
+    "reach rod pipe socket",
+    "reach rod pipe, front length",
+    "reach rod pipe, middle length",
+    "reach rod pipe, cab length",
+    "reach rod pipe coupling",
+    "reach rod front jaw, forged with its offset"
+   ],
+   "title": "Reach rod",
+   "surprise": "It reaches from the cab to the middle of the engine, along the outside of the boiler.",
+   "does": "It carries the engineman's choice of cut-off to the valve gear.",
+   "why": "It is a tube because it has to push as well as pull, and a thin bar would bow.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Engineering, London, 4 Aug. 1916",
+     "p": "p. 98",
+     "u": "https://archive.org/details/sim_engineering_1916-08-04_102_2640/page/n5"
+    },
+    {
+     "t": "Railway Age Gazette, Mech. Ed., July 1914",
+     "p": "p. 343",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n4"
+    }
+   ],
+   "fails": "If it bows, the cut-off changes with no hand on the screw.",
+   "made": "Assumed: steel pipe, ends forged and screwed in.",
+   "size_from": "One straight rod, printed in fig. 2 for the K4s. Pipe of 2 inches and its couplings assumed."
+  },
+  {
+   "file": "dense/notes/tender.json",
+   "index": 24,
+   "names": [
+    "tank valve strainer",
+    "tank valve strainer bolt",
+    "tank valve strainer bolt nut"
+   ],
+   "title": "Tank valve strainer",
+   "does": "Coal dust and rust stop here, and do not go on into the injector.",
+   "fails": "Choked, it starves the injector as if the tank were empty.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 669, fig. 1806",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n676"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 123",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n132"
+    }
+   ],
+   "made": "Assumed: sheet copper, drilled, rolled and soldered.",
+   "size_from": "Fig. 1806, printed: 14 1/4 in at the foot, 4 3/4 at the top, 11 high. The real one is made in two halves and has smaller holes than ours."
+  },
+  {
+   "file": "dense/notes/brakes.json",
+   "index": 60,
+   "names": [
+    "governor pipe from the feed valve",
+    "governor pipe from the feed valve union spud",
+    "governor pipe from the feed valve union tail",
+    "governor pipe from the feed valve union ring",
+    "governor pipe from the brake valve",
+    "governor pipe from the brake valve union spud",
+    "governor pipe from the brake valve union tail",
+    "governor pipe from the brake valve union ring"
+   ],
+   "title": "Two small pipes to the governor",
+   "does": "One carries the pressure kept for the train, the other the pressure of the tanks. The second head weighs one against the other.",
+   "fails": "If the first is broken or stopped up, the pump stops much too early.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Westinghouse E-T Air Brake Pocket Book, 1909",
+     "p": "fig. 1 and p. 20",
+     "u": "https://archive.org/details/westinghouseetai00woodrich/page/n21"
+    }
+   ],
+   "made": "Copper tube, bent cold, with unions.",
+   "size_from": "1/4 inch pipe, assumed, and so is the way."
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "index": 51,
+   "names": [
+    "right injector steam pipe",
+    "right injector steam pipe union nut",
+    "right injector steam pipe union tail",
+    "right injector steam pipe union spud",
+    "left injector steam pipe",
+    "left injector steam pipe union nut",
+    "left injector steam pipe union tail",
+    "left injector steam pipe union spud"
+   ],
+   "title": "Injector steam pipe",
+   "surprise": "This is the pipe that scalded firemen.",
+   "does": "Full boiler steam goes through it to the injector, inside the cab.",
+   "fails": "In 1913 such pipes failed 36 times and hurt 47 men, most often at the brazed collar. One fireman was scalded to death tightening the nut with steam on.",
+   "learned": "Never pull up a union under pressure, and never with hammer and chisel.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mechanical Edition, January 1914",
+     "p": "p. 13",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-01_88_1/page/n12"
+    },
+    {
+     "t": "Railway Age Gazette, Mechanical Edition, April 1915",
+     "p": "p. 191",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n36"
+    },
+    {
+     "t": "Railway Mechanical Engineer, January 1916",
+     "p": "p. 41",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1916-01_90_1/page/n42"
+    }
+   ],
+   "made": "Assumed: cut to length, bent to a wire template, its ends brazed or screwed, blown through before it goes on.",
+   "size_from": "Computed from the ends it joins; bore assumed."
+  },
+  {
+   "file": "dense/notes/mountings.json",
+   "index": 32,
+   "names": [
+    "blower pipe",
+    "blower pipe clip foot",
+    "blower pipe clip cap",
+    "blower pipe clip bolt",
+    "blower pipe clip nut",
+    "blower pipe clip foot screw",
+    "blower pipe union nut",
+    "blower pipe union tail",
+    "blower pipe union spud",
+    "blower drain cock body",
+    "blower drain cock plug",
+    "blower drain cock handle",
+    "blower drain cock nut"
+   ],
+   "title": "Blower pipe",
+   "does": "From the blower valve in the cab to the ring under the stack.",
+   "learned": "The drain cock lets out the water that gathers while it is shut.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 14",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n23"
+    }
+   ],
+   "fails": "Without a blower smoke comes out of the fire door when she stands.",
+   "made": "Assumed: cut to length, bent to a wire template, its ends brazed or screwed, blown through before it goes on.",
+   "size_from": "Computed from the ends it joins; bore assumed."
+  },
+  {
+   "file": "dense/notes/frame.json",
+   "index": 20,
+   "names": [
+    "spring hanger loop",
+    "spring hanger gib",
+    "hanger link with crossed pins",
+    "spring hanger link to the frame",
+    "spring hanger link to the equaliser",
+    "spring hanger link to the truck",
+    "hanger gib under the frame",
+    "hanger gib under the equaliser",
+    "hanger gib under the truck",
+    "hanger seat under the top rail"
+   ],
+   "title": "Spring hanger",
+   "does": "It hangs the frame from the end of the spring: a loop over the leaves, a short link, then two flat slotted links with a gib pushed through. Behind the last driver the gib lifts the nose of the trailing truck instead.",
+   "fails": "When one breaks, its wheel loses most of its load and the next wheels take it. By March 1916 broken ones had killed two people and injured six, by the federal count.",
+   "learned": "Look at these for fine cracks before you leave. On the road a chain could stand in for a broken one.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Mechanical Engineer, April 1916: the federal chief inspector on locomotive inspection",
+     "p": "p. 178",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1916-04_90_4/page/n15"
+    },
+    {
+     "t": "Fowler, Locomotive Breakdowns, 1903",
+     "p": "p. 93",
+     "u": "https://archive.org/details/locomotivebreakd00fowl/page/n98"
+    },
+    {
+     "t": "Fowler, Locomotive Breakdowns, 1903",
+     "p": "p. 97",
+     "u": "https://archive.org/details/locomotivebreakd00fowl/page/n102"
+    },
+    {
+     "t": "Railway Age Gazette, Mech. Ed., July 1914",
+     "p": "p. 344",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-07_88_7/page/n5"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 473",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n480"
+    },
+    {
+     "t": "Engineering, London, 25 June 1915",
+     "p": "plate XLIV",
+     "u": "https://archive.org/details/sim_engineering_january-june-1915_99/page/n821"
+    },
+    {
+     "t": "Engineering, London, 4 Aug. 1916",
+     "p": "p. 98",
+     "u": "https://archive.org/details/sim_engineering_1916-08-04_102_2640/page/n5"
+    }
+   ],
+   "made": "Forged, the slots drilled and slotted; the gibs turned hard where they bear.",
+   "size_from": "Distance from the axles printed for this class. Links 4 inches wide with slots of 1 by 3 1/2 printed for the trailing truck; loops assumed after the picture.",
+   "why": "Between the first and second drivers the hangers hold the frame itself. There the chain of shared load ends."
+  },
+  {
+   "file": "dense/notes/frame.json",
+   "index": 4,
+   "names": [
+    "binder bolt",
+    "binder stud",
+    "binder nut",
+    "binder lock nut",
+    "binder cotter"
+   ],
+   "title": "Binder bolts",
+   "does": "They hold the binder up, and with it the wedge bolt. At the rear end of the last binder two studs do it, because the hinge casting stands in the way of a bolt.",
+   "why": "Two nuts and a split pin, because nothing on the engine is shaken harder.",
+   "learned": "Strike each with a hammer. A tight one rings, a loose one thuds.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Engineering, London, 1 Sept. 1916",
+     "p": "plate XXII",
+     "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n17"
+    }
+   ],
+   "made": "Turned, threads cut in the bolt machine.",
+   "fails": "A lost nut lets the binder drop at one end, and the jaw opens.",
+   "size_from": "Places and studs printed for this class; nuts by common practice, assumed."
+  },
+  {
+   "file": "dense/notes/valvegear.json",
+   "index": 16,
+   "names": [
+    "valve crosshead",
+    "valve crosshead bushing"
+   ],
+   "title": "Valve crosshead",
+   "does": "It carries the end of the valve rod in a straight line, so the swinging lever does not bend it.",
+   "made": "A drop forging. One pattern served the Atlantic and the Pacific engines.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mech. Ed., April 1915",
+     "p": "p. 163",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1915-04_89_4/page/n8"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 430",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n437"
+    },
+    {
+     "t": "Engineering, London, 15 Sept. 1916",
+     "p": "plate XXIV",
+     "u": "https://archive.org/details/sim_engineering_1916-09-15_102_2646/page/n20"
+    }
+   ],
+   "fails": "Worn sides let the valve rod bend at every stroke.",
+   "size_from": "Printed for this road, figs. 143 to 146: arms 3 inches apart. Bushes assumed."
+  },
+  {
+   "file": "dense/notes/tender.json",
+   "index": 47,
+   "names": [
+    "coal, spilled through the gate",
+    "coal, spilled on the deck"
+   ],
+   "title": "Spilled coal",
+   "does": "Sweep it up and burn it. The hostlers were told to throw it back on the tender, to keep it from under the men's feet.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Mechanical Engineer, January 1916",
+     "p": "p. 10",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1916-01_90_1/page/n11"
+    }
+   ],
+   "fails": "A lump under the apron can jam it on a curve.",
+   "made": "Swept up or washed off with the hose.",
+   "size_from": "Assumed: a picture of use, not a measured amount."
+  },
+  {
+   "file": "dense/notes/tendertrucks.json",
+   "index": 56,
+   "names": [
+    "tender brake pipe",
+    "brake pipe coupling",
+    "brake pipe union",
+    "tender signal pipe",
+    "signal pipe coupling",
+    "signal pipe union",
+    "tender steam heat pipe",
+    "steam heat pipe coupling",
+    "steam heat pipe union"
+   ],
+   "title": "Pipes through the tender",
+   "surprise": "Three services pass under the coal to the cars.",
+   "does": "One pipe carries the brake air, one the air for the conductor's signal whistle, one the steam that warms the passengers.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 662, fig. 1765",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n669"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 663, fig. 1767",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n670"
+    }
+   ],
+   "made": "Iron pipe, threaded and coupled.",
+   "fails": "A break in the brake pipe stops the train; in the others it only annoys.",
+   "size_from": "Pipe sizes published; heights assumed."
+  },
+  {
+   "file": "dense/notes/tendertrucks.json",
+   "index": 4,
+   "names": [
+    "spring yoke",
+    "yoke distance bolt",
+    "yoke distance bolt nut",
+    "lower spring seat",
+    "spring cap",
+    "yoke pin",
+    "yoke pin washer",
+    "yoke pin cotter"
+   ],
+   "title": "Spring yoke",
+   "surprise": "The frame does not sit on its springs. It hangs in them.",
+   "does": "Two yokes hang from every box, one each side of the jaw, with a coil spring in each.",
+   "fails": "When a yoke pin goes, its spring drops out of the work and that corner sinks.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Railway Age Gazette, Mech. Ed., Feb. 1914 (sister class E6s)",
+     "p": "p. 69",
+     "u": "https://archive.org/details/sim_railway-locomotives-and-cars_1914-02_88_2/page/n12"
+    }
+   ],
+   "made": "Forged, eyes bored for the pins.",
+   "size_from": "Scaled from figure 1909."
+  },
+  {
+   "file": "dense/notes/frame.json",
+   "index": 8,
+   "names": [
+    "waist sheet beside the guide yoke",
+    "waist sheet bolt",
+    "waist sheet bolt nut"
+   ],
+   "title": "Bolts of the waist sheets",
+   "does": "They join each sheet to a web under the boiler, in two rows, one hole up and one hole down.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Engineering, London, 1 Sept. 1916",
+     "p": "plate XXII",
+     "u": "https://archive.org/details/sim_engineering_1916-09-01_102_2644/page/n17"
+    }
+   ],
+   "made": "Turned bolts in holes reamed when the boiler is down.",
+   "fails": "If they loosen, the sheet chatters and the holes grow long.",
+   "size_from": "Pitch of 3 inches and diameter printed for this class at the guide yoke; the same used at the other sheets."
+  },
+  {
+   "file": "dense/notes/backhead.json",
+   "index": 64,
+   "names": [
+    "sander valve body",
+    "sander valve plug nut",
+    "sander valve handle",
+    "sander valve stem",
+    "sander air pipe",
+    "sander air pipe coupling nut"
+   ],
+   "title": "Sander valve",
+   "does": "Turn the handle, and air blows sand on the rail in front of the drivers.",
+   "learned": "Shut off, sand, then open again. Sand thrown under spinning wheels can bend a side rod.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 98",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n107"
+    },
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 109",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n118"
+    },
+    {
+     "t": "Fowler, Locomotive Breakdowns, 1903",
+     "p": "pp. 168-169",
+     "u": "https://archive.org/details/locomotivebreakd00fowl/page/n174"
+    }
+   ],
+   "fails": "Open all the time, it empties the box and wears the tires.",
+   "made": "Assumed: brass casting, bored, turned, the plug ground in and tried under pressure.",
+   "size_from": "Assumed. The hot boiler carries the pipe 0.94 in back over about 41 in of free height: about 16,000 lb to the square inch in half-inch copper, by hand. Sprung forward by half of that when it is fitted cold, it sees half: assumed."
+  },
+  {
+   "file": "dense/notes/smokebox.json",
+   "index": 22,
+   "names": [
+    "superheater damper flap",
+    "damper flap arm",
+    "damper flap bolt",
+    "damper flap bolt nut",
+    "damper opening stop bar",
+    "damper stop bar bolt",
+    "damper stop bar bolt nut",
+    "damper shaft",
+    "damper arm set screw"
+   ],
+   "title": "Superheater damper",
+   "surprise": "It shuts by itself when the steam stops.",
+   "does": "A long flap that lets the fire's gas through the big flues, or bars it.",
+   "why": "Steam cools the superheater pipes. When none flows, the hot gas must be kept away.",
+   "learned": "With the blower on and the throttle shut, look that it has closed. If it sticks open, the pipes burn out.",
+   "basis": "published",
+   "src": [
+    {
+     "t": "Locomotive Dictionary, 1916",
+     "p": "p. 120",
+     "u": "https://archive.org/details/locomotivedictio00amer/page/n129"
+    },
+    {
+     "t": "American Railway Master Mechanics' Association, Proceedings, 1915",
+     "p": "p. 282",
+     "u": "https://archive.org/details/reportproceedin32unkngoog/page/n328"
+    }
+   ],
+   "fails": "Stuck open with no steam in them, the elements burn through. Stuck shut, there is no superheat.",
+   "made": "Plate flap, forged arms, turned shaft. Assumed.",
+   "size_from": "Place of the shaft measured on the 1914 photograph of this engine: 16 in behind the stack. The Dictionary of 1916 draws a shaft 29 1/2 in behind; the older photograph shows her as built. Plates and flap assumed, after fig. 369."
+  }
+ ]
+}

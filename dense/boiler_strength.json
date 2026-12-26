@@ -1,0 +1,22 @@
+{
+ "what": "Strength of the boiler at 205 lb, hand sums on the pieces as drawn, lowest places first. No factor is claimed for the whole boiler.",
+ "assumed": "Plate 55,000 lb/sq in; rivets steel, 44,000 in shear, 88,000 in double shear, 95,000 crushing. With iron rivets the shear figures fall to 38,000 and 76,000. Printed: stay iron at least 48,000 (Engineering, 18 August 1916, p. 149), plates, seams and 7/8 in stays (p. 147).",
+ "measure": "Federal rules for locomotive boilers, rule 2 (a): \"The lowest factor of safety to be used for locomotive boilers constructed after January 1, 1912, shall be 4\" (Locomotive inspection, 1916, p. 17). The boiler code of 1914 did not bind locomotives; it is only a second measure.",
+ "places": [
+  ["7/8 in staybolts at the edge of the throat and over the arch tubes, the worst of 1,621", 3.2, "at x -239.8, y 15.8, z 132.5. Seven stays lie under 4 (3.2 to 4.0): one over the arch tubes, one at the chamber, five in the throat. Each point of the sheet is given to the nearest stay, so this is rough; middle of all 7.1. Body .77 in, ours. 156 of these stays stand where we put them"],
+  ["one stud hole beside the ring rivets, x -10, if the outer sheet stood alone", 3.37, "7.66 with both lapped sheets, as they are"],
+  ["one stud hole beside the ring rivets, x 144, if the outer sheet stood alone", 3.58, "8.58 with both lapped sheets, as they are"],
+  ["shell between the bracket studs, second course, x 20", 4.91, "82 per cent of the plate left"],
+  ["long seam, dome course, rivets in shear", 5.01, "4.32 with iron rivets"],
+  ["long seam, second course, plate crushed and outer rivet sheared", 5.03, "4.42 with iron rivets"],
+  ["front tube sheet, ring of 104 rivets alone", 5.2, "net load about 604,000 lb; the tubes, about 1 ton each, help beyond this"],
+  ["long seam, third course", 5.35, "4.70 with iron rivets"],
+  ["flexible stay, the worst of 168", 5.5, "body 7/8 in, printed for the road"],
+  ["crown stay, the worst of 416", 5.5, "body 1 in, ours"],
+  ["girth seams, rivets in shear, tubes left out", 6.27, "5.41 with iron rivets"],
+  ["dome opening, rivets, on the real load", 6.47, "5.59 with iron rivets; metal round the opening .88 of the plate lost with 4.5 in of the neck, 1.45 with all of it"],
+  ["expansion stay, the worst of 34", 6.8, ""]
+ ],
+ "sheet far from a stay": "105 sq in lie over 4 in from any stay or seam. Most of it is crown under the two safety valves and under the turret, up to 6.5 in, where the print marks no stay; the rest is at the foot of the throat round the arch tube plugs, up to 5.3 in.",
+ "not computed": "Seams of the firebox roof and chamber, hand holes, washout holes, the stays' threads in the sheets, heat."
+}

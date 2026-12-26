@@ -1,0 +1,3 @@
+# the engine at .4 in, 38 % cut-off, 60 rpm, valves wrong: turn by turn until a turn repeats the one before (turns.py), eight at most
+export FLOW_NOTE="valves wrong, .4 in, cylinders b718589, front end 9ddbaf4, no heat to walls, one gas"; C=$BIG/c40_t7_w.npz; O=$BIG/t7_40_w; [ -f $C ] || python engine3d.py cut geom/t7 $C .4 2>&1 | grep -v "Warp\|layer"
+for n in 1 2 3 4 5 6 7 8; do python -u engine3d.py run $C geom/state/w38.json $O $n 2>&1 | grep --line-buffered -v Warp | cut -c1-1500; cp $O/series.npz results/t7_40_w.npz; cp $O/save.npz $O/turn_part.npz; mv $O/turn_part.npz $O/turn.npz; echo $n > $O/turn.n; python turns.py repeats $O/series.npz > rep.txt 2>&1; rc=$?; grep -v Warp rep.txt | tail -2; [ $n -gt 1 ] && [ $rc = 0 ] && break; done; du -sh $O

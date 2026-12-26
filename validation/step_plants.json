@@ -1,0 +1,162 @@
+{
+ "what": "miss against the plant, per cent, model over plant less one",
+ "step_us": 100,
+ "rows": [
+  {
+   "what": "K4c draft",
+   "old_step_pct": 27.08,
+   "step_mended_pct": 27.53,
+   "now": "worse"
+  },
+  {
+   "what": "L1c sh",
+   "old_step_pct": 21.4,
+   "step_mended_pct": 21.45,
+   "now": "same"
+  },
+  {
+   "what": "E6s ihp, all runs: worst",
+   "old_step_pct": 17.15,
+   "step_mended_pct": 17.5,
+   "now": "worse"
+  },
+  {
+   "what": "K4p sh",
+   "old_step_pct": -14.92,
+   "step_mended_pct": -14.91,
+   "now": "same"
+  },
+  {
+   "what": "K4c g",
+   "old_step_pct": 14.45,
+   "step_mended_pct": 14.45,
+   "now": "same"
+  },
+  {
+   "what": "L1c draft",
+   "old_step_pct": -14.5,
+   "step_mended_pct": -14.18,
+   "now": "better"
+  },
+  {
+   "what": "L1p g",
+   "old_step_pct": -13.42,
+   "step_mended_pct": -13.2,
+   "now": "better"
+  },
+  {
+   "what": "E3sd ihp, sealed runs, code of today: worst",
+   "old_step_pct": -12.62,
+   "step_mended_pct": -12.52,
+   "now": "better"
+  },
+  {
+   "what": "L1p w",
+   "old_step_pct": -12.01,
+   "step_mended_pct": -11.87,
+   "now": "better"
+  },
+  {
+   "what": "K4p g",
+   "old_step_pct": -10.74,
+   "step_mended_pct": -10.53,
+   "now": "better"
+  },
+  {
+   "what": "L1c g",
+   "old_step_pct": -10.46,
+   "step_mended_pct": -10.46,
+   "now": "same"
+  },
+  {
+   "what": "K4c ihp",
+   "old_step_pct": 7.38,
+   "step_mended_pct": 7.59,
+   "now": "worse"
+  },
+  {
+   "what": "K4c w",
+   "old_step_pct": 6.81,
+   "step_mended_pct": 7.03,
+   "now": "worse"
+  },
+  {
+   "what": "K4c sh",
+   "old_step_pct": -6.51,
+   "step_mended_pct": -6.49,
+   "now": "same"
+  },
+  {
+   "what": "L1c w",
+   "old_step_pct": -6.53,
+   "step_mended_pct": -6.34,
+   "now": "better"
+  },
+  {
+   "what": "E6s ihp, all runs: scatter",
+   "old_step_pct": 5.97,
+   "step_mended_pct": 6.01,
+   "now": "same"
+  },
+  {
+   "what": "E3sd ihp, sealed runs, code of today: scatter",
+   "old_step_pct": 4.99,
+   "step_mended_pct": 5.01,
+   "now": "same"
+  },
+  {
+   "what": "K4p w",
+   "old_step_pct": -5.13,
+   "step_mended_pct": -5,
+   "now": "better"
+  },
+  {
+   "what": "K4p ihp",
+   "old_step_pct": -4.07,
+   "step_mended_pct": -3.99,
+   "now": "better"
+  },
+  {
+   "what": "L1p ihp",
+   "old_step_pct": -3.82,
+   "step_mended_pct": -3.72,
+   "now": "better"
+  },
+  {
+   "what": "K4p draft",
+   "old_step_pct": 3.08,
+   "step_mended_pct": 3.3,
+   "now": "worse"
+  },
+  {
+   "what": "E6s ihp, all runs: mean",
+   "old_step_pct": 2.7,
+   "step_mended_pct": 3,
+   "now": "worse"
+  },
+  {
+   "what": "E3sd ihp, sealed runs, code of today: mean",
+   "old_step_pct": -2.58,
+   "step_mended_pct": -2.34,
+   "now": "better"
+  },
+  {
+   "what": "L1c ihp",
+   "old_step_pct": 2.11,
+   "step_mended_pct": 2.26,
+   "now": "worse"
+  },
+  {
+   "what": "L1p sh",
+   "old_step_pct": -1.69,
+   "step_mended_pct": -1.65,
+   "now": "same"
+  },
+  {
+   "what": "L1p draft",
+   "old_step_pct": -1.59,
+   "step_mended_pct": -1.3,
+   "now": "better"
+  }
+ ]
+}

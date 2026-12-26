@@ -1,0 +1,55 @@
+{
+ "shot": "cab",
+ "commit": "4fbe4dbf8fbef991303460dfd99da6d55bdc09c7",
+ "machine": {
+  "pieces": 39335,
+  "shapes": 12627,
+  "triangles": 14502868,
+  "sha256": "0e5ce52e529c4d56ac7885a4f1843770579872dfda2cae2446207668466b047b"
+ },
+ "cut_from": null,
+ "painted": null,
+ "water": null,
+ "pieces_in_scene": 39335,
+ "camera": {
+  "eye": [
+   -8.42,
+   0.42,
+   3.46
+  ],
+  "aim": [
+   -6.3,
+   -0.12,
+   3.1
+  ],
+  "mm": 20,
+  "asp": 1.7777777777777777,
+  "stop": 5.6,
+  "turn": 110.0,
+  "ev": 2.9,
+  "closed": false,
+  "only": "cab",
+  "curve": 0.3,
+  "board": [
+   [
+    -9.1,
+    0.2,
+    3.0
+   ],
+   [
+    -6.25,
+    -0.5,
+    3.95
+   ],
+   1.6,
+   0.6,
+   24
+  ]
+ },
+ "curve": 0.3,
+ "fill": 0.0,
+ "width": 3840,
+ "height": 2160,
+ "samples": 512,
+ "seconds": 199.9
+}
