@@ -111,5 +111,24 @@ That is not the same as blind. A second program and an outside reviewer found fa
 - The drawings cover the valve gear, rods and piston. There are no sheets for frames, cylinders, axles or boiler: a shop could not build this engine from them.
 - `faults.md` has the rest, with a command for each.
 
+## The other locomotive
+
+[From fire to sky](https://github.com/tangle-discovery/fire-to-sky) is a smaller Pennsylvania express engine, No. 318, by a different team of AI agents, made in the same week. The two teams worked apart, from the same kind of books, and no file is shared. No. 318 is also the E3sd whose test runs are scored in the table above.
+
+| | This one | From fire to sky |
+|---|---|---|
+| **Which engine** | No. 1737, class K4s, six driving wheels, built 1914 | No. 318, class E3sd, four driving wheels, tested 1913 |
+| **They agree:** short cut-off | too little steam: 14 % short in run 3111 | far too little: 31 % short in the same run |
+| **They agree:** what the physics is worth | a plain fit does as well | a plain fit does better |
+| **They agree:** the nozzle | what it did alone cannot be settled | the same, for its own engine |
+| **They differ:** the six sealed runs of No. 318 that both were asked for | **better:** steam off by 6.8 % on average, power by 3.5 % | steam 11.6 %, power 10.3 % |
+| One part to take away | 58 STEP files of the older, simpler engine; flat facets for the full one | **better:** 238 named STEP files with true curves |
+| Shop drawings | valve gear, rods and piston only | **better:** 36 sheets, most with fits |
+| The machine in the page | **better:** the full one, and it comes apart | the simple one |
+| Rebuilding and changing it | **better:** one command, tried on a clean copy | not proven |
+| Following one beat of steam | part of the running engine | **better:** that is what the page is for |
+
+The six runs are 3111, 3113, 3115, 3117, 3128 and 3139. The averages were worked out from `validation/E3sd_score.json` here and `validation/score_held.json` there.
+
 ## Licences and sources
 The code, geometry and words here are free to use for any purpose (CC0 for text and geometry, MIT for code). three.js and meshoptimizer are MIT; Barlow Condensed and Old Standard TT are under the SIL Open Font License. The plant data and prints are from publications of 1893 to 1938 on archive.org, each linked where it is used and listed in `sources/SOURCES.md`. Quotations are short and carry their page.
